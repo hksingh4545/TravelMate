@@ -25,6 +25,13 @@ In the output, you'll find options to open the app in a
 
 You can start developing by editing the files inside the **src/app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
 
+## Troubleshooting
+
+- Android build and runtime crash guidance:
+  [ANDROID-DEPLOYMENT.md](./ANDROID-DEPLOYMENT.md)
+- AdMob App IDs, consent forms, and banner setup:
+  [ADS-SETUP.md](./ADS-SETUP.md)
+
 ## Get a fresh project
 
 When you're ready, run:

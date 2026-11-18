@@ -118,6 +118,46 @@ upgrade or purchase a plan for these steps.
 
 ## Local Windows build troubleshooting
 
+### App crashes during launch with `Failed to create an instance of androidx.work.impl.WorkDatabase`
+
+**Failure reason:** This crash happens in Android native startup, before
+Expo Router or the splash screen can render. A release/R8 build removed or
+renamed WorkManager's Room database implementation or its reflection-required
+dependencies. AndroidX Startup then failed while initializing
+`WorkDatabase`, and Android terminated the app.
+
+The obfuscated log names (`xx`, `n11`, and `cw7`) show that R8 minification
+was active. The log excerpt does not include a lower-level Room or SQLite
+exception, so do not troubleshoot this as an Expo screen or JavaScript error.
+
+**Solution:** Keep the AndroidX WorkManager and Room classes in
+`app.json` through the `expo-build-properties` plugin:
+
+```json
+[
+  "expo-build-properties",
+  {
+    "android": {
+      "extraProguardRules": "-keep class androidx.work.** { *; }\n-keep class * extends androidx.room.RoomDatabase\n-keep @androidx.room.Entity class *\n-keep class androidx.room.** { *; }"
+    }
+  }
+]
+```
+
+Keep the existing Google UMP keep rule in the same `extraProguardRules`
+value. After changing native build configuration:
+
+1. Run `npx expo-doctor` and `npx expo install --fix`.
+2. Create a new development or preview build; do not reuse an APK built before
+   the R8 rules were added.
+3. Install the new APK and verify that the splash screen reaches the expected
+   onboarding, login, or home route.
+4. Recheck the logcat output. It should no longer fail in
+   `InitializationProvider` or `WorkDatabase`.
+
+Do not edit generated `android/` files directly. Expo uses Continuous Native
+Generation, so native rule changes belong in `app.json`.
+
 ### NDK is missing `source.properties`
 
 If Gradle reports that

@@ -30,6 +30,15 @@ The Google Mobile Ads Gradle warning about a missing `android_app_id` can be
 ignored when the `react-native-google-mobile-ads` Expo config plugin is
 configured in `app.json`; the plugin uses its `androidAppId` option.
 
+If an Android release build crashes before JavaScript loads with
+`Failed to create an instance of androidx.work.impl.WorkDatabase`, R8 has
+removed or renamed reflection-required AndroidX WorkManager/Room classes. The
+project keeps those classes with the `extraProguardRules` setting in
+`app.json`. Rebuild and reinstall a fresh native APK after any
+configuration change. This is separate from AdMob consent configuration; see
+[ANDROID-DEPLOYMENT.md](./ANDROID-DEPLOYMENT.md) for the diagnosis and rebuild
+steps.
+
 Build and install the development APK:
 
 ```powershell
