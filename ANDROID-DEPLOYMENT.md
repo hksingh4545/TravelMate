@@ -185,27 +185,36 @@ For this project, use Ninja 1.12.0 or newer (the verified build used 1.13.2):
 2. Download the Windows binary from the
    [official Ninja releases](https://github.com/ninja-build/ninja/releases)
    and place it at `C:\ninja\ninja.exe`.
-3. In `android/app/build.gradle`, inside `android.defaultConfig`, configure:
+3. Configure CMake to use the newer Ninja. This project applies the setting
+   during prebuild with `plugins/with-windows-ninja.js`; the plugin adds these
+   options inside `android.defaultConfig` only on Windows:
 
    ```gradle
-   externalNativeBuild {
-       cmake {
-           arguments "-DCMAKE_MAKE_PROGRAM=C:\\ninja\\ninja.exe", "-DCMAKE_OBJECT_PATH_MAX=1024"
+   if (System.getProperty("os.name").toLowerCase().contains("windows")) {
+       externalNativeBuild {
+           cmake {
+               arguments "-DCMAKE_MAKE_PROGRAM=C:/ninja/ninja.exe", "-DCMAKE_OBJECT_PATH_MAX=1024"
+           }
        }
    }
    ```
 
-4. Stop any running Gradle build, remove the stale native CMake cache, and
-   rebuild:
+4. Apply the config plugin to the existing native project without deleting
+   local Android settings, remove the stale native CMake cache, and rebuild
+   from the repository root:
 
    ```powershell
+   npx expo prebuild --platform android --no-clean --no-install
    Remove-Item -Recurse -Force .\android\app\.cxx
-   npx expo run:android
+   Set-Location .\android
+   .\gradlew.bat assembleRelease -PreactNativeArchitectures=arm64-v8a
    ```
 
-The `android/` directory is git-ignored, so this Gradle change is local and
-must be reapplied if Expo regenerates the native project. The Ninja executable
-must remain at the configured path.
+The plugin is the source of truth, so the setting is reapplied if Expo
+regenerates the native project. The Ninja executable must remain at the
+configured path. The architecture flag above produces an APK for ARM64 devices
+such as the Vivo X300 Pro; omit it only when you need an APK for other Android
+ABIs as well.
 
 ### Port 8081 is already in use
 

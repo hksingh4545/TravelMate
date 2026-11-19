@@ -1,6 +1,7 @@
 import { router } from 'expo-router';
 import { useEffect } from 'react';
 import { StyleSheet, Text, View } from 'react-native';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { useAuth } from '@/context/auth-context';
 import { useTravel } from '@/context/travel-context';
@@ -8,6 +9,7 @@ import { useTravel } from '@/context/travel-context';
 export default function SplashScreen() {
   const { session, isLoading } = useAuth();
   const { onboardingComplete, onboardingLoaded } = useTravel();
+  const insets = useSafeAreaInsets();
 
   useEffect(() => {
     if (isLoading || !onboardingLoaded) return;
@@ -26,7 +28,17 @@ export default function SplashScreen() {
   }, [isLoading, onboardingComplete, onboardingLoaded, session]);
 
   return (
-    <View style={styles.container}>
+    <View
+      style={[
+        styles.container,
+        {
+          paddingTop: insets.top,
+          paddingBottom: insets.bottom,
+          paddingLeft: insets.left,
+          paddingRight: insets.right,
+        },
+      ]}
+    >
       <View style={styles.logoBubble}>
         <Text style={styles.logoText}>✈</Text>
       </View>

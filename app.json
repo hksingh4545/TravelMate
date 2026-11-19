@@ -48,6 +48,7 @@
           }
         }
       ],
+      "./plugins/with-windows-ninja",
       "expo-status-bar",
       "expo-web-browser"
     ],

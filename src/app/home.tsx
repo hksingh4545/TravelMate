@@ -1,6 +1,7 @@
 import { router } from 'expo-router';
 import React, { useState } from 'react';
 import { Pressable, ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { BottomTabBar, QuickAction, TripCard } from '@/components/travel-ui';
 import { BannerAd } from '@/components/ads/banner-ad';
@@ -9,6 +10,7 @@ import { useTravel } from '@/context/travel-context';
 import { destinations, formatCurrency } from '@/data/travelData';
 
 export default function HomeScreen() {
+  const insets = useSafeAreaInsets();
   const { trips, tripsState, refreshTrips } = useTravel();
   const { profile, session } = useAuth();
   const userName =
@@ -23,7 +25,18 @@ export default function HomeScreen() {
 
   return (
     <View style={styles.screen}>
-      <ScrollView contentContainerStyle={styles.content} showsVerticalScrollIndicator={false}>
+      <ScrollView
+        contentContainerStyle={[
+          styles.content,
+          {
+            paddingTop: Math.max(insets.top, 20),
+            paddingBottom: 110 + insets.bottom,
+            paddingLeft: insets.left + 20,
+            paddingRight: insets.right + 20,
+          },
+        ]}
+        showsVerticalScrollIndicator={false}
+      >
         <View style={styles.topRow}>
           <View>
             <Text style={styles.greeting}>Hello, {userName.split(' ')[0]}</Text>
@@ -43,6 +56,8 @@ export default function HomeScreen() {
             <Text style={styles.searchButtonText}>Search</Text>
           </Pressable>
         </View>
+
+        <BannerAd />
 
         <View style={styles.featuredCard}>
           <Text style={styles.featuredLabel}>Featured destination</Text>
@@ -95,7 +110,6 @@ export default function HomeScreen() {
           <Text style={styles.summaryAmount}>{formatCurrency(trips.reduce((sum, trip) => sum + trip.estimatedBudget, 0), 'INR')}</Text>
         </View>
 
-        <BannerAd />
       </ScrollView>
 
       <BottomTabBar active="home" />

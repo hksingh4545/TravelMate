@@ -1,6 +1,7 @@
 import { router } from 'expo-router';
 import { ReactNode } from 'react';
 import { Image, Pressable, StyleSheet, Text, TextInput, View } from 'react-native';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { formatCurrency, getStatusColor, Trip } from '@/data/travelData';
 
@@ -71,6 +72,7 @@ export function TripCard({ trip, onPress }: { trip: Trip; onPress: () => void })
 }
 
 export function BottomTabBar({ active = 'home' }: { active?: 'home' | 'trips' | 'budget' | 'profile' | 'explore' }) {
+  const insets = useSafeAreaInsets();
   const tabs = [
     { key: 'home', label: 'Home' },
     { key: 'trips', label: 'Trips' },
@@ -79,7 +81,16 @@ export function BottomTabBar({ active = 'home' }: { active?: 'home' | 'trips' | 
   ] as const;
 
   return (
-    <View style={styles.bottomBar}>
+    <View
+      style={[
+        styles.bottomBar,
+        {
+          paddingBottom: 12 + insets.bottom,
+          paddingLeft: 10 + insets.left,
+          paddingRight: 10 + insets.right,
+        },
+      ]}
+    >
       {tabs.map((tab) => (
         <Pressable
           key={tab.key}
