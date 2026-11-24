@@ -1,0 +1,27 @@
+{
+  "version": 3.2,
+  "status": "no_go_pending_independent_review_and_disposable_database_testing",
+  "migration_count": 4,
+  "migrations": [
+    {
+      "file": "20261119000100_core_and_collaboration.sql",
+      "bytes": 13427,
+      "sha256": "f0f335d8c9b02d786fe303baf7c4fdf139cc3ce71a066b58aa33499782b722b2"
+    },
+    {
+      "file": "20261119000200_planning_places_notifications.sql",
+      "bytes": 6828,
+      "sha256": "c6b61caac75defd6b0c6cbb9f8445e13eae1887e74de0f6603318cd86bf4d73a"
+    },
+    {
+      "file": "20261119000300_finance.sql",
+      "bytes": 4580,
+      "sha256": "0ea018f0e612ec9c428754b44c4efbeeaefde324f07ab23638188f8393fa95e7"
+    },
+    {
+      "file": "20261119000400_security_and_rpc.sql",
+      "bytes": 64570,
+      "sha256": "c23e38fd005d17b284e0a5cae2791000b9f4855227069192ecad49a5e4a05d8d"
+    }
+  ]
+}

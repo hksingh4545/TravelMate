@@ -1,0 +1,27 @@
+{
+  "version": 3.1,
+  "status": "static_review_draft_no_go_pending_postgresql_supabase_testing",
+  "migration_count": 4,
+  "migrations": [
+    {
+      "file": "20261119000100_core_and_collaboration.sql",
+      "bytes": 13427,
+      "sha256": "0e596196f132a630911da213ea6d40a4deb57177b719e54a8c6190213971290d"
+    },
+    {
+      "file": "20261119000200_planning_places_notifications.sql",
+      "bytes": 6234,
+      "sha256": "7a9dbda919270f4f07c78359abf7d385516f646e4a9a66dd0c0b2435a0363e28"
+    },
+    {
+      "file": "20261119000300_finance.sql",
+      "bytes": 4580,
+      "sha256": "fe9104714f0defd37c46a965b6e55141ef32723bf08efb1c028f3869564dc2a6"
+    },
+    {
+      "file": "20261119000400_security_and_rpc.sql",
+      "bytes": 64570,
+      "sha256": "c89c7d1dc3cfbb1800c6472f9e21efac475b1a0a6583e9c8c22094770ab16186"
+    }
+  ]
+}
