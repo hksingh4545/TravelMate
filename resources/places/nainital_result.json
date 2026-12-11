@@ -1,0 +1,450 @@
+{
+  "destination": {
+    "destination_id": "dest_014",
+    "destination_slug": "nainital",
+    "destination_name": "Nainital",
+    "state_or_ut": "Uttarakhand",
+    "country": "India",
+    "region": "North India",
+    "short_description": "A classic Kumaon hill station set around the crescent-shaped Naini Lake at roughly 2,000 metres, framed by seven wooded hills, colonial heritage, and nearby lake valleys.",
+    "description": "Nestled in the Kumaon foothills of Uttarakhand at an average elevation of about 2,084 metres and encircled by seven peaks known as Sapta-Shring (Ayarpata, Deopata, Handi-Bandi, Naina, Alma, Lariya-Kanta, and Sher-Ka-Danda), Nainital is India's famed Lake District hub. Formerly the summer capital of the United Provinces, it blends lakeside boating on Naini Lake, sacred darshan at Naina Devi Temple, aerial ropeway views from Snow View Point, high-altitude wildlife conservation at G.B. Pant High Altitude Zoo, and easy excursions to Bhimtal, Sattal, Naukuchiatal, and Kainchi Dham.",
+    "best_months": [
+      3,
+      4,
+      5,
+      6,
+      9,
+      10,
+      11
+    ],
+    "recommended_days": 3,
+    "best_time_to_visit": "March to June brings pleasant daytime weather (15°C–27°C) ideal for boating, ropeway rides, and lake excursions, though May–June sees peak crowds and hotel tariffs. September to November offers crisp post-monsoon air, clear Himalayan peaks, and quieter trails. December to February is chilly with occasional snowfall on upper ridges like Snow View and Naina Peak, while July to August brings heavy monsoon rain, fog, and landslide risks.",
+    "known_for": [
+      "Boating, yachting, and lakeside promenades on Naini Lake",
+      "Shri Maa Naina Devi Temple on the northern shore of Naini Lake",
+      "Aerial Ropeway ride to Snow View Point (2,270 m)",
+      "G.B. Pant High Altitude Zoo on Sher-Ka-Danda hill",
+      "Nearby Kumaon lake circuit (Bhimtal, Sattal, and Naukuchiatal) and Kainchi Dham",
+      "British-era colonial architecture, St. John in the Wilderness Church, and Mall Road shopping"
+    ],
+    "travel_tips": [
+      "The nearest railhead is Kathgodam (23–34 km away, ~1 hour by road) and the nearest airport is Pantnagar (60–70 km away, ~2 hours by road).",
+      "Mall Road (Govind Ballabh Pant Marg) restricts private vehicles during peak evening hours, and parking near the lake is limited—walk along the lakefront and use local shuttles or taxis for hilltop sights.",
+      "Plan G.B. Pant High Altitude Zoo on any day except Thursday (its weekly closure) and wear sturdy walking shoes for steep hillside paths.",
+      "Board the Aerial Ropeway to Snow View Point in the morning (opens 10:00 AM) for the clearest views of Nanda Devi and Trishul before afternoon clouds roll in.",
+      "Carry light woollens even in summer evenings, and keep cash handy for boat ticket booths, parking, and small roadside stalls."
+    ],
+    "latitude": 29.38,
+    "longitude": 79.45,
+    "coordinate_verified": true
+  },
+  "cost_estimate": {
+    "destination_id": "dest_014",
+    "destination_slug": "nainital",
+    "currency": "INR",
+    "cost_basis": "Estimated per-person costs in INR for a 3-day / 2-night Nainital trip assuming 2 adults sharing a double room and splitting local cab or shared transport. Budget tier reflects basic guesthouses/hostels (INR 1,100/night per room), local eateries, shared jeeps/walking, and standard boat/entry tickets. Moderate tier reflects 3-star hotels near Mall Road (INR 3,000/night per room), casual restaurants, and a shared local sedan for sightseeing and the Kumaon lake circuit. Premium tier reflects 4-star/heritage resorts (INR 10,000/night per room), upscale dining, and a dedicated private sedan/SUV. Estimates reflect shoulder/standard season (March–April, September–November) and exclude intercity travel to/from Kathgodam or Pantnagar; peak May–June and Christmas/New Year tariffs can increase by 25%–40%.",
+    "traveller_count": 2,
+    "recommended_days": 3,
+    "budget": {
+      "accommodation": 1100,
+      "food": 1200,
+      "local_transport": 1000,
+      "activities_and_entry_fees": 650,
+      "miscellaneous": 300,
+      "total_per_person": 4250
+    },
+    "moderate": {
+      "accommodation": 3000,
+      "food": 2700,
+      "local_transport": 2800,
+      "activities_and_entry_fees": 1000,
+      "miscellaneous": 500,
+      "total_per_person": 10000
+    },
+    "premium": {
+      "accommodation": 10000,
+      "food": 6000,
+      "local_transport": 4800,
+      "activities_and_entry_fees": 1600,
+      "miscellaneous": 1200,
+      "total_per_person": 23600
+    }
+  },
+  "itinerary_template": {
+    "itinerary_id": "itin_014_3d",
+    "destination_id": "dest_014",
+    "destination_slug": "nainital",
+    "template_name": "Classic Nainital, Snow View & Kumaon Lakes 3-Day Getaway",
+    "duration_days": 3,
+    "overview": "A well-paced 3-day itinerary combining Naini Lake boating, Naina Devi Temple, and Mall Road on Day 1, high-altitude viewpoints and wildlife at Snow View Point, G.B. Pant High Altitude Zoo, and Tiffin Top on Day 2, and a scenic Kumaon lake and temple circuit covering Kainchi Dham, Bhimtal, Sattal, and Naukuchiatal on Day 3.",
+    "route_summary": "Day 1: Naini Lake Boating, Shri Maa Naina Devi Temple & Mall Road -> Day 2: Aerial Ropeway to Snow View Point, G.B. Pant High Altitude Zoo, St. John in the Wilderness & Tiffin Top -> Day 3: Kainchi Dham, Bhimtal Lake, Sattal & Naukuchiatal Excursion",
+    "suitable_for": [
+      "Couples",
+      "Families",
+      "Weekend travellers",
+      "First-time visitors",
+      "Nature and lake lovers"
+    ],
+    "difficulty_level": "Easy"
+  },
+  "itinerary_days": [
+    {
+      "itinerary_day_id": "day_014_01",
+      "itinerary_id": "itin_014_3d",
+      "destination_id": "dest_014",
+      "destination_slug": "nainital",
+      "day_number": 1,
+      "day_title": "Naini Lake Boating, Naina Devi Temple & Mall Road",
+      "day_description": "Arrive in Nainital, check into your hotel, and spend an unhurried afternoon boating on Naini Lake, visiting Naina Devi Temple in Mallital, and strolling along Mall Road.",
+      "stops": [
+        {
+          "stop_id": "stop_014_01",
+          "stop_order": 1,
+          "place_name": "Naini Lake",
+          "place_type": "nature",
+          "description": "Crescent-shaped freshwater mountain lake at 1,940 m forming the heart of Nainital, surrounded by seven forested hills and dotted with colorful rowboats and paddle boats.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour 30 minutes",
+          "travel_time_from_previous": "10 minutes from Tallital Bus Stand or central hotels",
+          "travel_mode": "Walk or local taxi",
+          "suggested_activity": "Take a traditional rowboat or paddle boat ride from the Tallital or Mallital boat stands for views of the surrounding hills.",
+          "entry_fee": 0,
+          "practical_notes": "Lake promenade access is free; official prepaid boat booths charge around INR 320 for a half-round and INR 420 for a full-round rowboat (per-head rates around INR 160–210), operating roughly 6:00 AM–6:00 PM."
+        },
+        {
+          "stop_id": "stop_014_02",
+          "stop_order": 2,
+          "place_name": "Shri Maa Naina Devi Temple",
+          "place_type": "temple",
+          "description": "Revered Hindu Shakti Peeth shrine perched on the northern shore of Naini Lake in Mallital, dedicated to Goddess Naina Devi represented by two sacred eyes.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "45 minutes",
+          "travel_time_from_previous": "5 minutes",
+          "travel_mode": "Walk",
+          "suggested_activity": "Offer prayers at the lakeside temple complex and enjoy views across the northern end of Naini Lake.",
+          "entry_fee": 0,
+          "practical_notes": "Open daily from early morning (around 6:00 AM) until 10:00 PM; remove footwear outside the main sanctum."
+        },
+        {
+          "stop_id": "stop_014_03",
+          "stop_order": 3,
+          "place_name": "Mall Road (Govind Ballabh Pant Marg) & Tibetan Market",
+          "place_type": "market",
+          "description": "Iconic lakeside promenade linking Mallital and Tallital, lined with heritage eateries, local shops selling handmade candles and pinewood crafts, and the adjacent Tibetan Market.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "2 hours",
+          "travel_time_from_previous": "5 minutes",
+          "travel_mode": "Walk",
+          "suggested_activity": "Walk the lakefront promenade at dusk, shop for handmade Nainital candles and woollens, and dine on Kumaoni or North Indian dishes.",
+          "entry_fee": 0,
+          "practical_notes": "Motor vehicles are restricted on Mall Road during peak evening hours; most shops close around 9:00 PM–9:30 PM."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_014_02",
+      "itinerary_id": "itin_014_3d",
+      "destination_id": "dest_014",
+      "destination_slug": "nainital",
+      "day_number": 2,
+      "day_title": "Snow View Ropeway, High Altitude Zoo & Tiffin Top",
+      "day_description": "Take the morning cable car to Snow View Point for Himalayan panoramas, visit G.B. Pant High Altitude Zoo, and explore Ayarpatta's forest church and Tiffin Top viewpoint.",
+      "stops": [
+        {
+          "stop_id": "stop_014_04",
+          "stop_order": 1,
+          "place_name": "Aerial Ropeway & Snow View Point",
+          "place_type": "viewpoint",
+          "description": "Swiss-engineered cable car ascending from Mallital to Snow View Point at 2,270 m, offering aerial views of Naini Lake and clear-day vistas of Nanda Devi and Trishul.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour 45 minutes",
+          "travel_time_from_previous": "10 minutes from central Mallital hotels",
+          "travel_mode": "Walk or taxi to Mallital Ropeway Station, then 3-minute cable car",
+          "suggested_activity": "Ride the 3-minute gondola up to Snow View Point, view the Himalayan peaks through mounted binoculars, and return by ropeway.",
+          "entry_fee": 300,
+          "practical_notes": "Operates daily from 10:00 AM to 4:00 PM/5:00 PM; Uttarakhand Tourism lists two-way tickets at INR 300/adult and INR 200/child (some operator counters list up to INR 380/adult). Arrive right at 10:00 AM to beat queues."
+        },
+        {
+          "stop_id": "stop_014_05",
+          "stop_order": 2,
+          "place_name": "Pt. Govind Ballabh Pant High Altitude Zoo",
+          "place_type": "attraction",
+          "description": "One of India's few high-altitude zoos, set across 4.6 hectares on Sher-Ka-Danda hill at 2,100–2,150 m in oak and cypress forest housing Himalayan black bears, snow leopards, red pandas, and pheasants.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "2 hours",
+          "travel_time_from_previous": "20 minutes",
+          "travel_mode": "Local taxi or Nagarpalika shuttle from Tallital",
+          "suggested_activity": "Walk the forested hillside loop to observe high-altitude Himalayan fauna and panoramic town views.",
+          "entry_fee": 150,
+          "practical_notes": "Open 10:00 AM–4:30 PM; closed every Thursday as well as Holi, Diwali, 15 August, and 26 January. Official entry is INR 150 for Indian adults (INR 300 foreigners; free for children under 12 and senior citizens). Steep uphill paths require comfortable shoes."
+        },
+        {
+          "stop_id": "stop_014_06",
+          "stop_order": 3,
+          "place_name": "St. John in the Wilderness Church",
+          "place_type": "attraction",
+          "description": "One of Nainital's oldest surviving buildings (built in 1846), a tranquil Neo-Gothic stone church tucked inside a dense deodar and pine forest in Ayarpatta.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "30 minutes",
+          "travel_time_from_previous": "20 minutes",
+          "travel_mode": "Local taxi",
+          "suggested_activity": "Admire the stained-glass windows, brass memorial plaques, and quiet cedar grove surrounding the 19th-century church.",
+          "entry_fee": 0,
+          "practical_notes": "Located en route toward Bara Pathar and Tiffin Top; maintain quiet inside the church."
+        },
+        {
+          "stop_id": "stop_014_07",
+          "stop_order": 4,
+          "place_name": "Tiffin Top (Dorothy's Seat)",
+          "place_type": "viewpoint",
+          "description": "Scenic hilltop picnic viewpoint on Ayarpatta hill at 2,292 m, offering sweeping views over Nainital town, Naini Lake, and surrounding Kumaon ridges.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour 30 minutes",
+          "travel_time_from_previous": "30 minutes (taxi to Bara Pathar plus 1.5 km uphill trail)",
+          "travel_mode": "Taxi and uphill walk",
+          "suggested_activity": "Hike the shaded oak-and-pine trail from Bara Pathar to Dorothy's Seat for late-afternoon valley views before returning to town.",
+          "entry_fee": 0,
+          "practical_notes": "The final stretch is accessible only on foot or hired pony from Bara Pathar; return to Nainital town before dusk."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_014_03",
+      "itinerary_id": "itin_014_3d",
+      "destination_id": "dest_014",
+      "destination_slug": "nainital",
+      "day_number": 3,
+      "day_title": "Kainchi Dham & Kumaon Lakes Circuit (Bhimtal, Sattal & Naukuchiatal)",
+      "day_description": "Take a full-day road excursion through the surrounding Kumaon hills to visit Neem Karoli Baba's Kainchi Dham ashram and the three scenic lakes of Bhimtal, Sattal, and Naukuchiatal before evening return or onward departure.",
+      "stops": [
+        {
+          "stop_id": "stop_014_08",
+          "stop_order": 1,
+          "place_name": "Kainchi Dham (Neem Karoli Baba Ashram)",
+          "place_type": "temple",
+          "description": "Famous riverside Hanuman temple and ashram founded in 1962 by Neem Karoli Baba on the Nainital–Almora road, nestled between two scissor-shaped hills.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "45 minutes from Nainital",
+          "travel_mode": "Private taxi",
+          "suggested_activity": "Visit the temple complex along the Kosi/Shipra stream early in the morning for peaceful darshan.",
+          "entry_fee": 0,
+          "practical_notes": "Located 17 km from Nainital; arrive before 9:30 AM as highway traffic and parking queues build rapidly on weekends and around the annual June 15 foundation fair."
+        },
+        {
+          "stop_id": "stop_014_09",
+          "stop_order": 2,
+          "place_name": "Bhimtal Lake",
+          "place_type": "nature",
+          "description": "The largest lake in the Nainital district at 1,370 m elevation, wider and quieter than Naini Lake with a distinctive central island and the historic Bhimeshwar Mahadev Temple.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour 30 minutes",
+          "travel_time_from_previous": "45 minutes",
+          "travel_mode": "Private taxi",
+          "suggested_activity": "Enjoy lakeside boating, walk along the dam promenade, and stop for lunch at a lake-view cafe.",
+          "entry_fee": 0,
+          "practical_notes": "Located 22 km from Nainital; boating and island aquarium tickets are charged separately at local counters."
+        },
+        {
+          "stop_id": "stop_014_10",
+          "stop_order": 3,
+          "place_name": "Sattal (Seven Lakes)",
+          "place_type": "nature",
+          "description": "An interconnected cluster of seven freshwater lakes set amidst dense oak and pine forests at 1,370 m, renowned for migratory birdlife and tranquil kayaking.",
+          "latitude": 29.3484499,
+          "longitude": 79.5318911,
+          "coordinate_verified": true,
+          "estimated_visit_duration": "1 hour 30 minutes",
+          "travel_time_from_previous": "20 minutes",
+          "travel_mode": "Private taxi",
+          "suggested_activity": "Paddle a kayak or rowboat across the forest-fringed water and spot Himalayan birds along the wooded banks.",
+          "entry_fee": 0,
+          "practical_notes": "Boating and kayaking fees apply separately; keep noise low as the surrounding forest is an active birding habitat."
+        },
+        {
+          "stop_id": "stop_014_11",
+          "stop_order": 4,
+          "place_name": "Naukuchiatal (Lake of Nine Corners)",
+          "place_type": "nature",
+          "description": "Deep, spring-fed nine-cornered lake at 1,220 m located 26 km from Nainital and 4 km from Bhimtal, fringed by lotus beds and wooded hills.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour 30 minutes",
+          "travel_time_from_previous": "30 minutes",
+          "travel_mode": "Private taxi",
+          "suggested_activity": "Take a quiet boat ride around the nine corners, see the lotus pond (Kamal Tal), and relax before driving back to Nainital or down to Kathgodam.",
+          "entry_fee": 0,
+          "practical_notes": "Return drive to Nainital takes about 50–60 minutes; travellers departing by evening train can also head directly down to Kathgodam station (~30 km / 1 hour)."
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "image_id": "img_014_01",
+      "destination_id": "dest_014",
+      "destination_slug": "nainital",
+      "image_type": "Cover",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Nainital_lake_uttarakhand_india.jpg",
+      "local_image_path": "assets/images/places/img_014_01.jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Nainital_lake_uttarakhand_india.jpg",
+      "creator": "Neharajpoot",
+      "license": "Creative Commons Attribution-Share Alike 4.0 International",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution_required": true
+    },
+    {
+      "image_id": "img_014_02",
+      "destination_id": "dest_014",
+      "destination_slug": "nainital",
+      "image_type": "attraction",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Naina_Devi_Temple%2C_Nainital.jpg",
+      "local_image_path": "assets/images/places/img_014_02.jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Naina_Devi_Temple,_Nainital.jpg",
+      "creator": "Ekabhishek",
+      "license": "Creative Commons Attribution-Share Alike 3.0 Unported",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "attribution_required": true
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "src_014_01",
+      "destination_id": "dest_014",
+      "destination_slug": "nainital",
+      "source_title": "Nainital - Welcome To Uttarakhand Tourism",
+      "source_url": "https://uttarakhandtourism.gov.in/destination/nainital",
+      "publisher": "Uttarakhand Tourism Development Board",
+      "source_type": "official",
+      "claims_supported": [
+        "Nainital elevation (~2,000 m), Sapta-Shring seven hills, colonial summer capital history, and March–June best weather window",
+        "Nearest airport (Pantnagar, 70 km) and nearest railway station (Kathgodam, 23 km)",
+        "Attractions and distances including Naini Lake, Naina Devi Temple, Mall Road, Snow View Point (2,270 m), Aerial Ropeway fare (INR 300 adult / INR 200 child), St. John in the Wilderness Church (1846), Tiffin Top, Kainchi Dham (17 km), and Naukuchiatal (25 km)"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_014_02",
+      "destination_id": "dest_014",
+      "destination_slug": "nainital",
+      "source_title": "Tourist Places | District Nainital, Government of Uttarakhand",
+      "source_url": "https://nainital.nic.in/places-of-interest/",
+      "publisher": "District Administration Nainital, Government of Uttarakhand",
+      "source_type": "government",
+      "claims_supported": [
+        "Official distances and altitudes for Kainchi Dham (17 km), Bhimtal (22 km, 1,370 m), Sattal (23 km, 1,370 m), Naukuchiatal (26 km, 1,220 m), Tiffin Top (4 km, 2,292 m), and Naina Peak (2,611 m)"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_014_03",
+      "destination_id": "dest_014",
+      "destination_slug": "nainital",
+      "source_title": "Visitor Info - G.B. Pant High Altitude Zoo, Nainital",
+      "source_url": "https://www.nainitalzoo.org.in/visitor",
+      "publisher": "Bharat Ratna Pt. G.B. Pant High Altitude Zoo Management Society",
+      "source_type": "official",
+      "claims_supported": [
+        "G.B. Pant High Altitude Zoo operating hours (10:00 AM–4:30 PM), Thursday and national holiday closures, elevation (2,100–2,150 m), Nagarpalika shuttle service from Tallital, and official entry tariffs (INR 150 Indian adult / INR 300 foreign adult)"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_014_04",
+      "destination_id": "dest_014",
+      "destination_slug": "nainital",
+      "source_title": "Nainital - Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Nainital",
+      "publisher": "Wikipedia",
+      "source_type": "research",
+      "claims_supported": [
+        "Town coordinates (29.38°N, 79.45°E), average elevation (2,084 m), Naini Lake altitude (1,940 m), and Kumaon division administrative context"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_014_05",
+      "destination_id": "dest_014",
+      "destination_slug": "nainital",
+      "source_title": "Naini Lake Nainital (Timings, Boating & Entry Fee)",
+      "source_url": "https://nainitaltourism.org.in/naini-lake-nainital",
+      "publisher": "Nainital Tourism Guide",
+      "source_type": "tourism",
+      "claims_supported": [
+        "Naini Lake free promenade access, boating hours (6:00 AM–6:00 PM), and rowboat/paddle-boat tariff benchmarks"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_014_06",
+      "destination_id": "dest_014",
+      "destination_slug": "nainital",
+      "source_title": "Full Day Nainital Sightseeing Package and Taxi Rentals",
+      "source_url": "https://maharanacabs.in/nainital-sightseeing-tour-taxi/",
+      "publisher": "Maharana Cabs",
+      "source_type": "transport",
+      "claims_supported": [
+        "Local Nainital full-day sightseeing taxi rates (INR 2,900–3,000 sedan / INR 4,000 SUV) and Kainchi Dham excursion fares used for per-person transport estimates"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_014_07",
+      "destination_id": "dest_014",
+      "destination_slug": "nainital",
+      "source_title": "Hotels in Nainital Book with FREE Cancellation",
+      "source_url": "https://www.makemytrip.com/hotels/nainital-hotels.html",
+      "publisher": "MakeMyTrip",
+      "source_type": "tourism",
+      "claims_supported": [
+        "Nainital nightly accommodation tariff benchmarks across budget homestays, 3-star Mall Road hotels, and 4-star heritage resorts"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_014_08",
+      "destination_id": "dest_014",
+      "destination_slug": "nainital",
+      "source_title": "File:Nainital lake uttarakhand india.jpg - Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Nainital_lake_uttarakhand_india.jpg",
+      "publisher": "Wikimedia Commons",
+      "source_type": "research",
+      "claims_supported": [
+        "Verification of cover image creator (Neharajpoot) and CC BY-SA 4.0 license"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_014_09",
+      "destination_id": "dest_014",
+      "destination_slug": "nainital",
+      "source_title": "File:Naina Devi Temple, Nainital.jpg - Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Naina_Devi_Temple,_Nainital.jpg",
+      "publisher": "Wikimedia Commons",
+      "source_type": "research",
+      "claims_supported": [
+        "Verification of attraction image creator (Ekabhishek) and CC BY-SA 3.0 Unported license"
+      ],
+      "accessed_date": "2026-12-10"
+    }
+  ]
+}

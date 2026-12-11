@@ -1,0 +1,455 @@
+{
+  "destination": {
+    "destination_id": "dest_032",
+    "destination_slug": "mysuru",
+    "destination_name": "Mysuru",
+    "state_or_ut": "Karnataka",
+    "country": "India",
+    "region": "South India",
+    "short_description": "Heritage capital of Karnataka famed for the Indo-Saracenic Mysore Palace, royal Wadiyar legacy, Chamundi Hills, Mysuru Dasara celebrations, sandalwood, and silk.",
+    "description": "Mysuru (historically Mysore) is a cultural and heritage city in southern Karnataka situated at the foothills of Chamundi Hills at an elevation of roughly 770 metres between the Kaveri and Kabini rivers. Former capital of the Kingdom of Mysore under the Wadiyar dynasty, the city is celebrated for its grand Indo-Saracenic palaces, wide tree-lined boulevards, traditional Mysore paintings, sandalwood carvings, Mysore silk sarees, and the sweet delicacy Mysore Pak. Key attractions span the illuminated Mysore Palace, Chamundeshwari Temple atop Chamundi Hills, St. Philomena's Cathedral, Sri Chamarajendra Zoological Gardens, Devaraja Market, and nearby Srirangapatna and Brindavan Gardens.",
+    "best_months": [
+      1,
+      2,
+      3,
+      9,
+      10,
+      11,
+      12
+    ],
+    "recommended_days": 3,
+    "best_time_to_visit": "October to March is the prime season with pleasant daytime temperatures (20°C–29°C) and cool evenings, ideal for walking tours, palace visits, and day trips. September–October is especially vibrant during the 10-day Mysuru Dasara festival, though hotel rates and crowds peak. April to May is warm (up to 34°C), while June to September brings moderate monsoon showers that turn Chamundi Hills and surrounding sanctuaries lush green.",
+    "known_for": [
+      "Mysore Palace (Amba Vilas Palace) and Sunday evening 97,000-bulb illumination",
+      "Mysuru Dasara festival and Jumbo Savari royal procession",
+      "Chamundi Hills and Sri Chamundeshwari Temple",
+      "Sri Chamarajendra Zoological Gardens (Mysuru Zoo) and Karanji Lake",
+      "St. Philomena's Cathedral and Jaganmohan Palace Art Gallery",
+      "Srirangapatna island heritage monuments and Ranganathittu Bird Sanctuary",
+      "Brindavan Gardens musical fountain at Krishnaraja Sagara (KRS) Dam",
+      "Mysore silk sarees, sandalwood oil and crafts, traditional Ganjifa art, and Mysore Pak"
+    ],
+    "travel_tips": [
+      "Plan your stay to include a Sunday evening or public holiday so you can witness Mysore Palace illuminated by nearly 97,000 electric bulbs between 7:00 PM and 8:00 PM.",
+      "Book Mysuru Zoo tickets online in advance (prior mobile OTP registration is required) and note that both Mysuru Zoo and Karanji Lake are closed on Tuesdays.",
+      "Dress modestly when visiting Chamundeshwari Temple and Sri Ranganathaswamy Temple, and remove footwear before entering temple precincts and the interior of Mysore Palace.",
+      "Avoid visiting Brindavan Gardens on weekday afternoons if you want to see the musical fountain, which runs only in the evening (typically from 7:00 PM).",
+      "During Mysuru Dasara (September/October), book hotels and intercity transport at least 4–6 weeks ahead as tariffs double and central roads close for processions."
+    ],
+    "latitude": 12.3086,
+    "longitude": 76.6531,
+    "coordinate_verified": true
+  },
+  "cost_estimate": {
+    "destination_id": "dest_032",
+    "destination_slug": "mysuru",
+    "currency": "INR",
+    "cost_basis": "Estimated per-person costs in INR for a 3-day, 2-night trip based on 2 adults travelling together (twin-sharing accommodation and shared local transport split 50/50). Excludes intercity travel to/from Mysuru. Monument entry fees reflect published 2026 Indian adult rates; accommodation, meals, and cab hires reflect off-Dasara seasonal averages and can rise by 40%–100% during Mysuru Dasara and year-end holidays.",
+    "traveller_count": 2,
+    "recommended_days": 3,
+    "budget": {
+      "accommodation": 1600,
+      "food": 1350,
+      "local_transport": 900,
+      "activities_and_entry_fees": 500,
+      "miscellaneous": 450,
+      "total_per_person": 4800
+    },
+    "moderate": {
+      "accommodation": 4200,
+      "food": 2400,
+      "local_transport": 2400,
+      "activities_and_entry_fees": 800,
+      "miscellaneous": 700,
+      "total_per_person": 10500
+    },
+    "premium": {
+      "accommodation": 13000,
+      "food": 5400,
+      "local_transport": 5000,
+      "activities_and_entry_fees": 1500,
+      "miscellaneous": 1600,
+      "total_per_person": 26500
+    }
+  },
+  "itinerary_template": {
+    "itinerary_id": "itin_032_3d",
+    "destination_id": "dest_032",
+    "destination_slug": "mysuru",
+    "template_name": "Mysuru Royal Palaces, Chamundi Hills & Srirangapatna Heritage (3 Days)",
+    "duration_days": 3,
+    "overview": "A well-paced 3-day itinerary covering Mysuru's signature royal monuments, hillside temples, zoological gardens, historic markets, and a half-day excursion to Srirangapatna, Ranganathittu Bird Sanctuary, and Brindavan Gardens.",
+    "route_summary": "Day 1: Chamundi Hills -> Mysuru Zoo -> Karanji Lake -> Mysore Palace & Evening Illumination | Day 2: St. Philomena's Cathedral -> Jaganmohan Palace Art Gallery -> Devaraja Market -> Sand Sculpture Museum | Day 3: Ranganathittu Bird Sanctuary -> Daria Daulat Bagh & Srirangapatna -> Brindavan Gardens Musical Fountain",
+    "suitable_for": [
+      "Families",
+      "Couples",
+      "History and architecture enthusiasts",
+      "First-time Karnataka visitors",
+      "Weekend travellers from Bengaluru"
+    ],
+    "difficulty_level": "Easy"
+  },
+  "itinerary_days": [
+    {
+      "itinerary_day_id": "day_032_01",
+      "itinerary_id": "itin_032_3d",
+      "destination_id": "dest_032",
+      "destination_slug": "mysuru",
+      "day_number": 1,
+      "day_title": "Chamundi Hills, Mysuru Zoo & Mysore Palace Illumination",
+      "day_description": "Start early at Chamundeshwari Temple overlooking the city, visit Sri Chamarajendra Zoological Gardens and Karanji Lake at the foothills, and spend the afternoon and evening exploring Mysore Palace.",
+      "stops": [
+        {
+          "stop_id": "stop_032_01",
+          "stop_order": 1,
+          "place_name": "Chamundi Hills & Sri Chamundeshwari Temple",
+          "place_type": "temple",
+          "description": "A 1,065-metre hill overlooking Mysuru topped by the ancient Dravidian-style Sri Chamundeshwari Temple, Mahishasura statue, and the monolithic Nandi bull along the 1,000-step stairway.",
+          "latitude": 12.2724,
+          "longitude": 76.6708,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1.5 hours",
+          "travel_time_from_previous": "0 minutes (starting point; approx. 25–30 minutes drive from central Mysuru)",
+          "travel_mode": "Taxi, auto-rickshaw, or KSRTC city bus",
+          "suggested_activity": "Attend morning darshan at Chamundeshwari Temple, take in panoramic views of Mysuru from the hilltop viewpoint, and stop at the monolithic Nandi statue on the descent.",
+          "entry_fee": 0,
+          "practical_notes": "General darshan is free (special darshan tickets cost ₹30–₹100). Temple darshan typically runs 7:30 AM–2:00 PM, 3:30 PM–6:00 PM, and 7:30 PM–9:00 PM; visit before 9:00 AM for shorter queues."
+        },
+        {
+          "stop_id": "stop_032_02",
+          "stop_order": 2,
+          "place_name": "Sri Chamarajendra Zoological Gardens (Mysuru Zoo)",
+          "place_type": "nature",
+          "description": "Founded in 1892 by Maharaja Chamarajendra Wadiyar X, this 157-acre zoological park houses nearly 150 species of mammals, birds, and reptiles in landscaped, tree-shaded enclosures.",
+          "latitude": 12.3022,
+          "longitude": 76.6642,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "2.5 hours",
+          "travel_time_from_previous": "20 minutes",
+          "travel_mode": "Taxi or auto-rickshaw",
+          "suggested_activity": "Walk the 3 km shaded circuit or take a battery-operated buggy tour, purchasing the combined Mysuru Zoo + Karanji Lake ticket at the gate.",
+          "entry_fee": 120,
+          "practical_notes": "Open Wednesday to Monday from 8:30 AM to 5:30 PM; closed on Tuesdays. Indian adult entry is ₹120 (₹150 combo with Karanji Lake); optional battery-operated vehicle ride is ₹240 per adult."
+        },
+        {
+          "stop_id": "stop_032_03",
+          "stop_order": 3,
+          "place_name": "Karanji Lake Nature Park",
+          "place_type": "nature",
+          "description": "A tranquil 90-hectare lake park adjacent to Mysuru Zoo featuring India's largest walk-through aviary, a butterfly park, lakeside walking trails, and a watchtower.",
+          "latitude": 12.3028,
+          "longitude": 76.6733,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "5 minutes",
+          "travel_mode": "Auto-rickshaw or walk",
+          "suggested_activity": "Walk through the giant netted aviary filled with peacocks, hornbills, and waterbirds, and stroll along the shaded lakeside trail.",
+          "entry_fee": 60,
+          "practical_notes": "Open Wednesday to Monday from 8:30 AM to 5:30 PM; closed on Tuesdays. Included if you bought the ₹150 Zoo + Karanji Lake combo ticket; standalone adult entry is ₹60."
+        },
+        {
+          "stop_id": "stop_032_04",
+          "stop_order": 4,
+          "place_name": "Mysore Palace (Amba Vilas Palace)",
+          "place_type": "attraction",
+          "description": "Completed in 1912 by British architect Henry Irwin for the Wadiyar royal family, this opulent Indo-Saracenic palace showcases stained-glass ceilings, carved rosewood doors, the Durbar Hall, and Kalyana Mantapa.",
+          "latitude": 12.3052,
+          "longitude": 76.6552,
+          "coordinate_verified": true,
+          "estimated_visit_duration": "2.5 hours (including evening lighting/show)",
+          "travel_time_from_previous": "10 minutes",
+          "travel_mode": "Auto-rickshaw or taxi",
+          "suggested_activity": "Tour the palace interiors in the late afternoon, then stay on the grounds at 7:00 PM for the Sound & Light Show (Mon–Sat) or the full 97,000-bulb illumination (Sundays and public holidays).",
+          "entry_fee": 120,
+          "practical_notes": "Open daily 10:00 AM to 5:30 PM (last entry 5:00 PM). Indian adult entry is ₹120–₹150 (foreign nationals ₹1,000); interior photography is strictly prohibited and shoes must be deposited at the free shoe stand."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_032_02",
+      "itinerary_id": "itin_032_3d",
+      "destination_id": "dest_032",
+      "destination_slug": "mysuru",
+      "day_number": 2,
+      "day_title": "Cathedral Architecture, Royal Art Galleries & Devaraja Market",
+      "day_description": "Explore Mysuru's architectural and artistic heritage across St. Philomena's Cathedral and Jaganmohan Palace, immerse yourself in the colours of Devaraja Market, and visit the Sand Sculpture Museum.",
+      "stops": [
+        {
+          "stop_id": "stop_032_05",
+          "stop_order": 1,
+          "place_name": "St. Philomena's Cathedral",
+          "place_type": "attraction",
+          "description": "Constructed in 1936 in Neo-Gothic style inspired by Germany's Cologne Cathedral, featuring twin 53-metre spires, French stained-glass windows, and a subterranean crypt.",
+          "latitude": 12.321,
+          "longitude": 76.6582,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "45 minutes",
+          "travel_time_from_previous": "10 minutes from central Mysuru",
+          "travel_mode": "Auto-rickshaw or taxi",
+          "suggested_activity": "Admire the twin Gothic spires, view the stained-glass panels depicting biblical scenes, and visit the quiet underground relic crypt.",
+          "entry_fee": 0,
+          "practical_notes": "Open daily roughly 6:00 AM to 8:00 PM; free entry. Maintain silence inside, especially during morning and evening Mass."
+        },
+        {
+          "stop_id": "stop_032_06",
+          "stop_order": 2,
+          "place_name": "Jaganmohan Palace Art Gallery & Auditorium",
+          "place_type": "museum",
+          "description": "Built in 1861 as an alternate royal residence, this historic palace houses the Sri Jayachamarajendra Art Gallery with original oil paintings by Raja Ravi Varma, traditional Mysore gold-leaf paintings, and antique musical instruments.",
+          "latitude": 12.3069,
+          "longitude": 76.6497,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1.5 hours",
+          "travel_time_from_previous": "10 minutes",
+          "travel_mode": "Auto-rickshaw",
+          "suggested_activity": "View Raja Ravi Varma's celebrated canvases, the famous 'Glow of Hope' painting, and intricate Dasara procession murals.",
+          "entry_fee": 20,
+          "practical_notes": "Open daily 10:00 AM to 5:30 PM. Adult entry is ₹20 (children ₹10); photography is prohibited inside the gallery."
+        },
+        {
+          "stop_id": "stop_032_07",
+          "stop_order": 3,
+          "place_name": "Devaraja Market",
+          "place_type": "market",
+          "description": "A century-old heritage bazaar on Sayyaji Rao Road brimming with conical mounds of vibrant kumkum powder, jasmine garlands, tropical fruit, incense, and sandalwood soaps.",
+          "latitude": 12.3106,
+          "longitude": 76.6519,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1.5 hours",
+          "travel_time_from_previous": "5 minutes",
+          "travel_mode": "Walk",
+          "suggested_activity": "Walk through the flower and spice alleys for street photography, taste local bananas and Mysore Pak at nearby Guru Sweet Mart, and shop for incense and sandalwood products.",
+          "entry_fee": 0,
+          "practical_notes": "Most vibrant between 8:00 AM and 12:00 PM and again from 4:00 PM to 7:30 PM. Keep valuables secure in narrow, crowded aisles."
+        },
+        {
+          "stop_id": "stop_032_08",
+          "stop_order": 4,
+          "place_name": "Mysuru Sand Sculpture Museum",
+          "place_type": "museum",
+          "description": "An indoor gallery near the base of Chamundi Hills showcasing over 150 large-scale sculptures crafted from 115 truckloads of construction sand depicting Mysuru heritage, wildlife, and mythology.",
+          "latitude": 12.2934,
+          "longitude": 76.6815,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "45 minutes",
+          "travel_time_from_previous": "15 minutes",
+          "travel_mode": "Auto-rickshaw or taxi",
+          "suggested_activity": "Walk through the 16 themed sand-art galleries created by sculptor M.N. Gowri.",
+          "entry_fee": 60,
+          "practical_notes": "Typically open daily 8:30 AM to 6:30 PM; adult entry is around ₹60."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_032_03",
+      "itinerary_id": "itin_032_3d",
+      "destination_id": "dest_032",
+      "destination_slug": "mysuru",
+      "day_number": 3,
+      "day_title": "Ranganathittu Bird Sanctuary, Srirangapatna & Brindavan Gardens",
+      "day_description": "Take a short northern excursion along the Kaveri River to spot riverine birds and crocodiles at Ranganathittu, explore Tipu Sultan's summer palace in Srirangapatna, and end with the evening musical fountain at Brindavan Gardens.",
+      "stops": [
+        {
+          "stop_id": "stop_032_09",
+          "stop_order": 1,
+          "place_name": "Ranganathittu Bird Sanctuary",
+          "place_type": "nature",
+          "description": "Karnataka's largest bird sanctuary and a designated Ramsar wetland site comprising six islets in the Kaveri River, frequented by painted storks, spoonbills, pelicans, river terns, and mugger crocodiles.",
+          "latitude": 12.4244,
+          "longitude": 76.6563,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1.5 to 2 hours",
+          "travel_time_from_previous": "35 minutes (approx. 18 km north of central Mysuru)",
+          "travel_mode": "Taxi or auto-rickshaw",
+          "suggested_activity": "Take a guided rowboat safari along the Kaveri river channels to observe nesting waterbirds and basking marsh crocodiles at close range.",
+          "entry_fee": 80,
+          "practical_notes": "Open daily 9:00 AM to 6:00 PM. Indian adult entry is ₹80 (foreign nationals ₹600); shared boat rides cost extra (approx. ₹100–₹150 per Indian adult) and may pause temporarily during peak monsoon river swells."
+        },
+        {
+          "stop_id": "stop_032_10",
+          "stop_order": 2,
+          "place_name": "Daria Daulat Bagh (Tipu Sultan's Summer Palace)",
+          "place_type": "attraction",
+          "description": "Built in 1784 in teakwood on the river island of Srirangapatna, this Indo-Saracenic summer palace is adorned with vivid Mysore-style wall frescoes and surrounded by formal Mughal-style gardens.",
+          "latitude": 12.4198,
+          "longitude": 76.6914,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1.5 hours",
+          "travel_time_from_previous": "15 minutes",
+          "travel_mode": "Taxi or auto-rickshaw",
+          "suggested_activity": "Admire the 18th-century battle murals on the outer walls, browse the upstairs Tipu Sultan Museum, and optionally visit nearby Sri Ranganathaswamy Temple or Gumbaz.",
+          "entry_fee": 20,
+          "practical_notes": "Open daily 8:30 AM to 5:30 PM. ASI entry fee is ₹20–₹25 for Indian adults (₹250–₹300 for foreign nationals); digital QR ticket booking is available at the gate."
+        },
+        {
+          "stop_id": "stop_032_11",
+          "stop_order": 3,
+          "place_name": "Brindavan Gardens (Krishnaraja Sagara Dam)",
+          "place_type": "attraction",
+          "description": "Laid out in 1932 below the Krishnaraja Sagara (KRS) Dam across the Kaveri River, these symmetrical terraced botanical gardens are famous for illuminated parterres and the evening musical fountain show.",
+          "latitude": 12.4217,
+          "longitude": 76.5728,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "2 hours",
+          "travel_time_from_previous": "30 minutes (approx. 18 km west of Srirangapatna)",
+          "travel_mode": "Taxi",
+          "suggested_activity": "Stroll across the illuminated terraced lawns at dusk and watch the synchronized musical fountain show before returning to Mysuru (approx. 35–40 minutes drive).",
+          "entry_fee": 50,
+          "practical_notes": "Open daily 6:30 AM to 8:00/9:00 PM; adult entry is ₹50 (foreign nationals ₹100). The musical fountain show runs around 7:00 PM–7:55 PM on weekdays and until 8:55 PM on weekends."
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "image_id": "img_032_01",
+      "destination_id": "dest_032",
+      "destination_slug": "mysuru",
+      "image_type": "cover",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Mysore_Palace%2C_Mysuru.jpg",
+      "local_image_path": "assets/images/places/img_032_01.jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Mysore_Palace,_Mysuru.jpg",
+      "creator": "Kanad Sanyal",
+      "license": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution_required": true
+    },
+    {
+      "image_id": "img_032_02",
+      "destination_id": "dest_032",
+      "destination_slug": "mysuru",
+      "image_type": "attraction",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Mysore_Palace_-_Night_lighting.jpg",
+      "local_image_path": "assets/images/places/img_032_02.jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Mysore_Palace_-_Night_lighting.jpg",
+      "creator": "Ikode",
+      "license": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution_required": true
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "src_032_01",
+      "destination_id": "dest_032",
+      "destination_slug": "mysuru",
+      "source_title": "Mysuru – Heritage, Tourism & District Info | Karnataka Tourism",
+      "source_url": "https://karnatakatourism.org/destinations/mysuru/",
+      "publisher": "Department of Tourism, Government of Karnataka",
+      "source_type": "official",
+      "claims_supported": [
+        "Mysuru's designation as Cultural Capital of Karnataka, ~770 m elevation at Chamundi Hills foothills, and 3-day ideal stay",
+        "Major attractions including Mysuru Palace, Jaganmohan Palace Art Gallery, Devaraja Market, Mysuru Zoo, Sand Sculpture Museum, and St. Philomena's Cathedral"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_032_02",
+      "destination_id": "dest_032",
+      "destination_slug": "mysuru",
+      "source_title": "Mysore Palace: History, Architecture, Timings & Entry Fee",
+      "source_url": "https://karnatakatourism.org/attractions/mysuru-palace/",
+      "publisher": "Department of Tourism, Government of Karnataka",
+      "source_type": "official",
+      "claims_supported": [
+        "Mysore Palace construction (1897–1912) designed by Henry Irwin in Indo-Saracenic style",
+        "Daily visiting hours (10:00 AM–5:30 PM, last entry 5:00 PM), Rs. 120 adult entry fee, and Sunday/holiday 97,000-bulb illumination (7:00–8:00 PM)"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_032_03",
+      "destination_id": "dest_032",
+      "destination_slug": "mysuru",
+      "source_title": "Best Time To Visit The Zoo - Mysuru Zoo",
+      "source_url": "https://mysuruzoo.info/visit",
+      "publisher": "Sri Chamarajendra Zoological Gardens (Zoo Authority of Karnataka)",
+      "source_type": "official",
+      "claims_supported": [
+        "Official 2026 Mysuru Zoo entry tariffs (Rs. 120 adults, Rs. 60 children 5–12, free under 5)",
+        "Mysuru Zoo & Karanji Lake combo ticket rates (Rs. 150 adults, Rs. 80 children) and battery-operated vehicle tariff (Rs. 240 adults)"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_032_04",
+      "destination_id": "dest_032",
+      "destination_slug": "mysuru",
+      "source_title": "St Philomena's Church | District Mysuru, Government of Karnataka",
+      "source_url": "https://mysore.nic.in/en/tourist-place/st-philomenas-church/",
+      "publisher": "District Administration Mysuru, Government of Karnataka",
+      "source_type": "government",
+      "claims_supported": [
+        "Gothic architecture with 175 ft (52.5 m) twin spires and stained glass windows",
+        "Free entry and daily visiting timings"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_032_05",
+      "destination_id": "dest_032",
+      "destination_slug": "mysuru",
+      "source_title": "Jaganmohan Palace | District Mysuru, Government of Karnataka",
+      "source_url": "https://mysore.nic.in/en/tourist-place/jaganmohan-palace/",
+      "publisher": "District Administration Mysuru, Government of Karnataka",
+      "source_type": "government",
+      "claims_supported": [
+        "Built in 1861 by Mummadi Krishnaraja Wodeyar",
+        "Timings (10:00 AM–5:30 PM daily) and entry fee (Rs. 20 adult, Rs. 10 child)"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_032_06",
+      "destination_id": "dest_032",
+      "destination_slug": "mysuru",
+      "source_title": "Pricing - Ranganathittu Bird Sanctuary",
+      "source_url": "https://ranganathittu.in/pricing/",
+      "publisher": "Karnataka Forest Department / Ranganathittu Bird Sanctuary",
+      "source_type": "official",
+      "claims_supported": [
+        "Official 2026 entry fees for Ranganathittu Bird Sanctuary (Rs. 80 Indian adult, Rs. 40 Indian child, Rs. 600 foreign adult)"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_032_07",
+      "destination_id": "dest_032",
+      "destination_slug": "mysuru",
+      "source_title": "Tipu Sultan's Summer Palace, Srirangapatna",
+      "source_url": "https://karnatakatourism.org/attractions/tipu-sultans-summer-palace/",
+      "publisher": "Department of Tourism, Government of Karnataka",
+      "source_type": "official",
+      "claims_supported": [
+        "Daria Daulat Bagh timings (8:30 AM–5:30 PM), entry fees (Rs. 20–25 Indian adults, Rs. 250–300 foreign nationals), and location ~20 km from Mysuru"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_032_08",
+      "destination_id": "dest_032",
+      "destination_slug": "mysuru",
+      "source_title": "Brindavan Gardens - Karnataka Tourism",
+      "source_url": "https://karnatakatourism.org/attractions/brindavan-gardens/",
+      "publisher": "Department of Tourism, Government of Karnataka",
+      "source_type": "official",
+      "claims_supported": [
+        "Brindavan Gardens layout beside KRS Dam, evening musical fountain show, and entry tariffs (Rs. 50 Indian adult, Rs. 100 foreign national)"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_032_09",
+      "destination_id": "dest_032",
+      "destination_slug": "mysuru",
+      "source_title": "Mysore - Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Mysore",
+      "publisher": "Wikipedia",
+      "source_type": "research",
+      "claims_supported": [
+        "Verified coordinates of Mysuru (12°18'31\"N 76°39'11\"E / 12.3086, 76.6531) and 770 m average elevation"
+      ],
+      "accessed_date": "2026-12-10"
+    }
+  ]
+}

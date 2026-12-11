@@ -1,10 +1,68 @@
-import { router, useLocalSearchParams } from 'expo-router';
-import { useState } from 'react';
-import { ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
+import { router, useLocalSearchParams } from "expo-router";
+import { useMemo, useState } from "react";
+import {
+  KeyboardAvoidingView,
+  Platform,
+  ScrollView,
+  StyleSheet,
+  Text,
+  View,
+} from "react-native";
 
-import { BottomTabBar, PrimaryButton, SecondaryButton } from '@/components/travel-ui';
-import { useTravel } from '@/context/travel-context';
-import { Trip } from '@/data/travelData';
+import DatePickerField from "@/components/date-picker-field";
+import {
+  Card,
+  PrimaryButton,
+  Screen,
+  ScreenHeader,
+  SectionHeading,
+  SecondaryButton,
+  TextInput,
+} from "@/components/ui/design-system";
+import { Spacing, Typography } from "@/constants/theme";
+import { useTravel } from "@/context/travel-context";
+import type { Trip } from "@/data/travelData";
+import { useTheme } from "@/hooks/use-theme";
+
+type Theme = ReturnType<typeof useTheme>;
+
+function createStyles(theme: Theme) {
+  return StyleSheet.create({
+    screen: {
+      flex: 1,
+    },
+    content: {
+      alignSelf: "center",
+      gap: Spacing.three,
+      maxWidth: 680,
+      padding: Spacing.medium,
+      paddingBottom: Spacing.five,
+      width: "100%",
+    },
+    title: {
+      ...Typography.headline,
+      color: theme.text,
+    },
+    formCard: {
+      gap: Spacing.three,
+      padding: Spacing.medium,
+    },
+    textArea: {
+      minHeight: 100,
+      textAlignVertical: "top",
+    },
+    error: {
+      ...Typography.bodySmall,
+      color: theme.danger,
+    },
+    notFound: {
+      flex: 1,
+      gap: Spacing.three,
+      justifyContent: "center",
+      padding: Spacing.medium,
+    },
+  });
+}
 
 export default function EditTripScreen() {
   const params = useLocalSearchParams<{ tripId?: string }>();
@@ -14,6 +72,8 @@ export default function EditTripScreen() {
   const currentForm = form ?? trip ?? null;
   const [error, setError] = useState<string | null>(null);
   const [saving, setSaving] = useState(false);
+  const theme = useTheme();
+  const styles = useMemo(() => createStyles(theme), [theme]);
 
   const setField = (key: keyof Trip, value: string | number) =>
     setForm((current) => {
@@ -25,23 +85,42 @@ export default function EditTripScreen() {
     if (!trip || !currentForm) return;
     setError(null);
     if (!currentForm.title.trim() || !currentForm.destination.trim()) {
-      setError('Trip name and destination are required.');
+      setError("Trip name and destination are required.");
       return;
     }
-    if (!currentForm.startDate || !currentForm.endDate || currentForm.endDate < currentForm.startDate) {
-      setError('Enter valid trip dates. The end date must be on or after the start date.');
+    if (
+      !currentForm.startDate ||
+      !currentForm.endDate ||
+      currentForm.endDate < currentForm.startDate
+    ) {
+      setError(
+        "Enter valid trip dates. The end date must be on or after the start date.",
+      );
       return;
     }
-    if (!Number.isInteger(currentForm.travelers) || currentForm.travelers < 1 || currentForm.estimatedBudget < 0) {
-      setError('Travelers must be a positive whole number and budget cannot be negative.');
+    if (
+      !Number.isInteger(currentForm.travelers) ||
+      currentForm.travelers < 1 ||
+      currentForm.estimatedBudget < 0
+    ) {
+      setError(
+        "Travelers must be a positive whole number and budget cannot be negative.",
+      );
       return;
     }
     setSaving(true);
     try {
       await updateTrip(trip.id, currentForm);
-      router.replace({ pathname: '/trip-details' as any, params: { tripId: trip.id } });
+      router.replace({
+        pathname: "/trip-details" as any,
+        params: { tripId: trip.id },
+      });
     } catch (saveError) {
-      setError(saveError instanceof Error ? saveError.message : 'Trip could not be updated.');
+      setError(
+        saveError instanceof Error
+          ? saveError.message
+          : "Trip could not be updated.",
+      );
     } finally {
       setSaving(false);
     }
@@ -49,51 +128,123 @@ export default function EditTripScreen() {
 
   if (!currentForm || !trip) {
     return (
-      <View style={styles.screen}>
-        <Text style={styles.title}>{tripsState.loading ? 'Loading trip…' : 'Trip not found'}</Text>
-        {tripsState.error ? <Text accessibilityRole="alert" style={styles.error}>{tripsState.error}</Text> : null}
-        <SecondaryButton title="Back to Trips" onPress={() => router.replace('/trips' as any)} />
-      </View>
+      <Screen style={styles.screen}>
+        <View style={styles.notFound}>
+          <Text accessibilityRole="header" style={styles.title}>
+            {tripsState.loading ? "Loading trip…" : "Trip not found"}
+          </Text>
+          {tripsState.error ? (
+            <Text accessibilityRole="alert" style={styles.error}>
+              {tripsState.error}
+            </Text>
+          ) : null}
+          <SecondaryButton
+            title="Back to Trips"
+            onPress={() => router.replace("/trips" as any)}
+          />
+        </View>
+      </Screen>
     );
   }
 
   return (
-    <View style={styles.screen}>
-      <ScrollView contentContainerStyle={styles.content}>
-        <Text style={styles.title}>Edit Trip</Text>
-        <Text style={styles.label}>Trip name</Text>
-        <TextInput value={currentForm.title} onChangeText={(value) => setField('title', value)} style={styles.input} />
-        <Text style={styles.label}>Destination</Text>
-        <TextInput value={currentForm.destination} onChangeText={(value) => setField('destination', value)} style={styles.input} />
-        <Text style={styles.label}>Country</Text>
-        <TextInput value={currentForm.country ?? ''} onChangeText={(value) => setField('country', value)} style={styles.input} />
-        <Text style={styles.label}>Start date</Text>
-        <TextInput value={currentForm.startDate} onChangeText={(value) => setField('startDate', value)} style={styles.input} />
-        <Text style={styles.label}>End date</Text>
-        <TextInput value={currentForm.endDate} onChangeText={(value) => setField('endDate', value)} style={styles.input} />
-        <Text style={styles.label}>Travelers</Text>
-        <TextInput value={String(currentForm.travelers)} keyboardType="numeric" onChangeText={(value) => setField('travelers', Number(value) || 1)} style={styles.input} />
-        <Text style={styles.label}>Estimated budget</Text>
-        <TextInput value={String(currentForm.estimatedBudget)} keyboardType="numeric" onChangeText={(value) => setField('estimatedBudget', Number(value) || 0)} style={styles.input} />
-        <Text style={styles.label}>Description</Text>
-        <TextInput value={currentForm.description} multiline onChangeText={(value) => setField('description', value)} style={[styles.input, styles.textArea]} />
+    <KeyboardAvoidingView
+      behavior={Platform.OS === "ios" ? "padding" : undefined}
+      style={styles.screen}
+    >
+      <Screen edges={["top", "left", "right"]} style={styles.screen}>
+        <ScrollView
+          contentContainerStyle={styles.content}
+          keyboardShouldPersistTaps="handled"
+          showsVerticalScrollIndicator={false}
+        >
+          <ScreenHeader
+            onBack={() => router.back()}
+            title="Refine your journey"
+            subtitle="Update the details of your travel plan."
+          />
+          <Card style={styles.formCard}>
+            <SectionHeading
+              title="Trip details"
+              subtitle="Trip name, destination, dates, and budget."
+            />
+            <TextInput
+              label="Trip name"
+              onChangeText={(value) => setField("title", value)}
+              value={currentForm.title}
+            />
+            <TextInput
+              label="Destination"
+              onChangeText={(value) => setField("destination", value)}
+              value={currentForm.destination}
+            />
+            <TextInput
+              label="Country"
+              onChangeText={(value) => setField("country", value)}
+              value={currentForm.country ?? ""}
+            />
+            <DatePickerField
+              label="Start date"
+              onChange={(value) => {
+                setField("startDate", value);
+                if (currentForm.endDate < value) {
+                  setField("endDate", value);
+                }
+              }}
+              value={currentForm.startDate}
+            />
+            <DatePickerField
+              label="End date"
+              minimumDate={currentForm.startDate}
+              onChange={(value) => setField("endDate", value)}
+              value={currentForm.endDate}
+            />
+            <TextInput
+              keyboardType="numeric"
+              label="Planned travelers"
+              onChangeText={(value) =>
+                setField("travelers", Number(value) || 1)
+              }
+              value={String(currentForm.travelers)}
+            />
+            <TextInput
+              keyboardType="numeric"
+              label="Estimated budget"
+              onChangeText={(value) =>
+                setField(
+                  "estimatedBudget",
+                  value === "" ? 0 : Number(value) || 0,
+                )
+              }
+              placeholder="Enter 0 or clear to remove the budget"
+              value={
+                currentForm.estimatedBudget > 0
+                  ? String(currentForm.estimatedBudget)
+                  : ""
+              }
+            />
+            <TextInput
+              label="Description"
+              multiline
+              onChangeText={(value) => setField("description", value)}
+              style={styles.textArea}
+              value={currentForm.description}
+            />
+          </Card>
 
-        {error ? <Text accessibilityRole="alert" style={styles.error}>{error}</Text> : null}
-        <PrimaryButton title={saving ? 'Saving…' : 'Update Trip'} onPress={() => void handleSave()} disabled={saving} style={styles.button} />
-        <SecondaryButton title="Cancel" onPress={() => router.back()} style={styles.button} />
-      </ScrollView>
-      <BottomTabBar active="trips" />
-    </View>
+          {error ? (
+            <Text accessibilityRole="alert" style={styles.error}>
+              {error}
+            </Text>
+          ) : null}
+          <PrimaryButton
+            disabled={saving}
+            onPress={() => void handleSave()}
+            title={saving ? "Saving…" : "Update trip"}
+          />
+          <SecondaryButton onPress={() => router.back()} title="Cancel" />
+        </ScrollView>
+      </Screen>
+    </KeyboardAvoidingView>
   );
 }
-
-const styles = StyleSheet.create({
-  screen: { flex: 1, backgroundColor: '#F8FAFC' },
-  content: { padding: 20, paddingBottom: 110 },
-  title: { fontSize: 28, fontWeight: '700', color: '#101828', marginBottom: 18 },
-  label: { fontWeight: '700', color: '#475467', marginBottom: 8, marginTop: 12 },
-  input: { backgroundColor: '#fff', borderWidth: 1, borderColor: '#E5E7EB', borderRadius: 12, paddingHorizontal: 12, paddingVertical: 10, color: '#101828' },
-  textArea: { minHeight: 84, textAlignVertical: 'top' },
-  button: { marginTop: 16 },
-  error: { color: '#B42318', marginTop: 16, lineHeight: 20 },
-});

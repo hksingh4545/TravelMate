@@ -1,0 +1,478 @@
+{
+  "destination": {
+    "destination_id": "dest_016",
+    "destination_slug": "jaipur",
+    "destination_name": "Jaipur",
+    "state_or_ut": "Rajasthan",
+    "country": "India",
+    "region": "North India",
+    "short_description": "The historic capital of Rajasthan, famed as India's Pink City and a UNESCO World Heritage walled metropolis celebrated for its hilltop Rajput forts, royal palaces, astronomical observatory, and vibrant handicraft bazaars.",
+    "description": "Founded in 1727 by Maharaja Sawai Jai Singh II as one of India's earliest planned grid cities, Jaipur blends Rajput and Mughal architectural traditions across its terracotta-pink walled old city and surrounding Aravalli hill fortresses. Anchored by UNESCO World Heritage landmarks including Amer Fort, Jantar Mantar, and the Walled City itself, Jaipur anchors India's Golden Triangle circuit alongside Delhi and Agra while serving as a major hub for block-printed textiles, gemstones, blue pottery, and Rajasthani cuisine.",
+    "best_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "recommended_days": 3,
+    "best_time_to_visit": "October to March offers pleasant daytime temperatures (15°C–28°C) and cool evenings ideal for exploring hilltop forts, palace courtyards, and open-air markets; January also hosts the Jaipur Literature Festival. April to June is intensely hot (often 38°C–45°C), while July to September brings moderate monsoon rains and humidity.",
+    "known_for": [
+      "UNESCO World Heritage Walled Pink City, Amer Fort, and Jantar Mantar",
+      "Hawa Mahal (Palace of Winds) and the City Palace royal museum complex",
+      "Aravalli ridge fortresses including Jaigarh Fort and Nahargarh Fort",
+      "Traditional bazaars for lac bangles, gemstones, Mojari footwear, blue pottery, and block prints",
+      "Authentic Rajasthani culinary heritage including dal baati churma, pyaaz kachori, and ghewar"
+    ],
+    "travel_tips": [
+      "Purchase the 2-day Rajasthan Tourism Composite Ticket (INR 550 Indian adults / INR 1,700 foreign adults via OBMS) at your first monument if visiting Amer Fort, Hawa Mahal, Jantar Mantar, Nahargarh Fort, and Albert Hall Museum to save money and skip ticket queues.",
+      "Note that City Palace and Jaigarh Fort are managed by private royal trusts and require separate admission tickets outside the state composite ticket.",
+      "Start early (by 8:00 AM) at Amer Fort to beat tour-bus crowds and midday heat on the ramparts.",
+      "Use Jaipur Metro (Pink Line between Mansarovar and Badi Chaupar) or e-rickshaws inside the congested walled city, and hire a full-day private cab for the hilly Amer–Jaigarh–Nahargarh circuit where app-cab pickups can be scarce.",
+      "Carry cash alongside UPI, as certain private trust monuments and old-city market stalls prefer cash payments."
+    ],
+    "latitude": 26.915,
+    "longitude": 75.82,
+    "coordinate_verified": true
+  },
+  "cost_estimate": {
+    "destination_id": "dest_016",
+    "destination_slug": "jaipur",
+    "currency": "INR",
+    "cost_basis": "Estimated per-person costs in INR for a 3-day / 2-night trip to Jaipur assuming 2 Indian adult travellers sharing a double room and splitting local cab fares where applicable. Budget tier assumes basic guesthouses/hostels (INR 1,200/night per room), street food/casual dhabas, Jaipur Metro/autos/shared rides, and standard monument tickets. Moderate tier assumes 3-star heritage havelis/hotels (INR 3,500/night per room), mid-range restaurants, 2 days of shared 8-hour sedan sightseeing cab (INR 1,800/day split by 2) plus autos, and the state composite ticket (INR 550) plus City Palace (INR 400) and Jaigarh Fort (INR 200). Premium tier assumes 4- to 5-star heritage resorts (INR 11,000/night per room), fine dining, a dedicated AC SUV/sedan for all 3 days, guided tours, and full monument entry. Estimates reflect peak/pleasant October–March season and exclude intercity flights/trains to Jaipur; April–September off-peak hotel tariffs are typically 25%–40% lower.",
+    "traveller_count": 2,
+    "recommended_days": 3,
+    "budget": {
+      "accommodation": 1200,
+      "food": 1350,
+      "local_transport": 900,
+      "activities_and_entry_fees": 850,
+      "miscellaneous": 400,
+      "total_per_person": 4700
+    },
+    "moderate": {
+      "accommodation": 3500,
+      "food": 3000,
+      "local_transport": 2200,
+      "activities_and_entry_fees": 1350,
+      "miscellaneous": 750,
+      "total_per_person": 10800
+    },
+    "premium": {
+      "accommodation": 11000,
+      "food": 7500,
+      "local_transport": 4500,
+      "activities_and_entry_fees": 2500,
+      "miscellaneous": 1500,
+      "total_per_person": 27000
+    }
+  },
+  "itinerary_template": {
+    "itinerary_id": "itin_016_3d",
+    "destination_id": "dest_016",
+    "destination_slug": "jaipur",
+    "template_name": "Royal Pink City, Hill Forts & Heritage Bazaars 3-Day Itinerary",
+    "duration_days": 3,
+    "overview": "A geographically grouped 3-day itinerary covering Jaipur's UNESCO-listed walled-city palaces and bazaars on Day 1, the northern Aravalli fort circuit of Amer, Jaigarh, and Nahargarh on Day 2, and southern Indo-Saracenic museums, temples, and artisan hubs on Day 3.",
+    "route_summary": "Day 1: Hawa Mahal -> City Palace -> Jantar Mantar -> Johari & Bapu Bazaars -> Day 2: Amer Fort -> Panna Meena ka Kund -> Jaigarh Fort -> Jal Mahal -> Nahargarh Fort -> Day 3: Albert Hall Museum -> Birla Mandir -> Patrika Gate -> Chokhi Dhani",
+    "suitable_for": [
+      "First-time visitors",
+      "Couples",
+      "Families",
+      "History and architecture enthusiasts",
+      "Weekend travellers"
+    ],
+    "difficulty_level": "Easy"
+  },
+  "itinerary_days": [
+    {
+      "itinerary_day_id": "day_016_01",
+      "itinerary_id": "itin_016_3d",
+      "destination_id": "dest_016",
+      "destination_slug": "jaipur",
+      "day_number": 1,
+      "day_title": "UNESCO Walled Pink City Palaces & Bazaars",
+      "day_description": "Explore the royal core of old Jaipur on foot, linking Hawa Mahal, the City Palace museum complex, Jantar Mantar observatory, and the historic gemstone and textile bazaars.",
+      "stops": [
+        {
+          "stop_id": "stop_016_01",
+          "stop_order": 1,
+          "place_name": "Hawa Mahal (Palace of Winds)",
+          "place_type": "attraction",
+          "description": "Iconic five-storey pink sandstone honeycomb facade built in 1799 by Maharaja Sawai Pratap Singh with 953 jharokha windows designed for royal women to observe street processions.",
+          "latitude": 26.9239,
+          "longitude": 75.8267,
+          "coordinate_verified": true,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "15 minutes from central Jaipur hotels",
+          "travel_mode": "Auto-rickshaw or Jaipur Metro (Badi Chaupar station)",
+          "suggested_activity": "Enter from the rear courtyard to climb the gently sloped ramps for views over Sireh Deori Bazaar and Jantar Mantar.",
+          "entry_fee": 100,
+          "practical_notes": "Included in the 2-day Rajasthan Tourism Composite Ticket (INR 550 Indian / INR 1,700 foreign); morning sunlight illuminates the eastern street facade best."
+        },
+        {
+          "stop_id": "stop_016_02",
+          "stop_order": 2,
+          "place_name": "City Palace Museum, Jaipur",
+          "place_type": "attraction",
+          "description": "Expansive Rajput-Mughal royal palace complex housing Mubarak Mahal, Diwan-i-Khas, Pritam Niwas Chowk's seasonal gates, and royal armoury and textile galleries.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "2 hours",
+          "travel_time_from_previous": "5 minutes",
+          "travel_mode": "Walk",
+          "suggested_activity": "Tour the courtyard museums, admire the four decorated gates of Pritam Niwas Chowk, and see the giant silver gangajali urns.",
+          "entry_fee": 400,
+          "practical_notes": "Managed by a private royal trust and NOT included in the state composite ticket; standard museum entry is INR 400 (Indian adult) / INR 1,200 (foreign adult), open 9:30 AM–6:30 PM."
+        },
+        {
+          "stop_id": "stop_016_03",
+          "stop_order": 3,
+          "place_name": "Jantar Mantar Astronomical Observatory",
+          "place_type": "attraction",
+          "description": "UNESCO World Heritage collection of 19 monumental masonry astronomical instruments built by Sawai Jai Singh II, including the world's largest stone sundial.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour 15 minutes",
+          "travel_time_from_previous": "3 minutes",
+          "travel_mode": "Walk",
+          "suggested_activity": "Hire an accredited guide or audio guide to understand how the Samrat Yantra measures local time to within two seconds.",
+          "entry_fee": 100,
+          "practical_notes": "Located immediately adjacent to the City Palace entrance; covered under the 2-day state composite ticket."
+        },
+        {
+          "stop_id": "stop_016_04",
+          "stop_order": 4,
+          "place_name": "Johari Bazaar & Bapu Bazaar",
+          "place_type": "market",
+          "description": "Vibrant colonnaded pink markets in the heart of the walled city renowned for Kundan-Meena jewellery, tie-dye bandhani fabrics, lac bangles, and Mojari footwear.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "2 hours",
+          "travel_time_from_previous": "10 minutes",
+          "travel_mode": "Walk or e-rickshaw",
+          "suggested_activity": "Browse traditional textile and handicraft shops and sample local snacks such as pyaaz kachori and kulhad lassi.",
+          "entry_fee": 0,
+          "practical_notes": "Expect lively crowds and polite bargaining; most shops operate from around 11:00 AM to 9:00 PM."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_016_02",
+      "itinerary_id": "itin_016_3d",
+      "destination_id": "dest_016",
+      "destination_slug": "jaipur",
+      "day_number": 2,
+      "day_title": "Amer Fort, Aravalli Hilltop Fortresses & Sunset Overlook",
+      "day_description": "Dedicate the second day to Jaipur's northern Aravalli hill-fort circuit, starting early at Amer Fort and ascending to Jaigarh Fort before catching sunset from Nahargarh Fort.",
+      "stops": [
+        {
+          "stop_id": "stop_016_05",
+          "stop_order": 1,
+          "place_name": "Amer Fort (Amber Palace)",
+          "place_type": "attraction",
+          "description": "Grand 16th-century UNESCO World Heritage sandstone-and-marble hilltop fortress overlooking Maota Lake, celebrated for Ganesh Pol and the mirror-inlaid Sheesh Mahal.",
+          "latitude": 26.9859,
+          "longitude": 75.8507,
+          "coordinate_verified": true,
+          "estimated_visit_duration": "2 hours 30 minutes",
+          "travel_time_from_previous": "30 minutes from central Jaipur",
+          "travel_mode": "Private cab",
+          "suggested_activity": "Arrive near opening time to explore Diwan-i-Aam, Ganesh Pol, Sheesh Mahal, and the views over Maota Lake.",
+          "entry_fee": 200,
+          "practical_notes": "Indian adult entry is INR 200 (foreign adult INR 1,000) or covered by the state composite ticket; booking a full-day cab avoids pickup delays in Amer."
+        },
+        {
+          "stop_id": "stop_016_06",
+          "stop_order": 2,
+          "place_name": "Panna Meena ka Kund",
+          "place_type": "attraction",
+          "description": "Historic 16th-century square stepwell in Amer town featuring symmetrical criss-crossing staircases and octagonal corner pavilions.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "30 minutes",
+          "travel_time_from_previous": "5 minutes",
+          "travel_mode": "Private cab",
+          "suggested_activity": "View and photograph the geometric stepped architecture from the upper perimeter galleries.",
+          "entry_fee": 0,
+          "practical_notes": "Visitors are restricted from descending the steps onto the lower ledges by on-site guards for safety."
+        },
+        {
+          "stop_id": "stop_016_07",
+          "stop_order": 3,
+          "place_name": "Jaigarh Fort",
+          "place_type": "attraction",
+          "description": "Formidable 18th-century military stronghold perched above Amer on Cheel ka Teela, housing the 50-ton Jaivana cannon on wheels and historic rainwater reservoirs.",
+          "latitude": 26.9856,
+          "longitude": 75.8482,
+          "coordinate_verified": true,
+          "estimated_visit_duration": "1 hour 30 minutes",
+          "travel_time_from_previous": "15 minutes",
+          "travel_mode": "Private cab",
+          "suggested_activity": "Inspect the massive Jaivana cannon, walk the fortified ramparts, and look down upon Amer Fort and Maota Lake.",
+          "entry_fee": 200,
+          "practical_notes": "Managed by a private charitable trust (excluded from the state composite ticket); standard adult entry is INR 200 and cash is recommended."
+        },
+        {
+          "stop_id": "stop_016_08",
+          "stop_order": 4,
+          "place_name": "Jal Mahal (Water Palace) Promenade",
+          "place_type": "viewpoint",
+          "description": "Five-storey red sandstone palace appearing to float in the middle of Man Sagar Lake along the Amer–Jaipur road.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "30 minutes",
+          "travel_time_from_previous": "20 minutes",
+          "travel_mode": "Private cab",
+          "suggested_activity": "Stroll along the lakeside promenade for photographs of the palace framed by the Nahargarh hills.",
+          "entry_fee": 0,
+          "practical_notes": "Entry inside the palace building itself is closed to the public; viewing is exclusively from the lakeside promenade."
+        },
+        {
+          "stop_id": "stop_016_09",
+          "stop_order": 5,
+          "place_name": "Nahargarh Fort",
+          "place_type": "viewpoint",
+          "description": "1734 ridge-top fort standing on the edge of the Aravalli Hills with sweeping sunset panoramas over the entire Jaipur cityscape and the Madhavendra Bhawan palace.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour 30 minutes",
+          "travel_time_from_previous": "30 minutes",
+          "travel_mode": "Private cab",
+          "suggested_activity": "Explore the interconnected queens' suites at Madhavendra Bhawan and watch sunset from the western ramparts.",
+          "entry_fee": 100,
+          "practical_notes": "Covered under the state composite ticket; plan your return descent before dark with your waiting cab as evening transport from the hill road is limited."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_016_03",
+      "itinerary_id": "itin_016_3d",
+      "destination_id": "dest_016",
+      "destination_slug": "jaipur",
+      "day_number": 3,
+      "day_title": "Museums, Marble Temples & Rajasthani Cultural Evening",
+      "day_description": "Spend the final day exploring southern Jaipur's Indo-Saracenic museum, marble temple, and colourful Patrika Gate before an evening of Rajasthani folk culture and cuisine.",
+      "stops": [
+        {
+          "stop_id": "stop_016_10",
+          "stop_order": 1,
+          "place_name": "Albert Hall Museum (Government Central Museum)",
+          "place_type": "museum",
+          "description": "Rajasthan's oldest museum, set in Ram Niwas Garden in a landmark 1887 Indo-Saracenic building showcasing miniature paintings, carpets, weaponry, and an Egyptian mummy.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour 30 minutes",
+          "travel_time_from_previous": "15 minutes from central Jaipur hotels",
+          "travel_mode": "Auto-rickshaw or cab",
+          "suggested_activity": "Walk through the decorative arts galleries and admire the ornate sandstone arches and courtyards.",
+          "entry_fee": 100,
+          "practical_notes": "Covered under the 2-day state composite ticket (or INR 100 individual Indian adult entry); also illuminated brightly after sunset."
+        },
+        {
+          "stop_id": "stop_016_11",
+          "stop_order": 2,
+          "place_name": "Birla Mandir (Laxmi Narayan Temple)",
+          "place_type": "temple",
+          "description": "Gleaming white Makrana marble temple at the base of Moti Dungri hill dedicated to Lord Vishnu and Goddess Lakshmi, featuring delicate mythological carvings.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "45 minutes",
+          "travel_time_from_previous": "10 minutes",
+          "travel_mode": "Auto-rickshaw or cab",
+          "suggested_activity": "Visit the tranquil marble sanctum and enjoy views toward Moti Dungri Fort.",
+          "entry_fee": 0,
+          "practical_notes": "Typically open in morning and evening darshan slots (closed midday roughly 12:00 PM–4:00 PM); modest dress and footwear removal required."
+        },
+        {
+          "stop_id": "stop_016_12",
+          "stop_order": 3,
+          "place_name": "Patrika Gate (Jawahar Circle)",
+          "place_type": "attraction",
+          "description": "Grand hand-painted ceremonial gateway at Jawahar Circle whose vaulted corridors depict the architectural motifs, forts, and heritage of Rajasthan's regions.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "45 minutes",
+          "travel_time_from_previous": "20 minutes",
+          "travel_mode": "Auto-rickshaw or cab",
+          "suggested_activity": "Walk beneath the intricately painted arches for architectural photography before heading south or to Jaipur Airport.",
+          "entry_fee": 0,
+          "practical_notes": "Located right next to Jaipur International Airport on JLN Marg; free public entry."
+        },
+        {
+          "stop_id": "stop_016_13",
+          "stop_order": 4,
+          "place_name": "Chokhi Dhani Ethnic Village Resort",
+          "place_type": "activity",
+          "description": "Open-air Rajasthani cultural village on Tonk Road featuring Kalbelia and Ghoomar folk dances, puppet shows, camel rides, and a traditional sit-down Rajasthani thali dinner.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "3 hours",
+          "travel_time_from_previous": "25 minutes",
+          "travel_mode": "Cab",
+          "suggested_activity": "Experience live folk performances and enjoy an unlimited traditional Rajasthani thali dinner.",
+          "entry_fee": null,
+          "practical_notes": "Evening entry-plus-dinner packages typically start around INR 900–1,200 per adult depending on dining hall tier; arrange return cab transport in advance."
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "image_id": "img_016_01",
+      "destination_id": "dest_016",
+      "destination_slug": "jaipur",
+      "image_type": "Cover",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Hawa_Mahal_2011.jpg",
+      "local_image_path": "assets/images/places/img_016_01.jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Hawa_Mahal_2011.jpg",
+      "creator": "Marcin Białek (Sfu)",
+      "license": "Creative Commons Attribution-Share Alike 4.0 International",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution_required": true
+    },
+    {
+      "image_id": "img_016_02",
+      "destination_id": "dest_016",
+      "destination_slug": "jaipur",
+      "image_type": "attraction",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Jaipur_03-2016_04_Amber_Fort.jpg",
+      "local_image_path": "assets/images/places/img_016_02.jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Jaipur_03-2016_04_Amber_Fort.jpg",
+      "creator": "A.Savin",
+      "license": "Free Art License 1.3",
+      "license_url": "https://artlibre.org/licence/lal/en/",
+      "attribution_required": true
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "src_016_01",
+      "destination_id": "dest_016",
+      "destination_slug": "jaipur",
+      "source_title": "Places to Visit in Jaipur | Incredible India",
+      "source_url": "https://www.incredibleindia.gov.in/en/rajasthan/jaipur",
+      "publisher": "Ministry of Tourism, Government of India",
+      "source_type": "official",
+      "claims_supported": [
+        "Jaipur's Pink City heritage overview and core attractions including Amber Fort, Hawa Mahal, and Royal Gaitor"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_016_02",
+      "destination_id": "dest_016",
+      "destination_slug": "jaipur",
+      "source_title": "Jaipur - Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Jaipur",
+      "publisher": "Wikipedia",
+      "source_type": "research",
+      "claims_supported": [
+        "Founding date (18 November 1727) by Sawai Jai Singh II, UNESCO World Heritage status, elevation (431 m), and city coordinates (26.915°N, 75.820°E)"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_016_03",
+      "destination_id": "dest_016",
+      "destination_slug": "jaipur",
+      "source_title": "Official Booking Portal - OBMS | Jaipur Composite Package Details",
+      "source_url": "https://obms-tourist.rajasthan.gov.in/package-details/jaipur-Package",
+      "publisher": "Department of Tourism, Government of Rajasthan",
+      "source_type": "government",
+      "claims_supported": [
+        "Official 2-day Jaipur Composite Ticket pricing (INR 550 Indian Citizen / INR 1,700 Foreigner Citizen) and list of covered monuments including Amber Fort, Hawa Mahal, Jantar Mantar, Nahargarh Fort, and Albert Hall Museum"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_016_04",
+      "destination_id": "dest_016",
+      "destination_slug": "jaipur",
+      "source_title": "Tickets, Tours & Visitor Information - City Palace Museum Jaipur",
+      "source_url": "https://citypalace.org/visit",
+      "publisher": "Maharaja Sawai Man Singh II Museum Trust",
+      "source_type": "official",
+      "claims_supported": [
+        "City Palace Museum official entry fees (INR 400 Indian adult museum ticket) and opening hours (9:30 AM – 6:30 PM)"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_016_05",
+      "destination_id": "dest_016",
+      "destination_slug": "jaipur",
+      "source_title": "Visit Jaigarh - Tickets, Hours & Location | Jaipur",
+      "source_url": "https://www.jaigarh.co/visit",
+      "publisher": "Jaigarh Public Charitable Trust",
+      "source_type": "official",
+      "claims_supported": [
+        "Jaigarh Fort official adult entry fee (INR 200) and private trust management outside the state composite ticket"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_016_06",
+      "destination_id": "dest_016",
+      "destination_slug": "jaipur",
+      "source_title": "Jaipur Trip Cost: Budget Breakdown for 2–3 Days",
+      "source_url": "https://ghumojaipur.com/blog/jaipur-trip-cost-budget",
+      "publisher": "Ghumo Jaipur",
+      "source_type": "publication",
+      "claims_supported": [
+        "2026 individual monument ticket benchmarks (Amer Fort INR 200; Hawa Mahal, Jantar Mantar, Nahargarh, Albert Hall INR 100 each) and 3-day budget/mid-range/luxury trip cost ranges"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_016_07",
+      "destination_id": "dest_016",
+      "destination_slug": "jaipur",
+      "source_title": "Jaipur Sightseeing Taxi Packages | Fare, Sedan, SUV & Tempo Traveller",
+      "source_url": "https://sightseeingcabinjaipur.com/jaipur-sightseeing-taxi/",
+      "publisher": "Sightseeing Cab in Jaipur",
+      "source_type": "transport",
+      "claims_supported": [
+        "Full-day 8-hour/80-km sedan sightseeing cab pricing benchmarks (from INR 1,600–1,800 per day)"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_016_08",
+      "destination_id": "dest_016",
+      "destination_slug": "jaipur",
+      "source_title": "File:Hawa Mahal 2011.jpg - Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hawa_Mahal_2011.jpg",
+      "publisher": "Wikimedia Commons",
+      "source_type": "research",
+      "claims_supported": [
+        "Verification of Hawa Mahal image creator (Marcin Białek / Sfu), coordinates (26.9239°N, 75.8267°E), and CC BY-SA 4.0 license"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_016_09",
+      "destination_id": "dest_016",
+      "destination_slug": "jaipur",
+      "source_title": "File:Jaipur 03-2016 04 Amber Fort.jpg - Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Jaipur_03-2016_04_Amber_Fort.jpg",
+      "publisher": "Wikimedia Commons",
+      "source_type": "research",
+      "claims_supported": [
+        "Verification of Amber Fort image creator (A.Savin), coordinates (26.9859°N, 75.8507°E), and Free Art License"
+      ],
+      "accessed_date": "2026-12-10"
+    }
+  ]
+}

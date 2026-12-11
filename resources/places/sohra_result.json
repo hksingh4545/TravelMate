@@ -1,0 +1,350 @@
+{
+  "destination": {
+    "destination_id": "dest_043",
+    "destination_slug": "sohra",
+    "destination_name": "Sohra",
+    "state_or_ut": "Meghalaya",
+    "country": "India",
+    "region": "Northeast India",
+    "short_description": "A misty, emerald highland town on the southern edge of the Shillong Plateau in Meghalaya—historically known as Cherrapunji—famed for record-breaking rainfall, towering plunge waterfalls, ancient limestone caves, and centuries-old Khasi living root bridges.",
+    "description": "Sohra (widely known by its colonial-era name Cherrapunji) is a dramatic plateau town in Meghalaya's East Khasi Hills perched at roughly 1,430 metres above sea level overlooking deep forested canyons and the plains of Bangladesh. Historically the traditional capital of Ka Hima Sohra (a Khasi chieftainship) and celebrated globally as one of the wettest places on Earth, Sohra is renowned for extraordinary monsoon-fed cascades such as Nohkalikai Falls and Nohsngithiang (Seven Sisters) Falls, fossil-rich karst caverns including Mawsmai and Arwah Caves, and the bio-engineered Umshiang Double-Decker Living Root Bridge in nearby Nongriat village.",
+    "best_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "recommended_days": 2,
+    "best_time_to_visit": "October to March offers crisp blue skies, pleasant daytime temperatures (12°C to 22°C), clear canyon vistas toward Bangladesh, and safe, dry stone steps for the Nongriat Double-Decker Living Root Bridge trek. June to September brings dramatic monsoon downpours and thunderous waterfalls at peak volume, though dense fog, slippery trails, and heavy rain frequently obscure viewpoints and restrict trekking.",
+    "known_for": [
+      "Nohkalikai Falls (India's tallest direct plunge waterfall at 340 m)",
+      "Umshiang Double-Decker Living Root Bridge in Nongriat",
+      "Mawsmai and Arwah fossil-rich limestone caves",
+      "Nohsngithiang (Seven Sisters) and Wei Sawdong waterfalls",
+      "Record-breaking rainfall and Mawkdok Dympep Valley views"
+    ],
+    "travel_tips": [
+      "Start the Nongriat Double-Decker Living Root Bridge trek from Tyrna village by 7:30–8:00 AM; the ~3,500-step descent and steep uphill return take 5–7 hours, and trails have no lighting after dusk.",
+      "Carry sufficient Indian Rupee cash in small denominations (INR 20, 50, 100); village committees manage entry, camera, and parking tickets on a cash-only basis and mobile networks drop inside valleys and caves.",
+      "Note Sunday closures: the Double-Decker Living Root Bridge and Rainbow Falls trail in Nongriat remain closed on Sundays.",
+      "Pack non-slip trekking shoes, a lightweight rain jacket or poncho year-round, and drinking water, as weather on the Sohra plateau shifts rapidly from sunshine to mist and rain.",
+      "Hire a registered local Khasi guide at Tyrna trailhead (around INR 800–1,500 per group) for root bridge and waterfall forest trails."
+    ],
+    "latitude": 25.284,
+    "longitude": 91.721,
+    "coordinate_verified": true
+  },
+  "cost_estimate": {
+    "destination_id": "dest_043",
+    "destination_slug": "sohra",
+    "currency": "INR",
+    "cost_basis": "Estimated per-person costs for a 2-day / 1-night trip based on 2 adults sharing a double room in Sohra (Cherrapunji), excluding intercity transit from Guwahati or Shillong. Local transport reflects shared local taxis/sumos on Day 1 and shared cab to Tyrna on Day 2 (budget), a private AC sedan/hatchback for local sightseeing and Tyrna drop/pickup (moderate), or a dedicated AC SUV with driver (premium). Attraction tariffs reflect reported 2026 village committee fees: Mawkdok waterfall trail (INR 50), Nohkalikai viewpoint (INR 50), Arwah Cave (INR 50), Mawsmai Cave (INR 20–30), Eco Park/Seven Sisters (INR 20), Wei Sawdong (INR 50), and Nongriat Root Bridge conservation fee (INR 50–100) plus shared/private local guide share.",
+    "traveller_count": 2,
+    "recommended_days": 2,
+    "budget": {
+      "accommodation": 600,
+      "food": 700,
+      "local_transport": 800,
+      "activities_and_entry_fees": 500,
+      "miscellaneous": 300,
+      "total_per_person": 2900
+    },
+    "moderate": {
+      "accommodation": 1600,
+      "food": 1300,
+      "local_transport": 2200,
+      "activities_and_entry_fees": 900,
+      "miscellaneous": 500,
+      "total_per_person": 6500
+    },
+    "premium": {
+      "accommodation": 4200,
+      "food": 2400,
+      "local_transport": 3500,
+      "activities_and_entry_fees": 1600,
+      "miscellaneous": 800,
+      "total_per_person": 12500
+    }
+  },
+  "itinerary_template": {
+    "itinerary_id": "itin_043_2d",
+    "destination_id": "dest_043",
+    "destination_slug": "sohra",
+    "template_name": "2-Day Sohra Waterfalls, Caves & Living Root Bridge Expedition",
+    "duration_days": 2,
+    "overview": "A comprehensive two-day Sohra itinerary pairing scenic valley viewpoints, limestone caverns, and towering plateau waterfalls on Day 1 with the full-day forest trek to Nongriat's Umshiang Double-Decker Living Root Bridge on Day 2.",
+    "route_summary": "Day 1: Mawkdok Dympep Valley Viewpoint -> Arwah Cave -> Nohkalikai Falls -> Wei Sawdong Falls -> Mawsmai Cave -> Nohsngithiang (Seven Sisters) Falls & Eco Park. Day 2: Tyrna Trailhead -> Single Root Bridge & Nongriat Village -> Umshiang Double-Decker Living Root Bridge -> Return trek to Tyrna & Sohra.",
+    "suitable_for": [
+      "Nature and waterfall enthusiasts",
+      "Trekkers and adventure travellers",
+      "Photographers",
+      "Couples and small groups"
+    ],
+    "difficulty_level": "Moderate"
+  },
+  "itinerary_days": [
+    {
+      "itinerary_day_id": "day_043_01",
+      "itinerary_id": "itin_043_2d",
+      "destination_id": "dest_043",
+      "destination_slug": "sohra",
+      "day_number": 1,
+      "day_title": "Mawkdok Valley, Limestone Caves & Iconic Sohra Waterfalls",
+      "day_description": "Begin at the dramatic V-shaped Mawkdok Dympep gorge on the northern approach to Sohra, then explore fossil-filled limestone caves and India's highest plunge waterfalls across the Sohra plateau.",
+      "stops": [
+        {
+          "stop_id": "stop_043_01",
+          "stop_order": 1,
+          "place_name": "Mawkdok Dympep Valley Viewpoint",
+          "place_type": "viewpoint",
+          "description": "Sweeping roadside vantage point along NH-206/SH-5 overlooking a deep forested V-shaped canyon shrouded in drifting clouds, with optional valley zip-lining.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "45 minutes",
+          "travel_time_from_previous": "0 mins (starting point on Sohra approach)",
+          "travel_mode": "Cab / Local Taxi",
+          "suggested_activity": "Take in panoramic canyon views from the upper deck, optionally descend to the lower waterfall viewpoint, or try the valley zip-line.",
+          "entry_fee": 50,
+          "practical_notes": "Roadside viewpoint is free; descending steps to the lower waterfall viewpoint costs INR 50 per person, and optional zip-lining starts around INR 500."
+        },
+        {
+          "stop_id": "stop_043_02",
+          "stop_order": 2,
+          "place_name": "Arwah Cave (Arwah-Lumshynna Cave)",
+          "place_type": "nature",
+          "description": "Spacious, illuminated limestone cavern set along a scenic cliffside footpath on Lawshynna Hill, renowned for 30-million-year-old marine crustacean and fish fossils embedded in its walls.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour 15 minutes",
+          "travel_time_from_previous": "30 minutes",
+          "travel_mode": "Cab / Local Taxi",
+          "suggested_activity": "Walk the 500-metre cliffside gorge trail and explore the high-ceilinged subterranean chambers, underground stream, and fossil formations.",
+          "entry_fee": 50,
+          "practical_notes": "Open daily 9:00 AM to 5:00 PM; entry is INR 50 per adult (INR 10–20 for children) plus INR 20–40 vehicle parking. Entry and exit use the same cave mouth."
+        },
+        {
+          "stop_id": "stop_043_03",
+          "stop_order": 3,
+          "place_name": "Nohkalikai Falls Viewpoint",
+          "place_type": "viewpoint",
+          "description": "India's tallest direct plunge waterfall, leaping 340 metres (1,115 feet) in a single unbroken drop off the Sohra sandstone cliff into an emerald-turquoise pool.",
+          "latitude": 25.27566,
+          "longitude": 91.68659,
+          "coordinate_verified": true,
+          "estimated_visit_duration": "45 minutes",
+          "travel_time_from_previous": "20 minutes",
+          "travel_mode": "Cab / Local Taxi",
+          "suggested_activity": "View the sheer plunge from the upper and lower railed decks before late-morning valley mist rolls in, and browse local Khasi spice and pineapple stalls.",
+          "entry_fee": 50,
+          "practical_notes": "Open roughly 8:30 AM to 5:00 PM; entry is INR 20–50 per adult plus INR 20–30 for DSLR/digital cameras and INR 20–50 parking (cash only)."
+        },
+        {
+          "stop_id": "stop_043_04",
+          "stop_order": 4,
+          "place_name": "Wei Sawdong Falls",
+          "place_type": "nature",
+          "description": "A striking three-tiered cascade plunging into crystal-clear turquoise pools inside a dense forested ravine near Dainthlen.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour 15 minutes",
+          "travel_time_from_previous": "25 minutes",
+          "travel_mode": "Cab / Local Taxi",
+          "suggested_activity": "Descend the steep bamboo-and-earth forest steps to view the three-stepped turquoise pools from the wooden viewing platform.",
+          "entry_fee": 50,
+          "practical_notes": "Entry is approximately INR 50 per person plus INR 20–50 parking. The descent involves steep, rustic bamboo ladders and slippery steps—wear high-grip shoes."
+        },
+        {
+          "stop_id": "stop_043_05",
+          "stop_order": 5,
+          "place_name": "Mawsmai Cave",
+          "place_type": "nature",
+          "description": "Sohra's most accessible illuminated limestone cave featuring a 150-metre one-way passage lined with dramatic stalactites, stalagmites, and narrow rock squeezes.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "45 minutes",
+          "travel_time_from_previous": "30 minutes",
+          "travel_mode": "Cab / Local Taxi",
+          "suggested_activity": "Navigate the illuminated limestone chambers from entrance to exit while observing active dripstone formations.",
+          "entry_fee": 20,
+          "practical_notes": "Open daily 9:30 AM to 5:30 PM; nominal entry fee around INR 15–20 per person. Floors are perpetually damp and ceilings dip low in sections."
+        },
+        {
+          "stop_id": "stop_043_06",
+          "stop_order": 6,
+          "place_name": "Nohsngithiang (Seven Sisters) Falls & Mawsmai Eco Park",
+          "place_type": "viewpoint",
+          "description": "A 315-metre seven-segmented waterfall plunging over a 70-metre-wide limestone escarpment beside Mawsmai Eco Park, overlooking the plains of Bangladesh.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "45 minutes",
+          "travel_time_from_previous": "5 minutes",
+          "travel_mode": "Cab / Walk",
+          "suggested_activity": "Watch late-afternoon sunlight illuminate the limestone cliffs from the roadside viewpoint and stroll through Mawsmai Eco Park above the gorge.",
+          "entry_fee": 20,
+          "practical_notes": "Roadside viewpoint is free; Mawsmai Eco Park charges INR 20 per person (open 8:00 AM to 5:30/6:00 PM). Water flow is strongest from June to October and diminishes in winter."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_043_02",
+      "itinerary_id": "itin_043_2d",
+      "destination_id": "dest_043",
+      "destination_slug": "sohra",
+      "day_number": 2,
+      "day_title": "Nongriat Double-Decker Living Root Bridge Trek",
+      "day_description": "Spend the second day descending deep into the lush Wah Umshiang valley from Tyrna village to experience indigenous Khasi living root architecture and emerald forest pools.",
+      "stops": [
+        {
+          "stop_id": "stop_043_07",
+          "stop_order": 1,
+          "place_name": "Tyrna Village Trailhead",
+          "place_type": "activity",
+          "description": "The gateway Khasi village and trailhead located ~13–15 km downhill from Sohra town where the stone-stepped descent into the Nongriat valley begins.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "20 minutes",
+          "travel_time_from_previous": "35 minutes",
+          "travel_mode": "Cab / Shared Local Taxi",
+          "suggested_activity": "Register at the village checkpoint, hire a certified local guide, buy bamboo walking sticks or water, and begin the descent.",
+          "entry_fee": 0,
+          "practical_notes": "Arrive by 7:30–8:00 AM. Parking at Tyrna costs around INR 50, and local guides charge INR 800–1,500 per group depending on whether Rainbow Falls is included."
+        },
+        {
+          "stop_id": "stop_043_08",
+          "stop_order": 2,
+          "place_name": "Umshiang Double-Decker Living Root Bridge (Nongriat)",
+          "place_type": "attraction",
+          "description": "Iconic two-tiered living root bridge in Nongriat village hand-woven over generations from the secondary aerial roots of Ficus elastica rubber trees across the Umshiang stream.",
+          "latitude": 25.25126,
+          "longitude": 91.67197,
+          "coordinate_verified": true,
+          "estimated_visit_duration": "4 hours (including 3,500-step descent and return climb)",
+          "travel_time_from_previous": "1 hour 45 minutes (on foot down ~3,500 steps)",
+          "travel_mode": "Trekking / Walking",
+          "suggested_activity": "Cross swaying steel wire suspension bridges and a single-tier root bridge en route to Nongriat, walk across the Double-Decker Root Bridge, rest by the natural stream pools, and climb back to Tyrna before dusk.",
+          "entry_fee": 50,
+          "practical_notes": "Closed on Sundays (open Mon–Sat 6:00 AM to 5:00 PM). Nongriat village conservation fee is INR 50–100 per person plus INR 20–50 camera fee (cash only). Fit trekkers with an early start can add a 1.5-hour round-trip extension to Rainbow Falls."
+        },
+        {
+          "stop_id": "stop_043_09",
+          "stop_order": 3,
+          "place_name": "Sohra Market & Local Khasi Dining Area",
+          "place_type": "restaurant area",
+          "description": "Central market hub of Upper and Lower Sohra offering traditional Khasi eateries, local Mandarin oranges, cinnamon, wild honey, and handicraft stalls.",
+          "latitude": 25.284,
+          "longitude": 91.721,
+          "coordinate_verified": true,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "35 minutes (drive from Tyrna trailhead)",
+          "travel_mode": "Cab / Shared Local Taxi",
+          "suggested_activity": "Refuel with a warm Khasi meal such as Jadoh (red rice cooked with meat or spices), Dohneiiong, or vegetable thali and browse local spice stalls.",
+          "entry_fee": 0,
+          "practical_notes": "Most local eateries in Sohra close by 7:30–8:00 PM; plan dinner early after returning from the Nongriat trek."
+        }
+      ]
+    }
+  ],
+  "images": [
+      {
+          "image_id": "img_043_01",
+          "destination_id": "dest_043",
+          "destination_slug": "sohra",
+          "image_type": "destination",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Nohkalikai_falls%2CCherrapunji%2CMeghalaya.jpg",
+          "local_image_path": "assets/images/places/img_043_01.jpg",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File:Nohkalikai_falls,Cherrapunji,Meghalaya.jpg",
+          "creator": "Vijayakumarblathur",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "attribution_required": true
+      }
+  ],
+  "sources": [
+    {
+      "source_id": "src_043_01",
+      "destination_id": "dest_043",
+      "destination_slug": "sohra",
+      "source_title": "Sohra (Cherrapunji) | Meghalaya Tourism",
+      "source_url": "https://www.meghalayatourism.in/explore/destinations/by-interest/living-root-bridges/sohra-cherrapunji/",
+      "publisher": "Department of Tourism, Government of Meghalaya",
+      "source_type": "official",
+      "claims_supported": [
+        "Sohra (Cherrapunji) geographic setting on the southern Shillong Plateau in East Khasi Hills, October to March dry-season recommendation for trails, living root bridges, waterfalls, caves, and Mawkdok zip-lining."
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_043_02",
+      "destination_id": "dest_043",
+      "destination_slug": "sohra",
+      "source_title": "Sohra - Khasi Hills | Meghalaya Tourism",
+      "source_url": "https://www.meghalayatourism.in/explore/destinations/by-region/khasi-hills/sohra/",
+      "publisher": "Department of Tourism, Government of Meghalaya",
+      "source_type": "official",
+      "claims_supported": [
+        "Major Sohra attractions (Nohkalikai Falls, Dainthlen, Wei Sawdong, Arwah Cave, Mawsmai Cave, Nohsngithiang Falls), seasonal comparison between June–September monsoon and October–March dry months, and road distances from Shillong and Guwahati."
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_043_03",
+      "destination_id": "dest_043",
+      "destination_slug": "sohra",
+      "source_title": "Cherrapunji - Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Cherrapunji",
+      "publisher": "Wikipedia",
+      "source_type": "research",
+      "claims_supported": [
+        "Sohra coordinates (25.284 N, 91.721 E), average elevation (1,430 m), East Khasi Hills district location, and history as traditional capital of Ka Hima Sohra."
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_043_04",
+      "destination_id": "dest_043",
+      "destination_slug": "sohra",
+      "source_title": "Double Decker Living Root Bridge Nongriat | Guide, Steps & Fees",
+      "source_url": "https://www.nezotours.com/cherrapunji/attractions/double-decker-living-root-bridge",
+      "publisher": "Nezo Tours",
+      "source_type": "publication",
+      "claims_supported": [
+        "Nongriat Double-Decker Living Root Bridge (Jingkieng Umshiang) trek details from Tyrna (~3,500 steps), village entry fee (INR 50 per adult), certified guide rates (INR 800–1,500), and cash-only payment conditions."
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_043_05",
+      "destination_id": "dest_043",
+      "destination_slug": "sohra",
+      "source_title": "Wei Sawdong Falls: Trek Down, Entry Fee, Distance & Best Time",
+      "source_url": "https://breeziah.com/attractions/wei-sawdong-falls",
+      "publisher": "Breeziah",
+      "source_type": "publication",
+      "claims_supported": [
+        "Wei Sawdong Falls three-tiered structure and reported entry fee (INR 50 per person) and parking fee (INR 20–50)."
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_043_06",
+      "destination_id": "dest_043",
+      "destination_slug": "sohra",
+      "source_title": "Meghalaya Trip Cost & Budget Guide 2026 – Real Prices",
+      "source_url": "https://www.meghalayacabs.com/meghalaya-trip-cost",
+      "publisher": "Meghalaya Cabs",
+      "source_type": "publication",
+      "claims_supported": [
+        "2026 accommodation benchmarks in Sohra (homestays from INR 800, mid-range hotels INR 2,000–3,500, premium stays INR 4,500+) and private cab day rates (INR 4,300–6,500 per day)."
+      ],
+      "accessed_date": "2026-12-10"
+    }
+  ]
+}

@@ -1,0 +1,422 @@
+{
+  "destination": {
+    "destination_id": "dest_004",
+    "destination_slug": "shimla",
+    "destination_name": "Shimla",
+    "state_or_ut": "Himachal Pradesh",
+    "country": "India",
+    "region": "North India",
+    "short_description": "The Himalayan capital of Himachal Pradesh, known for colonial heritage, pedestrian promenades, cedar forests, and mountain rail views.",
+    "description": "Spread across seven wooded spurs in the northwestern Himalayas, Shimla served as British India's summer capital and remains the state capital of Himachal Pradesh. Visitors come for its car-free Ridge and Mall Road walks, Victorian-era landmarks, hilltop temples, and nearby highland escapes such as Kufri, Mashobra, and Naldehra.",
+    "best_months": [
+      3,
+      4,
+      5,
+      6,
+      9,
+      10,
+      11,
+      12,
+      1,
+      2
+    ],
+    "recommended_days": 3,
+    "best_time_to_visit": "March to June brings mild, pleasant weather ideal for sightseeing, September to November offers crisp post-monsoon views, and December to February draws travellers seeking cold weather and occasional snowfall.",
+    "known_for": [
+      "Colonial architecture",
+      "The Ridge and Mall Road",
+      "Kalka-Shimla Toy Train",
+      "Jakhoo Temple",
+      "Viceregal Lodge",
+      "Winter snowfall and Kufri excursions"
+    ],
+    "travel_tips": [
+      "Private cars are restricted on The Ridge and Mall Road; park near Cart Road or Tutikandi and use the municipal lift or walk.",
+      "Keep spectacles, phones, and food bags zipped near Jakhoo Hill and The Ridge due to bold monkeys.",
+      "Book Kalka-Shimla heritage train tickets well ahead during summer and winter peak holidays.",
+      "Carry layered woollens year-round as evenings turn chilly even in spring and summer."
+    ],
+    "latitude": 31.104605,
+    "longitude": 77.173424,
+    "coordinate_verified": true
+  },
+  "cost_estimate": {
+    "destination_id": "dest_004",
+    "destination_slug": "shimla",
+    "currency": "INR",
+    "cost_basis": "Estimated per-person costs in INR for a 3-day, 2-night Shimla trip based on 2 travellers sharing a double room and local cab where applicable; excludes intercity travel to Shimla and reflects typical non-peak to shoulder-season rates.",
+    "traveller_count": 2,
+    "recommended_days": 3,
+    "budget": {
+      "accommodation": 1600,
+      "food": 1500,
+      "local_transport": 900,
+      "activities_and_entry_fees": 350,
+      "miscellaneous": 450,
+      "total_per_person": 4800
+    },
+    "moderate": {
+      "accommodation": 4200,
+      "food": 3000,
+      "local_transport": 2200,
+      "activities_and_entry_fees": 1000,
+      "miscellaneous": 900,
+      "total_per_person": 11300
+    },
+    "premium": {
+      "accommodation": 14000,
+      "food": 6000,
+      "local_transport": 4500,
+      "activities_and_entry_fees": 1500,
+      "miscellaneous": 2000,
+      "total_per_person": 28000
+    }
+  },
+  "itinerary_template": {
+    "itinerary_id": "itin_004_3d",
+    "destination_id": "dest_004",
+    "destination_slug": "shimla",
+    "template_name": "Classic Shimla Heritage, Hills & Kufri Escape",
+    "duration_days": 3,
+    "overview": "A balanced 3-day itinerary pairing Shimla's pedestrian colonial core and Jakhoo hilltop views on Day 1, western heritage landmarks on Day 2, and a scenic highland excursion to Kufri and Mashobra on Day 3.",
+    "route_summary": "The Ridge & Christ Church -> Mall Road & Lakkar Bazaar -> Jakhoo Temple -> Viceregal Lodge -> Himachal State Museum -> Annandale -> Kufri & Mashobra",
+    "suitable_for": [
+      "Couples",
+      "Families",
+      "First-time visitors",
+      "Weekend travellers"
+    ],
+    "difficulty_level": "Easy"
+  },
+  "itinerary_days": [
+    {
+      "itinerary_day_id": "day_004_01",
+      "itinerary_id": "itin_004_3d",
+      "destination_id": "dest_004",
+      "destination_slug": "shimla",
+      "day_number": 1,
+      "day_title": "Colonial Heart & Jakhoo Summit",
+      "day_description": "Explore Shimla's car-free central promenade, historic church, timber market, and highest hilltop shrine.",
+      "stops": [
+        {
+          "stop_id": "stop_004_01",
+          "stop_order": 1,
+          "place_name": "The Ridge",
+          "place_type": "viewpoint",
+          "description": "Wide pedestrian esplanade in central Shimla offering open Himalayan vistas and colonial-era public buildings.",
+          "latitude": 31.1048,
+          "longitude": 77.1753,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "0 minutes (starting point)",
+          "travel_mode": "Walk",
+          "suggested_activity": "Morning promenade walk and mountain photography near Scandal Point.",
+          "entry_fee": 0,
+          "practical_notes": "Vehicle-free zone; accessible via the Cart Road tourist lift or stepped lanes."
+        },
+        {
+          "stop_id": "stop_004_02",
+          "stop_order": 2,
+          "place_name": "Christ Church",
+          "place_type": "attraction",
+          "description": "1857 neo-Gothic landmark on The Ridge featuring stained-glass windows and an antique pipe organ.",
+          "latitude": 31.1043,
+          "longitude": 77.176,
+          "coordinate_verified": true,
+          "estimated_visit_duration": "30 minutes",
+          "travel_time_from_previous": "3 minutes",
+          "travel_mode": "Walk",
+          "suggested_activity": "Admire the exterior facade and stained glass inside.",
+          "entry_fee": 0,
+          "practical_notes": "Typically open 10:30 AM to 5:30 PM with a midday break; interior photography is restricted."
+        },
+        {
+          "stop_id": "stop_004_03",
+          "stop_order": 3,
+          "place_name": "Jakhoo Temple",
+          "place_type": "temple",
+          "description": "Hilltop Hanuman shrine at 2,455 m crowned by a 108-foot statue and surrounded by deodar woods.",
+          "latitude": 31.101171,
+          "longitude": 77.181832,
+          "coordinate_verified": true,
+          "estimated_visit_duration": "1.5 hours",
+          "travel_time_from_previous": "15 minutes (via ropeway and approach walk)",
+          "travel_mode": "Ropeway / Walk",
+          "suggested_activity": "Ride the Jakhu Ropeway from near The Ridge and take in 360-degree valley views.",
+          "entry_fee": 0,
+          "practical_notes": "Temple entry is free; adult round-trip ropeway fare is INR 650 including GST. Secure glasses and phones from monkeys."
+        },
+        {
+          "stop_id": "stop_004_04",
+          "stop_order": 4,
+          "place_name": "Mall Road and Lakkar Bazaar",
+          "place_type": "market",
+          "description": "Shimla's primary shopping street and adjacent woodcraft market lined with heritage facades and cafes.",
+          "latitude": 31.1042,
+          "longitude": 77.1725,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "2.5 hours",
+          "travel_time_from_previous": "15 minutes",
+          "travel_mode": "Ropeway / Walk",
+          "suggested_activity": "Browse wooden souvenirs at Lakkar Bazaar, see Gaiety Theatre, and dine on Mall Road.",
+          "entry_fee": 0,
+          "practical_notes": "Best experienced at dusk when Town Hall and Christ Church are illuminated."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_004_02",
+      "itinerary_id": "itin_004_3d",
+      "destination_id": "dest_004",
+      "destination_slug": "shimla",
+      "day_number": 2,
+      "day_title": "Western Heritage & Forest Glades",
+      "day_description": "Discover British-era political history, Pahari art collections, and historic wooded grounds on Shimla's western spurs.",
+      "stops": [
+        {
+          "stop_id": "stop_004_05",
+          "stop_order": 1,
+          "place_name": "Viceregal Lodge (Indian Institute of Advanced Study)",
+          "place_type": "attraction",
+          "description": "1888 stone mansion on Observatory Hill that hosted key pre-Independence conferences, set amid landscaped gardens.",
+          "latitude": 31.1036,
+          "longitude": 77.1419,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "2 hours",
+          "travel_time_from_previous": "20 minutes from central Shimla",
+          "travel_mode": "Taxi",
+          "suggested_activity": "Join a 30-minute guided interior tour and stroll the terraced gardens.",
+          "entry_fee": 200,
+          "practical_notes": "Closed Mondays and national holidays; Indian adult guided tour is INR 200 (gardens-only INR 60). No interior photography."
+        },
+        {
+          "stop_id": "stop_004_06",
+          "stop_order": 2,
+          "place_name": "Himachal State Museum",
+          "place_type": "museum",
+          "description": "Hilltop Victorian mansion exhibiting Pahari miniature paintings, wood carvings, coins, and regional textiles.",
+          "latitude": 31.1049,
+          "longitude": 77.1528,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1.5 hours",
+          "travel_time_from_previous": "10 minutes",
+          "travel_mode": "Taxi",
+          "suggested_activity": "Explore galleries of Himachali sculpture, archaeology, and traditional attire.",
+          "entry_fee": 50,
+          "practical_notes": "Open Tuesday to Sunday, 10:00 AM to 5:00 PM; Indian entry is INR 50 with extra fee for cameras."
+        },
+        {
+          "stop_id": "stop_004_07",
+          "stop_order": 3,
+          "place_name": "Annandale",
+          "place_type": "nature",
+          "description": "Flat forested glade once used for colonial polo and cricket, now housing a golf course and Army Heritage Museum.",
+          "latitude": 31.1118,
+          "longitude": 77.1535,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1.5 hours",
+          "travel_time_from_previous": "15 minutes",
+          "travel_mode": "Taxi",
+          "suggested_activity": "Visit the Army Heritage Museum and walk around the cedar-ringed meadow.",
+          "entry_fee": null,
+          "practical_notes": "Approached via a steep winding road; carry valid photo ID for entry checks."
+        },
+        {
+          "stop_id": "stop_004_08",
+          "stop_order": 4,
+          "place_name": "Kali Bari Temple",
+          "place_type": "temple",
+          "description": "Historic 1845 hilltop shrine near Bantony Hill dedicated to Goddess Kali with sweeping town views.",
+          "latitude": 31.1051,
+          "longitude": 77.1682,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "45 minutes",
+          "travel_time_from_previous": "20 minutes",
+          "travel_mode": "Taxi / Walk",
+          "suggested_activity": "Attend evening prayers and walk back toward Scandal Point.",
+          "entry_fee": 0,
+          "practical_notes": "Located a short walk west of Mall Road; dress modestly."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_004_03",
+      "itinerary_id": "itin_004_3d",
+      "destination_id": "dest_004",
+      "destination_slug": "shimla",
+      "day_number": 3,
+      "day_title": "Kufri & Mashobra Highland Excursion",
+      "day_description": "Head east along NH 5 into high-altitude cedar forests, wildlife reserves, and quiet orchard hamlets.",
+      "stops": [
+        {
+          "stop_id": "stop_004_09",
+          "stop_order": 1,
+          "place_name": "Green Valley",
+          "place_type": "viewpoint",
+          "description": "Scenic roadside gorge along the Shimla-Kufri highway carpeted in dense pine and deodar trees.",
+          "latitude": 31.0975,
+          "longitude": 77.2465,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "30 minutes",
+          "travel_time_from_previous": "30 minutes from central Shimla",
+          "travel_mode": "Taxi",
+          "suggested_activity": "Brief photo stop overlooking the forested valley.",
+          "entry_fee": 0,
+          "practical_notes": "Morning light offers the clearest views before afternoon mist rolls in."
+        },
+        {
+          "stop_id": "stop_004_10",
+          "stop_order": 2,
+          "place_name": "Himalayan Nature Park, Kufri",
+          "place_type": "nature",
+          "description": "90-hectare high-altitude wildlife park housing Himalayan monals, musk deer, gorals, and bears.",
+          "latitude": 31.097858,
+          "longitude": 77.267815,
+          "coordinate_verified": true,
+          "estimated_visit_duration": "2 hours",
+          "travel_time_from_previous": "15 minutes",
+          "travel_mode": "Taxi",
+          "suggested_activity": "Walk the forest loop trail to spot native Himalayan fauna.",
+          "entry_fee": 60,
+          "practical_notes": "Closed on Tuesdays; adult entry is around INR 50-60 with extra still-camera charges. Wear sturdy walking shoes."
+        },
+        {
+          "stop_id": "stop_004_11",
+          "stop_order": 3,
+          "place_name": "Kufri Ridge and Mahasu Peak",
+          "place_type": "activity",
+          "description": "High-altitude recreation ridge offering snow activities in winter and pony or foot trails to Mahasu Peak.",
+          "latitude": 31.1007,
+          "longitude": 77.2634,
+          "coordinate_verified": true,
+          "estimated_visit_duration": "2 hours",
+          "travel_time_from_previous": "10 minutes",
+          "travel_mode": "Taxi / Walk",
+          "suggested_activity": "Hike or take a pony ride up to Mahasu Peak for panoramic mountain views.",
+          "entry_fee": null,
+          "practical_notes": "Trail can be muddy or icy; agree on pony or activity rates upfront before starting."
+        },
+        {
+          "stop_id": "stop_004_12",
+          "stop_order": 4,
+          "place_name": "Craignano Nature Park, Mashobra",
+          "place_type": "nature",
+          "description": "Tranquil hilltop forest park and picnic reserve near Mashobra surrounded by towering cedars and oaks.",
+          "latitude": 31.1325,
+          "longitude": 77.2328,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1.5 hours",
+          "travel_time_from_previous": "35 minutes",
+          "travel_mode": "Taxi",
+          "suggested_activity": "Unwind with a quiet forest stroll before returning 45 minutes by cab to central Shimla.",
+          "entry_fee": null,
+          "practical_notes": "Known for seasonal tulips in March-April; return drive to Shimla takes roughly 45 minutes."
+        }
+      ]
+    }
+  ],
+  "images": [
+      {
+          "image_id": "img_004_01",
+          "destination_id": "dest_004",
+          "destination_slug": "shimla",
+          "image_type": "destination",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Shimla%2C_India%2C_Panoramic_view_of_Shimla_hills.jpg",
+          "local_image_path": "assets/images/places/img_004_01.jpg",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File:Shimla,_India,_Panoramic_view_of_Shimla_hills.jpg",
+          "creator": "Vyacheslav Argenberg",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "attribution_required": true
+      }
+  ],
+  "sources": [
+    {
+      "source_id": "src_004_01",
+      "destination_id": "dest_004",
+      "destination_slug": "shimla",
+      "source_title": "Shimla - Himachal Tourism Official Website",
+      "source_url": "https://himachaltourism.gov.in/destination/shimla/",
+      "publisher": "Department of Tourism & Civil Aviation, Government of Himachal Pradesh",
+      "source_type": "government",
+      "claims_supported": [
+        "State capital status, history, and Kalka-Shimla UNESCO heritage railway",
+        "Major attractions including The Ridge, Mall Road, Jakhoo Temple, Annandale, Kali Bari, and Craignano",
+        "Seasonal weather patterns, clothing advice, and road/rail/air access"
+      ],
+      "accessed_date": "2026-12-08"
+    },
+    {
+      "source_id": "src_004_02",
+      "destination_id": "dest_004",
+      "destination_slug": "shimla",
+      "source_title": "For Tourists - Indian Institute of Advanced Study",
+      "source_url": "https://iias.ac.in/for-tourists/",
+      "publisher": "Indian Institute of Advanced Study (IIAS)",
+      "source_type": "official",
+      "claims_supported": [
+        "Viceregal Lodge construction history (1884-1888) and 1945/1946 independence negotiations",
+        "Opening hours (9:30 AM to 5:00 PM, closed Mondays and national holidays)",
+        "Revised March 2026 entry fees (INR 200 Indian guided tour, INR 60 lawns only) and photography restrictions"
+      ],
+      "accessed_date": "2026-12-08"
+    },
+    {
+      "source_id": "src_004_03",
+      "destination_id": "dest_004",
+      "destination_slug": "shimla",
+      "source_title": "Jakhu Ropeway Ticket Price, Shimla - Current Fares",
+      "source_url": "https://jakhuropeway.com/blog/jakhu-ropeway-ticket-price-shimla",
+      "publisher": "Jakhu Ropeway Shimla",
+      "source_type": "official",
+      "claims_supported": [
+        "Jakhu Ropeway operating route from The Ridge to Jakhu Hanuman Temple (~5 minutes)",
+        "Current adult round-trip fare of INR 650 and one-way fare of INR 350 including GST",
+        "Free entry at Jakhu Hanuman Temple"
+      ],
+      "accessed_date": "2026-12-08"
+    },
+    {
+      "source_id": "src_004_04",
+      "destination_id": "dest_004",
+      "destination_slug": "shimla",
+      "source_title": "Himachal State Museum",
+      "source_url": "https://himachalstatemuseum.in/",
+      "publisher": "Himachal State Museum, Shimla",
+      "source_type": "official",
+      "claims_supported": [
+        "Opening hours (Tuesday to Sunday, 10:00 AM to 5:00 PM)",
+        "Indian visitor entry fee of INR 50 per person and separate camera fee"
+      ],
+      "accessed_date": "2026-12-08"
+    },
+    {
+      "source_id": "src_004_05",
+      "destination_id": "dest_004",
+      "destination_slug": "shimla",
+      "source_title": "Christ Church, Shimla - Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Christ_Church,_Shimla",
+      "publisher": "Wikipedia",
+      "source_type": "research",
+      "claims_supported": [
+        "1857 neo-Gothic construction on The Ridge",
+        "Geographic coordinates for Christ Church (31.104 N, 77.176 E)"
+      ],
+      "accessed_date": "2026-12-08"
+    },
+    {
+      "source_id": "src_004_06",
+      "destination_id": "dest_004",
+      "destination_slug": "shimla",
+      "source_title": "Jakhu Temple - Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Jakhu_Temple",
+      "publisher": "Wikipedia",
+      "source_type": "research",
+      "claims_supported": [
+        "Elevation of 2,455 m on Jakhu Hill",
+        "Geographic coordinates for Jakhu Temple (31.1011706 N, 77.1818317 E)"
+      ],
+      "accessed_date": "2026-12-08"
+    }
+  ]
+}

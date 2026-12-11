@@ -1,0 +1,563 @@
+{
+  "destination": {
+    "destination_id": "dest_008",
+    "destination_slug": "leh",
+    "destination_name": "Leh",
+    "state_or_ut": "Ladakh",
+    "country": "India",
+    "region": "North India",
+    "short_description": "The high-altitude capital of Ladakh at roughly 3,500 metres in the upper Indus Valley, renowned for Tibetan Buddhist monasteries, centuries-old royal heritage, stark trans-Himalayan landscapes, and high mountain passes.",
+    "description": "Once the capital of the Himalayan kingdom of Ladakh, Leh sits at around 3,500–3,524 metres above sea level on the banks of the Indus River, framed by the Ladakh and Zanskar mountain ranges. Characterized by a cold desert climate, whitewashed gompas such as Thiksey and Hemis, the nine-storey Leh Palace, and Shanti Stupa, it serves as the primary acclimatization and staging hub for overland journeys across Khardung La to Nubra Valley and across Chang La to Pangong Tso.",
+    "best_months": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "recommended_days": 6,
+    "best_time_to_visit": "May to September is the primary window when both the Manali–Leh and Srinagar–Leh highways open, daytime temperatures are pleasant (15°C–25°C), and high passes to Nubra Valley and Pangong Tso are reliably accessible. July and August can bring occasional cloudbursts or flash floods, while October to April brings sub-zero winter temperatures (-10°C to -20°C at night) and road closures, keeping travel largely restricted to flights into Leh and Indus Valley sightseeing.",
+    "known_for": [
+      "Centuries-old Tibetan Buddhist monasteries (Thiksey, Hemis, Shey, Spituk, Alchi, Lamayuru)",
+      "Leh Palace and hilltop Shanti Stupa",
+      "High-altitude motorable passes including Khardung La and Chang La",
+      "Gateway to Nubra Valley sand dunes and Pangong Tso",
+      "Trans-Himalayan cold desert landscapes and Indus–Zanskar confluence (Sangam)",
+      "Buddhist monastic festivals such as Hemis Tsechu"
+    ],
+    "travel_tips": [
+      "Dedicate the first 24 to 48 hours after flying into Leh (3,500 m) to complete rest, hydration, and light local walks to prevent Acute Mountain Sickness (AMS) before crossing higher passes.",
+      "Indian citizens no longer need a traditional stamped Inner Line Permit for standard circuits, but must pay the Leh District Environment/Development Fee (EDF), Red Cross contribution, and daily wildlife fee online via the LAHDC portal (lahdclehpermit.in) and carry printed copies along with valid government ID.",
+      "Foreign nationals require a Protected Area Permit (PAP) arranged in groups through a registered Leh travel agency.",
+      "Only Ladakh-registered commercial taxis are permitted for local sightseeing and circuit trips; app-based cabs like Uber and Ola do not operate in Leh.",
+      "Carry physical cash, layered windproof clothing, high-SPF sunscreen, sunglasses, and prescribed altitude medication; postpaid SIM cards (BSNL, Jio, Airtel) work in Leh town but connectivity drops along high passes and Pangong Tso."
+    ],
+    "latitude": 34.152588,
+    "longitude": 77.577049,
+    "coordinate_verified": true
+  },
+  "cost_estimate": {
+    "destination_id": "dest_008",
+    "destination_slug": "leh",
+    "currency": "INR",
+    "cost_basis": "Estimated per-person costs in INR for a 6-day / 5-night trip based in Leh (3 nights in Leh, 1 night in Nubra Valley, 1 night at Pangong Tso) assuming 2 adults sharing a double room and splitting local transport. Budget tier reflects basic guesthouses/homestays (INR 1,400/night per room), local cafes/dhabas, and shared taxis/HRTC buses. Moderate tier reflects 3-star hotels/camps (INR 4,000/night per room), casual restaurants, and a shared private Ertiga/Innova for Sham Valley plus the 3-day Nubra–Pangong circuit (~INR 26,000 total cab cost split between 2). Premium tier reflects 4- to 5-star/boutique properties (INR 11,000/night per room), upscale dining, and a dedicated private Innova Crysta/SUV (~INR 30,000 total cab cost split between 2). Excludes flights or long-distance Manali/Srinagar highway transfers; peak June–August tariffs can run 20%–35% higher.",
+    "traveller_count": 2,
+    "recommended_days": 6,
+    "budget": {
+      "accommodation": 3500,
+      "food": 3000,
+      "local_transport": 5500,
+      "activities_and_entry_fees": 900,
+      "miscellaneous": 800,
+      "total_per_person": 13700
+    },
+    "moderate": {
+      "accommodation": 10000,
+      "food": 6000,
+      "local_transport": 13500,
+      "activities_and_entry_fees": 1500,
+      "miscellaneous": 1500,
+      "total_per_person": 32500
+    },
+    "premium": {
+      "accommodation": 27500,
+      "food": 12000,
+      "local_transport": 16000,
+      "activities_and_entry_fees": 2500,
+      "miscellaneous": 2500,
+      "total_per_person": 60500
+    }
+  },
+  "itinerary_template": {
+    "itinerary_id": "itin_008_6d",
+    "destination_id": "dest_008",
+    "destination_slug": "leh",
+    "template_name": "Essential Leh, Monasteries, Nubra Valley & Pangong Tso 6-Day Circuit",
+    "duration_days": 6,
+    "overview": "A well-paced 6-day high-altitude itinerary built around safe acclimatization in Leh during the first two days, followed by Sham Valley and Indus Valley monastery circuits, and culminating in the classic 3-day overland loop across Khardung La to Nubra Valley and via Shyok to Pangong Tso.",
+    "route_summary": "Day 1: Leh Arrival, Acclimatization & Shanti Stupa -> Day 2: Hall of Fame, Gurudwara Pathar Sahib, Magnetic Hill & Sangam (Sham Valley) -> Day 3: Shey Palace, Thiksey Monastery, Hemis Monastery & Leh Palace -> Day 4: Leh to Nubra Valley via Khardung La (Diskit Monastery & Hunder Sand Dunes) -> Day 5: Nubra Valley to Pangong Tso via Shyok Valley -> Day 6: Pangong Tso Sunrise & Return to Leh via Chang La",
+    "suitable_for": [
+      "Couples",
+      "Adventure travellers",
+      "Cultural and heritage explorers",
+      "Photographers",
+      "First-time Ladakh visitors"
+    ],
+    "difficulty_level": "Moderate"
+  },
+  "itinerary_days": [
+    {
+      "itinerary_day_id": "day_008_01",
+      "itinerary_id": "itin_008_6d",
+      "destination_id": "dest_008",
+      "destination_slug": "leh",
+      "day_number": 1,
+      "day_title": "Arrival in Leh, Acclimatization & Shanti Stupa Sunset",
+      "day_description": "Arrive at Kushok Bakula Rimpochee Airport, rest until late afternoon to let your body adjust to 3,500 metres elevation, and make a gentle sunset visit to Shanti Stupa and Leh Main Bazaar.",
+      "stops": [
+        {
+          "stop_id": "stop_008_01",
+          "stop_order": 1,
+          "place_name": "Leh Main Bazaar & Changspa Road",
+          "place_type": "market",
+          "description": "Pedestrianized central market square and leafy Changspa lane lined with Tibetan handicraft shops, bakeries, and travel desks.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour 30 minutes",
+          "travel_time_from_previous": "15 minutes from Kushok Bakula Rimpochee Airport",
+          "travel_mode": "Local taxi",
+          "suggested_activity": "After resting at your hotel through mid-afternoon, take a slow walk, sip warm ginger-lemon-honey tea, and confirm your online EDF/PAP permit printouts.",
+          "entry_fee": 0,
+          "practical_notes": "Avoid strenuous exertion, alcohol, and smoking on Day 1; keep hydration steady."
+        },
+        {
+          "stop_id": "stop_008_02",
+          "stop_order": 2,
+          "place_name": "Shanti Stupa",
+          "place_type": "attraction",
+          "description": "White-domed Buddhist peace monument built in 1991 on a hilltop in Changspa (3,609 m), offering panoramic views over Leh town, Leh Palace, and the surrounding peaks.",
+          "latitude": 34.173611,
+          "longitude": 77.574722,
+          "coordinate_verified": true,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "15 minutes",
+          "travel_mode": "Local taxi",
+          "suggested_activity": "Walk clockwise around the stupa terraces at sunset and enjoy golden-hour views of the Indus Valley.",
+          "entry_fee": 0,
+          "practical_notes": "Drive up via the motorable road rather than climbing the 555 steep steps on Day 1 while still acclimatizing; open roughly 8:00 AM–8:00 PM."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_008_02",
+      "itinerary_id": "itin_008_6d",
+      "destination_id": "dest_008",
+      "destination_slug": "leh",
+      "day_number": 2,
+      "day_title": "Sham Valley Sightseeing & Indus–Zanskar Confluence",
+      "day_description": "Follow the lower-altitude Srinagar–Leh highway west of Leh for an easy acclimatization drive covering military heritage, optical illusions, and river confluences.",
+      "stops": [
+        {
+          "stop_id": "stop_008_03",
+          "stop_order": 1,
+          "place_name": "Hall of Fame Museum",
+          "place_type": "museum",
+          "description": "Indian Army museum about 4 km from Leh showcasing Ladakh's military history, Siachen Glacier gear, Kargil war memorabilia, and regional culture.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour 30 minutes",
+          "travel_time_from_previous": "15 minutes from Leh town",
+          "travel_mode": "Private taxi",
+          "suggested_activity": "Tour the war memorial galleries and watch the documentary screening on high-altitude soldiering.",
+          "entry_fee": 25,
+          "practical_notes": "Typically open 9:00 AM–1:00 PM and 2:00 PM–7:00 PM; extra camera fee (~INR 50) applies."
+        },
+        {
+          "stop_id": "stop_008_04",
+          "stop_order": 2,
+          "place_name": "Gurudwara Pathar Sahib",
+          "place_type": "temple",
+          "description": "Revered Sikh shrine built around 25 km west of Leh commemorating Guru Nanak Dev Ji's visit to Ladakh in 1517, maintained by the Indian Army.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "45 minutes",
+          "travel_time_from_previous": "30 minutes",
+          "travel_mode": "Private taxi",
+          "suggested_activity": "Pay respects at the shrine and partake in simple langar tea and prasad.",
+          "entry_fee": 0,
+          "practical_notes": "Cover your head before entering (scarves are provided at the entrance) and remove footwear."
+        },
+        {
+          "stop_id": "stop_008_05",
+          "stop_order": 3,
+          "place_name": "Magnetic Hill",
+          "place_type": "viewpoint",
+          "description": "Gravity-hill stretch along the Leh–Kargil highway roughly 30 km from Leh where the surrounding slope creates an optical illusion of vehicles rolling uphill.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "30 minutes",
+          "travel_time_from_previous": "10 minutes",
+          "travel_mode": "Private taxi",
+          "suggested_activity": "Observe the marked neutral-gear roll test and photograph the dramatic desert mountain backdrop.",
+          "entry_fee": 0,
+          "practical_notes": "Stay alert for passing highway traffic when stepping onto the roadside."
+        },
+        {
+          "stop_id": "stop_008_06",
+          "stop_order": 4,
+          "place_name": "Sangam (Indus & Zanskar River Confluence)",
+          "place_type": "nature",
+          "description": "Scenic meeting point at Nimmu where the emerald-green Zanskar River merges with the turquoise-blue Indus River between steep canyon walls.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "45 minutes",
+          "travel_time_from_previous": "15 minutes",
+          "travel_mode": "Private taxi",
+          "suggested_activity": "View the contrasting river currents from the highway overlook and stop for lunch at Nimmu before returning to Leh (45–50 minutes).",
+          "entry_fee": 0,
+          "practical_notes": "Seasonal white-water rafting on the Zanskar operates here in summer (June–September) through licensed operators."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_008_03",
+      "itinerary_id": "itin_008_6d",
+      "destination_id": "dest_008",
+      "destination_slug": "leh",
+      "day_number": 3,
+      "day_title": "Indus Valley Monasteries & Leh Palace",
+      "day_description": "Explore Ladakh's iconic Buddhist monasteries along the upper Indus Valley—starting with early morning prayers at Thiksey—and return to visit historic Leh Palace.",
+      "stops": [
+        {
+          "stop_id": "stop_008_07",
+          "stop_order": 1,
+          "place_name": "Thiksey Monastery",
+          "place_type": "temple",
+          "description": "15th-century twelve-storey Gelugpa monastery 18–19 km east of Leh, visually resembling Tibet's Potala Palace and housing a 49-foot Maitreya Buddha statue.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour 30 minutes",
+          "travel_time_from_previous": "35 minutes from Leh town",
+          "travel_mode": "Private taxi",
+          "suggested_activity": "Arrive around 6:30–7:00 AM to attend the monks' morning assembly prayers, then visit the Maitreya Temple and rooftop viewpoints.",
+          "entry_fee": 40,
+          "practical_notes": "Dress modestly covering shoulders and knees; photography is restricted inside main sanctums."
+        },
+        {
+          "stop_id": "stop_008_08",
+          "stop_order": 2,
+          "place_name": "Hemis Monastery",
+          "place_type": "temple",
+          "description": "Founded in the 17th century about 45 km southeast of Leh, Hemis is Ladakh's largest and wealthiest Drukpa lineage monastery with an extensive museum of thangkas and relics.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour 30 minutes",
+          "travel_time_from_previous": "45 minutes",
+          "travel_mode": "Private taxi",
+          "suggested_activity": "Explore the courtyard, assembly halls, and underground monastery museum.",
+          "entry_fee": 50,
+          "practical_notes": "Generally open 8:00 AM–1:00 PM and 2:00 PM–6:00 PM with a midday break; camera fee (~INR 100) applies."
+        },
+        {
+          "stop_id": "stop_008_09",
+          "stop_order": 3,
+          "place_name": "Shey Palace & Monastery",
+          "place_type": "attraction",
+          "description": "Former summer capital of Ladakh 15 km from Leh, noted for its hilltop palace ruins, sacred chortens, and giant copper-gilt Shakyamuni Buddha statue.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "45 minutes",
+          "travel_time_from_previous": "35 minutes",
+          "travel_mode": "Private taxi",
+          "suggested_activity": "Walk past the field of whitewashed chortens up to the shrine and panoramic Indus Valley overlook.",
+          "entry_fee": 30,
+          "practical_notes": "Located right along the return highway between Thiksey and Leh."
+        },
+        {
+          "stop_id": "stop_008_10",
+          "stop_order": 4,
+          "place_name": "Leh Palace",
+          "place_type": "attraction",
+          "description": "Nine-storey 17th-century royal palace built by King Sengge Namgyal overlooking Leh's Old Town, maintained by the Archaeological Survey of India.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "30 minutes",
+          "travel_mode": "Private taxi",
+          "suggested_activity": "Climb the wooden staircases to the upper terraces for sweeping late-afternoon views across Leh and Stok Kangri.",
+          "entry_fee": 20,
+          "practical_notes": "Carry a phone flashlight for dim interior corridors; typically closes around 4:00–5:00 PM (foreign national ticket is higher, around INR 100–250)."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_008_04",
+      "itinerary_id": "itin_008_6d",
+      "destination_id": "dest_008",
+      "destination_slug": "leh",
+      "day_number": 4,
+      "day_title": "Leh to Nubra Valley via Khardung La",
+      "day_description": "Cross the towering Khardung La pass into the Shyok River valley of Nubra (Ldumra), visiting Diskit Monastery and the silver sand dunes of Hunder.",
+      "stops": [
+        {
+          "stop_id": "stop_008_11",
+          "stop_order": 1,
+          "place_name": "Khardung La Pass",
+          "place_type": "viewpoint",
+          "description": "One of the world's highest motorable mountain passes (5,359 m / 17,582 ft), linking Leh with the Nubra and Shyok valleys.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "20 minutes",
+          "travel_time_from_previous": "1 hour 30 minutes from Leh",
+          "travel_mode": "Private SUV/taxi",
+          "suggested_activity": "Stop briefly at the summit signboard for photos and views of the Karakoram peaks.",
+          "entry_fee": 0,
+          "practical_notes": "Limit your stay at the pass to 15–20 minutes due to extreme altitude and thin oxygen; permit/EDF receipt is checked at South Pullu and North Pullu."
+        },
+        {
+          "stop_id": "stop_008_12",
+          "stop_order": 2,
+          "place_name": "Diskit Monastery",
+          "place_type": "temple",
+          "description": "Oldest and largest monastery in Nubra Valley (founded in the 14th century), crowned by a 106-foot Maitreya Buddha statue facing down the Shyok Valley.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "2 hours 30 minutes",
+          "travel_mode": "Private SUV/taxi",
+          "suggested_activity": "Visit the cliffside monastery prayer halls and walk up to the colossal Maitreya Buddha statue.",
+          "entry_fee": 40,
+          "practical_notes": "Nubra Valley sits lower than Leh (~3,050 m), making overnight stays here comfortable."
+        },
+        {
+          "stop_id": "stop_008_13",
+          "stop_order": 3,
+          "place_name": "Hunder Sand Dunes",
+          "place_type": "nature",
+          "description": "High-altitude cold-desert silver dunes framed by snow-capped peaks and sea-buckthorn thickets, famous for double-humped Bactrian camels.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour 30 minutes",
+          "travel_time_from_previous": "20 minutes",
+          "travel_mode": "Private SUV/taxi",
+          "suggested_activity": "Walk the dunes before sunset and optionally take a short Bactrian camel ride before checking into your Hunder camp or guesthouse.",
+          "entry_fee": 50,
+          "practical_notes": "Optional camel safaris cost extra (around INR 300–500 for 15 minutes); evenings turn chilly even in summer."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_008_05",
+      "itinerary_id": "itin_008_6d",
+      "destination_id": "dest_008",
+      "destination_slug": "leh",
+      "day_number": 5,
+      "day_title": "Nubra Valley to Pangong Tso via Shyok Valley",
+      "day_description": "Depart early from Hunder along the dramatic Shyok River corridor directly to the high-altitude shores of Pangong Tso.",
+      "stops": [
+        {
+          "stop_id": "stop_008_14",
+          "stop_order": 1,
+          "place_name": "Shyok River Valley Scenic Corridor (Agham–Shyok Route)",
+          "place_type": "nature",
+          "description": "Rugged trans-Himalayan river gorge connecting Nubra Valley to Durbuk and Tangtse, cutting through steep canyon walls and glacial stream crossings.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "30 minutes (photo & lunch breaks)",
+          "travel_time_from_previous": "3 hours from Hunder",
+          "travel_mode": "Private SUV/taxi",
+          "suggested_activity": "Enjoy scenic river-gorge vistas and stop at Tangtse for hot lunch and permit verification.",
+          "entry_fee": 0,
+          "practical_notes": "Leave Hunder by 7:30–8:00 AM; glacial meltwater can swell stream crossings in afternoon hours or trigger rockfalls during heavy rain (Wari La acts as an alternate route if Shyok is closed)."
+        },
+        {
+          "stop_id": "stop_008_15",
+          "stop_order": 2,
+          "place_name": "Pangong Tso (Spangmik Shore)",
+          "place_type": "attraction",
+          "description": "Endorheic high-altitude saltwater lake at ~4,350 m (14,270 ft) stretching across the India–China border, celebrated for shifting shades of deep cobalt, turquoise, and emerald.",
+          "latitude": 33.717942,
+          "longitude": 78.8968,
+          "coordinate_verified": true,
+          "estimated_visit_duration": "Overnight stay (afternoon & evening)",
+          "travel_time_from_previous": "2 hours 30 minutes",
+          "travel_mode": "Private SUV/taxi",
+          "suggested_activity": "Walk along the lakeshore at sunset, spot migratory bar-headed geese and Brahminy ducks, and stargaze under crystal-clear night skies.",
+          "entry_fee": 0,
+          "practical_notes": "Temperatures drop below freezing at night even in summer; dress in heavy thermals and avoid alcohol at 4,350 m. No drone flying is permitted."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_008_06",
+      "itinerary_id": "itin_008_6d",
+      "destination_id": "dest_008",
+      "destination_slug": "leh",
+      "day_number": 6,
+      "day_title": "Pangong Tso Sunrise & Return to Leh via Chang La",
+      "day_description": "Watch first light transform the colours of Pangong Tso, then drive back to Leh crossing Chang La pass for a relaxed final evening in town.",
+      "stops": [
+        {
+          "stop_id": "stop_008_16",
+          "stop_order": 1,
+          "place_name": "Chang La Pass",
+          "place_type": "viewpoint",
+          "description": "High mountain pass (~5,360 m / 17,585 ft) on the Pangong–Leh highway, guarded by the Indian Army and marked by prayer flags and a small Changla Baba shrine.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "15 minutes",
+          "travel_time_from_previous": "2 hours 30 minutes from Pangong Tso",
+          "travel_mode": "Private SUV/taxi",
+          "suggested_activity": "Make a brief summit photo stop before descending toward Sakti and Karu.",
+          "entry_fee": 0,
+          "practical_notes": "Do not linger more than 15 minutes at the pass due to extreme elevation; snow and black ice can occur even in early summer or autumn."
+        },
+        {
+          "stop_id": "stop_008_17",
+          "stop_order": 2,
+          "place_name": "Leh Main Bazaar (Return & Souvenir Shopping)",
+          "place_type": "market",
+          "description": "Leh's central shopping and dining promenade where the 6-day circuit concludes.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "2 hours",
+          "travel_time_from_previous": "2 hours 30 minutes",
+          "travel_mode": "Private SUV/taxi",
+          "suggested_activity": "Pick up Pashmina woollens, apricot products, and sea-buckthorn juice, and celebrate with a traditional Ladakhi dinner (thukpa, skyu, momos).",
+          "entry_fee": 0,
+          "practical_notes": "Schedule onward flights from Leh for the following morning rather than the same evening in case of mountain road delays."
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "image_id": "img_008_01",
+      "destination_id": "dest_008",
+      "destination_slug": "leh",
+      "image_type": "Cover",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Leh_in_Ladakh.jpg",
+      "local_image_path": "assets/images/places/img_008_01.jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Leh_in_Ladakh.jpg",
+      "creator": "Akrant Varshney",
+      "license": "Creative Commons Attribution-Share Alike 4.0 International",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution_required": true
+    },
+    {
+      "image_id": "img_008_02",
+      "destination_id": "dest_008",
+      "destination_slug": "leh",
+      "image_type": "destination",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Leh%2C_Ladakh%2C_India.jpg",
+      "local_image_path": "assets/images/places/img_008_02.jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Leh,_Ladakh,_India.jpg",
+      "creator": "Vyacheslav Argenberg",
+      "license": "Creative Commons Attribution 4.0 International",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution_required": true
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "src_008_01",
+      "destination_id": "dest_008",
+      "destination_slug": "leh",
+      "source_title": "Tourist Places | District Leh, Union Territory of Ladakh | India",
+      "source_url": "https://leh.nic.in/tourist-places/",
+      "publisher": "District Administration Leh, Union Territory of Ladakh",
+      "source_type": "government",
+      "claims_supported": [
+        "Major Leh district tourist places including Shanti Stupa, Thiksey Monastery, Khardung La, Pangong Lake, Nubra Valley, and Magnetic Hill",
+        "Distances and altitudes for Nubra Valley (120 km north of Leh), Pangong Lake (14,270 ft), and Magnetic Hill (30 km from Leh)"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_008_02",
+      "destination_id": "dest_008",
+      "destination_slug": "leh",
+      "source_title": "Leh - Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Leh",
+      "publisher": "Wikipedia",
+      "source_type": "research",
+      "claims_supported": [
+        "Leh elevation (3,500–3,524 m), Indus River valley location, cold desert climate, and seasonal highway access via NH1 (Srinagar–Leh) and NH3 (Leh–Manali)"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_008_03",
+      "destination_id": "dest_008",
+      "destination_slug": "leh",
+      "source_title": "Shanti Stupa, Ladakh - Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Shanti_Stupa,_Ladakh",
+      "publisher": "Wikipedia",
+      "source_type": "research",
+      "claims_supported": [
+        "Shanti Stupa verified coordinates (34°10'25\"N 77°34'29\"E), elevation (3,609 m), 1991 construction, and visiting hours (8:00 AM–8:00 PM)"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_008_04",
+      "destination_id": "dest_008",
+      "destination_slug": "leh",
+      "source_title": "Ladakh Permit 2026-27: ILP Rules, Green Fee & How to Apply",
+      "source_url": "https://suzutravels.com/ladakh-permit/",
+      "publisher": "Suzu Travels",
+      "source_type": "tourism",
+      "claims_supported": [
+        "2026 Ladakh permit rules: Indian citizens no longer require stamped ILP and instead pay online Environment/Green fee, Red Cross Fund, and daily Wildlife fee via lahdclehpermit.in; foreign nationals require a Protected Area Permit (PAP) via a registered Leh travel agent"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_008_05",
+      "destination_id": "dest_008",
+      "destination_slug": "leh",
+      "source_title": "Leh Taxi Service & Ladakh Taxi Union Rate List 2026",
+      "source_url": "https://www.travelhimalayas.in/transportation/taxi-rental/316-leh-local-taxi-rates-2015.html",
+      "publisher": "Travel Himalayas",
+      "source_type": "transport",
+      "claims_supported": [
+        "2026 Ladakh Taxi Union circuit rates for 3-day Leh–Nubra–Pangong via Shyok (~INR 24,651–29,934 depending on SUV class) and Sham Valley local sightseeing (~INR 3,238–3,749)"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_008_06",
+      "destination_id": "dest_008",
+      "destination_slug": "leh",
+      "source_title": "Thiksey Monastery 2026 | Entry Fee, Timings, Guide",
+      "source_url": "https://discoverwithdheeraj.com/thiksey-monastery-travel-guide-leh-ladakh/",
+      "publisher": "Discover With Dheeraj",
+      "source_type": "tourism",
+      "claims_supported": [
+        "Thiksey Monastery entry fee (INR 40) and Shey/Hemis monastery entry fee benchmarks"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_008_07",
+      "destination_id": "dest_008",
+      "destination_slug": "leh",
+      "source_title": "File:Leh in Ladakh.jpg - Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Leh_in_Ladakh.jpg",
+      "publisher": "Wikimedia Commons",
+      "source_type": "research",
+      "claims_supported": [
+        "Verification of cover image URL, creator (Akrant Varshney), and CC BY-SA 4.0 license"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_008_08",
+      "destination_id": "dest_008",
+      "destination_slug": "leh",
+      "source_title": "File:Leh, Ladakh, India.jpg - Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Leh,_Ladakh,_India.jpg",
+      "publisher": "Wikimedia Commons",
+      "source_type": "research",
+      "claims_supported": [
+        "Verification of destination image URL, creator (Vyacheslav Argenberg), and CC BY 4.0 license"
+      ],
+      "accessed_date": "2026-12-10"
+    }
+  ]
+}

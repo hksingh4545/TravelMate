@@ -1,0 +1,385 @@
+{
+  "destination": {
+    "destination_id": "dest_015",
+    "destination_slug": "auli",
+    "destination_name": "Auli",
+    "state_or_ut": "Uttarakhand",
+    "country": "India",
+    "region": "North India",
+    "short_description": "A high-altitude Himalayan meadow and premier skiing destination in Uttarakhand's Chamoli district, perched above Joshimath with panoramic views of Nanda Devi and surrounding Garhwal peaks.",
+    "description": "Located at around 2,800 to 2,909 metres in Chamoli district, Auli (known locally as Auli Bugyal) is famed for its snow-clad winter ski slopes, oak and coniferous forests, and unobstructed views of Nanda Devi (7,816 m), Trishul, Dronagiri, and Hathi-Ghodi Parbat. Accessed via the mountain town of Joshimath, it serves both as a winter snow-sports hub and a spring-to-autumn base for alpine meadow walks to Gorson Bugyal, Chatrakund, and the Kuari Pass trail.",
+    "best_months": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      9,
+      10,
+      11,
+      12
+    ],
+    "recommended_days": 3,
+    "best_time_to_visit": "January to March is ideal for skiing and deep winter snow, while December offers early winter snow views. May to June and September to November bring crisp skies, pleasant daytime temperatures, and clear views of the Nanda Devi range for meadow walks to Gorson Bugyal. July to August experiences heavy monsoon rains and landslide risks along the Rishikesh-Joshimath highway.",
+    "known_for": [
+      "Premier Himalayan skiing slopes and GMVN ski courses",
+      "360-degree views of Nanda Devi, Trishul, Kamet, and Dronagiri peaks",
+      "Alpine meadow walks to Gorson Bugyal and Chatrakund",
+      "Auli Artificial Lake and high-altitude chairlift ride",
+      "Gateway to Joshimath's Narsingh Temple and Kuari Pass trek"
+    ],
+    "travel_tips": [
+      "Note that the 4.15 km Joshimath-Auli cable car (ropeway) has remained closed since January 2023 due to Joshimath land-subsidence safety concerns; plan to reach Auli by road via private taxi or 4x4 from Joshimath (14-16 km).",
+      "In heavy winter snowfall (January-February), local police often restrict two-wheel-drive cars on the steep Joshimath-Auli stretch, requiring local 4x4 cabs or snow chains.",
+      "The nearest major railhead is Rishikesh (about 250-256 km away) and the nearest airport is Jolly Grant Airport in Dehradun (about 270-280 km away); factor in 8-10 hours of mountain driving with an overnight halt in Joshimath or Rishikesh.",
+      "Acclimatize gradually at Joshimath (1,875 m) before ascending to Auli (2,800+ m) and Gorson Bugyal (3,050+ m), and carry cash as ATMs and mobile data are limited on the upper slopes.",
+      "Overnight camping on Gorson Bugyal and open alpine meadows is prohibited under Uttarakhand High Court conservation rules; complete meadow hikes before dusk."
+    ],
+    "latitude": 30.52892,
+    "longitude": 79.57026,
+    "coordinate_verified": true
+  },
+  "cost_estimate": {
+    "destination_id": "dest_015",
+    "destination_slug": "auli",
+    "currency": "INR",
+    "cost_basis": "Estimated per-person costs in INR for a 3-day / 2-night trip to Auli (based out of Joshimath/Auli) assuming 2 adults sharing a double room and splitting local cab fares. Budget tier uses basic guesthouses/homestays in Joshimath (INR 1,400/night per room), local dhabas, shared/point-to-point local cabs, and self-guided walks. Moderate tier uses 3-star hotels or GMVN properties (INR 5,000/night per room with breakfast), casual restaurants, a shared private cab between Joshimath and Auli, and the Auli chairlift (INR 500/person). Premium tier uses boutique mountain resorts/cottages (INR 11,000/night per room), resort dining, dedicated 4x4/SUV transfers, and guided snow/trek activities. Excludes intercity travel to/from Rishikesh or Dehradun; peak winter ski weeks (late Dec-Feb) and May-June tariffs can rise by 25%-40%.",
+    "traveller_count": 2,
+    "recommended_days": 3,
+    "budget": {
+      "accommodation": 1400,
+      "food": 1500,
+      "local_transport": 1800,
+      "activities_and_entry_fees": 600,
+      "miscellaneous": 400,
+      "total_per_person": 5700
+    },
+    "moderate": {
+      "accommodation": 5000,
+      "food": 3200,
+      "local_transport": 3500,
+      "activities_and_entry_fees": 1500,
+      "miscellaneous": 800,
+      "total_per_person": 14000
+    },
+    "premium": {
+      "accommodation": 11000,
+      "food": 6500,
+      "local_transport": 6000,
+      "activities_and_entry_fees": 4500,
+      "miscellaneous": 1500,
+      "total_per_person": 29500
+    }
+  },
+  "itinerary_template": {
+    "itinerary_id": "itin_015_3d",
+    "destination_id": "dest_015",
+    "destination_slug": "auli",
+    "template_name": "Auli Alpine Slopes, Gorson Bugyal & Joshimath 3-Day Escape",
+    "duration_days": 3,
+    "overview": "A well-paced 3-day high-altitude itinerary combining arrival acclimatization in Joshimath, a full day on Auli's ski slopes, artificial lake, and chairlift, and a scenic morning ridge hike to Gorson Bugyal before descending to Joshimath.",
+    "route_summary": "Day 1: Arrival in Joshimath, Narsingh Temple & Drive up to Auli -> Day 2: Auli Ski Slopes, Chairlift Ride & Auli Artificial Lake -> Day 3: Gorson Bugyal & Chatrakund Morning Hike -> Return to Joshimath for Departure",
+    "suitable_for": [
+      "Couples",
+      "Adventure seekers",
+      "Beginner trekkers",
+      "Nature lovers",
+      "Snow and ski enthusiasts"
+    ],
+    "difficulty_level": "Moderate"
+  },
+  "itinerary_days": [
+    {
+      "itinerary_day_id": "day_015_01",
+      "itinerary_id": "itin_015_3d",
+      "destination_id": "dest_015",
+      "destination_slug": "auli",
+      "day_number": 1,
+      "day_title": "Joshimath Heritage & Ascent to Auli",
+      "day_description": "Arrive in Joshimath, visit the historic Narsingh Temple while acclimatizing to the mountain elevation, and drive up the winding forest road to Auli for sunset views over Nanda Devi.",
+      "stops": [
+        {
+          "stop_id": "stop_015_01",
+          "stop_order": 1,
+          "place_name": "Narsingh Temple, Joshimath",
+          "place_type": "temple",
+          "description": "Ancient shrine in Joshimath's lower bazaar dedicated to Lord Narasimha, traditionally attributed to Adi Shankaracharya and serving as the winter seat of Lord Badrinath.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "45 minutes",
+          "travel_time_from_previous": "10 minutes from Joshimath Main Market / Bus Stand",
+          "travel_mode": "Walk or local taxi",
+          "suggested_activity": "Offer prayers at the historic shrine and take a short acclimatization walk around Joshimath before ascending higher.",
+          "entry_fee": 0,
+          "practical_notes": "Typically open from around 5:00 AM-6:00 AM until 7:30 PM-8:30 PM; dress modestly and remove footwear before entering."
+        },
+        {
+          "stop_id": "stop_015_02",
+          "stop_order": 2,
+          "place_name": "Auli Ski Resort & Main Slopes",
+          "place_type": "activity",
+          "description": "Expansive snow slopes in winter and lush rolling pastures in summer at around 2,800 m, flanked by oak and deodar forests.",
+          "latitude": 30.52892,
+          "longitude": 79.57026,
+          "coordinate_verified": true,
+          "estimated_visit_duration": "2 hours",
+          "travel_time_from_previous": "45 minutes",
+          "travel_mode": "Private taxi or 4x4",
+          "suggested_activity": "Check in, walk along the main slope edge to acclimatize, and enjoy golden-hour views of Nanda Devi and Trishul.",
+          "entry_fee": 0,
+          "practical_notes": "Because the Joshimath-Auli cable car remains closed, travel by road (approx. 14-16 km); in heavy snow, hire a local 4x4 cab from Joshimath."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_015_02",
+      "itinerary_id": "itin_015_3d",
+      "destination_id": "dest_015",
+      "destination_slug": "auli",
+      "day_number": 2,
+      "day_title": "Auli Chairlift, Artificial Lake & Snow Adventures",
+      "day_description": "Spend a full day exploring Upper Auli via the open chairlift, visiting the high-altitude artificial lake, and enjoying seasonal skiing or ridge viewpoints.",
+      "stops": [
+        {
+          "stop_id": "stop_015_03",
+          "stop_order": 1,
+          "place_name": "Auli Chairlift (GMVN Slope Lift)",
+          "place_type": "activity",
+          "description": "An ~800-metre open chairlift operating within Auli alongside the main ski slope, carrying visitors swiftly from the lower resort hub to the upper ridge.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "45 minutes",
+          "travel_time_from_previous": "10 minutes from Auli hotels",
+          "travel_mode": "Walk",
+          "suggested_activity": "Take a round-trip ride up to Upper Auli for sweeping aerial views of the oak-lined slopes and Greater Himalayan peaks.",
+          "entry_fee": 500,
+          "practical_notes": "Typically runs 9:00 AM to 4:30 PM at around INR 500 round-trip per person; verify operations at the counter as high winds or storms halt service."
+        },
+        {
+          "stop_id": "stop_015_04",
+          "stop_order": 2,
+          "place_name": "Auli Artificial Lake",
+          "place_type": "attraction",
+          "description": "High-altitude man-made reservoir built near Upper Auli to supply snow-making cannons for the ski slopes during low-precipitation winters.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "45 minutes",
+          "travel_time_from_previous": "10 minutes",
+          "travel_mode": "Walk",
+          "suggested_activity": "Walk around the lakeside promenade and photograph reflections of the surrounding snow peaks in calm weather.",
+          "entry_fee": 0,
+          "practical_notes": "Located right beside the upper chairlift terminal; surfaces can be icy in winter, so wear gripped footwear."
+        },
+        {
+          "stop_id": "stop_015_05",
+          "stop_order": 3,
+          "place_name": "Upper Auli Viewpoint & Ski Training Slopes",
+          "place_type": "viewpoint",
+          "description": "Panoramic ridge above the artificial lake offering clear sightlines toward Nanda Devi (7,816 m), Kamet, Mana Parvat, and Dunagiri.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "2 hours",
+          "travel_time_from_previous": "10 minutes",
+          "travel_mode": "Walk",
+          "suggested_activity": "Try a beginner skiing or snow-play session in winter (Jan-Mar) or relax on the grassy ridge viewpoints in summer and autumn.",
+          "entry_fee": 0,
+          "practical_notes": "Ski gear rentals and short instructor sessions are available locally on the slope for an additional fee; descend before the 4:30 PM chairlift cutoff."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_015_03",
+      "itinerary_id": "itin_015_3d",
+      "destination_id": "dest_015",
+      "destination_slug": "auli",
+      "day_number": 3,
+      "day_title": "Gorson Bugyal Alpine Hike & Return to Joshimath",
+      "day_description": "Start early for a guided or self-paced forest and meadow hike to Gorson Bugyal and Chatrakund, then return to Auli and drive down to Joshimath for onward travel.",
+      "stops": [
+        {
+          "stop_id": "stop_015_06",
+          "stop_order": 1,
+          "place_name": "Gorson Bugyal",
+          "place_type": "nature",
+          "description": "Expansive high-altitude alpine meadow (~3,050 m) reached via a scenic ~3 km one-way trail through oak, conifer, and rhododendron forest from Upper Auli.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "3 hours",
+          "travel_time_from_previous": "1 hour 30 minutes uphill hike from Upper Auli",
+          "travel_mode": "Trek",
+          "suggested_activity": "Hike across the open bugyal for unobstructed 360-degree views of Nanda Devi, Nanda Ghunti, and Trishul.",
+          "entry_fee": null,
+          "practical_notes": "A nominal forest entry fee (typically INR 50-100) may be collected at the forest checkpost; carry water, snacks, and cash, and rent microspikes in winter snow. Overnight camping is banned."
+        },
+        {
+          "stop_id": "stop_015_07",
+          "stop_order": 2,
+          "place_name": "Chatrakund",
+          "place_type": "nature",
+          "description": "Small, serene sweet-water pond tucked inside a dense oak and conifer clearing just off the Auli-Gorson forest trail.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "30 minutes",
+          "travel_time_from_previous": "35 minutes descent from Gorson Bugyal",
+          "travel_mode": "Trek",
+          "suggested_activity": "Pause by the forest pond on the return walk before heading back down to Auli's roadhead.",
+          "entry_fee": 0,
+          "practical_notes": "Continue 35-45 minutes back to Auli, collect luggage, and take the 45-minute cab descent to Joshimath by early afternoon."
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "image_id": "img_015_01",
+      "destination_id": "dest_015",
+      "destination_slug": "auli",
+      "image_type": "Cover",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Auli_Uttarakhand.jpg",
+      "local_image_path": "assets/images/places/img_015_01.jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Auli_Uttarakhand.jpg",
+      "creator": "Seema Sati",
+      "license": "Creative Commons Attribution-Share Alike 4.0 International",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution_required": true
+    },
+    {
+      "image_id": "img_015_02",
+      "destination_id": "dest_015",
+      "destination_slug": "auli",
+      "image_type": "destination",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Auli_station%2C_Uttarakhand%2C_India_2011.jpg",
+      "local_image_path": "assets/images/places/img_015_02.jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Auli_station,_Uttarakhand,_India_2011.jpg",
+      "creator": "Joginder Pathak",
+      "license": "Creative Commons Attribution-Share Alike 2.0 Generic",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "attribution_required": true
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "src_015_01",
+      "destination_id": "dest_015",
+      "destination_slug": "auli",
+      "source_title": "Auli - Welcome To Uttarakhand Tourism",
+      "source_url": "https://www.uttarakhandtourism.gov.in/destination/auli",
+      "publisher": "Uttarakhand Tourism Development Board",
+      "source_type": "official",
+      "claims_supported": [
+        "Auli elevation (~2,800 m), oak and coniferous forest setting, views of Nanda Devi (7,816 m), access to Gorson Bugyal, and seasonal suitability (January-March for skiing, October-March for nature)"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_015_02",
+      "destination_id": "dest_015",
+      "destination_slug": "auli",
+      "source_title": "Auli, India - Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Auli,_India",
+      "publisher": "Wikipedia",
+      "source_type": "research",
+      "claims_supported": [
+        "Coordinates (30.52892°N, 79.57026°E), Chamoli district location, Garhwali meaning of Auli Bugyal ('meadow'), and elevation (2,909 m)"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_015_03",
+      "destination_id": "dest_015",
+      "destination_slug": "auli",
+      "source_title": "Is Joshimath-Auli Ropeway Open in Winter? Road & Chairlift Guide",
+      "source_url": "https://www.vayabletrip.com/blog/is-joshimathauli-ropeway-open-in-winter-road-chairlift-guide",
+      "publisher": "Vayable Trip",
+      "source_type": "publication",
+      "claims_supported": [
+        "Continued suspension of the 4.15 km Joshimath-Auli ropeway since January 2023 due to Joshimath land subsidence, road access from Joshimath, and separate operation of the Auli chairlift (~INR 500)"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_015_04",
+      "destination_id": "dest_015",
+      "destination_slug": "auli",
+      "source_title": "Joshimath to Auli: Ropeway Closed. Taxi, Road and Snow Guide",
+      "source_url": "https://www.vaadi.life/blog/joshimath-to-auli-ropeway-taxi-bus",
+      "publisher": "Vaadi Life",
+      "source_type": "publication",
+      "claims_supported": [
+        "Road distance (14-16 km) and 40-60 minute driving time from Joshimath to Auli, winter 4x4 restrictions and taxi fare ranges (INR 3,000-6,000), and Auli chairlift hours (9:00 AM-4:30 PM) and INR 500 round-trip fare"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_015_05",
+      "destination_id": "dest_015",
+      "destination_slug": "auli",
+      "source_title": "Auli to Gorson Bugyal Trek - Uttarakhand Tourism",
+      "source_url": "https://uttarakhandtourism.gov.in/treks-details/Auli%20to%20Gorson%20Bugyal%20Trek",
+      "publisher": "Uttarakhand Tourism Development Board",
+      "source_type": "official",
+      "claims_supported": [
+        "Gorson Bugyal trek distance (~6 km round-trip, ~3 km one-way), altitude (~3,049-3,050 m), and distance from Rishikesh (~245-256 km) and Jolly Grant Airport"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_015_06",
+      "destination_id": "dest_015",
+      "destination_slug": "auli",
+      "source_title": "GMVN Auli Cloud End Tariff & Booking",
+      "source_url": "https://booking.gmvn.co.in/hotel/de34b848-1c7b-4194-87a8-5f53ed83e817",
+      "publisher": "Garhwal Mandal Vikas Nigam (GMVN)",
+      "source_type": "official",
+      "claims_supported": [
+        "GMVN Auli room tariff benchmarks (INR 5,000/night Deluxe and INR 6,000/night Super Deluxe with breakfast) used in moderate tier accommodation calculations"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_015_07",
+      "destination_id": "dest_015",
+      "destination_slug": "auli",
+      "source_title": "Narsingh Temple Joshimath Timings, Photos and History",
+      "source_url": "https://temple.yatradham.org/temple/narsingh-temple",
+      "publisher": "YatraDham",
+      "source_type": "publication",
+      "claims_supported": [
+        "Narsingh Temple Joshimath history (Adi Shankaracharya foundation, winter seat of Lord Badrinath) and daily darshan hours"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_015_08",
+      "destination_id": "dest_015",
+      "destination_slug": "auli",
+      "source_title": "File:Auli Uttarakhand.jpg - Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Auli_Uttarakhand.jpg",
+      "publisher": "Wikimedia Commons",
+      "source_type": "research",
+      "claims_supported": [
+        "Verification of cover image creator (Seema Sati) and CC BY-SA 4.0 license"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_015_09",
+      "destination_id": "dest_015",
+      "destination_slug": "auli",
+      "source_title": "File:Auli station, Uttarakhand, India 2011.jpg - Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Auli_station,_Uttarakhand,_India_2011.jpg",
+      "publisher": "Wikimedia Commons",
+      "source_type": "research",
+      "claims_supported": [
+        "Verification of destination image creator (Joginder Pathak) and CC BY-SA 2.0 license"
+      ],
+      "accessed_date": "2026-12-10"
+    }
+  ]
+}

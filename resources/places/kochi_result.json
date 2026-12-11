@@ -1,0 +1,472 @@
+{
+  "destination": {
+    "destination_id": "dest_026",
+    "destination_slug": "kochi",
+    "destination_name": "Kochi",
+    "state_or_ut": "Kerala",
+    "country": "India",
+    "region": "South India",
+    "short_description": "Historic port city on Kerala's Malabar Coast nicknamed the Queen of the Arabian Sea, blending colonial heritage in Fort Kochi and Mattancherry with modern urban life, islands, and backwaters.",
+    "description": "Kochi (formerly Cochin), located in Ernakulam district on Kerala's southwestern Malabar Coast, is the state's commercial, industrial, and cultural hub. Spread across a cluster of islands, peninsulas, and the Ernakulam mainland around Vembanad Lake's estuary, Kochi has welcomed Arab, Chinese, Portuguese, Dutch, and British traders for centuries. Visitors experience centuries-old monuments—such as the cantilevered Chinese fishing nets, St. Francis Church, Santa Cruz Cathedral Basilica, Dutch-renovated Mattancherry Palace, and the 1568 Paradesi Synagogue in Jew Town—alongside contemporary art spaces (including the Kochi-Muziris Biennale), traditional Kathakali performances, electric Water Metro ferries, Kumbalangi's eco-tourism backwaters, and Vypin Island's beaches.",
+    "best_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "recommended_days": 3,
+    "best_time_to_visit": "October to March offers the most comfortable weather with lower humidity, dry skies, daytime temperatures around 27°C–33°C, and pleasant sea breezes ideal for walking tours in Fort Kochi and Mattancherry. December and January are peak tourist months (coinciding with the Cochin Carnival and Kochi-Muziris Biennale editions). April and May are hot and humid (30°C–37°C), while June to September brings heavy Southwest Monsoon rains that turn the region lush and reduce hotel tariffs.",
+    "known_for": [
+      "Iconic cantilevered Chinese fishing nets (Cheenavala) along Fort Kochi waterfront",
+      "Multi-layered Portuguese, Dutch, and British colonial heritage in Fort Kochi and Mattancherry",
+      "Paradesi Synagogue (1568) and historic spice and antique markets in Jew Town",
+      "Mattancherry Palace (Dutch Palace) murals and Hill Palace Museum in Tripunithura",
+      "Kochi-Muziris Biennale contemporary art festival and thriving gallery cafe scene",
+      "Traditional Kathakali and Kalaripayattu evening cultural performances",
+      "Kochi Water Metro electric catamaran ferries linking mainland Ernakulam and islands",
+      "Kumbalangi backwater eco-tourism village and Cherai Beach on Vypin Island"
+    ],
+    "travel_tips": [
+      "Use the Kochi Water Metro (₹20–₹40 per ride, operating roughly 7:00 AM–8:00 PM) between High Court Jetty, Fort Kochi, Mattancherry, and Vypin to avoid road traffic and enjoy scenic harbour crossings.",
+      "Plan museum and monument visits around weekly closures: Mattancherry Palace is closed on Fridays; Paradesi Synagogue is closed on Saturdays, Jewish holidays, and Friday afternoons/Fridays per official listings; Hill Palace Museum is closed on Mondays.",
+      "Carry small denomination cash for nominal monument tickets (₹5–₹50), auto-rickshaws, and voluntary tips if fishermen invite you onto the Chinese fishing net platforms (agree on a single group tip beforehand).",
+      "Dress modestly when visiting active churches, temples, and the Paradesi Synagogue (shoulders and knees covered, footwear removed before entering).",
+      "Base yourself in Fort Kochi for walkable heritage streets, boutique homestays, and cafes, or in mainland Ernakulam (Marine Drive / MG Road) for Metro rail connectivity and wider mid-range/business hotel choices."
+    ],
+    "latitude": 9.9312,
+    "longitude": 76.2673,
+    "coordinate_verified": true
+  },
+  "cost_estimate": {
+    "destination_id": "dest_026",
+    "destination_slug": "kochi",
+    "currency": "INR",
+    "cost_basis": "Estimated per-person costs in INR for a 3-day, 2-night trip based on 2 adults travelling together (twin-sharing accommodation and shared auto-rickshaws/cabs where applicable, plus individual Water Metro/Metro tickets and monument entry fees). Excludes intercity flights or trains to Cochin International Airport (COK) or Ernakulam Junction (ERS). Peak season (December–January) and Kochi-Muziris Biennale dates can increase hotel tariffs by 30%–80%.",
+    "traveller_count": 2,
+    "recommended_days": 3,
+    "budget": {
+      "accommodation": 2200,
+      "food": 1500,
+      "local_transport": 800,
+      "activities_and_entry_fees": 900,
+      "miscellaneous": 500,
+      "total_per_person": 5900
+    },
+    "moderate": {
+      "accommodation": 5500,
+      "food": 2800,
+      "local_transport": 2200,
+      "activities_and_entry_fees": 1500,
+      "miscellaneous": 1000,
+      "total_per_person": 13000
+    },
+    "premium": {
+      "accommodation": 16000,
+      "food": 5500,
+      "local_transport": 4800,
+      "activities_and_entry_fees": 3000,
+      "miscellaneous": 2000,
+      "total_per_person": 31300
+    }
+  },
+  "itinerary_template": {
+    "itinerary_id": "itin_026_3d",
+    "destination_id": "dest_026",
+    "destination_slug": "kochi",
+    "template_name": "Kochi Colonial Heritage, Jew Town, Royal Palaces & Coastal Islands (3 Days)",
+    "duration_days": 3,
+    "overview": "A practical 3-day itinerary exploring Fort Kochi's European churches and Chinese fishing nets, Mattancherry's Dutch Palace and Jew Town spice lanes, Tripunithura's royal Hill Palace Museum, Kumbalangi's backwater village life, and Vypin Island's Cherai Beach via Kochi Water Metro and road.",
+    "route_summary": "Day 1: Fort Kochi Water Metro Jetty -> St. Francis CSI Church -> Santa Cruz Cathedral Basilica -> Princess Street & Art Cafes -> Chinese Fishing Nets & Fort Kochi Beach -> Evening Kathakali Show | Day 2: Mattancherry Palace (Dutch Palace) -> Paradesi Synagogue & Jew Town -> Hill Palace Museum (Tripunithura) -> Marine Drive Evening Promenade | Day 3: Kumbalangi Integrated Tourism Village -> High Court to Vypin Water Metro -> Cherai Beach Sunset",
+    "suitable_for": [
+      "First-time Kerala visitors",
+      "History and architecture enthusiasts",
+      "Couples",
+      "Families",
+      "Art and culture travellers"
+    ],
+    "difficulty_level": "Easy"
+  },
+  "itinerary_days": [
+    {
+      "itinerary_day_id": "day_026_01",
+      "itinerary_id": "itin_026_3d",
+      "destination_id": "dest_026",
+      "destination_slug": "kochi",
+      "day_number": 1,
+      "day_title": "Fort Kochi Colonial Quarter, Chinese Fishing Nets & Kathakali",
+      "day_description": "Explore the tree-lined heritage streets of Fort Kochi on foot, visiting India's oldest European church, Santa Cruz Basilica, colonial-era cafes, the iconic Chinese fishing nets at sunset, and an evening Kathakali performance.",
+      "stops": [
+        {
+          "stop_id": "stop_026_01",
+          "stop_order": 1,
+          "place_name": "St. Francis CSI Church",
+          "place_type": "church",
+          "description": "Originally built in 1503 by Portuguese Franciscan friars, this protected monument is the oldest European-built church in India and preserves the original tombstone where explorer Vasco da Gama was buried in 1524.",
+          "latitude": 9.9663,
+          "longitude": 76.2442,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "45 minutes",
+          "travel_time_from_previous": "0 minutes (starting point; approx. 10 minutes walk from Fort Kochi Water Metro Terminal)",
+          "travel_mode": "Walk",
+          "suggested_activity": "Examine the Portuguese-Dutch gabled facade, antique cloth punkah fans, colonial gravestones, and Vasco da Gama's original burial slab.",
+          "entry_fee": 0,
+          "practical_notes": "Free entry. Open Monday–Friday 9:00 AM–5:00 PM and Saturday 9:00 AM–1:00 PM; Sunday tourist access is restricted during morning worship services."
+        },
+        {
+          "stop_id": "stop_026_02",
+          "stop_order": 2,
+          "place_name": "Santa Cruz Cathedral Basilica",
+          "place_type": "church",
+          "description": "One of eight minor basilicas in India and the cathedral of the Diocese of Cochin, originally founded by the Portuguese in 1505 and reconstructed in Gothic-Baroque style in 1905.",
+          "latitude": 9.9647,
+          "longitude": 76.2428,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "45 minutes",
+          "travel_time_from_previous": "5 minutes",
+          "travel_mode": "Walk",
+          "suggested_activity": "Admire the pastel-toned twin spires, painted ceiling frescoes, stained-glass windows, and Last Supper panel.",
+          "entry_fee": 0,
+          "practical_notes": "Free admission. Typical visitor hours are 9:00 AM–1:00 PM and 3:00 PM–5:00 PM Monday–Saturday, and 10:30 AM–1:00 PM on Sundays; quiet attire and behaviour expected."
+        },
+        {
+          "stop_id": "stop_026_03",
+          "stop_order": 3,
+          "place_name": "Princess Street & Fort Kochi Heritage Lanes",
+          "place_type": "restaurant area",
+          "description": "One of Fort Kochi's earliest colonial streets, lined with Portuguese and Dutch bungalows converted into independent art galleries, boutiques, spice shops, and courtyard cafes.",
+          "latitude": 9.9658,
+          "longitude": 76.2422,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1.5 hours",
+          "travel_time_from_previous": "4 minutes",
+          "travel_mode": "Walk",
+          "suggested_activity": "Have lunch at a heritage courtyard cafe (such as Kashi Art Cafe or Pepper House) and browse local galleries and street murals.",
+          "entry_fee": 0,
+          "practical_notes": "Midday shade makes Princess Street and Bastion Street ideal between 12:00 PM and 3:00 PM before heading back to the waterfront."
+        },
+        {
+          "stop_id": "stop_026_04",
+          "stop_order": 4,
+          "place_name": "Chinese Fishing Nets (Cheenavala) & Fort Kochi Beach",
+          "place_type": "viewpoint",
+          "description": "Massive shore-operated teak-and-bamboo cantilevered lift nets along Vasco da Gama Square and the harbour mouth, worked by teams of fishermen using stone counterweights.",
+          "latitude": 9.9681,
+          "longitude": 76.2435,
+          "coordinate_verified": true,
+          "estimated_visit_duration": "1.5 hours",
+          "travel_time_from_previous": "6 minutes",
+          "travel_mode": "Walk",
+          "suggested_activity": "Watch fishermen lower and haul the nets in late afternoon light, walk the Vasco da Gama Square promenade at sunset, and browse fresh catch stalls.",
+          "entry_fee": 0,
+          "practical_notes": "Viewing from the public promenade is completely free. If invited onto a wooden platform to help pull the ropes, agree on a single group tip (around ₹100) beforehand."
+        },
+        {
+          "stop_id": "stop_026_05",
+          "stop_order": 5,
+          "place_name": "Kerala Kathakali Centre",
+          "place_type": "cultural venue",
+          "description": "A prominent performing arts venue near Santa Cruz Basilica staging nightly classical Kathakali dance-drama, Kalaripayattu martial arts, and Carnatic music recitals.",
+          "latitude": 9.9642,
+          "longitude": 76.2425,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "2 hours",
+          "travel_time_from_previous": "8 minutes",
+          "travel_mode": "Walk",
+          "suggested_activity": "Arrive by 5:00 PM to watch the traditional facial makeup (chutti) application before the 6:00 PM Kathakali story performance.",
+          "entry_fee": 600,
+          "practical_notes": "Evening Kathakali tickets typically cost around ₹500–₹600 per person; book seats earlier in the day during peak winter months."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_026_02",
+      "itinerary_id": "itin_026_3d",
+      "destination_id": "dest_026",
+      "destination_slug": "kochi",
+      "day_number": 2,
+      "day_title": "Mattancherry Palace, Jew Town, Hill Palace Museum & Marine Drive",
+      "day_description": "Step into Kochi's royal and mercantile past in Mattancherry and Jew Town, cross to the mainland to explore Kerala's largest archaeological museum at Hill Palace, and unwind along Ernakulam's Marine Drive promenade.",
+      "stops": [
+        {
+          "stop_id": "stop_026_06",
+          "stop_order": 1,
+          "place_name": "Mattancherry Palace (Dutch Palace)",
+          "place_type": "museum",
+          "description": "Built by the Portuguese around 1545–1555 as a gift to the Raja of Cochin and later renovated by the Dutch in 1663, this ASI-protected museum is famed for its 17th- and 18th-century Ramayana and Puranic murals.",
+          "latitude": 9.9583,
+          "longitude": 76.2593,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "15 minutes (approx. 3 km from Fort Kochi)",
+          "travel_mode": "Auto-rickshaw",
+          "suggested_activity": "Tour the coronation hall, royal palanquins, portraits of the Cochin Maharajas, and the richly painted royal bedchamber murals.",
+          "entry_fee": 20,
+          "practical_notes": "Open 10:00 AM–5:00 PM Saturday through Thursday; closed every Friday and on national holidays. Nominal ASI entry fee (₹5–₹20 for Indian citizens; higher tier for foreign nationals); photography is prohibited inside."
+        },
+        {
+          "stop_id": "stop_026_07",
+          "stop_order": 2,
+          "place_name": "Paradesi Synagogue & Jew Town Spice Market",
+          "place_type": "attraction",
+          "description": "Constructed in 1568, the Paradesi Synagogue is the oldest active synagogue in the Commonwealth, featuring hand-painted Canton porcelain floor tiles and Belgian glass chandeliers at the end of antique-lined Jew Street.",
+          "latitude": 9.9574,
+          "longitude": 76.2594,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1.5 hours",
+          "travel_time_from_previous": "3 minutes",
+          "travel_mode": "Walk",
+          "suggested_activity": "Visit the synagogue prayer hall and clock tower, then stroll down Jew Town Road to browse antique warehouses, ginger-scented spice godowns, and cafes.",
+          "entry_fee": 5,
+          "practical_notes": "Synagogue entry is ₹5 per person; closed every Saturday (Sabbath), Jewish holidays, and Friday afternoons (closed all Friday per Kerala Tourism). Shoes must be removed and shoulders/knees covered; no photography inside."
+        },
+        {
+          "stop_id": "stop_026_08",
+          "stop_order": 3,
+          "place_name": "Hill Palace Museum, Tripunithura",
+          "place_type": "museum",
+          "description": "Set across a 54-acre hilltop complex of 49 traditional buildings built in 1865, the former imperial residence of the Cochin Maharajas is Kerala's largest archaeological museum.",
+          "latitude": 9.9526,
+          "longitude": 76.3638,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "2 hours",
+          "travel_time_from_previous": "35 to 45 minutes (approx. 14 km east across Venduruthy Bridge to Tripunithura)",
+          "travel_mode": "Taxi or cab",
+          "suggested_activity": "Explore the royal galleries housing the Cochin crown jewels, Raja Ravi Varma paintings, 10th-century sculptures, weaponry, and landscaped heritage gardens.",
+          "entry_fee": 50,
+          "practical_notes": "Open Tuesday–Sunday from 9:00 AM–12:30 PM and 2:00 PM–4:30 PM (closed during the 12:30 PM–2:00 PM lunch break and closed all day Mondays). Adult entry is ₹30–₹50 for Indians (₹500 for foreign visitors); separate mobile/camera charges apply."
+        },
+        {
+          "stop_id": "stop_026_09",
+          "stop_order": 4,
+          "place_name": "Marine Drive Promenade, Ernakulam",
+          "place_type": "viewpoint",
+          "description": "A scenic waterfront walkway overlooking the Kochi backwaters and harbour islands in central Ernakulam, anchored by the Rainbow Bridge and Chinese Fishing Net Bridge.",
+          "latitude": 9.9816,
+          "longitude": 76.2756,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1.5 hours",
+          "travel_time_from_previous": "30 minutes (approx. 11 km northwest to Ernakulam waterfront)",
+          "travel_mode": "Taxi or Kochi Metro to Maharaja's College + short auto",
+          "suggested_activity": "Walk the illuminated backwater promenade at dusk, take an optional sunset harbour boat ride, and dine in central Ernakulam.",
+          "entry_fee": 0,
+          "practical_notes": "Free public walkway open all day. High Court Water Metro Terminal sits at the northern end of Marine Drive for easy island connections."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_026_03",
+      "itinerary_id": "itin_026_3d",
+      "destination_id": "dest_026",
+      "destination_slug": "kochi",
+      "day_number": 3,
+      "day_title": "Kumbalangi Backwater Eco-Village & Cherai Beach on Vypin Island",
+      "day_description": "Experience rural backwater life in India's first designated eco-tourism village at Kumbalangi in the morning, ride the Kochi Water Metro across the harbour to Vypin Island, and finish with a sunset swim at Cherai Beach.",
+      "stops": [
+        {
+          "stop_id": "stop_026_10",
+          "stop_order": 1,
+          "place_name": "Kumbalangi Integrated Tourism Village",
+          "place_type": "nature",
+          "description": "A 16-square-kilometre island village in Kochi's southern backwaters recognized as India's first model eco-tourism village, ringed by Chinese fishing nets, mangrove nurseries, and crab farms.",
+          "latitude": 9.88,
+          "longitude": 76.29,
+          "coordinate_verified": true,
+          "estimated_visit_duration": "2.5 hours",
+          "travel_time_from_previous": "30 minutes (approx. 12–15 km south of Ernakulam Junction)",
+          "travel_mode": "Taxi or auto-rickshaw",
+          "suggested_activity": "Take a guided village canoe ride through mangrove-lined backwaters, observe coir-yarn spinning, clam processing, and crab farming, and enjoy a homestyle seafood lunch.",
+          "entry_fee": 0,
+          "practical_notes": "Village access is free; local country-boat rides and guided village experiences typically cost ₹500–₹1,200 depending on duration. Bioluminescence ('kavaru') is occasionally visible on calm nights between March and May."
+        },
+        {
+          "stop_id": "stop_026_11",
+          "stop_order": 2,
+          "place_name": "Kochi Water Metro (High Court to Vypin Ferry Crossing)",
+          "place_type": "activity",
+          "description": "India's first integrated urban water transit system, operating silent, air-conditioned electric-hybrid 'Muziris' catamarans across the Kochi harbour.",
+          "latitude": 9.9838,
+          "longitude": 76.2719,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "30 minutes (including terminal boarding and 15-minute crossing)",
+          "travel_time_from_previous": "30 minutes (approx. 14 km north to High Court Water Metro Terminal)",
+          "travel_mode": "Taxi or auto-rickshaw to High Court Terminal, then Water Metro ferry",
+          "suggested_activity": "Board an electric Water Metro catamaran from High Court Terminal to Vypin Terminal for panoramic views of container ships, Bolgatty Island, and Fort Kochi.",
+          "entry_fee": 20,
+          "practical_notes": "Single-journey fares range from ₹20 to ₹40 (20% discount with Kochi1 Card; QR tickets also available). Boats generally operate from 7:00 AM to 8:00 PM."
+        },
+        {
+          "stop_id": "stop_026_12",
+          "stop_order": 3,
+          "place_name": "Cherai Beach, Vypin Island",
+          "place_type": "nature",
+          "description": "A 10-kilometre stretch of clean, shallow golden sand on the northern end of Vypin Island where the Arabian Sea and serene backwaters run parallel just metres apart.",
+          "latitude": 10.1423,
+          "longitude": 76.1783,
+          "coordinate_verified": true,
+          "estimated_visit_duration": "2.5 hours",
+          "travel_time_from_previous": "40 minutes (approx. 23 km north along Vypin Island from Vypin Water Metro Terminal)",
+          "travel_mode": "Taxi or local bus",
+          "suggested_activity": "Swim or wade in the gentle surf, watch for occasional offshore dolphins, walk the paved seaside promenade, and stay for sunset before returning to Kochi.",
+          "entry_fee": 0,
+          "practical_notes": "Free beach access. Gentle tides make Cherai safer for swimming than Fort Kochi Beach, though swimmers should stay within flagged zones and avoid heavy monsoon swells (June–September)."
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "image_id": "img_026_01",
+      "destination_id": "dest_026",
+      "destination_slug": "kochi",
+      "image_type": "cover",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Kochi%2C_Chinese_fishing_nets%2C_Kerala%2C_India.jpg",
+      "local_image_path": "assets/images/places/img_026_01.jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Kochi,_Chinese_fishing_nets,_Kerala,_India.jpg",
+      "creator": "Vyacheslav Argenberg",
+      "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution_required": true
+    },
+    {
+      "image_id": "img_026_02",
+      "destination_id": "dest_026",
+      "destination_slug": "kochi",
+      "image_type": "attraction",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Chinese_fishing_nets_in_Fort_Kochi.jpg",
+      "local_image_path": "assets/images/places/img_026_02.jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Chinese_fishing_nets_in_Fort_Kochi.jpg",
+      "creator": "Sanjib Chaudhary",
+      "license": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution_required": true
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "src_026_01",
+      "destination_id": "dest_026",
+      "destination_slug": "kochi",
+      "source_title": "Kochi | Kerala Tourism",
+      "source_url": "https://www.keralatourism.org/topic/kochi",
+      "publisher": "Department of Tourism, Government of Kerala",
+      "source_type": "official",
+      "claims_supported": [
+        "Kochi's role as Kerala's cosmopolitan commercial and industrial hub in Ernakulam district",
+        "Major islands and precincts including Fort Kochi, Mattancherry, Willingdon Island, Vypeen, Bolgatty, and Kumbalangi",
+        "Cultural landmarks including Kochi-Muziris Biennale and Water Metro connectivity"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_026_02",
+      "destination_id": "dest_026",
+      "destination_slug": "kochi",
+      "source_title": "Tourist Places in Kochi | Incredible India",
+      "source_url": "https://www.incredibleindia.gov.in/en/kerala/kochi",
+      "publisher": "Ministry of Tourism, Government of India",
+      "source_type": "government",
+      "claims_supported": [
+        "Kochi's sobriquet 'Queen of the Arabian Sea' and 14th-century maritime port history",
+        "Key transit hubs Cochin International Airport (COK) and Ernakulam Junction (ERS) and seasonal temperature range (17.6°C–36.8°C)"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_026_03",
+      "destination_id": "dest_026",
+      "destination_slug": "kochi",
+      "source_title": "Fort | Kochi | Ernakulam | Kerala Tourism",
+      "source_url": "https://www.keralatourism.org/destination/fort-kochi/422/",
+      "publisher": "Department of Tourism, Government of Kerala",
+      "source_type": "official",
+      "claims_supported": [
+        "Fort Kochi colonial history (Portuguese Fort Manuel, Dutch and British influences) and etymology ('kochu azhi')",
+        "Key Fort Kochi attractions including Chinese fishing nets, St. Francis Church, Santa Cruz Basilica, Dutch Cemetery, and Kerala Kathakali Centre"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_026_04",
+      "destination_id": "dest_026",
+      "destination_slug": "kochi",
+      "source_title": "Hill Palace Museum of Kerala at Ernakulam - Kerala Tourism",
+      "source_url": "https://www.keralatourism.org/destination/hill-palace-museum/182/",
+      "publisher": "Department of Tourism, Government of Kerala",
+      "source_type": "official",
+      "claims_supported": [
+        "Hill Palace Museum visiting hours (9:00 AM–12:30 PM and 2:00 PM–4:30 PM, closed Mondays)",
+        "Official entrance fee (Adult ₹50, Children 5–12 ₹10) and 54-acre royal museum complex details"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_026_05",
+      "destination_id": "dest_026",
+      "destination_slug": "kochi",
+      "source_title": "Kochi Water Metro | Boat schedule",
+      "source_url": "https://watermetro.co.in/boat-schedule",
+      "publisher": "Kochi Water Metro Limited (KMRL)",
+      "source_type": "transport",
+      "claims_supported": [
+        "Operational Kochi Water Metro terminals including High Court, Fort Kochi, Mattancherry, Vypin, Vyttila, and Kakkanad",
+        "Kochi1 Card integration and electric ferry connectivity across Kochi's islands"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_026_06",
+      "destination_id": "dest_026",
+      "destination_slug": "kochi",
+      "source_title": "Paradesi Synagogue, Jew Town: Timings, Tickets and Rules for Visitors",
+      "source_url": "https://www.hailakochi.com/articles/paradesi-synagogue-jew-town-kochi-visit-guide",
+      "publisher": "Haila Kochi",
+      "source_type": "publication",
+      "claims_supported": [
+        "Paradesi Synagogue 1568 construction, ₹5 entry fee, Saturday/Jewish holiday closures, and dress/no-photography rules",
+        "Mattancherry Water Metro terminal proximity to Jew Town Road"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_026_07",
+      "destination_id": "dest_026",
+      "destination_slug": "kochi",
+      "source_title": "Kochi - Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Kochi",
+      "publisher": "Wikipedia",
+      "source_type": "research",
+      "claims_supported": [
+        "Verified main destination coordinates for Kochi (9°55'52.3\"N 76°16'02.3\"E / 9.9312, 76.2673)"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_026_08",
+      "destination_id": "dest_026",
+      "destination_slug": "kochi",
+      "source_title": "Cherai Beach - Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Cherai_Beach",
+      "publisher": "Wikipedia",
+      "source_type": "research",
+      "claims_supported": [
+        "Verified coordinates of Cherai Beach (10.14227°N, 76.178255°E) and 10 km shoreline on northern Vypin Island"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_026_09",
+      "destination_id": "dest_026",
+      "destination_slug": "kochi",
+      "source_title": "Kumbalangi - Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Kumbalangi",
+      "publisher": "Wikipedia",
+      "source_type": "research",
+      "claims_supported": [
+        "Verified coordinates of Kumbalangi (9.88°N, 76.29°E) and designation as India's first eco-tourism village"
+      ],
+      "accessed_date": "2026-12-10"
+    }
+  ]
+}

@@ -1,20 +1,266 @@
-import { router } from 'expo-router';
-import { useEffect, useState } from 'react';
-import { Alert, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { router } from "expo-router";
+import { SymbolView, type SymbolViewProps } from "expo-symbols";
+import Constants from "expo-constants";
+import { useEffect, useMemo, useState } from "react";
+import { Alert, Modal, Pressable, StyleSheet, Text, View } from "react-native";
+import { useSafeAreaInsets } from "react-native-safe-area-context";
 
-import { PrimaryButton } from '@/components/travel-ui';
-import { useTravel } from '@/context/travel-context';
+import {
+  Card,
+  PrimaryButton,
+  Screen,
+  SectionHeading,
+} from "@/components/ui/design-system";
+import { Radii, Spacing, Typography } from "@/constants/theme";
+import { SUPPORTED_TRIP_CURRENCIES, useTravel } from "@/context/travel-context";
+import { useTheme } from "@/hooks/use-theme";
 import {
   getAdsPrivacyOptionsRequired,
   showAdsPrivacyOptions,
-} from '@/lib/ads/ads-service';
+} from "@/lib/ads/ads-service";
+
+type Theme = ReturnType<typeof useTheme>;
+
+function createStyles(theme: Theme) {
+  return StyleSheet.create({
+    scroll: {
+      flex: 1,
+    },
+    header: {
+      alignSelf: "stretch",
+      backgroundColor: theme.header,
+      borderBottomLeftRadius: Radii.hero,
+      borderBottomRightRadius: Radii.hero,
+      marginBottom: Spacing.three,
+      marginHorizontal: -Spacing.medium,
+      marginTop: -Spacing.medium,
+      overflow: "hidden",
+      paddingBottom: Spacing.three,
+      paddingHorizontal: Spacing.medium,
+    },
+    headerRow: {
+      alignItems: "center",
+      flexDirection: "row",
+      gap: Spacing.two,
+      minHeight: 64,
+    },
+    headerTitle: {
+      ...Typography.title,
+      color: theme.onImage,
+      flex: 1,
+      fontSize: 20,
+      textAlign: "center",
+    },
+    headerSpacer: {
+      width: 44,
+    },
+    headerBack: {
+      alignItems: "center",
+      borderRadius: Radii.pill,
+      height: 44,
+      justifyContent: "center",
+      width: 44,
+    },
+    notificationButton: {
+      alignItems: "center",
+      borderRadius: Radii.pill,
+      height: 44,
+      justifyContent: "center",
+      width: 44,
+    },
+    appIdentity: {
+      alignItems: "center",
+      alignSelf: "stretch",
+      flexDirection: "row",
+      gap: Spacing.three,
+      paddingTop: Spacing.two,
+    },
+    appMark: {
+      alignItems: "center",
+      backgroundColor: theme.accentSurface,
+      borderColor: "rgba(255,255,255,0.18)",
+      borderRadius: Radii.pill,
+      borderWidth: 2,
+      height: 72,
+      justifyContent: "center",
+      width: 72,
+    },
+    appName: {
+      ...Typography.title,
+      color: theme.onImage,
+      fontSize: 20,
+    },
+    appVersion: {
+      ...Typography.bodySmall,
+      color: "rgba(255,255,255,0.78)",
+      marginTop: Spacing.half,
+    },
+    content: {
+      alignSelf: "center",
+      gap: Spacing.three,
+      maxWidth: 760,
+      padding: Spacing.medium,
+      paddingBottom: Spacing.six,
+      width: "100%",
+    },
+    card: {
+      gap: 0,
+      padding: 0,
+      overflow: "hidden",
+    },
+    sectionHeading: {
+      marginBottom: Spacing.one,
+      marginTop: Spacing.one,
+    },
+    row: {
+      alignItems: "center",
+      borderBottomColor: theme.divider,
+      borderBottomWidth: StyleSheet.hairlineWidth,
+      flexDirection: "row",
+      gap: Spacing.three,
+      justifyContent: "space-between",
+      minHeight: 68,
+      paddingHorizontal: Spacing.three,
+      paddingVertical: Spacing.small,
+    },
+    rowCopy: {
+      flex: 1,
+      gap: Spacing.one,
+      minWidth: 0,
+    },
+    rowLeading: {
+      alignItems: "center",
+      flex: 1,
+      flexDirection: "row",
+      gap: Spacing.two,
+      minWidth: 0,
+    },
+    rowIcon: {
+      alignItems: "center",
+      backgroundColor: theme.accentSurface,
+      borderRadius: Radii.pill,
+      height: 40,
+      justifyContent: "center",
+      width: 40,
+    },
+    rowTitle: {
+      ...Typography.label,
+      color: theme.text,
+    },
+    rowSubtitle: {
+      ...Typography.bodySmall,
+      color: theme.textSecondary,
+    },
+    rowValue: {
+      alignItems: "flex-end",
+      flexDirection: "row",
+      gap: Spacing.two,
+    },
+    rowValueText: {
+      ...Typography.bodySmall,
+      color: theme.primary,
+    },
+    modalBackdrop: {
+      ...StyleSheet.absoluteFill,
+      alignItems: "center",
+      backgroundColor: theme.overlay,
+      justifyContent: "center",
+      padding: Spacing.medium,
+    },
+    modalCard: {
+      gap: Spacing.three,
+      maxWidth: 460,
+      padding: Spacing.medium,
+      width: "100%",
+    },
+    option: {
+      alignItems: "center",
+      borderColor: theme.border,
+      borderRadius: Radii.control,
+      borderWidth: 1,
+      flexDirection: "row",
+      justifyContent: "space-between",
+      minHeight: 52,
+      paddingHorizontal: Spacing.three,
+    },
+    optionSelected: {
+      backgroundColor: theme.backgroundSelected,
+      borderColor: theme.primary,
+    },
+    optionText: {
+      ...Typography.label,
+      color: theme.text,
+    },
+    errorText: {
+      ...Typography.bodySmall,
+      color: theme.danger,
+    },
+  });
+}
+
+function SettingsRow({
+  title,
+  subtitle,
+  value,
+  onPress,
+  icon,
+  theme,
+}: {
+  title: string;
+  subtitle?: string;
+  value?: string;
+  onPress: () => void;
+  icon: SymbolViewProps["name"];
+  theme: Theme;
+}) {
+  const styles = useMemo(() => createStyles(theme), [theme]);
+  return (
+    <Pressable
+      accessibilityLabel={`${title}${value ? `, ${value}` : ""}`}
+      accessibilityRole="button"
+      onPress={onPress}
+      style={({ pressed }) => [styles.row, pressed && { opacity: 0.72 }]}
+    >
+      <View style={styles.rowLeading}>
+        <View style={styles.rowIcon}>
+          <SymbolView name={icon} size={19} tintColor={theme.primary} />
+        </View>
+        <View style={styles.rowCopy}>
+          <Text style={styles.rowTitle}>{title}</Text>
+          {subtitle ? <Text style={styles.rowSubtitle}>{subtitle}</Text> : null}
+        </View>
+      </View>
+      <View style={styles.rowValue}>
+        {value ? <Text style={styles.rowValueText}>{value}</Text> : null}
+        <SymbolView
+          name={{
+            ios: "chevron.right",
+            android: "chevron_right",
+            web: "chevron_right",
+          }}
+          size={18}
+          tintColor={theme.textMuted}
+        />
+      </View>
+    </Pressable>
+  );
+}
 
 export default function SettingsScreen() {
-  const { userPreferences, setUserPreferences } = useTravel();
-  const [currencyModalVisible, setCurrencyModalVisible] = useState(false);
-  const [languageModalVisible, setLanguageModalVisible] = useState(false);
-  const [aboutVisible, setAboutVisible] = useState(false);
+  const insets = useSafeAreaInsets();
+  const {
+    userPreferences,
+    userPreferencesReady,
+    userPreferencesError,
+    setUserPreferences,
+  } = useTravel();
+  const [activePicker, setActivePicker] = useState<
+    "currency" | "language" | "appearance" | null
+  >(null);
+  const [pickerError, setPickerError] = useState<string | null>(null);
   const [privacyOptionsRequired, setPrivacyOptionsRequired] = useState(false);
+  const theme = useTheme();
+  const styles = useMemo(() => createStyles(theme), [theme]);
 
   useEffect(() => {
     let active = true;
@@ -24,7 +270,8 @@ export default function SettingsScreen() {
         if (active) setPrivacyOptionsRequired(required);
       })
       .catch((error: unknown) => {
-        if (active) console.error('Could not read the ad privacy options status.', error);
+        if (active)
+          console.error("Could not read the ad privacy options status.", error);
       });
 
     return () => {
@@ -32,185 +279,265 @@ export default function SettingsScreen() {
     };
   }, []);
 
+  const selectCurrency = async (value: string) => {
+    const currency = SUPPORTED_TRIP_CURRENCIES.find(
+      (option) => option === value,
+    );
+    if (!currency) return;
+    setPickerError(null);
+    try {
+      await setUserPreferences({ currency });
+      setActivePicker(null);
+    } catch (error) {
+      setPickerError(
+        error instanceof Error
+          ? error.message
+          : "Currency preference could not be saved.",
+      );
+    }
+  };
+
   return (
-    <View style={styles.screen}>
-      <ScrollView contentContainerStyle={styles.content}>
+    <Screen
+      scroll
+      contentContainerStyle={styles.content}
+      scrollViewProps={{
+        showsVerticalScrollIndicator: false,
+        style: styles.scroll,
+      }}
+    >
+      <View style={[styles.header, { paddingTop: insets.top + Spacing.two }]}>
         <View style={styles.headerRow}>
-          <Pressable onPress={() => router.back()} style={styles.backButton}>
-            <Text style={styles.backText}>←</Text>
-          </Pressable>
-          <Text style={styles.title}>Settings</Text>
-        </View>
-
-        <Pressable style={styles.menuItem} onPress={() => router.push('/edit-profile' as any)}>
-          <Text style={styles.menuText}>Edit Profile</Text>
-        </Pressable>
-
-        <View style={styles.menuItem}>
-          <Text style={styles.menuText}>Notification Preferences</Text>
           <Pressable
-            onPress={() => setUserPreferences({ notificationsEnabled: !userPreferences.notificationsEnabled })}
-            style={[styles.toggle, userPreferences.notificationsEnabled && styles.toggleActive]}
+            accessibilityLabel="Go back"
+            accessibilityRole="button"
+            onPress={() => router.back()}
+            style={styles.headerBack}
           >
-            <View style={[styles.toggleThumb, userPreferences.notificationsEnabled && styles.toggleThumbActive]} />
+            <SymbolView
+              name={{
+                ios: "arrow.left",
+                android: "arrow_back",
+                web: "arrow_back",
+              }}
+              size={21}
+              tintColor={theme.onImage}
+            />
+          </Pressable>
+          <Text accessibilityRole="header" style={styles.headerTitle}>
+            Settings
+          </Text>
+          <Pressable
+            accessibilityLabel="Open notifications"
+            accessibilityRole="button"
+            onPress={() => router.push("/notifications")}
+            style={styles.notificationButton}
+          >
+            <SymbolView
+              name={{
+                ios: "bell.fill",
+                android: "notifications",
+                web: "notifications",
+              }}
+              size={21}
+              tintColor={theme.onImage}
+            />
           </Pressable>
         </View>
+        <View style={styles.appIdentity}>
+          <View style={styles.appMark}>
+            <SymbolView
+              name={{
+                ios: "mountain.2.fill",
+                android: "landscape",
+                web: "landscape",
+              }}
+              size={38}
+              tintColor={theme.primary}
+            />
+          </View>
+          <View>
+            <Text style={styles.appName}>TravelMate</Text>
+            <Text style={styles.appVersion}>
+              Version {Constants.expoConfig?.version ?? "1.0.0"}
+            </Text>
+          </View>
+        </View>
+      </View>
 
-        <Pressable style={styles.menuItem} onPress={() => setCurrencyModalVisible(true)}>
-          <Text style={styles.menuText}>Currency</Text>
-          <Text style={styles.meta}>{userPreferences.currency}</Text>
-        </Pressable>
+      <SectionHeading style={styles.sectionHeading} title="Preferences" />
+      <Card style={styles.card}>
+        <SettingsRow
+          icon={{ ios: "globe", android: "language", web: "language" }}
+          onPress={() => router.push("/language-and-currency" as any)}
+          subtitle="TravelMate display language"
+          theme={theme}
+          title="Language"
+          value="English"
+        />
+        {userPreferencesError ? (
+          <Text accessibilityRole="alert" style={styles.errorText}>
+            {userPreferencesError}
+          </Text>
+        ) : null}
+        <SettingsRow
+          icon={{ ios: "dollarsign.circle", android: "currency_exchange" }}
+          onPress={() => router.push("/language-and-currency" as any)}
+          subtitle="Default for new trips"
+          theme={theme}
+          title="Currency"
+          value={
+            userPreferencesReady
+              ? `${userPreferences.currency} (${
+                  userPreferences.currency === "INR"
+                    ? "₹"
+                    : userPreferences.currency === "EUR"
+                      ? "€"
+                      : "$"
+                })`
+              : "Loading"
+          }
+        />
+        <SettingsRow
+          icon={{
+            ios: "bell.fill",
+            android: "notifications",
+            web: "notifications",
+          }}
+          onPress={() => router.push("/notifications")}
+          subtitle="Manage notifications"
+          theme={theme}
+          title="Notifications"
+        />
+        <SettingsRow
+          icon={{ ios: "sun.max.fill", android: "contrast", web: "contrast" }}
+          onPress={() => setActivePicker("appearance")}
+          subtitle="Follow your device appearance"
+          theme={theme}
+          title="Appearance"
+          value="System"
+        />
+      </Card>
 
-        <Pressable style={styles.menuItem} onPress={() => setLanguageModalVisible(true)}>
-          <Text style={styles.menuText}>Language</Text>
-          <Text style={styles.meta}>{userPreferences.language}</Text>
-        </Pressable>
-
-        <Pressable style={styles.menuItem} onPress={() => setAboutVisible(true)}>
-          <Text style={styles.menuText}>About App</Text>
-        </Pressable>
-
+      <SectionHeading style={styles.sectionHeading} title="Account & Privacy" />
+      <Card style={styles.card}>
+        <SettingsRow
+          icon={{ ios: "lock.fill", android: "lock", web: "lock" }}
+          onPress={() => router.push("/privacy-and-security" as any)}
+          subtitle="Profile, trips, and account controls"
+          theme={theme}
+          title="Privacy & Security"
+        />
+        <SettingsRow
+          icon={{
+            ios: "questionmark.circle.fill",
+            android: "help",
+            web: "help",
+          }}
+          onPress={() => router.push("/help")}
+          subtitle="Get help and support"
+          theme={theme}
+          title="Help & Support"
+        />
+        <SettingsRow
+          icon={{ ios: "info.circle.fill", android: "info", web: "info" }}
+          onPress={() => router.push("/about-travelmate" as any)}
+          subtitle="App information"
+          theme={theme}
+          title="About TravelMate"
+        />
         {privacyOptionsRequired ? (
-          <Pressable
-            style={styles.menuItem}
+          <SettingsRow
+            icon={{ ios: "hand.raised", android: "privacy_tip" }}
             onPress={() => {
               void showAdsPrivacyOptions().catch((error: unknown) => {
-                console.error('Could not open ad privacy options.', error);
+                console.error("Could not open ad privacy options.", error);
                 Alert.alert(
-                  'Privacy options unavailable',
-                  'Please try again later.',
+                  "Privacy options unavailable",
+                  "Please try again later.",
                 );
               });
             }}
-          >
-            <Text style={styles.menuText}>Ad privacy choices</Text>
-          </Pressable>
+            subtitle="Manage your advertising privacy choices"
+            theme={theme}
+            title="Ad privacy choices"
+            value="Manage"
+          />
         ) : null}
-      </ScrollView>
+      </Card>
 
-      {currencyModalVisible ? (
+      <Modal
+        animationType="fade"
+        onRequestClose={() => setActivePicker(null)}
+        transparent
+        visible={activePicker !== null}
+      >
         <View style={styles.modalBackdrop}>
-          <View style={styles.modalCard}>
-            <Text style={styles.modalTitle}>Choose currency</Text>
-            {['INR', 'USD', 'EUR'].map((currency) => (
+          <Card style={styles.modalCard}>
+            <SectionHeading
+              title={
+                activePicker === "currency"
+                  ? "Choose currency"
+                  : activePicker === "language"
+                    ? "Choose language"
+                    : "Choose appearance"
+              }
+              subtitle={
+                activePicker === "currency"
+                  ? "Used for new trips only; no currency conversion is applied."
+                  : activePicker === "language"
+                    ? "TravelMate currently uses English."
+                    : "TravelMate follows your device setting."
+              }
+            />
+            {pickerError ? (
+              <Text accessibilityRole="alert" style={styles.errorText}>
+                {pickerError}
+              </Text>
+            ) : null}
+            {(activePicker === "currency"
+              ? [...SUPPORTED_TRIP_CURRENCIES]
+              : activePicker === "language"
+                ? ["English"]
+                : ["System"]
+            ).map((option) => (
               <Pressable
-                key={currency}
-                onPress={() => {
-                  setUserPreferences({ currency });
-                  setCurrencyModalVisible(false);
+                accessibilityRole="button"
+                accessibilityState={{
+                  selected:
+                    activePicker === "currency"
+                      ? option === userPreferences.currency
+                      : true,
                 }}
-                style={styles.optionItem}
+                key={option}
+                onPress={() =>
+                  activePicker === "currency"
+                    ? void selectCurrency(option)
+                    : setActivePicker(null)
+                }
+                style={({ pressed }) => [
+                  styles.option,
+                  (activePicker !== "currency" ||
+                    option === userPreferences.currency) &&
+                    styles.optionSelected,
+                  pressed && { opacity: 0.75 },
+                ]}
               >
-                <Text style={styles.optionText}>{currency}</Text>
+                <Text style={styles.optionText}>{option}</Text>
+                <SymbolView
+                  name={{ ios: "checkmark", android: "check", web: "check" }}
+                  size={18}
+                  tintColor={theme.primary}
+                />
               </Pressable>
             ))}
-          </View>
+            <PrimaryButton
+              onPress={() => setActivePicker(null)}
+              title="Close"
+            />
+          </Card>
         </View>
-      ) : null}
-
-      {languageModalVisible ? (
-        <View style={styles.modalBackdrop}>
-          <View style={styles.modalCard}>
-            <Text style={styles.modalTitle}>Choose language</Text>
-            {['English', 'Hindi'].map((language) => (
-              <Pressable
-                key={language}
-                onPress={() => {
-                  setUserPreferences({ language });
-                  setLanguageModalVisible(false);
-                }}
-                style={styles.optionItem}
-              >
-                <Text style={styles.optionText}>{language}</Text>
-              </Pressable>
-            ))}
-          </View>
-        </View>
-      ) : null}
-
-      {aboutVisible ? (
-        <View style={styles.modalBackdrop}>
-          <View style={styles.modalCard}>
-            <Text style={styles.modalTitle}>Travel Mate</Text>
-            <Text style={styles.modalCopy}>Premium travel planning app prototype built with local dummy data and navigation flow controls.</Text>
-            <PrimaryButton title="Close" onPress={() => setAboutVisible(false)} />
-          </View>
-        </View>
-      ) : null}
-    </View>
+      </Modal>
+    </Screen>
   );
 }
-
-const styles = StyleSheet.create({
-  screen: {
-    flex: 1,
-    backgroundColor: '#F8FAFC',
-  },
-  content: {
-    padding: 20,
-    paddingBottom: 40,
-  },
-  headerRow: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    marginBottom: 16,
-  },
-  backButton: {
-    width: 40,
-    height: 40,
-    borderRadius: 20,
-    backgroundColor: '#EAF2FF',
-    justifyContent: 'center',
-    alignItems: 'center',
-    marginRight: 12,
-  },
-  backText: { fontSize: 24, color: '#155EEF', fontWeight: '700' },
-  title: { fontSize: 24, fontWeight: '700', color: '#101828' },
-  menuItem: {
-    flexDirection: 'row',
-    justifyContent: 'space-between',
-    alignItems: 'center',
-    backgroundColor: '#fff',
-    borderWidth: 1,
-    borderColor: '#E5E7EB',
-    borderRadius: 12,
-    paddingHorizontal: 16,
-    paddingVertical: 14,
-    marginBottom: 12,
-  },
-  menuText: { fontSize: 16, color: '#101828', fontWeight: '600' },
-  meta: { color: '#667085' },
-  toggle: {
-    width: 52,
-    height: 30,
-    borderRadius: 18,
-    backgroundColor: '#D1D5DB',
-    justifyContent: 'center',
-    paddingHorizontal: 4,
-  },
-  toggleActive: { backgroundColor: '#155EEF' },
-  toggleThumb: {
-    width: 22,
-    height: 22,
-    borderRadius: 11,
-    backgroundColor: '#fff',
-    marginLeft: 0,
-  },
-  toggleThumbActive: { marginLeft: 22 },
-  modalBackdrop: {
-    ...StyleSheet.absoluteFill,
-    backgroundColor: 'rgba(15, 23, 42, 0.4)',
-    justifyContent: 'center',
-    alignItems: 'center',
-  },
-  modalCard: {
-    width: '85%',
-    backgroundColor: '#fff',
-    borderRadius: 18,
-    padding: 20,
-  },
-  modalTitle: { fontSize: 20, fontWeight: '700', color: '#101828', marginBottom: 16 },
-  modalCopy: { color: '#475467', lineHeight: 22, marginBottom: 16 },
-  optionItem: { paddingVertical: 12 },
-  optionText: { fontSize: 16, color: '#101828' },
-});

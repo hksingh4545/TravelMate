@@ -1,0 +1,335 @@
+{
+  "destination": {
+    "destination_id": "dest_050",
+    "destination_slug": "khajuraho",
+    "destination_name": "Khajuraho",
+    "state_or_ut": "Madhya Pradesh",
+    "country": "India",
+    "region": "Central India",
+    "short_description": "A UNESCO World Heritage town in Madhya Pradesh's Bundelkhand region renowned for its 10th–11th century Chandela Hindu and Jain temples, intricate sandstone sculptures, and proximity to Panna Tiger Reserve and Raneh Falls.",
+    "description": "Khajuraho, located in the Chhatarpur district of Madhya Pradesh, is globally celebrated for the Khajuraho Group of Monuments—a UNESCO World Heritage Site built between 950 and 1050 CE under the Chandela dynasty. Of the original 85 temples, 25 survive across three geographical clusters (Western, Eastern, and Southern groups), showcasing Nagara-style architecture, soaring shikharas, and finely carved sandstone friezes depicting deities, celestial nymphs, musicians, courtly life, and Tantric-inspired erotic art. Beyond its temples and evening Sound and Light Show, Khajuraho serves as the primary gateway to the volcanic canyon of Raneh Falls, the Ken Gharial Sanctuary, and Panna National Park & Tiger Reserve.",
+    "best_months": [
+      1,
+      2,
+      3,
+      10,
+      11,
+      12
+    ],
+    "recommended_days": 2,
+    "best_time_to_visit": "October to March is the best season, featuring cool, dry daytime temperatures (15°C to 28°C) ideal for walking across the unshaded temple complexes, enjoying the annual Khajuraho Dance Festival in February, and spotting wildlife at Panna Tiger Reserve. Summers (April to June) turn intensely hot with highs exceeding 42°C, while the monsoon (July to September) brings lush greenery and peak flow at Raneh Falls, though Panna core safari zones close from July to September.",
+    "known_for": [
+      "UNESCO World Heritage Chandela Hindu and Jain temples (Kandariya Mahadeva, Lakshmana, Vishvanatha, Parsvanatha)",
+      "Nagara-style sandstone architecture and intricate sculptural friezes",
+      "Evening Sound and Light Show at the Western Group of Temples",
+      "Annual Khajuraho Dance Festival (February)",
+      "Raneh Falls volcanic granite canyon and Ken Gharial Sanctuary",
+      "Gateway to Panna National Park and Tiger Reserve"
+    ],
+    "travel_tips": [
+      "Enter the Western Group of Temples right at sunrise (around 6:00 AM) to beat midday heat and tour groups and capture warm golden light on the sandstone carvings.",
+      "Book Western Group of Temples ASI tickets online via asi.payumoney.com or scan the QR code at the gate for a small digital discount (INR 35 vs INR 40 cash for Indian citizens).",
+      "Note weekly closures: the Archaeological Museum is closed on Fridays, the Ken Gharial Sanctuary closes on Wednesdays, and Panna National Park core zones remain closed during the monsoon (July 1 to September 30) and on Wednesday afternoons.",
+      "Hire an ASI-approved guide at the Western Group entrance (standardized rates start around INR 1,500–2,000 for 1–4 visitors) to decode the temple iconography and architectural symbolism.",
+      "Carry socks when visiting the Western and Jain temple complexes, as shoes must be removed before stepping onto the stone temple platforms, which get hot after 10:00 AM."
+    ],
+    "latitude": 24.85,
+    "longitude": 79.925,
+    "coordinate_verified": true
+  },
+  "cost_estimate": {
+    "destination_id": "dest_050",
+    "destination_slug": "khajuraho",
+    "currency": "INR",
+    "cost_basis": "Estimated per-person costs in INR for a 2-day / 1-night trip based on 2 adults sharing a double room in Khajuraho. Official 2026 tariffs verified include ASI Western Group of Temples entry (INR 35 online / INR 40 cash for Indian citizens; INR 600 for foreign nationals), ASI Archaeological Museum (INR 5), Sound and Light Show (INR 300 Indian / INR 800 foreign), Pandav Falls (INR 25/person + INR 150/car), Raneh Falls (INR 50/person + INR 300/car), and Panna Tiger Reserve core jeep safari (approx. INR 2,000–2,200 per person on a shared 6-seater gypsy or INR 3,750–4,250 per person if splitting a full INR 7,500–8,500 gypsy between 2). Accommodation, food, and local auto/cab rates are estimated from 2026 travel benchmarks.",
+    "traveller_count": 2,
+    "recommended_days": 2,
+    "budget": {
+      "accommodation": 500,
+      "food": 550,
+      "local_transport": 600,
+      "activities_and_entry_fees": 500,
+      "miscellaneous": 250,
+      "total_per_person": 2400
+    },
+    "moderate": {
+      "accommodation": 1600,
+      "food": 1200,
+      "local_transport": 1800,
+      "activities_and_entry_fees": 2700,
+      "miscellaneous": 500,
+      "total_per_person": 7800
+    },
+    "premium": {
+      "accommodation": 4500,
+      "food": 2500,
+      "local_transport": 3200,
+      "activities_and_entry_fees": 4700,
+      "miscellaneous": 1100,
+      "total_per_person": 16000
+    }
+  },
+  "itinerary_template": {
+    "itinerary_id": "itin_050_2d",
+    "destination_id": "dest_050",
+    "destination_slug": "khajuraho",
+    "template_name": "2-Day Khajuraho Temples, Canyon & Wildlife Circuit",
+    "duration_days": 2,
+    "overview": "A well-paced two-day itinerary pairing Khajuraho's UNESCO-listed Western, Eastern, and Southern Chandela temple clusters and evening Sound and Light Show on Day 1 with an early-morning wildlife safari at Panna Tiger Reserve and a canyon excursion to Raneh Falls on Day 2.",
+    "route_summary": "Day 1: Western Group of Temples -> ASI Archaeological Museum -> Eastern Group (Jain & Hindu Temples) -> Southern Group (Duladeo & Chaturbhuj Temples) -> Sound and Light Show. Day 2: Panna National Park (Madla Gate) Morning Safari -> Pandav Falls -> Raneh Falls & Ken Gharial Sanctuary.",
+    "suitable_for": [
+      "History, art, and architecture enthusiasts",
+      "Cultural and heritage travellers",
+      "Couples and solo explorers",
+      "Wildlife and nature photographers"
+    ],
+    "difficulty_level": "Easy"
+  },
+  "itinerary_days": [
+    {
+      "itinerary_day_id": "day_050_01",
+      "itinerary_id": "itin_050_2d",
+      "destination_id": "dest_050",
+      "destination_slug": "khajuraho",
+      "day_number": 1,
+      "day_title": "Chandela Temple Clusters & Evening Sound and Light Show",
+      "day_description": "Explore all three geographical groups of Khajuraho's 10th–11th century temples—starting at sunrise with the flagship Western Group—before returning after dusk for the illuminated Sound and Light Show.",
+      "stops": [
+        {
+          "stop_id": "stop_050_01",
+          "stop_order": 1,
+          "place_name": "Western Group of Temples",
+          "place_type": "attraction",
+          "description": "The largest and best-preserved cluster of UNESCO World Heritage Chandela temples set in landscaped gardens, anchored by Kandariya Mahadeva, Lakshmana, Vishvanatha, Chitragupta, and Matangeshwar temples.",
+          "latitude": 24.8529,
+          "longitude": 79.9219,
+          "coordinate_verified": true,
+          "estimated_visit_duration": "2.5 hours",
+          "travel_time_from_previous": "0 mins (starting point in central Khajuraho)",
+          "travel_mode": "Walk / E-rickshaw",
+          "suggested_activity": "Walk through the landscaped complex at sunrise with an ASI guide to examine the intricate sandstone sculptures on Kandariya Mahadeva and Lakshmana temples.",
+          "entry_fee": 35,
+          "practical_notes": "Open sunrise to sunset (roughly 6:00 AM to 6:00 PM). ASI ticket is INR 35 online (INR 40 cash) for Indian citizens and INR 600 for foreign nationals; children under 15 enter free. Remove shoes at the designated rack and wear socks."
+        },
+        {
+          "stop_id": "stop_050_02",
+          "stop_order": 2,
+          "place_name": "Archaeological Museum, Khajuraho",
+          "place_type": "museum",
+          "description": "ASI site museum near the Western Group housing over 2,000 salvaged Chandela-era Brahmanical, Buddhist, and Jain sculptures, friezes, and architectural fragments.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "45 minutes",
+          "travel_time_from_previous": "5 minutes",
+          "travel_mode": "Walk",
+          "suggested_activity": "Browse the five galleries displaying finely carved Vishnu, Shiva, Ganesha, and Jain Tirthankara statues recovered from ruined mounds.",
+          "entry_fee": 5,
+          "practical_notes": "Open 9:00 AM to 5:00 PM; closed on Fridays. Entry is INR 5 for Indian visitors (or covered with combined ASI monument passes)."
+        },
+        {
+          "stop_id": "stop_050_03",
+          "stop_order": 3,
+          "place_name": "Eastern Group of Temples (Jain Complex & Vamana Temple)",
+          "place_type": "temple",
+          "description": "Cluster located near old Khajuraho village featuring the walled Jain temple enclosure (Parsvanatha, Adinatha, and Shantinatha temples) alongside the Hindu Vamana and Javari temples.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1.5 hours",
+          "travel_time_from_previous": "10 minutes",
+          "travel_mode": "Auto-rickshaw / Cycle",
+          "suggested_activity": "Admire the serene sculptures on the outer walls of Parsvanatha Temple and the delicate torana arch of Javari Temple.",
+          "entry_fee": 0,
+          "practical_notes": "Entry is free. Leather items are prohibited inside the active Jain temple compound."
+        },
+        {
+          "stop_id": "stop_050_04",
+          "stop_order": 4,
+          "place_name": "Southern Group of Temples (Duladeo & Chaturbhuj Temples)",
+          "place_type": "temple",
+          "description": "Quieter southern cluster set amid rural fields, comprising the 12th-century Shiva temple of Duladeo and the Chaturbhuj Temple housing a towering 9-foot four-armed Vishnu idol.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "15 minutes",
+          "travel_mode": "Auto-rickshaw / Cab",
+          "suggested_activity": "Visit Chaturbhuj Temple in the late afternoon when westward sunlight illuminates its monolithic Vishnu sculpture inside the sanctum.",
+          "entry_fee": 0,
+          "practical_notes": "Free entry; open sunrise to sunset. Pair with a mid-day lunch break and rest at a cafe near Sevagram or Jain Mandir Road."
+        },
+        {
+          "stop_id": "stop_050_05",
+          "stop_order": 5,
+          "place_name": "Sound and Light Show at Western Group of Temples",
+          "place_type": "activity",
+          "description": "50-minute open-air multimedia narration recounting the 10th-century rise and artistry of the Chandela dynasty against dynamically lit temple facades.",
+          "latitude": 24.8529,
+          "longitude": 79.9219,
+          "coordinate_verified": true,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "15 minutes",
+          "travel_mode": "Auto-rickshaw / Walk",
+          "suggested_activity": "Attend the evening English or Hindi audio-visual show inside the Western Group lawn.",
+          "entry_fee": 300,
+          "practical_notes": "Tickets cost INR 300 for Indian adults (INR 150 child) and INR 800 for foreign nationals, purchased at the separate show counter 30 minutes prior. Timings shift seasonally (Oct–Feb: 6:30 PM English / 7:25 PM Hindi; Mar–Sep: 7:30 PM English / 8:25 PM Hindi)."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_050_02",
+      "itinerary_id": "itin_050_2d",
+      "destination_id": "dest_050",
+      "destination_slug": "khajuraho",
+      "day_number": 2,
+      "day_title": "Panna Tiger Reserve Safari, Pandav Falls & Raneh Falls Canyon",
+      "day_description": "Head out before dawn to Panna National Park for a morning jungle safari, then stop at Pandav Falls and the crystalline volcanic rock canyon of Raneh Falls on the return drive to Khajuraho.",
+      "stops": [
+        {
+          "stop_id": "stop_050_06",
+          "stop_order": 1,
+          "place_name": "Panna National Park & Tiger Reserve (Madla Gate)",
+          "place_type": "nature",
+          "description": "Renowned tiger reserve along the Ken River in the Vindhyan hills, famous for its successful tiger reintroduction program, leopards, sloth bears, gharials, and dramatic river gorges.",
+          "latitude": 24.716667,
+          "longitude": 80.0,
+          "coordinate_verified": true,
+          "estimated_visit_duration": "3.5 hours",
+          "travel_time_from_previous": "35 minutes (approx. 25 km from Khajuraho)",
+          "travel_mode": "Pre-booked Safari Gypsy / Cab",
+          "suggested_activity": "Embark on the early-morning 4x4 gypsy safari through the Madla or Hinouta core zones with a mandatory forest guide.",
+          "entry_fee": 2000,
+          "practical_notes": "Book permits online in advance via forest.mponline.gov.in; core zone sharing safari costs roughly INR 2,000–2,200 per person (full 6-seater gypsy INR 7,500–8,500). Closed July 1 to September 30 and on Wednesday afternoons; carry original photo ID."
+        },
+        {
+          "stop_id": "stop_050_07",
+          "stop_order": 2,
+          "place_name": "Pandav Falls & Caves",
+          "place_type": "nature",
+          "description": "30-meter perennial waterfall plunging into a heart-shaped emerald pool inside the Panna buffer forest, flanked by ancient rock-cut shrines linked to the Mahabharata.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "20 minutes",
+          "travel_mode": "Cab",
+          "suggested_activity": "Descend the stone staircase to the pool rim and explore the cave shrines carved into the cliff base.",
+          "entry_fee": 100,
+          "practical_notes": "Located along NH-39 between Madla and Khajuraho; entry is INR 25 per person plus INR 150 per car (approx. INR 100 per person split between 2). Involves ~250 steps down and back up."
+        },
+        {
+          "stop_id": "stop_050_08",
+          "stop_order": 3,
+          "place_name": "Raneh Falls & Ken Gharial Sanctuary",
+          "place_type": "viewpoint",
+          "description": "5-kilometer-long, 30-meter-deep canyon carved out of multi-colored crystalline granite, dolomite, and quartz by the Ken River, adjoining a protected gharial habitat.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1.5 hours",
+          "travel_time_from_previous": "45 minutes (then 35 minutes return to Khajuraho)",
+          "travel_mode": "Cab",
+          "suggested_activity": "Walk along the canyon viewpoints with a compulsory forest guide to see multi-hued volcanic rock formations and cascading seasonal streams.",
+          "entry_fee": 200,
+          "practical_notes": "Located 20 km northeast of Khajuraho; entry is INR 50 per person plus INR 300 per car (approx. INR 200 per person split between 2). Closed on Wednesdays and during heavy monsoon flooding."
+        }
+      ]
+    }
+  ],
+  "images": [
+      {
+          "image_id": "img_050_01",
+          "destination_id": "dest_050",
+          "destination_slug": "khajuraho",
+          "image_type": "destination",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Khajuraho_Devi_Jagadambi_Temple_2010.jpg",
+          "local_image_path": "assets/images/places/img_050_01.jpg",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File:Khajuraho_Devi_Jagadambi_Temple_2010.jpg",
+          "creator": "Marcin Białek",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "attribution_required": true
+      }
+  ],
+  "sources": [
+    {
+      "source_id": "src_050_01",
+      "destination_id": "dest_050",
+      "destination_slug": "khajuraho",
+      "source_title": "Khajuraho Group of Monuments - UNESCO World Heritage Centre",
+      "source_url": "https://whc.unesco.org/en/list/240/",
+      "publisher": "UNESCO World Heritage Centre",
+      "source_type": "official",
+      "claims_supported": [
+        "UNESCO World Heritage status (inscribed 1986), Chandela dynasty construction period (950–1050 CE), surviving Hindu and Jain temples, and Nagara architectural significance."
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_050_02",
+      "destination_id": "dest_050",
+      "destination_slug": "khajuraho",
+      "source_title": "Khajuraho - Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Khajuraho",
+      "publisher": "Wikipedia",
+      "source_type": "research",
+      "claims_supported": [
+        "Khajuraho town coordinates (24°51'00\"N 79°55'30\"E / 24.85, 79.925), Chhatarpur district location in Madhya Pradesh, seasonal climate profile, and airport/rail distance."
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_050_03",
+      "destination_id": "dest_050",
+      "destination_slug": "khajuraho",
+      "source_title": "Khajuraho Group of Monuments (2026) - UNESCO World Heritage Site | MP Tourism",
+      "source_url": "https://www.mptourism.com/destination-khajuraho.php",
+      "publisher": "Madhya Pradesh Tourism Board",
+      "source_type": "tourism",
+      "claims_supported": [
+        "Official destination overview, Western, Eastern, and Southern temple cluster listings, Khajuraho Dance Festival (February), and nearby excursions to Raneh Falls, Pandav Falls, and Panna National Park."
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_050_04",
+      "destination_id": "dest_050",
+      "destination_slug": "khajuraho",
+      "source_title": "Sound & Light Shows in Madhya Pradesh - MP Tourism",
+      "source_url": "https://www.mptourism.com/sound-light-show-in-madhya-pradesh.html",
+      "publisher": "Madhya Pradesh Tourism Board",
+      "source_type": "official",
+      "claims_supported": [
+        "2026 Khajuraho Sound and Light Show ticket prices (INR 300 Indian adult, INR 150 Indian child, INR 800 foreign adult, INR 400 foreign child) and seasonal show timings."
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_050_05",
+      "destination_id": "dest_050",
+      "destination_slug": "khajuraho",
+      "source_title": "Book tickets to Western Group of Temples Khajuraho",
+      "source_url": "https://www.district.in/events/western-group-of-temples-khajuraho-buy-tickets",
+      "publisher": "District by Zomato / ASI E-Ticketing",
+      "source_type": "official",
+      "claims_supported": [
+        "2026 ASI Western Group of Temples online entry fare starting at INR 35 for Indian citizens."
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_050_06",
+      "destination_id": "dest_050",
+      "destination_slug": "khajuraho",
+      "source_title": "Plan your visit to Panna National Park - Tiger Safaris in India",
+      "source_url": "https://www.tigersafarisinindia.com/panna/plan-your-visit/",
+      "publisher": "Tiger Safaris in India",
+      "source_type": "publication",
+      "claims_supported": [
+        "2026 Pandav Falls entry fee (INR 25/person + INR 150/car), Raneh Falls entry fee (INR 50/person + INR 300/car), Madla gate distance from Khajuraho (25 km), and Panna seasonal opening windows."
+      ],
+      "accessed_date": "2026-12-10"
+    }
+  ]
+}

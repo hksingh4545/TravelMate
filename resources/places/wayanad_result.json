@@ -1,0 +1,409 @@
+{
+  "destination": {
+    "destination_id": "dest_027",
+    "destination_slug": "wayanad",
+    "destination_name": "Wayanad",
+    "state_or_ut": "Kerala",
+    "country": "India",
+    "region": "South India",
+    "short_description": "Misty Western Ghats hill district in northern Kerala famed for prehistoric caves, spice and coffee plantations, wildlife sanctuaries, waterfalls, and mountain peaks.",
+    "description": "Wayanad is a high-altitude rural district perched on the southern tip of the Deccan Plateau within the Western Ghats of northeastern Kerala, bordering Karnataka and Tamil Nadu. Centered around its administrative headquarters of Kalpetta along with Sulthan Bathery and Mananthavady, the region sits largely between 700 and 2,100 metres above sea level. Known for rolling coffee, tea, pepper, and cardamom estates, Wayanad blends prehistoric heritage at Edakkal Caves, ancient pilgrimage sites such as Thirunelli Temple, biodiversity reserves within the Nilgiri Biosphere Reserve (Muthanga, Tholpetty, and Kuruvadweep), and dramatic viewpoints like Lakkidi and Chembra Peak.",
+    "best_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "recommended_days": 3,
+    "best_time_to_visit": "October to May is the best overall window for sightseeing, trekking, and wildlife safaris, with October to February offering cool, misty hill weather (15°C–25°C) and March to May bringing warm, clear days ideal for wildlife sightings near forest waterholes. June to September marks the heavy Southwest Monsoon, when waterfalls swell and landscapes turn lush green, though trekking trails, Kuruvadweep, and forest safaris face periodic rain closures.",
+    "known_for": [
+      "Prehistoric Neolithic petroglyphs at Edakkal Caves on Ambukuthi Mala",
+      "Lush coffee, tea, pepper, and cardamom plantations across Vythiri, Meppadi, and Kalpetta",
+      "Wayanad Wildlife Sanctuary (Muthanga and Tholpetty ranges) within the Nilgiri Biosphere Reserve",
+      "Banasura Sagar Dam, India's largest earthen dam set against the Banasura Hills",
+      "Chembra Peak and its perennial heart-shaped lake (Hridaya Thadakam)",
+      "Kuruvadweep (Kuruva Island), a 950-acre protected river delta on the Kabini River",
+      "Thirunelli Maha Vishnu Temple nestled in the Brahmagiri Hills",
+      "Thamarassery Ghat Pass and Lakkidi View Point ('Gateway to Wayanad')"
+    ],
+    "travel_tips": [
+      "Wayanad has no airport or railway station; the nearest railheads are Kozhikode (approx. 72 km from Kalpetta via the 9-hairpin Thamarassery Ghat road) and Mysuru (approx. 140 km).",
+      "Because Wayanad is a sprawling hill district rather than a single compact town, group attractions geographically by day (Vythiri–Banasura, Sulthan Bathery–Muthanga, and Mananthavady–Thirunelli) to avoid long mountain drives.",
+      "Arrive early at daily-quota attractions: Edakkal Caves closes Mondays and caps entry at 1,920 visitors/day, while Muthanga and Tholpetty wildlife safaris issue limited first-come, first-served counter tickets before 7:00 AM and 3:00 PM.",
+      "Single-use plastic bags, disposable wrappers, and small plastic water bottles are strictly prohibited across Wayanad and inspected at ghat and forest checkposts.",
+      "Observe traditional dress codes at Thirunelli Temple (modest attire covering shoulders and knees; men remove shirts before entering the inner sanctum) and carry light woollens for chilly evenings between November and February."
+    ],
+    "latitude": 11.6106,
+    "longitude": 76.0822,
+    "coordinate_verified": true
+  },
+  "cost_estimate": {
+    "destination_id": "dest_027",
+    "destination_slug": "wayanad",
+    "currency": "INR",
+    "cost_basis": "Estimated per-person costs in INR for a 3-day, 2-night trip based on 2 adults travelling together (twin-sharing accommodation in Kalpetta/Vythiri and shared local cab/auto transport split between 2 travellers). Combines official DTPC/Forest Department entry and safari tariffs (e.g., Edakkal Caves ₹50, Banasura Sagar Dam ₹40, Pookode Lake ₹40, Muthanga bus safari ₹350 or shared jeep safari ₹2,100 per vehicle) with estimated hotel, meal, and private taxi rates. Excludes intercity travel to Kozhikode/Mysuru. Peak holiday periods (late December, long weekends, Onam) may raise accommodation and cab costs by 25%–50%.",
+    "traveller_count": 2,
+    "recommended_days": 3,
+    "budget": {
+      "accommodation": 2400,
+      "food": 1350,
+      "local_transport": 1800,
+      "activities_and_entry_fees": 850,
+      "miscellaneous": 400,
+      "total_per_person": 6800
+    },
+    "moderate": {
+      "accommodation": 5500,
+      "food": 2400,
+      "local_transport": 4200,
+      "activities_and_entry_fees": 1600,
+      "miscellaneous": 800,
+      "total_per_person": 14500
+    },
+    "premium": {
+      "accommodation": 16000,
+      "food": 4800,
+      "local_transport": 6500,
+      "activities_and_entry_fees": 2500,
+      "miscellaneous": 1700,
+      "total_per_person": 31500
+    }
+  },
+  "itinerary_template": {
+    "itinerary_id": "itin_027_3d",
+    "destination_id": "dest_027",
+    "destination_slug": "wayanad",
+    "template_name": "Wayanad Hills, Prehistoric Caves & Wildlife Circuit (3 Days)",
+    "duration_days": 3,
+    "overview": "A geographically logical 3-day circuit based around Kalpetta/Vythiri covering southwestern ghat viewpoints, lakes, and earthen dam landscapes on Day 1, eastern Neolithic caves and Muthanga wildlife safaris on Day 2, and northern Kabini river islands and Brahmagiri temple heritage on Day 3.",
+    "route_summary": "Day 1: Lakkidi View Point -> Pookode Lake -> Banasura Sagar Dam | Day 2: Edakkal Caves -> Ambalavayal Spice/Heritage Stop -> Wayanad Wildlife Sanctuary (Muthanga) | Day 3: Kuruvadweep (Kuruva Island) -> Thirunelli Maha Vishnu Temple -> Kalpetta Return",
+    "suitable_for": [
+      "Nature and wildlife enthusiasts",
+      "Couples and honeymooners",
+      "Families",
+      "Road trippers and trekkers",
+      "History and culture travellers"
+    ],
+    "difficulty_level": "Moderate"
+  },
+  "itinerary_days": [
+    {
+      "itinerary_day_id": "day_027_01",
+      "itinerary_id": "itin_027_3d",
+      "destination_id": "dest_027",
+      "destination_slug": "wayanad",
+      "day_number": 1,
+      "day_title": "Thamarassery Ghat Gateway, Pookode Lake & Banasura Sagar Dam",
+      "day_description": "Enter Wayanad via the scenic Thamarassery Ghat Pass at Lakkidi, unwind beside the forest-fringed freshwater Pookode Lake in Vythiri, and spend the afternoon exploring Banasura Sagar Dam and its reservoir islands.",
+      "stops": [
+        {
+          "stop_id": "stop_027_01",
+          "stop_order": 1,
+          "place_name": "Lakkidi View Point",
+          "place_type": "viewpoint",
+          "description": "Situated at roughly 700 metres elevation at the crest of the Thamarassery Ghat Pass along NH 766, Lakkidi serves as the 'Gateway to Wayanad' with panoramic views of nine serpentine hairpin bends and mist-draped Western Ghats valleys.",
+          "latitude": 11.504,
+          "longitude": 76.029,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "30 to 45 minutes",
+          "travel_time_from_previous": "0 minutes (starting point at Wayanad's southwestern entry; approx. 35 minutes from Kalpetta)",
+          "travel_mode": "Taxi or private car",
+          "suggested_activity": "Stop at the roadside viewing deck to photograph the Thamarassery Churam hairpin bends and misty gorges before continuing into Vythiri.",
+          "entry_fee": 0,
+          "practical_notes": "Open 24 hours with free roadside viewing. Watch belongings closely around roadside macaque monkeys and park safely off the narrow highway curve."
+        },
+        {
+          "stop_id": "stop_027_02",
+          "stop_order": 2,
+          "place_name": "Pookode Lake",
+          "place_type": "nature",
+          "description": "A perennial natural freshwater lake nestled at about 770 metres above sea level amid evergreen forests and wooded slopes near Vythiri.",
+          "latitude": 11.5425,
+          "longitude": 76.0272,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1.5 hours",
+          "travel_time_from_previous": "15 minutes (approx. 5 km north via NH 766)",
+          "travel_mode": "Taxi or auto-rickshaw",
+          "suggested_activity": "Walk the shaded 1.6 km paved perimeter trail around the lake or rent a pedal/row boat, followed by lunch at a nearby Vythiri restaurant.",
+          "entry_fee": 40,
+          "practical_notes": "Open 9:00 AM to 5:30/6:00 PM (boating until 5:00 PM). Indian adult entry is ₹40 (children ₹30); optional pedal/row boating costs roughly ₹300–₹700 per boat."
+        },
+        {
+          "stop_id": "stop_027_03",
+          "stop_order": 3,
+          "place_name": "Banasura Sagar Dam",
+          "place_type": "attraction",
+          "description": "India's largest earthen dam and the second largest in Asia, built across the Karamanathodu tributary of the Kabini River at the foothills of the Banasura Hills, creating a reservoir dotted with forested islands.",
+          "latitude": 11.6703,
+          "longitude": 75.9556,
+          "coordinate_verified": true,
+          "estimated_visit_duration": "2 to 2.5 hours",
+          "travel_time_from_previous": "50 minutes (approx. 26 km northwest via Kalpetta–Padinjarathara road)",
+          "travel_mode": "Taxi or private car",
+          "suggested_activity": "Walk along the massive earthen embankment, take a speed boat ride among the reservoir islands, or try the zipline before returning to Kalpetta/Vythiri for the night.",
+          "entry_fee": 40,
+          "practical_notes": "Open daily 9:00 AM to 5:00/5:30 PM. Official adult entry is ₹40 (children ₹20); speed boating, kayaking, ziplining (around ₹400), and shuttle vans incur separate fees."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_027_02",
+      "itinerary_id": "itin_027_3d",
+      "destination_id": "dest_027",
+      "destination_slug": "wayanad",
+      "day_number": 2,
+      "day_title": "Neolithic Edakkal Caves & Muthanga Wildlife Safari",
+      "day_description": "Head east to Ambukuthi Mala in the morning to climb to the ancient rock engravings of Edakkal Caves, enjoy a plantation lunch near Sulthan Bathery, and join an afternoon Forest Department safari in Muthanga.",
+      "stops": [
+        {
+          "stop_id": "stop_027_04",
+          "stop_order": 1,
+          "place_name": "Edakkal Caves",
+          "place_type": "attraction",
+          "description": "Two natural rock shelters formed by a massive cleft in Ambukuthi Mala (~980–1,200 m elevation), preserving rare Stone Age and Neolithic petroglyphs of human figures, animals, wheels, and ancient scripts.",
+          "latitude": 11.6315,
+          "longitude": 76.2305,
+          "coordinate_verified": true,
+          "estimated_visit_duration": "2.5 hours (including uphill walk and steps)",
+          "travel_time_from_previous": "45 minutes (approx. 25 km east from Kalpetta)",
+          "travel_mode": "Taxi or auto-rickshaw",
+          "suggested_activity": "Ascend the paved incline and steep iron staircases to the upper cleft to inspect the prehistoric wall carvings and look out over eastern Wayanad.",
+          "entry_fee": 50,
+          "practical_notes": "Open Tuesday to Sunday from 8:30 AM to 4:00 PM; strictly closed on Mondays and capped at 1,920 visitors per day. Adult entry is ₹50 (children ₹30). Wear sturdy grip footwear; steep steps are unsuitable for severe mobility issues."
+        },
+        {
+          "stop_id": "stop_027_05",
+          "stop_order": 2,
+          "place_name": "Sulthan Bathery Town & Spice Market Area",
+          "place_type": "market",
+          "description": "Historic commercial hub of eastern Wayanad along NH 766, convenient for traditional Malabar meals and purchasing locally grown black pepper, cardamom, coffee, and wild honey.",
+          "latitude": 11.6629,
+          "longitude": 76.257,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1.5 hours",
+          "travel_time_from_previous": "25 minutes (approx. 12 km northeast from Edakkal Caves)",
+          "travel_mode": "Taxi or auto-rickshaw",
+          "suggested_activity": "Have lunch at a local Kerala restaurant and browse cooperative spice and coffee outlets before proceeding east toward the forest range.",
+          "entry_fee": 0,
+          "practical_notes": "Use this midday break to reach the Muthanga safari ticket counter by 2:15 PM ahead of the 3:00 PM afternoon slot."
+        },
+        {
+          "stop_id": "stop_027_06",
+          "stop_order": 3,
+          "place_name": "Wayanad Wildlife Sanctuary (Muthanga Range)",
+          "place_type": "nature",
+          "description": "Part of the UNESCO-designated Nilgiri Biosphere Reserve bordering Karnataka's Bandipur and Tamil Nadu's Mudumalai reserves, renowned for wild Asian elephants, gaur, spotted and sambar deer, and rich birdlife.",
+          "latitude": 11.6716,
+          "longitude": 76.3694,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "2 hours",
+          "travel_time_from_previous": "25 minutes (approx. 15 km east along NH 766)",
+          "travel_mode": "Taxi to Interpretation Centre, then Forest Department jeep or bus",
+          "suggested_activity": "Take the afternoon Kerala Forest Department guided jeep or bus safari along the forest loop, followed by a 1-hour return drive to Kalpetta.",
+          "entry_fee": 350,
+          "practical_notes": "Afternoon safaris operate from 3:00 PM to 5:00 PM with strict vehicle quotas; reach the ticket counter at least 30–45 minutes early. Bus safari is ₹350 per Indian adult (₹175 child; ₹700 foreign national), while a 4-person jeep safari costs ₹2,100 for Indian nationals (+₹314 per extra person up to 6)."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_027_03",
+      "itinerary_id": "itin_027_3d",
+      "destination_id": "dest_027",
+      "destination_slug": "wayanad",
+      "day_number": 3,
+      "day_title": "Kuruvadweep River Delta & Thirunelli Temple in the Brahmagiri Hills",
+      "day_description": "Travel north to cross the Kabini River by bamboo raft into the evergreen forest islands of Kuruvadweep, then drive deeper into the Brahmagiri foothills to visit the ancient Thirunelli Maha Vishnu Temple.",
+      "stops": [
+        {
+          "stop_id": "stop_027_07",
+          "stop_order": 1,
+          "place_name": "Kuruvadweep (Kuruva Island)",
+          "place_type": "nature",
+          "description": "A 950-acre protected uninhabited river delta formed by tributaries of the east-flowing Kabini River, sheltering rare orchids, medicinal plants, bamboo groves, and forest birds.",
+          "latitude": 11.8217,
+          "longitude": 76.0922,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "2.5 hours",
+          "travel_time_from_previous": "1 hour (approx. 36 km north from Kalpetta via Panamaram)",
+          "travel_mode": "Taxi or private car, then bamboo raft crossing",
+          "suggested_activity": "Cross the Kabini River on a traditional bamboo raft and walk the shaded island nature trails before midday.",
+          "entry_fee": 220,
+          "practical_notes": "Open 9:00 AM to 3:30/4:30 PM (last entry typically 1:30 PM) with strict daily visitor caps (488 visitors/day across two gates); closed during heavy monsoon rains (typically June–September) and high river levels. Indian adult entry is ₹220 (students ₹100–₹150, foreign adults ₹440); no plastic or outside food is allowed on the island."
+        },
+        {
+          "stop_id": "stop_027_08",
+          "stop_order": 2,
+          "place_name": "Thirunelli Maha Vishnu Temple",
+          "place_type": "temple",
+          "description": "An ancient stone temple dedicated to Lord Chaturbhuj Maha Vishnu set in a scenic valley of the Brahmagiri Hills, revered as the 'Kashi of the South' alongside the sacred Papanasini mountain stream.",
+          "latitude": 11.9114,
+          "longitude": 75.9958,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1.5 hours",
+          "travel_time_from_previous": "55 minutes (approx. 32 km northwest via Kattikulam and forest road)",
+          "travel_mode": "Taxi or private car",
+          "suggested_activity": "Visit the temple complex and walk the forest path to the Papanasini stream, then drive back south toward Kalpetta (approx. 1 hour 15 minutes) for departure.",
+          "entry_fee": 0,
+          "practical_notes": "Free entry. Darshan operates in two sessions: 5:30 AM–12:00/12:30 PM and 5:30 PM–8:00 PM (plan arrival before 11:30 AM for morning darshan or after 5:30 PM for evening darshan). Strict dress code applies: modest attire covering shoulders and knees; men must remove shirts before entering the inner sanctum. Drive carefully through adjoining forest stretches."
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "image_id": "img_027_01",
+      "destination_id": "dest_027",
+      "destination_slug": "wayanad",
+      "image_type": "cover",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Banasura_sagar_Dam.jpg",
+      "local_image_path": "assets/images/places/img_027_01.jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Banasura_sagar_Dam.jpg",
+      "creator": "Challiyan",
+      "license": "Creative Commons Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "attribution_required": true
+    },
+    {
+      "image_id": "img_027_02",
+      "destination_id": "dest_027",
+      "destination_slug": "wayanad",
+      "image_type": "attraction",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Edakkal_Caves_-_Interior.jpg",
+      "local_image_path": "assets/images/places/img_027_02.jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Edakkal_Caves_-_Interior.jpg",
+      "creator": "Ingo Mehling",
+      "license": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution_required": true
+    },
+    {
+      "image_id": "img_027_03",
+      "destination_id": "dest_027",
+      "destination_slug": "wayanad",
+      "image_type": "attraction",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Edakkal_Caves_the_split_seen_from_Inside.jpg",
+      "local_image_path": "assets/images/places/img_027_03.jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Edakkal_Caves_the_split_seen_from_Inside.jpg",
+      "creator": "Vinayaraj",
+      "license": "Creative Commons Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "attribution_required": true
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "src_027_01",
+      "destination_id": "dest_027",
+      "destination_slug": "wayanad",
+      "source_title": "Wayanad and its tourist Attractions - Kerala Tourism",
+      "source_url": "https://www.keralatourism.org/destination/wayanad-district/373/",
+      "publisher": "Department of Tourism, Government of Kerala",
+      "source_type": "official",
+      "claims_supported": [
+        "Wayanad high-altitude climate and seasonal window (October to May best time to visit; June to September monsoon)",
+        "DTPC Wayanad headquarters at Civil Station, Kalpetta North"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_027_02",
+      "destination_id": "dest_027",
+      "destination_slug": "wayanad",
+      "source_title": "Kalpetta - Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Kalpetta",
+      "publisher": "Wikipedia",
+      "source_type": "research",
+      "claims_supported": [
+        "Verified coordinates of Kalpetta, Wayanad district headquarters (11°36'37\"N 76°04'58\"E / 11.6106, 76.0822)",
+        "Elevation (780 m) and highway distances from Kozhikode (72 km) and Mysuru (140 km)"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_027_03",
+      "destination_id": "dest_027",
+      "destination_slug": "wayanad",
+      "source_title": "Edakkal Caves | DTPC Wayanad | Must-visit places in Kerala",
+      "source_url": "https://www.dtpcwayanad.com/destination/edakkal-caves-wayanad",
+      "publisher": "District Tourism Promotion Council (DTPC) Wayanad",
+      "source_type": "official",
+      "claims_supported": [
+        "Edakkal Caves visiting hours (8:30 AM to 4:00 PM), Monday weekly closure, and 1,920-visitor daily cap",
+        "Official ticket fares (Adult ₹50, Child ₹30) and prehistoric rock engraving details"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_027_04",
+      "destination_id": "dest_027",
+      "destination_slug": "wayanad",
+      "source_title": "Banasura Sagar Dam | DTPC Wayanad | Things to do in Wayanad",
+      "source_url": "https://www.dtpcwayanad.com/destination/banasura-sagar-dam-wayanad",
+      "publisher": "District Tourism Promotion Council (DTPC) Wayanad",
+      "source_type": "official",
+      "claims_supported": [
+        "Banasura Sagar Dam status as India's largest earthen dam and second largest in Asia",
+        "Visiting timings (9:00 AM to 5:30 PM) and official entry fares (Adult ₹40, Child ₹20)"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_027_05",
+      "destination_id": "dest_027",
+      "destination_slug": "wayanad",
+      "source_title": "Kuruva Island | DTPC Wayanad | Things to do in Wayanad",
+      "source_url": "https://www.dtpcwayanad.com/destination/kuruva-island-wayanad",
+      "publisher": "District Tourism Promotion Council (DTPC) Wayanad",
+      "source_type": "official",
+      "claims_supported": [
+        "Kuruvadweep 950-acre protected river delta on the Kabini River and bamboo rafting access",
+        "Seasonal suitability (December to April ideal) and boating/rafting schedules (9:00 AM to 4:30 PM)"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_027_06",
+      "destination_id": "dest_027",
+      "destination_slug": "wayanad",
+      "source_title": "Thirunelly Temple, Mananthavady, Wayanad - Kerala Tourism",
+      "source_url": "https://www.keralatourism.org/destination/thirunelly-temple/573/",
+      "publisher": "Department of Tourism, Government of Kerala",
+      "source_type": "official",
+      "claims_supported": [
+        "Thirunelli Temple location in the Brahmagiri Hills dedicated to Lord Vishnu",
+        "Modest dress code requirements covering shoulders and knees"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_027_07",
+      "destination_id": "dest_027",
+      "destination_slug": "wayanad",
+      "source_title": "Category:Banasura Sagar Dam - Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/Category:Banasura_Sagar_Dam",
+      "publisher": "Wikimedia Commons",
+      "source_type": "research",
+      "claims_supported": [
+        "Verified coordinates of Banasura Sagar Dam (11°40'13\"N 75°57'20\"E / 11.6703, 75.9556)"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_027_08",
+      "destination_id": "dest_027",
+      "destination_slug": "wayanad",
+      "source_title": "Category:Edakkal Caves - Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/Category:Edakkal_Caves",
+      "publisher": "Wikimedia Commons",
+      "source_type": "research",
+      "claims_supported": [
+        "Verified coordinates of Edakkal Caves (11°37'53.4\"N 76°13'49.95\"E / 11.6315, 76.2305) and elevation (980.52 m)"
+      ],
+      "accessed_date": "2026-12-10"
+    }
+  ]
+}

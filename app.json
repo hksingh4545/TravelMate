@@ -27,9 +27,17 @@
     "plugins": [
       "expo-router",
       [
+        "expo-image-picker",
+        {
+          "photosPermission": "TravelMate accesses your photo library when you choose a profile photo.",
+          "cameraPermission": "TravelMate uses the camera only when you choose to take a profile photo.",
+          "microphonePermission": false
+        }
+      ],
+      [
         "expo-splash-screen",
         {
-          "backgroundColor": "#208AEF",
+          "backgroundColor": "#F7F5F0",
           "image": "./assets/images/splash-icon.png",
           "imageWidth": 76
         }
@@ -49,8 +57,14 @@
         }
       ],
       "./plugins/with-windows-ninja",
-      "expo-status-bar",
-      "expo-web-browser"
+      [
+        "expo-status-bar",
+        {
+          "hidden": false
+        }
+      ],
+      "expo-web-browser",
+      "@react-native-community/datetimepicker"
     ],
     "experiments": {
       "typedRoutes": true,

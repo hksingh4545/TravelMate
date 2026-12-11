@@ -1,34 +1,95 @@
 import { router, useLocalSearchParams } from 'expo-router';
-import { Image, Pressable, StyleSheet, Text, View } from 'react-native';
+import { Pressable, StyleSheet, Text, View } from 'react-native';
 
+import { DestinationImage } from '@/components/destination-image';
+import {
+  Card,
+  PrimaryButton,
+  Screen,
+  StatusBadge,
+} from '@/components/ui/design-system';
+import { Radii, Spacing, Typography } from '@/constants/theme';
 import { useTravel } from '@/context/travel-context';
+import { useTheme } from '@/hooks/use-theme';
 
 const slides = [
   {
-    title: 'Discover Amazing Destinations',
-    subtitle: 'Explore the world with Travel Mate',
+    title: 'Discover places worth the journey',
+    subtitle: 'Find thoughtful destinations for your next escape.',
     image:
       'https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1200&q=80',
   },
   {
-    title: 'Plan Your Trip',
-    subtitle: 'Find the best places and build your itinerary',
+    title: 'Bring every detail together',
+    subtitle: 'Keep your plans, places, and budget in one calm space.',
     image:
       'https://images.unsplash.com/photo-1521295121783-8a321d551ad2?auto=format&fit=crop&w=1200&q=80',
   },
   {
-    title: 'Travel Together',
-    subtitle: 'Share your journey with loved ones and book smoothly',
+    title: 'Make room for shared memories',
+    subtitle: 'Plan together and enjoy the journey as a group.',
     image:
       'https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&fit=crop&w=1200&q=80',
   },
 ];
+
+const styles = StyleSheet.create({
+  content: {
+    alignItems: 'center',
+    flexGrow: 1,
+    justifyContent: 'center',
+    padding: Spacing.medium,
+  },
+  card: {
+    alignSelf: 'center',
+    gap: Spacing.three,
+    maxWidth: 560,
+    padding: Spacing.medium,
+    width: '100%',
+  },
+  headerRow: {
+    alignItems: 'center',
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+  },
+  skip: {
+    minHeight: 44,
+    justifyContent: 'center',
+    paddingHorizontal: Spacing.two,
+  },
+  image: {
+    borderRadius: Radii.large,
+    height: 300,
+    width: '100%',
+  },
+  title: {
+    ...Typography.headline,
+    textAlign: 'center',
+  },
+  subtitle: {
+    ...Typography.body,
+    textAlign: 'center',
+  },
+  dots: {
+    alignItems: 'center',
+    flexDirection: 'row',
+    gap: Spacing.two,
+    justifyContent: 'center',
+    paddingVertical: Spacing.two,
+  },
+  dot: {
+    borderRadius: Radii.pill,
+    height: 8,
+    width: 8,
+  },
+});
 
 export default function OnboardingScreen() {
   const params = useLocalSearchParams<{ step?: string }>();
   const step = Number(params.step ?? '1');
   const currentStep = Math.min(Math.max(step, 1), 3);
   const { setOnboardingComplete } = useTravel();
+  const theme = useTheme();
   const slide = slides[currentStep - 1];
 
   const handleSkip = async () => {
@@ -48,115 +109,51 @@ export default function OnboardingScreen() {
   };
 
   return (
-    <View style={styles.page}>
-      <View style={styles.card}>
+    <Screen
+      scroll
+      contentContainerStyle={styles.content}
+      scrollViewProps={{ showsVerticalScrollIndicator: false }}
+    >
+      <Card style={styles.card}>
         <View style={styles.headerRow}>
-          <Text style={styles.badge}>Step {currentStep} / 3</Text>
-          <Pressable onPress={handleSkip}>
-            <Text style={styles.skipText}>Skip</Text>
+          <StatusBadge label={`Step ${currentStep} of 3`} tone="brand" />
+          <Pressable
+            accessibilityLabel="Skip onboarding"
+            accessibilityRole="button"
+            onPress={() => void handleSkip()}
+            style={styles.skip}
+          >
+            <Text style={[Typography.label, { color: theme.textSecondary }]}>Skip</Text>
           </Pressable>
         </View>
-
-        <Image source={{ uri: slide.image }} style={styles.image} />
-
-        <Text style={styles.title}>{slide.title}</Text>
-        <Text style={styles.subtitle}>{slide.subtitle}</Text>
-
-        <View style={styles.dots}>
+        <DestinationImage
+          accessibilityLabel={`${slide.title} illustration`}
+          source={slide.image}
+          style={styles.image}
+          variant="destination"
+        />
+        <Text accessibilityRole="header" style={[styles.title, { color: theme.text }]}>
+          {slide.title}
+        </Text>
+        <Text style={[styles.subtitle, { color: theme.textSecondary }]}>
+          {slide.subtitle}
+        </Text>
+        <View accessibilityLabel={`Onboarding step ${currentStep} of 3`} style={styles.dots}>
           {slides.map((_, index) => (
             <View
               key={index}
-              style={[styles.dot, currentStep - 1 === index ? styles.dotActive : styles.dotMuted]}
+              style={[
+                styles.dot,
+                { backgroundColor: currentStep - 1 === index ? theme.primary : theme.borderStrong },
+              ]}
             />
           ))}
         </View>
-
-        <Pressable onPress={currentStep === 3 ? handleFinish : handleNext} style={styles.primaryButton}>
-          <Text style={styles.primaryText}>{currentStep === 3 ? 'Get Started' : 'Next →'}</Text>
-        </Pressable>
-      </View>
-    </View>
+        <PrimaryButton
+          onPress={() => void (currentStep === 3 ? handleFinish() : handleNext())}
+          title={currentStep === 3 ? 'Get started' : 'Continue'}
+        />
+      </Card>
+    </Screen>
   );
 }
-
-const styles = StyleSheet.create({
-  page: {
-    flex: 1,
-    backgroundColor: '#F8FAFC',
-    padding: 20,
-    justifyContent: 'center',
-  },
-  card: {
-    backgroundColor: '#fff',
-    borderRadius: 30,
-    padding: 18,
-    borderWidth: 1,
-    borderColor: '#E5E7EB',
-    shadowColor: '#000',
-    shadowOpacity: 0.06,
-    shadowRadius: 16,
-    shadowOffset: { width: 0, height: 8 },
-  },
-  headerRow: {
-    flexDirection: 'row',
-    justifyContent: 'space-between',
-    alignItems: 'center',
-    marginBottom: 12,
-  },
-  badge: {
-    fontSize: 12,
-    color: '#155EEF',
-    backgroundColor: '#EAF2FF',
-    borderRadius: 99,
-    paddingHorizontal: 10,
-    paddingVertical: 5,
-    fontWeight: '700',
-  },
-  skipText: {
-    color: '#667085',
-    fontWeight: '600',
-  },
-  image: {
-    width: '100%',
-    height: 320,
-    borderRadius: 22,
-    marginBottom: 20,
-  },
-  title: {
-    fontSize: 28,
-    fontWeight: '700',
-    color: '#101828',
-    marginBottom: 8,
-    textAlign: 'center',
-  },
-  subtitle: {
-    color: '#667085',
-    fontSize: 16,
-    textAlign: 'center',
-    marginBottom: 18,
-  },
-  dots: {
-    flexDirection: 'row',
-    justifyContent: 'center',
-    gap: 8,
-    marginBottom: 20,
-  },
-  dot: {
-    width: 10,
-    height: 10,
-    borderRadius: 5,
-  },
-  dotActive: { backgroundColor: '#155EEF' },
-  dotMuted: { backgroundColor: '#DBEAFE' },
-  primaryButton: {
-    backgroundColor: '#155EEF',
-    paddingVertical: 14,
-    borderRadius: 14,
-    alignItems: 'center',
-  },
-  primaryText: {
-    color: '#fff',
-    fontSize: 16,
-    fontWeight: '700',
-  },
-});

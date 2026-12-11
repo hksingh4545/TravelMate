@@ -1,0 +1,436 @@
+{
+  "destination": {
+    "destination_id": "dest_049",
+    "destination_slug": "gangtok",
+    "destination_name": "Gangtok",
+    "state_or_ut": "Sikkim",
+    "country": "India",
+    "region": "Northeast India",
+    "short_description": "The scenic Himalayan capital of Sikkim perched at 1,650 m, renowned for Tibetan Buddhist monasteries, views of Mount Khangchendzonga, pedestrian-only MG Marg, and high-altitude excursions to Tsomgo Lake and Nathu La.",
+    "description": "Gangtok, the capital and largest city of Sikkim in the eastern Himalayas at an elevation of 1,650 m (5,410 ft), blends centuries-old Tibetan Buddhist heritage with modern urban orderliness. Surrounded by forested ridges and overlooking the snow-clad Khangchendzonga massif on clear mornings, the city serves as the cultural, administrative, and tourism hub of Sikkim. Visitors explore historic monasteries such as Rumtek and Enchey, scholarly institutions like the Namgyal Institute of Tibetology, the 108-wheel Do Drul Chorten stupa, and scenic viewpoints including Tashi View Point and Ganesh Tok, alongside day trips up the Old Silk Route to glacial Tsomgo (Changu) Lake, Baba Harbhajan Singh Mandir, and the 4,310 m Indo-China border pass at Nathu La.",
+    "best_months": [
+      3,
+      4,
+      5,
+      10,
+      11,
+      12
+    ],
+    "recommended_days": 3,
+    "best_time_to_visit": "March to May (spring rhododendron and orchid blooms with mild 12°C–22°C days) and October to December (crisp post-monsoon skies offering the clearest views of Mount Khangchendzonga) are the best seasons. January and February bring freezing nights and snow disruptions on the Tsomgo–Nathu La highway, while June to September sees heavy monsoon rains and occasional landslides.",
+    "known_for": [
+      "Panoramic views of Mount Khangchendzonga from Tashi View Point and Ganesh Tok",
+      "Rumtek Monastery, Enchey Monastery, and Do Drul Chorten Stupa",
+      "Namgyal Institute of Tibetology and Sikkimese orchid conservatories",
+      "MG Marg vehicle-free pedestrian promenade and Sikkimese cuisine",
+      "Gangtok Aerial Ropeway across Deorali, Namnang, and Tashiling",
+      "High-altitude excursions to Tsomgo Lake, Baba Mandir, and Nathu La Pass"
+    ],
+    "travel_tips": [
+      "Arrange Protected Area Permits (PAP) for Tsomgo Lake, Baba Mandir, and Nathu La at least one day in advance through a Sikkim-registered tour operator or taxi agency using a Passport, Voter ID, or Driving Licence plus 2 passport photos (Aadhaar and PAN cards are not accepted).",
+      "Note weekly closures when planning sightseeing: Nathu La Pass is closed on Mondays and Tuesdays; Namgyal Institute of Tibetology is closed on Sundays, second Saturdays, and government holidays; and Sikkim Himalayan Zoological Park is closed on Thursdays.",
+      "Foreign nationals (including OCI cardholders) require a Sikkim Restricted Area Permit (RAP/ILP) obtained online via the Indian e-FRRO portal or at border checkposts like Rangpo, and are permitted only up to Tsomgo Lake (not Nathu La).",
+      "Use local shared Maruti vans (INR 15–40 per seat) for short hops between Deorali, Tadong, and MG Marg, as app-based cabs like Ola and Uber do not operate in Gangtok.",
+      "Carry warm layers, sunglasses, and cash even in spring or autumn when heading above 3,700 m to Tsomgo Lake and Nathu La, where temperatures drop near freezing and card networks are unreliable."
+    ],
+    "latitude": 27.338936,
+    "longitude": 88.606506,
+    "coordinate_verified": true
+  },
+  "cost_estimate": {
+    "destination_id": "dest_049",
+    "destination_slug": "gangtok",
+    "currency": "INR",
+    "cost_basis": "Estimated per-person costs for a 3-day / 2-night trip based on 2 adults sharing a double room in Gangtok. Transport assumes shared taxis/seat-in-coach tours for budget travellers, a private small car (WagonR/Swift) for moderate sightseeing plus shared SUV to Tsomgo–Nathu La, and a dedicated private SUV (Innova/Xylo) for premium travellers. Official 2026 tariffs included: Nathu La PAP (INR 200 per Indian citizen), Gangtok Ropeway round-trip (INR 266 adult inclusive of taxes), Namgyal Institute of Tibetology (INR 10), Rumtek Monastery (INR 10), Ban Jhakri Falls Park (INR 50–100), and Himalayan Zoological Park (INR 25–100). Accommodation, meals, and cab hires are estimated from 2026 Sikkim operator rate cards.",
+    "traveller_count": 2,
+    "recommended_days": 3,
+    "budget": {
+      "accommodation": 1200,
+      "food": 1200,
+      "local_transport": 2100,
+      "activities_and_entry_fees": 600,
+      "miscellaneous": 400,
+      "total_per_person": 5500
+    },
+    "moderate": {
+      "accommodation": 3600,
+      "food": 2400,
+      "local_transport": 4200,
+      "activities_and_entry_fees": 800,
+      "miscellaneous": 700,
+      "total_per_person": 11700
+    },
+    "premium": {
+      "accommodation": 9000,
+      "food": 4500,
+      "local_transport": 7500,
+      "activities_and_entry_fees": 1500,
+      "miscellaneous": 1500,
+      "total_per_person": 24000
+    }
+  },
+  "itinerary_template": {
+    "itinerary_id": "itin_049_3d",
+    "destination_id": "dest_049",
+    "destination_slug": "gangtok",
+    "template_name": "3-Day Gangtok Monasteries, Viewpoints & Tsomgo–Nathu La Circuit",
+    "duration_days": 3,
+    "overview": "A well-paced three-day itinerary combining Gangtok's Buddhist monasteries, Tibetology museum, aerial ropeway, and Khangchendzonga viewpoints with a full-day high-altitude excursion to Tsomgo Lake, Baba Mandir, and Nathu La Pass.",
+    "route_summary": "Day 1: Tashi View Point -> Ganesh Tok & Himalayan Zoological Park -> Enchey Monastery -> Flower Exhibition Centre (Ridge Park) -> MG Marg. Day 2: Early departure to Nathu La Pass -> New Baba Harbhajan Singh Mandir -> Tsomgo (Changu) Lake -> Return to Gangtok. Day 3: Rumtek Monastery -> Namgyal Institute of Tibetology & Do Drul Chorten -> Gangtok Ropeway -> Ban Jhakri Falls Park.",
+    "suitable_for": [
+      "Mountain and nature lovers",
+      "Cultural and Buddhist heritage travellers",
+      "Couples and families",
+      "First-time Northeast India visitors"
+    ],
+    "difficulty_level": "Moderate"
+  },
+  "itinerary_days": [
+    {
+      "itinerary_day_id": "day_049_01",
+      "itinerary_id": "itin_049_3d",
+      "destination_id": "dest_049",
+      "destination_slug": "gangtok",
+      "day_number": 1,
+      "day_title": "Khangchendzonga Viewpoints, Enchey Monastery & MG Marg",
+      "day_description": "Begin early to catch clear sunrise views of Mount Khangchendzonga from Gangtok's northern ridge before descending through historic monasteries, orchid gardens, and the vehicle-free MG Marg promenade.",
+      "stops": [
+        {
+          "stop_id": "stop_049_01",
+          "stop_order": 1,
+          "place_name": "Tashi View Point",
+          "place_type": "viewpoint",
+          "description": "Elevated ridge viewpoint 7 km north of central Gangtok offering sweeping panoramas of Mount Khangchendzonga, Mount Siniolchu, and distant Labrang and Phodong monasteries.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "45 minutes",
+          "travel_time_from_previous": "0 mins (starting point, ~25 mins drive from central Gangtok)",
+          "travel_mode": "Private Taxi",
+          "suggested_activity": "Arrive around sunrise for unobstructed snow-peak views and use the viewing tower binoculars.",
+          "entry_fee": 0,
+          "practical_notes": "Entry to the viewpoint is free; viewing tower or telescope use costs around INR 10. Clouds typically roll in after 8:30 AM."
+        },
+        {
+          "stop_id": "stop_049_02",
+          "stop_order": 2,
+          "place_name": "Ganesh Tok & Sikkim Himalayan Zoological Park",
+          "place_type": "viewpoint",
+          "description": "Compact hilltop shrine at 6,500 ft overlooking Gangtok town, located opposite the 1,780 m high-altitude open-enclosure zoo housing red pandas, snow leopards, and Himalayan black bears.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "2 hours",
+          "travel_time_from_previous": "10 minutes",
+          "travel_mode": "Private Taxi",
+          "suggested_activity": "Take in bird's-eye views of Gangtok from Ganesh Tok's balcony and walk the forested trails of the Zoological Park to spot red pandas.",
+          "entry_fee": 25,
+          "practical_notes": "Ganesh Tok is free; Himalayan Zoological Park is closed on Thursdays and operates roughly 9:30 AM to 3:00 PM (adult entry INR 25–100 plus separate vehicle fee)."
+        },
+        {
+          "stop_id": "stop_049_03",
+          "stop_order": 3,
+          "place_name": "Enchey Monastery",
+          "place_type": "temple",
+          "description": "200-year-old Nyingma order Buddhist monastery rebuilt in 1909 in pagoda style on a wooded ridge above Gangtok, renowned for vibrant murals and annual Cham masked dances.",
+          "latitude": 27.335775,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "45 minutes",
+          "travel_time_from_previous": "15 minutes",
+          "travel_mode": "Private Taxi",
+          "suggested_activity": "Spin the perimeter prayer wheels clockwise, admire the tantric murals in the main prayer hall, and enjoy the quiet cedar forest setting.",
+          "entry_fee": 0,
+          "practical_notes": "Open daily roughly 9:00 AM to 5:00 PM with free entry. Remove shoes before entering the prayer hall and ask permission before photographing."
+        },
+        {
+          "stop_id": "stop_049_04",
+          "stop_order": 4,
+          "place_name": "Flower Exhibition Centre (Ridge Park)",
+          "place_type": "nature",
+          "description": "Glass-domed botanical conservatory and orchidarium below Ridge Park showcasing Sikkim's native orchids—including the state flower Dendrobium nobile—and seasonal Himalayan blooms.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "45 minutes",
+          "travel_time_from_previous": "15 minutes",
+          "travel_mode": "Private Taxi",
+          "suggested_activity": "Stroll along the pine-lined Ridge Park promenade and explore the indoor orchid displays and water-garden footbridge.",
+          "entry_fee": 20,
+          "practical_notes": "Open daily 10:00 AM to 6:00 PM. Traditional conservatory entry was INR 20, though renovated Orchidarium zones may charge up to INR 350 for tourist adults."
+        },
+        {
+          "stop_id": "stop_049_05",
+          "stop_order": 5,
+          "place_name": "MG Marg (Mahatma Gandhi Marg)",
+          "place_type": "market",
+          "description": "Gangtok's spotless, vehicle-free pedestrian boulevard lined with Victorian-style lampposts, benches, Sikkimese restaurants, bakeries, and handicraft shops.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "2 hours",
+          "travel_time_from_previous": "10 minutes",
+          "travel_mode": "Walk",
+          "suggested_activity": "Sample steamed momos, thukpa, and local Sikkimese cuisine, browse Lal Bazaar nearby, and relax on the central promenade in the evening.",
+          "entry_fee": 0,
+          "practical_notes": "Strict litter-free and smoke-free zone; most shops and restaurants close by 8:30–9:00 PM. Submit ID documents to your tour operator by evening for Day 2 Tsomgo–Nathu La permits."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_049_02",
+      "itinerary_id": "itin_049_3d",
+      "destination_id": "dest_049",
+      "destination_slug": "gangtok",
+      "day_number": 2,
+      "day_title": "High-Altitude Excursion: Nathu La Pass, Baba Mandir & Tsomgo Lake",
+      "day_description": "Travel up the historic Jawaharlal Nehru Road along the Old Silk Route into East Sikkim's alpine zone to visit the Indo-China border at Nathu La, Baba Harbhajan Singh Mandir, and glacial Tsomgo Lake.",
+      "stops": [
+        {
+          "stop_id": "stop_049_06",
+          "stop_order": 1,
+          "place_name": "Nathu La Pass",
+          "place_type": "viewpoint",
+          "description": "Historic mountain pass on the Old Silk Route at 4,310 m (14,140 ft) along the Indo-China border, offering dramatic snow peaks and direct views across the international frontier.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "2.5 hours (from Gangtok)",
+          "travel_mode": "Permitted Tourist SUV",
+          "suggested_activity": "Climb the stone steps to the border war memorial and international gate, and interact with Indian Army personnel stationed at the pass.",
+          "entry_fee": 200,
+          "practical_notes": "Open Wednesday to Sunday (closed Mondays and Tuesdays) for Indian citizens only; foreign nationals and children under 4 are not permitted. Official PAP fee is INR 200 per person plus permit-authorised SUV hire (INR 5,000–7,500 per vehicle). Photography toward the Chinese side is prohibited."
+        },
+        {
+          "stop_id": "stop_049_07",
+          "stop_order": 2,
+          "place_name": "New Baba Harbhajan Singh Mandir",
+          "place_type": "temple",
+          "description": "Revered shrine at 4,000 m dedicated to Indian Army soldier Capt. Harbhajan Singh, maintained by the Army along the high-altitude ridge between Nathu La and Tsomgo Lake.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "30 minutes",
+          "travel_time_from_previous": "30 minutes",
+          "travel_mode": "Permitted Tourist SUV",
+          "suggested_activity": "Pay respects at the shrine, view the memorabilia rooms, and warm up with hot tea at the nearby Army-run cafe.",
+          "entry_fee": 0,
+          "practical_notes": "Free entry; avoid overexertion at 13,123 ft and keep hydration handy."
+        },
+        {
+          "stop_id": "stop_049_08",
+          "stop_order": 3,
+          "place_name": "Tsomgo (Changu) Lake",
+          "place_type": "nature",
+          "description": "Sacred glacial alpine lake at 3,753 m (12,313 ft) ringed by steep snow-dusted peaks, frozen in winter and surrounded by blooming primulas and poppies in late spring.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1.5 hours",
+          "travel_time_from_previous": "35 minutes (plus ~1.5 hours return drive to Gangtok afterward)",
+          "travel_mode": "Permitted Tourist SUV",
+          "suggested_activity": "Walk along the lakeside promenade, take a short decorated yak ride, or ride the high-altitude Tsomgo ropeway before returning to Gangtok by late afternoon.",
+          "entry_fee": 0,
+          "practical_notes": "Included on the East Sikkim PAP permit; yak rides (INR 300–500) and optional Tsomgo cable car tickets are paid directly on site. Leave the lake by 2:30–3:00 PM before mountain fog sets in."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_049_03",
+      "itinerary_id": "itin_049_3d",
+      "destination_id": "dest_049",
+      "destination_slug": "gangtok",
+      "day_number": 3,
+      "day_title": "Rumtek Monastery, Tibetology Institute & Gangtok Ropeway",
+      "day_description": "Spend your final day exploring Sikkim's grandest Karma Kagyu monastery across the valley at Rumtek, followed by Deorali's cultural landmarks, the aerial cable car, and Ban Jhakri Falls.",
+      "stops": [
+        {
+          "stop_id": "stop_049_09",
+          "stop_order": 1,
+          "place_name": "Rumtek Monastery (Dharma Chakra Centre)",
+          "place_type": "temple",
+          "description": "Sikkim's largest monastery and seat-in-exile of the Gyalwang Karmapa, inaugurated in 1966 on a hillside 23 km from Gangtok and housing a relic-filled Golden Stupa.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1.5 hours",
+          "travel_time_from_previous": "55 minutes (from Gangtok)",
+          "travel_mode": "Private Taxi",
+          "suggested_activity": "Walk through the ornate courtyard, view the Golden Stupa and Nalanda Institute monastery wing, and listen to morning monk chants.",
+          "entry_fee": 10,
+          "practical_notes": "Open roughly 6:00 AM to 6:00 PM (Golden Stupa chamber pauses around 11:30 AM–12:30 PM). Nominal entry fee of INR 10; carry original photo ID for security check at the gate."
+        },
+        {
+          "stop_id": "stop_049_10",
+          "stop_order": 2,
+          "place_name": "Namgyal Institute of Tibetology & Do Drul Chorten",
+          "place_type": "museum",
+          "description": "Premier Tibetan Buddhist museum in Deorali housing rare thangkas, statues, and manuscripts, situated steps away from the 1946 Do Drul Chorten stupa encircled by 108 prayer wheels.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1.5 hours",
+          "travel_time_from_previous": "50 minutes",
+          "travel_mode": "Private Taxi",
+          "suggested_activity": "Explore the museum's Himalayan art collection and walk uphill to spin the 108 mantra-inscribed prayer wheels around Do Drul Chorten.",
+          "entry_fee": 10,
+          "practical_notes": "Namgyal Institute of Tibetology is open Monday–Saturday 10:00 AM to 4:00 PM (INR 10 entry; closed Sundays, second Saturdays, and government holidays). Do Drul Chorten has free entry daily 9:00 AM–5:00 PM."
+        },
+        {
+          "stop_id": "stop_049_11",
+          "stop_order": 3,
+          "place_name": "Gangtok Ropeway (Deorali–Namnang–Tashiling)",
+          "place_type": "activity",
+          "description": "935-meter bi-cable aerial ropeway connecting Deorali Bazaar, Namnang, and Tashiling Secretariat, offering sweeping birds-eye views of Gangtok's terraced hillside and valleys.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "45 minutes",
+          "travel_time_from_previous": "5 minutes",
+          "travel_mode": "Walk / Local Taxi",
+          "suggested_activity": "Board the cable car at Deorali station for a scenic round-trip ride above Gangtok's rooftops and deep river gorge.",
+          "entry_fee": 266,
+          "practical_notes": "Operates 9:00 AM to 6:00 PM (last ticket around 4:30–5:30 PM). Round-trip adult ticket is INR 266 inclusive of taxes (child INR 139); expect 15–30 minute queues in peak season."
+        },
+        {
+          "stop_id": "stop_049_12",
+          "stop_order": 4,
+          "place_name": "Ban Jhakri Falls & Energy Park",
+          "place_type": "nature",
+          "description": "Landscaped forest park 7 km from central Gangtok centered around a 30-meter cascading waterfall, shamanic cultural statues, and renewable energy exhibits.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "25 minutes",
+          "travel_mode": "Private Taxi",
+          "suggested_activity": "Walk the paved garden bridges beside the waterfall, view the Lepcha and Nepali shamanism sculptures, or try optional zip-lining.",
+          "entry_fee": 50,
+          "practical_notes": "Open daily 8:00 AM to 6:00 PM. Adult entry is INR 50–100 (optional zip-line and sky-walk rides extra); plastic littering is strictly prohibited."
+        }
+      ]
+    }
+  ],
+  "images": [
+      {
+          "image_id": "img_049_01",
+          "destination_id": "dest_049",
+          "destination_slug": "gangtok",
+          "image_type": "destination",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Sikkim_city_scene_from_ropeway.jpg",
+          "local_image_path": "assets/images/places/img_049_01.jpg",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File:Sikkim_city_scene_from_ropeway.jpg",
+          "creator": "Abhishek Dey",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "attribution_required": true
+      }
+  ],
+  "sources": [
+    {
+      "source_id": "src_049_01",
+      "destination_id": "dest_049",
+      "destination_slug": "gangtok",
+      "source_title": "Protected Area Permit (PAP) - Sikkim Tourism",
+      "source_url": "https://sikkimtourism.gov.in/pap",
+      "publisher": "Tourism & Civil Aviation Department, Government of Sikkim",
+      "source_type": "government",
+      "claims_supported": [
+        "Official Protected Area Permit (PAP) and Restricted Area Permit (RAP) rules for Tsomgo Lake, Baba Mandir, and Nathu La Pass, including foreign national restrictions at Nathu La and accepted ID documents (excluding Aadhaar)."
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_049_02",
+      "destination_id": "dest_049",
+      "destination_slug": "gangtok",
+      "source_title": "Gangtok - Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Gangtok",
+      "publisher": "Wikipedia",
+      "source_type": "research",
+      "claims_supported": [
+        "Gangtok status as Sikkim state capital, elevation of 1,650 m (5,410 ft), ethnic demographics, and general eastern Himalayan geography."
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_049_03",
+      "destination_id": "dest_049",
+      "destination_slug": "gangtok",
+      "source_title": "Where is Gangtok, Sikkim, India on Map Lat Long Coordinates",
+      "source_url": "https://www.latlong.net/place/gangtok-sikkim-india-13665.html",
+      "publisher": "LatLong.net",
+      "source_type": "research",
+      "claims_supported": [
+        "Verified decimal coordinates for Gangtok city center (27.338936 N, 88.606506 E)."
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_049_04",
+      "destination_id": "dest_049",
+      "destination_slug": "gangtok",
+      "source_title": "GANGTOK - Damodar Ropeways & Infra Limited",
+      "source_url": "https://www.ropeways.com/gangtok/",
+      "publisher": "Damodar Ropeways & Infra Limited",
+      "source_type": "official",
+      "claims_supported": [
+        "Official Gangtok Ropeway round-trip adult fare (INR 266 inclusive of taxes), child round-trip fare (INR 139), cabin capacity, and operating schedule."
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_049_05",
+      "destination_id": "dest_049",
+      "destination_slug": "gangtok",
+      "source_title": "Nathu La Pass: Permit, Open Days, Cost (2026)",
+      "source_url": "https://www.suvidhaapki.com/blog/nathu-la-pass-sikkim",
+      "publisher": "Suvidha Apki Travel Guide",
+      "source_type": "publication",
+      "claims_supported": [
+        "2026 Nathu La Pass altitude (4,310 m / 14,100 ft), INR 200 per-person permit fee, INR 5,000–6,000 permitted vehicle cost, Monday closure, and winter/seasonal advisories."
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_049_06",
+      "destination_id": "dest_049",
+      "destination_slug": "gangtok",
+      "source_title": "Rumtek Monastery: Timings, Entry Fee, History & How to Reach",
+      "source_url": "https://breeziah.com/attractions/rumtek-monastery",
+      "publisher": "Breeziah Travel Guide",
+      "source_type": "publication",
+      "claims_supported": [
+        "Rumtek Monastery distance from Gangtok (22–24 km), 1966 inauguration, INR 10 nominal entry fee, Golden Stupa midday closure, and mandatory photo ID security check."
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_049_07",
+      "destination_id": "dest_049",
+      "destination_slug": "gangtok",
+      "source_title": "Namgyal Institute of Tibetology -> Deorali > Gangtok",
+      "source_url": "http://www.sikkimstdc.com/GeneralPages/Details/Namgyal-Institute-of-Tibetology/68/",
+      "publisher": "Sikkim Tourism Development Corporation (STDC)",
+      "source_type": "official",
+      "claims_supported": [
+        "Namgyal Institute of Tibetology opening hours (10:00 AM to 4:00 PM) and closures on Sundays, second Saturdays, and government holidays."
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_049_08",
+      "destination_id": "dest_049",
+      "destination_slug": "gangtok",
+      "source_title": "Sikkim taxi fare guide 2026: per-route rates for airport transfers",
+      "source_url": "https://wecareholidays.com/blog/sikkim-taxi-fare-guide-2026",
+      "publisher": "We Care Holidays",
+      "source_type": "publication",
+      "claims_supported": [
+        "2026 Gangtok local sightseeing taxi tariffs (INR 3,000–4,500 small car; INR 6,500–10,500 SUV) and seasonal peak rate windows (April–June and October–December)."
+      ],
+      "accessed_date": "2026-12-10"
+    }
+  ]
+}

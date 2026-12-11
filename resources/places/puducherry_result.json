@@ -1,0 +1,424 @@
+{
+  "destination": {
+    "destination_id": "dest_034",
+    "destination_slug": "puducherry",
+    "destination_name": "Puducherry",
+    "state_or_ut": "Puducherry",
+    "country": "India",
+    "region": "South India",
+    "short_description": "Former French colonial coastal enclave on the Coromandel Coast, celebrated for White Town's bougainvillea-lined heritage streets, Promenade Beach, Sri Aurobindo Ashram, Auroville, and Franco-Tamil cuisine.",
+    "description": "Puducherry (historically known as Pondicherry) is the capital city of the Union Territory of Puducherry, situated along the Bay of Bengal on India's southeastern Coromandel Coast. Ruled by France until 1954, the city preserves a distinct cultural duality separated by a historic canal: White Town (the French Quarter), characterized by 18th- and 19th-century mustard-yellow and white colonial villas, tree-lined avenues, and seaside promenades, and the Tamil Quarter, rich in traditional courtyard homes, vibrant markets, and centuries-old temples. Beyond its architectural heritage and café culture, Puducherry is globally known for the spiritual community of Sri Aurobindo Ashram, the nearby international township of Auroville and its golden Matrimandir, the ancient Indo-Roman archaeological port of Arikamedu, and tranquil backwater beaches such as Paradise Beach and Serenity Beach.",
+    "best_months": [
+      1,
+      2,
+      3,
+      10,
+      11,
+      12
+    ],
+    "recommended_days": 3,
+    "best_time_to_visit": "October to March offers the most pleasant coastal weather, with daytime temperatures between 22°C and 31°C and cool sea breezes ideal for walking tours in White Town, beach visits, and Auroville excursions (note that October–November can see Northeast Monsoon showers). April to June is hot and humid (up to 36°C–38°C), while July to September brings warm temperatures with intermittent monsoon rains and lower hotel rates.",
+    "known_for": [
+      "White Town (French Quarter) colonial architecture and bougainvillea-draped streets",
+      "Promenade Beach (Rock Beach) and iconic beachfront landmarks such as the Mahatma Gandhi Statue and Old Lighthouse",
+      "Sri Aurobindo Ashram and spiritual heritage",
+      "Auroville international township and the golden Matrimandir dome",
+      "Franco-Tamil fusion cuisine, artisan bakeries, and beachfront cafés",
+      "Chunnambar Boat House backwaters and Paradise Beach (Plage Paradiso)",
+      "Serenity Beach surfing and weekend artisan bazaar",
+      "Ancient Indo-Roman port ruins at Arikamedu and Neo-Gothic Basilica of the Sacred Heart of Jesus"
+    ],
+    "travel_tips": [
+      "Rent a bicycle or scooter (around ₹300–₹500/day) to navigate White Town's grid of narrow streets and reach Auroville or Serenity Beach easily; note that Goubert Avenue (Promenade Beach) becomes a vehicle-free pedestrian zone every evening after 5:00 PM.",
+      "Book Matrimandir Inner Chamber concentration passes online 3–7 days in advance via the official Auroville portal (mmaccess.auroville.org.in); free same-day or walk-in passes at the Auroville Visitors Centre only grant access to the Matrimandir Viewing Point.",
+      "Check weekly closure days before planning museum visits: Puducherry Museum is closed on Mondays, while Sri Aurobindo Ashram closes midday between 12:00 PM and 2:00 PM.",
+      "Observe local regulations when crossing into Auroville, Serenity Beach, or Auroville Beach, which lie across the border in Tamil Nadu's Villupuram district rather than Puducherry Union Territory.",
+      "Arrive at Chunnambar Boat House before 10:30 AM on weekends to avoid long ferry queues for Paradise Beach; the last ferry to Paradise Beach departs around 4:00 PM."
+    ],
+    "latitude": 11.9161,
+    "longitude": 79.8123,
+    "coordinate_verified": true
+  },
+  "cost_estimate": {
+    "destination_id": "dest_034",
+    "destination_slug": "puducherry",
+    "currency": "INR",
+    "cost_basis": "Estimated per-person costs in INR for a 3-day, 2-night trip based on 2 adults travelling together (twin-sharing accommodation and shared local transport split between 2 travellers). Combines official attraction tariffs (Puducherry Museum ₹10, Chunnambar Boat House entry ₹15 + return ferry ₹354 including GST, free entry to Sri Aurobindo Ashram, Promenade Beach, Arikamedu, and Matrimandir Viewing Point) with 2026 market estimates for stays, scooter/cab rentals, and meals. Excludes intercity travel from Chennai or Bengaluru. Long weekends, Christmas/New Year, and August holidays can raise accommodation rates by 30%–70%.",
+    "traveller_count": 2,
+    "recommended_days": 3,
+    "budget": {
+      "accommodation": 1800,
+      "food": 1500,
+      "local_transport": 750,
+      "activities_and_entry_fees": 450,
+      "miscellaneous": 400,
+      "total_per_person": 4900
+    },
+    "moderate": {
+      "accommodation": 4500,
+      "food": 3000,
+      "local_transport": 1600,
+      "activities_and_entry_fees": 800,
+      "miscellaneous": 700,
+      "total_per_person": 10600
+    },
+    "premium": {
+      "accommodation": 12000,
+      "food": 6000,
+      "local_transport": 3500,
+      "activities_and_entry_fees": 1800,
+      "miscellaneous": 1500,
+      "total_per_person": 24800
+    }
+  },
+  "itinerary_template": {
+    "itinerary_id": "itin_034_3d",
+    "destination_id": "dest_034",
+    "destination_slug": "puducherry",
+    "template_name": "Puducherry French Quarter, Auroville & Coromandel Coast (3 Days)",
+    "duration_days": 3,
+    "overview": "A well-paced 3-day itinerary blending White Town's French colonial architecture, Sri Aurobindo Ashram, and Promenade Beach on Day 1, an excursion north to Auroville's Matrimandir and Serenity Beach on Day 2, and southern heritage and backwater beaches at Arikamedu and Paradise Beach on Day 3.",
+    "route_summary": "Day 1: Sri Aurobindo Ashram -> Puducherry Museum -> Bharathi Park & White Town Walk -> Promenade Beach (Gandhi Statue) | Day 2: Auroville Visitors Centre & Matrimandir Viewing Point -> Serenity Beach -> Basilica of the Sacred Heart of Jesus | Day 3: Arikamedu Archaeological Site -> Chunnambar Boat House -> Paradise Beach",
+    "suitable_for": [
+      "Couples",
+      "Solo travellers",
+      "Families",
+      "Architecture and heritage enthusiasts",
+      "Weekend travellers from Chennai and Bengaluru"
+    ],
+    "difficulty_level": "Easy"
+  },
+  "itinerary_days": [
+    {
+      "itinerary_day_id": "day_034_01",
+      "itinerary_id": "itin_034_3d",
+      "destination_id": "dest_034",
+      "destination_slug": "puducherry",
+      "day_number": 1,
+      "day_title": "White Town Heritage Walk, Sri Aurobindo Ashram & Promenade Beach",
+      "day_description": "Immerse yourself in Puducherry's historic French Quarter on foot, visiting Sri Aurobindo Ashram, the colonial-era Puducherry Museum, leafy Bharathi Park, and the evening pedestrian promenade along the Bay of Bengal.",
+      "stops": [
+        {
+          "stop_id": "stop_034_01",
+          "stop_order": 1,
+          "place_name": "Sri Aurobindo Ashram",
+          "place_type": "attraction",
+          "description": "Founded in 1926 by Sri Aurobindo and Mirra Alfassa (The Mother), this serene spiritual community on Rue de la Marine houses their flower-covered white marble Samadhi beneath a frangipani tree.",
+          "latitude": 11.9368,
+          "longitude": 79.8343,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "0 minutes (starting point in White Town)",
+          "travel_mode": "Walk",
+          "suggested_activity": "Meditate in silence at the Samadhi courtyard and browse the adjacent SABDA bookstore for works on Integral Yoga and philosophy.",
+          "entry_fee": 0,
+          "practical_notes": "Public visiting hours are 8:00 AM–11:30 AM and 2:00 PM–6:00 PM daily (closed 12:00 PM–2:00 PM). Footwear must be left outside, mobile phones switched off, and photography is strictly prohibited."
+        },
+        {
+          "stop_id": "stop_034_02",
+          "stop_order": 2,
+          "place_name": "Puducherry Museum",
+          "place_type": "museum",
+          "description": "Housed in a preserved 1788 French colonial building on St. Louis Street, featuring Chola and Pallava bronzes, French India period furniture, antique carriages, and archaeological finds from Arikamedu.",
+          "latitude": 11.9341,
+          "longitude": 79.8348,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 to 1.5 hours",
+          "travel_time_from_previous": "5 minutes",
+          "travel_mode": "Walk",
+          "suggested_activity": "Explore the Roman amphorae and bead artifacts excavated from Arikamedu alongside the French colonial salon furniture and sculpture gallery.",
+          "entry_fee": 10,
+          "practical_notes": "Open Tuesday to Sunday from 10:00 AM to 6:00 PM; closed on Mondays. Entry is ₹10 for Indian adults, ₹5 for children, and ₹50 for foreign nationals."
+        },
+        {
+          "stop_id": "stop_034_03",
+          "stop_order": 3,
+          "place_name": "Bharathi Park & White Town Colonial Streets",
+          "place_type": "attraction",
+          "description": "The green civic heart of White Town centered on the white Greco-Roman Aayi Mandapam monument, surrounded by Raj Niwas, Rue Romain Rolland, and Rue Suffren's heritage cafés and boutiques.",
+          "latitude": 11.9333,
+          "longitude": 79.8342,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "2 hours (including lunch break)",
+          "travel_time_from_previous": "3 minutes",
+          "travel_mode": "Walk",
+          "suggested_activity": "Stroll past Aayi Mandapam, admire the pastel colonial villas along Rue Suffren and Rue Dumas, and stop for a Franco-Tamil lunch at a heritage courtyard café.",
+          "entry_fee": 0,
+          "practical_notes": "Bharathi Park has free public entry during daytime hours. Many White Town cafés and boutiques experience peak queues between 12:30 PM and 2:30 PM on weekends."
+        },
+        {
+          "stop_id": "stop_034_04",
+          "stop_order": 4,
+          "place_name": "Promenade Beach (Rock Beach & Mahatma Gandhi Statue)",
+          "place_type": "nature",
+          "description": "A 1.5-km paved seafront boulevard along Goubert Avenue lined with black basalt boulders, the 13-foot Mahatma Gandhi Statue framed by Gingee Fort granite pillars, the French War Memorial, and the 1836 Old Lighthouse.",
+          "latitude": 11.9324,
+          "longitude": 79.8359,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1.5 hours",
+          "travel_time_from_previous": "5 minutes",
+          "travel_mode": "Walk",
+          "suggested_activity": "Walk the vehicle-free seafront promenade at dusk, view the illuminated Gandhi Statue and Old Port pier ruins, and enjoy sea breezes by the Bay of Bengal.",
+          "entry_fee": 0,
+          "practical_notes": "Open 24 hours with free entry. Motor vehicles are barred from Goubert Avenue daily from 5:00 PM to 7:30 AM. The rocky shoreline is for strolling rather than swimming."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_034_02",
+      "itinerary_id": "itin_034_3d",
+      "destination_id": "dest_034",
+      "destination_slug": "puducherry",
+      "day_number": 2,
+      "day_title": "Auroville Township, Serenity Beach & Sacred Heart Basilica",
+      "day_description": "Head north to the experimental international township of Auroville to see the golden Matrimandir, unwind or try surfing at Serenity Beach, and return to town to admire the Neo-Gothic Basilica of the Sacred Heart of Jesus.",
+      "stops": [
+        {
+          "stop_id": "stop_034_05",
+          "stop_order": 1,
+          "place_name": "Auroville Visitors Centre & Matrimandir Viewing Point",
+          "place_type": "attraction",
+          "description": "An international experimental township founded in 1968 dedicated to human unity, centered around the iconic gold-disc-clad Matrimandir meditation sphere and its twelve surrounding gardens.",
+          "latitude": 12.0069,
+          "longitude": 79.8105,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "2.5 to 3 hours",
+          "travel_time_from_previous": "25 minutes (approx. 12 km north of White Town)",
+          "travel_mode": "Scooter, auto-rickshaw, or taxi",
+          "suggested_activity": "Watch the introductory video at the Auroville Visitors Centre to collect a free Viewing Point pass, walk or take the free shuttle to view the Matrimandir dome, and browse Auroville's sustainable craft boutiques and cafés.",
+          "entry_fee": 0,
+          "practical_notes": "Viewing Point passes are free and issued in person at the Visitors Centre (9:00 AM–5:30 PM daily). Access to the Matrimandir Inner Chamber requires a separate free individual booking made 3–7 days ahead on mmaccess.auroville.org.in (closed on Sundays and Tuesdays; children under 10 not permitted)."
+        },
+        {
+          "stop_id": "stop_034_06",
+          "stop_order": 2,
+          "place_name": "Serenity Beach",
+          "place_type": "nature",
+          "description": "A laid-back fishing-village beach in Kottakuppam just north of Puducherry, known for its rock breakwater, sunrise views, beginner-friendly surf breaks, and weekend artisan bazaar.",
+          "latitude": 11.9708,
+          "longitude": 79.8424,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "2 hours",
+          "travel_time_from_previous": "20 minutes (approx. 8 km southeast from Auroville)",
+          "travel_mode": "Scooter, auto-rickshaw, or taxi",
+          "suggested_activity": "Relax at a beachfront café, walk along the boulder pier, or take an afternoon beginner surf lesson (3:00 PM–6:00 PM session).",
+          "entry_fee": 0,
+          "practical_notes": "Free beach access; unlit after dark, so visit before 6:00 PM. Note that Kottakuppam falls under Tamil Nadu jurisdiction; dress modestly when walking through the residential fishing village lanes."
+        },
+        {
+          "stop_id": "stop_034_07",
+          "stop_order": 3,
+          "place_name": "Basilica of the Sacred Heart of Jesus",
+          "place_type": "attraction",
+          "description": "A striking terracotta-red and white Neo-Gothic Roman Catholic minor basilica consecrated in 1907 on South Boulevard, celebrated for its twin spires and 28 rare French stained-glass panels.",
+          "latitude": 11.9265,
+          "longitude": 79.8286,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "45 minutes",
+          "travel_time_from_previous": "20 minutes (approx. 7 km south back to Puducherry town)",
+          "travel_mode": "Scooter, auto-rickshaw, or taxi",
+          "suggested_activity": "Admire the Gothic Revival facade, stained-glass biblical scenes, and floodlit evening exterior near Puducherry Railway Station.",
+          "entry_fee": 0,
+          "practical_notes": "Free entry. Open Monday to Saturday from 5:00 AM to 7:30 PM and Sundays from 4:30 AM to 8:00 PM. Maintain silence inside, especially during daily Tamil and Sunday English Masses."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_034_03",
+      "itinerary_id": "itin_034_3d",
+      "destination_id": "dest_034",
+      "destination_slug": "puducherry",
+      "day_number": 3,
+      "day_title": "Ancient Arikamedu Port & Paradise Beach Backwater Excursion",
+      "day_description": "Explore Puducherry's southern corridor by visiting the 2,000-year-old Indo-Roman archaeological port of Arikamedu before boarding a backwater ferry from Chunnambar Boat House to the golden sands of Paradise Beach.",
+      "stops": [
+        {
+          "stop_id": "stop_034_08",
+          "stop_order": 1,
+          "place_name": "Arikamedu Archaeological Site",
+          "place_type": "attraction",
+          "description": "An ASI-protected ancient coastal trading port ('Podouke') along the Ariyankuppam River where Roman, Chola, and Southeast Asian merchants traded wine, amphorae, textiles, and Indo-Pacific glass beads from the 2nd century BCE.",
+          "latitude": 11.9027,
+          "longitude": 79.8199,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "15 to 20 minutes (approx. 5 km south of White Town)",
+          "travel_mode": "Auto-rickshaw, scooter, or taxi",
+          "suggested_activity": "Walk among the excavated brick warehouse foundations, riverfront palms, and the ruins of the 18th-century French Jesuit Mission House.",
+          "entry_fee": 0,
+          "practical_notes": "Free entry; open during daylight hours (typically 8:30 AM–5:30 PM). Amenities on-site are minimal, so carry drinking water and visit in the morning before midday heat."
+        },
+        {
+          "stop_id": "stop_034_09",
+          "stop_order": 2,
+          "place_name": "Chunnambar Boat House",
+          "place_type": "activity",
+          "description": "A scenic backwater complex run by Puducherry Tourism (PTDC/PTTDC) at the confluence of the Chunnambar River and Bay of Bengal, serving as the ferry departure terminal for Paradise Beach.",
+          "latitude": 11.8832,
+          "longitude": 79.8058,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "30 minutes (ticketing and ferry boarding)",
+          "travel_time_from_previous": "15 minutes (approx. 4 km south along Cuddalore Main Road)",
+          "travel_mode": "Auto-rickshaw, scooter, or taxi",
+          "suggested_activity": "Purchase entry and return ferry tickets at the PTDC counter and board a motorboat through mangrove-lined backwaters to Paradise Beach.",
+          "entry_fee": 15,
+          "practical_notes": "Operates 9:00 AM–6:00 PM daily. Complex entry is ₹15 per adult (₹5 for children; ₹20 camera fee), while the regular return ferry to Paradise Beach costs ₹300 + GST (approx. ₹354) per adult. Last outbound ferry leaves at 4:00 PM."
+        },
+        {
+          "stop_id": "stop_034_10",
+          "stop_order": 3,
+          "place_name": "Paradise Beach (Plage Paradiso)",
+          "place_type": "nature",
+          "description": "A secluded golden sandbar island accessible only by boat across the Chunnambar backwaters, flanked by tranquil lagoon waters on one side and Bay of Bengal surf on the other.",
+          "latitude": 11.8736,
+          "longitude": 79.8185,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "2.5 to 3 hours",
+          "travel_time_from_previous": "15 to 20 minutes by ferry boat",
+          "travel_mode": "Motorboat ferry",
+          "suggested_activity": "Relax in beach shacks, walk along the clean shoreline, enjoy shallow-water wading in designated zones, and take the return ferry back to Chunnambar before sunset.",
+          "entry_fee": 0,
+          "practical_notes": "Included in the Chunnambar return ferry ticket (₹354 per adult). Keep your return ferry stub safe; the final return boat to Chunnambar Boat House departs around 5:30 PM."
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "image_id": "img_034_01",
+      "destination_id": "dest_034",
+      "destination_slug": "puducherry",
+      "image_type": "cover",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Pondicherry%2C_Promenade_Beach%2C_Rock_Beach%2C_India.jpg",
+      "local_image_path": "assets/images/places/img_034_01.jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Pondicherry,_Promenade_Beach,_Rock_Beach,_India.jpg",
+      "creator": "Vyacheslav Argenberg",
+      "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution_required": true
+    },
+    {
+      "image_id": "img_034_02",
+      "destination_id": "dest_034",
+      "destination_slug": "puducherry",
+      "image_type": "attraction",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Beach_Promenade_in_Pondicherry.jpg",
+      "local_image_path": "assets/images/places/img_034_02.jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Beach_Promenade_in_Pondicherry.jpg",
+      "creator": "Sanyam Bahga",
+      "license": "Creative Commons Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "attribution_required": true
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "src_034_01",
+      "destination_id": "dest_034",
+      "destination_slug": "puducherry",
+      "source_title": "Tourism | Official Website of Government of Puducherry, India",
+      "source_url": "https://py.gov.in/tourism-0",
+      "publisher": "Government of Puducherry",
+      "source_type": "official",
+      "claims_supported": [
+        "Puducherry's blend of French colonial heritage, Tamil culture, and Sri Aurobindo Ashram",
+        "White Town colonial architecture, bougainvillea-lined grid streets, and proximity to Auroville"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_034_02",
+      "destination_id": "dest_034",
+      "destination_slug": "puducherry",
+      "source_title": "Important Places - Pondicherry Municipality",
+      "source_url": "https://pdymun.in/important-places.php",
+      "publisher": "Pondicherry Municipality, Government of Puducherry",
+      "source_type": "government",
+      "claims_supported": [
+        "Official municipal list of major landmarks including Gandhi Statue, Sri Aurobindo Ashram, Puducherry Museum, Aayi Mandapam, Chunnambar Boat House, Paradise Beach, Basilica of the Sacred Heart of Jesus, and Arikamedu"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_034_03",
+      "destination_id": "dest_034",
+      "destination_slug": "puducherry",
+      "source_title": "Visiting the Matrimandir | Auroville",
+      "source_url": "https://auroville.org/page/visiting-the-matrimandir",
+      "publisher": "Auroville Foundation",
+      "source_type": "official",
+      "claims_supported": [
+        "Free Viewing Point passes obtained directly at Auroville Visitors Centre daily from 9:00 AM to 5:30 PM",
+        "Free electric shuttle access and vehicle parking rules at the Visitors Centre"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_034_04",
+      "destination_id": "dest_034",
+      "destination_slug": "puducherry",
+      "source_title": "Matrimandir Inner Chamber Booking",
+      "source_url": "https://mmaccess.auroville.org.in/visitors/new",
+      "publisher": "Auroville Foundation",
+      "source_type": "official",
+      "claims_supported": [
+        "Advance online individual booking requirement (3–7 days ahead) for Matrimandir Inner Chamber concentration",
+        "Morning schedule (8:00 AM–11:30 AM), minimum age limit of 10 years, and strict silence and no-photography rules"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_034_05",
+      "destination_id": "dest_034",
+      "destination_slug": "puducherry",
+      "source_title": "Sri Aurobindo Ashram Information Centre (Bureau Central)",
+      "source_url": "http://sriaurobindoashram.org/visitors/index.php",
+      "publisher": "Sri Aurobindo Ashram Trust",
+      "source_type": "official",
+      "claims_supported": [
+        "Free general public visiting hours at Sri Aurobindo Ashram main building and Samadhi (8:00 AM–11:30 AM and 2:00 PM–6:00 PM)"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_034_06",
+      "destination_id": "dest_034",
+      "destination_slug": "puducherry",
+      "source_title": "Arikamedu, Puducherry: Ancient Archaeological Site",
+      "source_url": "https://www.tamilnadutourism.com/attractions/tourist-attractions/arikamedu",
+      "publisher": "Tamil Nadu Tourism",
+      "source_type": "tourism",
+      "claims_supported": [
+        "Historical role of Arikamedu ('Podouke') as a 2nd-century BCE to 8th-century CE Indo-Roman maritime trading center",
+        "Best time to visit (October to March) and location 4 km south of Puducherry along the Ariyankuppam River"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_034_07",
+      "destination_id": "dest_034",
+      "destination_slug": "puducherry",
+      "source_title": "Chunnambar Boat House Pondicherry: Timings & Boat Tickets",
+      "source_url": "https://pondicherryholidays.com/places-to-visit/chunnambar-boat-house/",
+      "publisher": "Pondicherry Holidays",
+      "source_type": "tourism",
+      "claims_supported": [
+        "PTTDC return ferry boat ticket tariff to Paradise Beach (₹300 per adult + GST, approx. ₹354)"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_034_08",
+      "destination_id": "dest_034",
+      "destination_slug": "puducherry",
+      "source_title": "Basilica of the Sacred Heart of Jesus, Pondicherry - Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Basilica_of_the_Sacred_Heart_of_Jesus,_Pondicherry",
+      "publisher": "Wikipedia",
+      "source_type": "research",
+      "claims_supported": [
+        "Gothic Revival architecture and location of Basilica of the Sacred Heart of Jesus on South Boulevard, Puducherry"
+      ],
+      "accessed_date": "2026-12-10"
+    }
+  ]
+}

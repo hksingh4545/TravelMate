@@ -1,0 +1,418 @@
+{
+  "destination": {
+    "destination_id": "dest_013",
+    "destination_slug": "mussoorie",
+    "destination_name": "Mussoorie",
+    "state_or_ut": "Uttarakhand",
+    "country": "India",
+    "region": "North India",
+    "short_description": "Known as the Queen of the Hills, Mussoorie is a colonial-era Himalayan ridge resort in Uttarakhand's Dehradun district overlooking the Doon Valley and Garhwal snow peaks.",
+    "description": "Situated along a 15-km horseshoe ridge at roughly 2,000 metres in the Garhwal Himalayan foothills about 35 km above Dehradun, Mussoorie was established in the 1820s by Captain Frederick Young and F.J. Shore and grew into a storied summer retreat, boarding-school hub, and literary haven closely associated with author Ruskin Bond. Together with adjacent Landour cantonment, it offers colonial churches, scenic ridge walks like Camel's Back Road, panoramic viewpoints at Lal Tibba, Gun Hill, and Sir George Everest's House, and cascading mountain waterfalls including Kempty and Bhatta Falls.",
+    "best_months": [
+      3,
+      4,
+      5,
+      6,
+      9,
+      10,
+      11
+    ],
+    "recommended_days": 3,
+    "best_time_to_visit": "March to June offers crisp mountain weather (15°C–25°C) ideal for escaping north Indian plains heat, though May–June sees heavy weekend crowds and peak hotel rates. September to November brings clear post-monsoon skies, sharp Himalayan peak visibility, and the start of the rare Winterline phenomenon (mid-October to mid-January). December to February is chilly with occasional snowfall, while July to August brings heavy monsoon rain, dense mist, and landslide risk on the Dehradun–Mussoorie ghat road.",
+    "known_for": [
+      "Colonial heritage walks along Mall Road and Camel's Back Road",
+      "Landour cantonment, Char Dukan, and Ruskin Bond literary heritage",
+      "Panoramic Garhwal Himalaya and Doon Valley views from Lal Tibba and Gun Hill",
+      "Sir George Everest's 1832 House, Observatory, and Cartography Museum",
+      "Kempty Falls and Bhatta Falls mountain cascades",
+      "Rare Winterline horizon phenomenon visible from mid-October to mid-January"
+    ],
+    "travel_tips": [
+      "Dehradun Railway Station (~35 km, 1.5–2 hours) and Jolly Grant Airport (~60 km, 2–2.5 hours) are the nearest rail and air gateways; start uphill drives early in the morning to avoid weekend bottlenecks at Kincraig and Library Chowk.",
+      "Mall Road has strict daytime/evening vehicular restrictions and limited parking; book hotels with dedicated parking or explore central Mussoorie on foot and via cycle rickshaws.",
+      "Visit Kempty Falls and George Everest House before 9:30 AM on weekends and summer holidays to beat tour-bus queues and narrow single-lane traffic jams on Hathipaon Road.",
+      "Carry light woollens even in May–June for breezy evenings on Lal Tibba and George Everest Peak, and pack heavy layers plus non-slip footwear in winter.",
+      "Confirm local ropeway or park counter rates on arrival, as private operators at Gun Hill, Kempty Falls, and George Everest update seasonal ticket slabs."
+    ],
+    "latitude": 30.45,
+    "longitude": 78.08,
+    "coordinate_verified": true
+  },
+  "cost_estimate": {
+    "destination_id": "dest_013",
+    "destination_slug": "mussoorie",
+    "currency": "INR",
+    "cost_basis": "Estimated per-person costs in INR for a 3-day / 2-night Mussoorie trip assuming 2 adults sharing a double room and splitting local cab or auto transport. Budget tier uses budget hotels/homestays near Library/Picture Palace (INR 1,500/night per room), local eateries/dhabas, shared jeeps/buses, and walking. Moderate tier uses 3-star hotels (INR 3,600/night per room), casual cafes and Mall Road restaurants, and shared local taxi point-to-point transfers. Premium tier uses 4- to 5-star/heritage resorts in Mussoorie or Landour (INR 10,000/night per room), fine dining/heritage cafes, and a dedicated private sedan/SUV for sightseeing. Estimates reflect standard/shoulder season (March–April, September–November) and exclude intercity travel to/from Dehradun or Delhi; peak May–June and Christmas/New Year tariffs typically rise by 25%–45%.",
+    "traveller_count": 2,
+    "recommended_days": 3,
+    "budget": {
+      "accommodation": 1500,
+      "food": 1500,
+      "local_transport": 900,
+      "activities_and_entry_fees": 400,
+      "miscellaneous": 300,
+      "total_per_person": 4600
+    },
+    "moderate": {
+      "accommodation": 3600,
+      "food": 3000,
+      "local_transport": 2200,
+      "activities_and_entry_fees": 900,
+      "miscellaneous": 500,
+      "total_per_person": 10200
+    },
+    "premium": {
+      "accommodation": 10000,
+      "food": 6500,
+      "local_transport": 4500,
+      "activities_and_entry_fees": 1500,
+      "miscellaneous": 1500,
+      "total_per_person": 24000
+    }
+  },
+  "itinerary_template": {
+    "itinerary_id": "itin_013_3d",
+    "destination_id": "dest_013",
+    "destination_slug": "mussoorie",
+    "template_name": "Classic Mussoorie & Landour 3-Day Hill Escape",
+    "duration_days": 3,
+    "overview": "A well-paced 3-day itinerary pairing central Mussoorie's Mall Road, Gun Hill, and Camel's Back Road with a western excursion to Kempty Falls, Atal Udyan (Company Garden), and Sir George Everest's House, plus a serene final morning in Landour and Lal Tibba.",
+    "route_summary": "Day 1: Mussoorie Arrival, Mall Road, Gun Hill Ropeway & Camel's Back Road -> Day 2: Kempty Falls, Atal Udyan (Company Garden) & Sir George Everest's House -> Day 3: Landour (Char Dukan, Sisters Bazaar) & Lal Tibba Scenic Point -> Departure",
+    "suitable_for": [
+      "Couples",
+      "Families",
+      "Weekend travellers",
+      "First-time visitors",
+      "Nature and heritage walkers"
+    ],
+    "difficulty_level": "Easy"
+  },
+  "itinerary_days": [
+    {
+      "itinerary_day_id": "day_013_01",
+      "itinerary_id": "itin_013_3d",
+      "destination_id": "dest_013",
+      "destination_slug": "mussoorie",
+      "day_number": 1,
+      "day_title": "Mall Road Promenade, Gun Hill & Camel's Back Sunset",
+      "day_description": "Arrive in Mussoorie, settle into your hotel, and spend an easy afternoon and evening exploring the town's historic ridge promenade, ropeway viewpoint, and sunset loop.",
+      "stops": [
+        {
+          "stop_id": "stop_013_01",
+          "stop_order": 1,
+          "place_name": "The Mall Road (Library Chowk to Picture Palace)",
+          "place_type": "market",
+          "description": "Mussoorie's iconic 2-km ridge-top promenade lined with colonial buildings, bookshops, cafes, and Doon Valley viewpoints.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour 30 minutes",
+          "travel_time_from_previous": "10 minutes from Library or Picture Palace Bus Stand",
+          "travel_mode": "Walk or cycle rickshaw",
+          "suggested_activity": "Stroll between Gandhi Chowk (Library) and Kulri Bazaar, browse vintage bookshops, and stop for coffee.",
+          "entry_fee": 0,
+          "practical_notes": "Private vehicles are restricted on Mall Road during peak hours; explore on foot."
+        },
+        {
+          "stop_id": "stop_013_02",
+          "stop_order": 2,
+          "place_name": "Gun Hill Point & Ropeway",
+          "place_type": "viewpoint",
+          "description": "Mussoorie's second-highest peak rising above Jhula Ghar on Mall Road, offering sweeping views of the Doon Valley and distant Garhwal peaks.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour 15 minutes",
+          "travel_time_from_previous": "10 minutes",
+          "travel_mode": "Walk to Jhula Ghar plus 4-minute cable car ride",
+          "suggested_activity": "Ride the Gun Hill Ropeway from Mall Road and use the summit telescopes to spot Himalayan ranges.",
+          "entry_fee": 220,
+          "practical_notes": "Viewpoint access is free if hiking up (~20–25 mins steep walk); round-trip ropeway tickets are approximately INR 220–250 per person and operate roughly 10:00 AM–6:00 PM."
+        },
+        {
+          "stop_id": "stop_013_03",
+          "stop_order": 3,
+          "place_name": "Camel's Back Road",
+          "place_type": "nature",
+          "description": "A tranquil 3-km loop road named after a natural camel-hump rock outcrop, skirting the northern edge of the ridge from Library Chowk to Kulri.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "10 minutes",
+          "travel_mode": "Walk",
+          "suggested_activity": "Take an evening walk along the quiet wooded stretch for sunset views and Doon Valley lights.",
+          "entry_fee": 0,
+          "practical_notes": "Much quieter than Mall Road; carry a light jacket as temperatures drop quickly after sunset."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_013_02",
+      "itinerary_id": "itin_013_3d",
+      "destination_id": "dest_013",
+      "destination_slug": "mussoorie",
+      "day_number": 2,
+      "day_title": "Kempty Falls, Botanical Gardens & George Everest Ridge",
+      "day_description": "Head west along the Yamunotri road early in the morning for Kempty Falls, return via Atal Udyan (Company Garden), and finish with a 360-degree sunset hike at Sir George Everest's House.",
+      "stops": [
+        {
+          "stop_id": "stop_013_04",
+          "stop_order": 1,
+          "place_name": "Kempty Falls",
+          "place_type": "nature",
+          "description": "A popular 40-foot terraced perennial waterfall located 15 km from Mussoorie along NH 707A, cascading into a large bathing pool.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "2 hours",
+          "travel_time_from_previous": "35 minutes from Library Chowk",
+          "travel_mode": "Private taxi or shared cab",
+          "suggested_activity": "Descend to the main waterfall pool early in the morning for photography or a refreshing dip.",
+          "entry_fee": 0,
+          "practical_notes": "General waterfall entry is free; optional round-trip ropeway costs around INR 150–250 per person to avoid the ~400 steep steps. Arrive before 9:30 AM to beat heavy crowds."
+        },
+        {
+          "stop_id": "stop_013_05",
+          "stop_order": 2,
+          "place_name": "Atal Udyan (Company Garden)",
+          "place_type": "attraction",
+          "description": "Historic 1842 municipal botanical garden in the Happy Valley area featuring manicured seasonal flowerbeds, fountains, and an artificial waterfall lake.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour 15 minutes",
+          "travel_time_from_previous": "30 minutes",
+          "travel_mode": "Private taxi",
+          "suggested_activity": "Stroll the flat landscaped pathways and enjoy optional paddle boating on the garden lake.",
+          "entry_fee": 50,
+          "practical_notes": "Open daily 9:00 AM–6:00 PM; entry is approximately INR 25–50 per adult, with separate tickets for boating (INR 75–150) and the wax museum (INR 100)."
+        },
+        {
+          "stop_id": "stop_013_06",
+          "stop_order": 3,
+          "place_name": "Sir George Everest's House & Peak",
+          "place_type": "attraction",
+          "description": "Restored 1832 residence, laboratory, and observatory of Surveyor General Sir George Everest in Khanij Nagar, topped by a 360-degree ridge viewpoint.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "2 hours",
+          "travel_time_from_previous": "25 minutes",
+          "travel_mode": "Private taxi plus 1.5 km uphill walk",
+          "suggested_activity": "Tour the heritage observatory and Cartography Museum, then hike the ridge path to George Everest Peak for sunset and Winterline views.",
+          "entry_fee": 200,
+          "practical_notes": "Open 6:00 AM–6:00 PM; park entry is INR 200 per adult (plus optional INR 100 for the Cartography Museum and INR 100 base parking). Single-lane Hathipaon Road requires careful driving; return to central Mussoorie (25–30 mins) before dark."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_013_03",
+      "itinerary_id": "itin_013_3d",
+      "destination_id": "dest_013",
+      "destination_slug": "mussoorie",
+      "day_number": 3,
+      "day_title": "Landour Heritage Circuit, Lal Tibba & Departure",
+      "day_description": "Spend a peaceful final morning exploring the deodar-shaded cantonment lanes of Landour and Mussoorie's highest viewpoint at Lal Tibba before heading down to Dehradun.",
+      "stops": [
+        {
+          "stop_id": "stop_013_07",
+          "stop_order": 1,
+          "place_name": "Char Dukan & St. Paul's Church (Landour)",
+          "place_type": "restaurant area",
+          "description": "Iconic cluster of century-old hillside eateries beside the 1840 St. Paul's Church in the serene Landour cantonment above Mussoorie.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "20 minutes from Mall Road",
+          "travel_mode": "Local taxi or 40-minute uphill walk",
+          "suggested_activity": "Have a classic Landour breakfast of pancakes, waffles, bun omelette, and ginger-lemon tea.",
+          "entry_fee": 0,
+          "practical_notes": "Parking at Char Dukan is very limited; early mornings offer quiet deodar-forest ambiance."
+        },
+        {
+          "stop_id": "stop_013_08",
+          "stop_order": 2,
+          "place_name": "Lal Tibba Scenic Point",
+          "place_type": "viewpoint",
+          "description": "Mussoorie's highest point at roughly 2,275–2,438 metres on Depot Hill in Landour, famous for clear-day views of Bandarpoonch, Kedarnath, and Badrinath peaks.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "15 minutes",
+          "travel_mode": "Walk",
+          "suggested_activity": "Climb to the viewing terrace and use the high-powered telescopes to spot snow-capped Garhwal peaks.",
+          "entry_fee": 50,
+          "practical_notes": "Viewing deck access via the terrace cafe costs INR 50 per person (often redeemable against snacks); clearest Himalayan views are before 10:30 AM."
+        },
+        {
+          "stop_id": "stop_013_09",
+          "stop_order": 3,
+          "place_name": "Sisters Bazaar & Landour Bakehouse",
+          "place_type": "market",
+          "description": "Quaint colonial-era lane completing the Landour figure-eight loop, home to historic A. Prakash & Co. and the popular Landour Bakehouse.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "15 minutes",
+          "travel_mode": "Walk",
+          "suggested_activity": "Pick up artisanal jams, peanut butter, and fresh bakes before descending to Mussoorie (20 mins) for your onward journey to Dehradun (1.5–2 hours).",
+          "entry_fee": 0,
+          "practical_notes": "Landour Bakehouse gets busy by late morning; allow at least 2 hours buffer for the downhill drive to Dehradun Railway Station or 2.5 hours to Jolly Grant Airport."
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "image_id": "img_013_01",
+      "destination_id": "dest_013",
+      "destination_slug": "mussoorie",
+      "image_type": "Cover",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Mussoorie_hill_station_in_india.jpg",
+      "local_image_path": "assets/images/places/img_013_01.jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Mussoorie_hill_station_in_india.jpg",
+      "creator": "Manasarya92",
+      "license": "Creative Commons Attribution-Share Alike 4.0 International",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution_required": true
+    },
+    {
+      "image_id": "img_013_02",
+      "destination_id": "dest_013",
+      "destination_slug": "mussoorie",
+      "image_type": "destination",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Mussoorie_hill_view.jpg",
+      "local_image_path": "assets/images/places/img_013_02.jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Mussoorie_hill_view.jpg",
+      "creator": "Pankaj Kumar Singh",
+      "license": "Creative Commons Attribution-Share Alike 4.0 International",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution_required": true
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "src_013_01",
+      "destination_id": "dest_013",
+      "destination_slug": "mussoorie",
+      "source_title": "Mussoorie Uttarakhand – Queen of Hills Travel Guide",
+      "source_url": "https://uttarakhandtourism.gov.in/destination/mussoorie",
+      "publisher": "Uttarakhand Tourism Development Board",
+      "source_type": "official",
+      "claims_supported": [
+        "15-km horseshoe ridge geography at ~2,000 m, 1827 founding by Captain Frederick Young and F.J. Shore, and Ruskin Bond literary connection",
+        "Core attractions including Landour, George Everest House, Kempty Falls, Municipal Gardens, Camel's Back Road, Lal Tibba, Mall Road, and Gun Hill",
+        "Winterline phenomenon visibility window (mid-October to mid-January)"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_013_02",
+      "destination_id": "dest_013",
+      "destination_slug": "mussoorie",
+      "source_title": "Mussoorie - Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Mussoorie",
+      "publisher": "Wikipedia",
+      "source_type": "research",
+      "claims_supported": [
+        "Coordinates (30.45°N, 78.08°E), elevation (2,009 m), Dehradun district administration, and distance from Dehradun and New Delhi"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_013_03",
+      "destination_id": "dest_013",
+      "destination_slug": "mussoorie",
+      "source_title": "Kempty Falls Mussoorie (Timings, Entry Fee, Images, Best Time)",
+      "source_url": "https://mussoorietourism.co.in/kempty-falls-mussoorie",
+      "publisher": "Mussoorie Tourism",
+      "source_type": "tourism",
+      "claims_supported": [
+        "Kempty Falls 15 km distance via NH 707A, 40-foot cascade height, free general admission, and optional cable-car access"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_013_04",
+      "destination_id": "dest_013",
+      "destination_slug": "mussoorie",
+      "source_title": "Gun Hill Point Mussoorie – Ropeway Ticket Price ₹220, Timings & Views (2026)",
+      "source_url": "https://planyourpackage.com/activities/gun-hill-point-mussoorie/",
+      "publisher": "Plan Your Package",
+      "source_type": "tourism",
+      "claims_supported": [
+        "Gun Hill Ropeway INR 220 ticket price benchmark, Mall Road access, and free pedestrian walking trail"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_013_05",
+      "destination_id": "dest_013",
+      "destination_slug": "mussoorie",
+      "source_title": "Lal Tibba Scenic Point Mussoorie (Entry Fee, Timings, Images & Location)",
+      "source_url": "https://mussoorietourism.co.in/lal-tibba-scenic-point-mussoorie",
+      "publisher": "Mussoorie Tourism",
+      "source_type": "tourism",
+      "claims_supported": [
+        "Lal Tibba location on Depot Hill in Landour, INR 50 viewing terrace fee, operating hours, and Bandarpoonch peak views"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_013_06",
+      "destination_id": "dest_013",
+      "destination_slug": "mussoorie",
+      "source_title": "Sisters Bazaar and Char Dukan Landour Mussoorie",
+      "source_url": "https://www.triprega.com/blogs/sisters-bazaar-and-char-dukan-landour-mussoorie-travel-guide.html",
+      "publisher": "Trip Rega",
+      "source_type": "publication",
+      "claims_supported": [
+        "Landour distance (~6 km uphill from Mussoorie town center), Char Dukan and Sisters Bazaar walking sequence, and parking limitations"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_013_07",
+      "destination_id": "dest_013",
+      "destination_slug": "mussoorie",
+      "source_title": "Taxi Fare in Mussoorie | ₹11/km - Triveni Cabs",
+      "source_url": "https://www.trivenicabs.in/taxi-fare/mussoorie",
+      "publisher": "Triveni Cabs",
+      "source_type": "transport",
+      "claims_supported": [
+        "Mussoorie local point-to-point cab fare benchmarks (INR 300 minimum local hop, INR 370 Mall Road–Kempty Falls, INR 500 Mussoorie–Dehradun)"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_013_08",
+      "destination_id": "dest_013",
+      "destination_slug": "mussoorie",
+      "source_title": "File:Mussoorie hill station in india.jpg - Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mussoorie_hill_station_in_india.jpg",
+      "publisher": "Wikimedia Commons",
+      "source_type": "research",
+      "claims_supported": [
+        "Verification of cover image creator (Manasarya92) and CC BY-SA 4.0 license"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_013_09",
+      "destination_id": "dest_013",
+      "destination_slug": "mussoorie",
+      "source_title": "File:Mussoorie hill view.jpg - Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mussoorie_hill_view.jpg",
+      "publisher": "Wikimedia Commons",
+      "source_type": "research",
+      "claims_supported": [
+        "Verification of destination image creator (Pankaj Kumar Singh) and CC BY-SA 4.0 license"
+      ],
+      "accessed_date": "2026-12-10"
+    }
+  ]
+}

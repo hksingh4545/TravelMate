@@ -1,0 +1,441 @@
+{
+  "destination": {
+    "destination_id": "dest_035",
+    "destination_slug": "darjeeling",
+    "destination_name": "Darjeeling",
+    "state_or_ut": "West Bengal",
+    "country": "India",
+    "region": "East India",
+    "short_description": "Historic Himalayan hill station in northern West Bengal known as the 'Queen of the Hills', celebrated for its GI-tagged tea estates, UNESCO-listed Toy Train, and panoramic views of Mount Kanchenjunga.",
+    "description": "Darjeeling is a renowned hill town and district headquarters located at an average elevation of 2,045 metres (6,709 feet) in the Lesser Himalayas of northern West Bengal. Developed as a British sanatorium and summer capital of the Bengal Presidency in the mid-19th century, it is world-famous for its aromatic orthodox Darjeeling tea gardens, the narrow-gauge Darjeeling Himalayan Railway ('Toy Train', a UNESCO World Heritage Site), and dramatic sunrise views of Mount Kanchenjunga from Tiger Hill. The town blends colonial-era architecture with vibrant Nepali, Lepcha, Bhutia, and Tibetan Buddhist heritage, offering high-altitude wildlife conservation parks, hilltop monasteries, terraced botanical gardens, and lively pedestrian promenades around Chowrasta and Mall Road.",
+    "best_months": [
+      3,
+      4,
+      5,
+      10,
+      11,
+      12
+    ],
+    "recommended_days": 3,
+    "best_time_to_visit": "March to May (spring/early summer, 8°C–22°C) and October to December (autumn/early winter, 1°C–22°C) offer the clearest skies for unobstructed Mount Kanchenjunga views, pleasant daytime temperatures, and active tea estate plucking. June to September brings heavy Southwest Monsoon rainfall (over 3,000 mm annually) with frequent mist, fog, and landslide risks on mountain roads. January and February are cold (dipping near or below 0°C at night) with quiet winter atmospheres and dormant tea factories.",
+    "known_for": [
+      "Panoramic sunrise vistas of Mount Kanchenjunga and Mount Everest from Tiger Hill",
+      "Darjeeling Himalayan Railway ('Toy Train') UNESCO World Heritage narrow-gauge railway and Batasia Loop",
+      "World-famous Geographical Indication (GI) certified Darjeeling Tea estates such as Happy Valley",
+      "Padmaja Naidu Himalayan Zoological Park and Himalayan Mountaineering Institute (HMI)",
+      "Tibetan Buddhist monasteries including Yiga Choeling (Ghoom) Monastery, Dali Monastery, and Japanese Peace Pagoda",
+      "Chowrasta (The Mall), Observatory Hill, and colonial-era Himalayan architecture",
+      "Local Himalayan cuisine including steamed momos, thukpa, sha phaley, and sel roti"
+    ],
+    "travel_tips": [
+      "Book Darjeeling Himalayan Railway (DHR) Toy Train joy ride tickets well in advance via IRCTC (station code DJ), especially for steam locomotive services during October–December and March–May.",
+      "For Tiger Hill sunrise, depart Darjeeling town between 3:30 AM and 4:15 AM (roughly 75–100 minutes before dawn) to beat heavy pre-dawn traffic queues along Senchal Road, and carry warm layers even in spring.",
+      "Note weekly closures when planning sightseeing: Padmaja Naidu Himalayan Zoological Park and HMI are closed on Thursdays, while Happy Valley Tea Estate factory tours operate Tuesday to Saturday (closed Mondays and during the winter dormancy from December to February).",
+      "Carry small-denomination Indian Rupee cash for local shared jeeps, monument counters, telescope rentals, and summit tea stalls, as mobile network and UPI connectivity can be patchy at high viewpoints.",
+      "Arrive via Bagdogra Airport (IXB) or New Jalpaiguri Railway Station (NJP), located roughly 70–90 km (3 to 4 hours by shared sumo/cab via Rohini or Kurseong hill roads) from Darjeeling town."
+    ],
+    "latitude": 27.0375,
+    "longitude": 88.2631,
+    "coordinate_verified": true
+  },
+  "cost_estimate": {
+    "destination_id": "dest_035",
+    "destination_slug": "darjeeling",
+    "currency": "INR",
+    "cost_basis": "Estimated per-person costs in INR for a 3-day, 2-night stay in Darjeeling based on 2 adults travelling together (twin-sharing accommodation and shared local taxi/jeep expenses split between 2 travellers). Excludes intercity flights or trains to Bagdogra (IXB) / New Jalpaiguri (NJP) and long-distance NJP/IXB transfers. Includes official monument/zoo entry fees (e.g., ₹110 Padmaja Naidu Zoo/HMI, ₹20 Batasia Loop, ₹20 Tiger Hill gate, ₹100–₹200 Happy Valley Tea Estate tour) and optional DHR Toy Train joy ride (approx. ₹1,000 diesel to ₹1,500–₹1,600 steam per person in moderate/premium tiers). Peak season tariffs (October–November Durga Puja/Diwali, late December Christmas/New Year, and April–May summer holidays) can raise accommodation and cab rates by 25%–50%.",
+    "traveller_count": 2,
+    "recommended_days": 3,
+    "budget": {
+      "accommodation": 2200,
+      "food": 1350,
+      "local_transport": 1100,
+      "activities_and_entry_fees": 350,
+      "miscellaneous": 400,
+      "total_per_person": 5400
+    },
+    "moderate": {
+      "accommodation": 5000,
+      "food": 2400,
+      "local_transport": 2400,
+      "activities_and_entry_fees": 1500,
+      "miscellaneous": 800,
+      "total_per_person": 12100
+    },
+    "premium": {
+      "accommodation": 14000,
+      "food": 4800,
+      "local_transport": 4500,
+      "activities_and_entry_fees": 2500,
+      "miscellaneous": 1700,
+      "total_per_person": 27500
+    }
+  },
+  "itinerary_template": {
+    "itinerary_id": "itin_035_3d",
+    "destination_id": "dest_035",
+    "destination_slug": "darjeeling",
+    "template_name": "Darjeeling Himalayan Heritage, Tea Gardens & Kanchenjunga Sunrise (3 Days)",
+    "duration_days": 3,
+    "overview": "A classic 3-day Darjeeling itinerary balancing town-centre colonial walks and tea estate tours on Day 1, the iconic pre-dawn Tiger Hill sunrise, Ghoom Monastery, Batasia Loop, and UNESCO Toy Train joy ride on Day 2, and high-altitude wildlife conservation at Padmaja Naidu Zoological Park, Himalayan Mountaineering Institute, and the Japanese Peace Pagoda on Day 3.",
+    "route_summary": "Day 1: Chowrasta & Mall Road -> Observatory Hill & Mahakal Temple -> Happy Valley Tea Estate -> Glenary's / Keventer's Heritage Walk | Day 2: Tiger Hill Sunrise -> Yiga Choeling (Old Ghoom) Monastery -> Batasia Loop & War Memorial -> Darjeeling Himalayan Railway (Toy Train) Joy Ride | Day 3: Padmaja Naidu Himalayan Zoological Park & HMI -> Tibetan Refugee Self Help Centre -> Japanese Peace Pagoda & Temple -> Barbotey Rock Garden",
+    "suitable_for": [
+      "Couples",
+      "Families",
+      "First-time Himalayan visitors",
+      "Tea and heritage enthusiasts",
+      "Nature and photography lovers"
+    ],
+    "difficulty_level": "Easy"
+  },
+  "itinerary_days": [
+    {
+      "itinerary_day_id": "day_035_01",
+      "itinerary_id": "itin_035_3d",
+      "destination_id": "dest_035",
+      "destination_slug": "darjeeling",
+      "day_number": 1,
+      "day_title": "Chowrasta Heritage Promenade, Observatory Hill & Happy Valley Tea Estate",
+      "day_description": "Acclimatize to Darjeeling's 2,045-metre elevation with a gentle walking circuit around Chowrasta and Observatory Hill, followed by an afternoon guided tour of Darjeeling's closest historic tea plantation and colonial-era cafes.",
+      "stops": [
+        {
+          "stop_id": "stop_035_01",
+          "stop_order": 1,
+          "place_name": "Chowrasta (The Mall)",
+          "place_type": "market",
+          "description": "The historic pedestrian heart of Darjeeling where four main roads converge onto a wide ridge-top promenade lined with heritage bookshops, woollen stores, benches, and mountain viewpoints.",
+          "latitude": 27.0439,
+          "longitude": 88.2665,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "0 minutes (central town starting point; 5–15 minutes walk from most central Darjeeling hotels)",
+          "travel_mode": "Walk",
+          "suggested_activity": "Begin your morning with a stroll along the vehicle-free promenade, browse local Tibetan curios and woollens, and take in views of the surrounding valleys.",
+          "entry_fee": 0,
+          "practical_notes": "Chowrasta is completely vehicle-free and sits at roughly 2,100 m; pace yourself on the first morning to adjust to the crisp mountain air."
+        },
+        {
+          "stop_id": "stop_035_02",
+          "stop_order": 2,
+          "place_name": "Observatory Hill & Shri Mahakal Temple",
+          "place_type": "temple",
+          "description": "A sacred forested hill rising directly above Chowrasta on the original 18th-century site of Dorje-Ling Monastery, where Hindu priests and Buddhist monks worship side by side amidst fluttering prayer flags and panoramic Kanchenjunga viewpoints.",
+          "latitude": 27.0468,
+          "longitude": 88.2683,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 to 1.5 hours",
+          "travel_time_from_previous": "15 minutes uphill walk (approx. 400 metres from Chowrasta)",
+          "travel_mode": "Walk",
+          "suggested_activity": "Climb the shaded path past prayer flags to visit the three gold-plated Shiva Lingams, Mahakal Cave, and relic chorten, and enjoy clear views of Mount Kanchenjunga.",
+          "entry_fee": 0,
+          "practical_notes": "Open daily roughly 6:00 AM–7:00 PM; free entry. Footwear must be removed before entering the inner shrine area, and monkeys are common along the path."
+        },
+        {
+          "stop_id": "stop_035_03",
+          "stop_order": 3,
+          "place_name": "Happy Valley Tea Estate",
+          "place_type": "attraction",
+          "description": "Established in 1854 and located at 2,070 metres, Happy Valley is Darjeeling's second-oldest tea estate and closest working orthodox tea factory to the town centre, spanning over 430 acres of terraced organic tea bushes.",
+          "latitude": 27.0518,
+          "longitude": 88.2573,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1.5 to 2 hours",
+          "travel_time_from_previous": "15 minutes by local taxi (approx. 3 km via Lebong Cart Road and T.P. Banerjee Road)",
+          "travel_mode": "Local taxi",
+          "suggested_activity": "Join an estate-guided factory tour explaining withering, rolling, oxidation, and drying of GI-certified Darjeeling tea, followed by a tasting session and tea purchase.",
+          "entry_fee": 100,
+          "practical_notes": "Open Tuesday to Saturday (8:00 AM–4:00 PM; closed Sundays and Mondays). Walking outer garden trails is free, while guided factory tours with tasting cost ₹100–₹200 per person. Note that tea processing machinery rests during winter dormancy (December–February)."
+        },
+        {
+          "stop_id": "stop_035_04",
+          "stop_order": 4,
+          "place_name": "Nehru Road & Colonial Cafe Heritage Strip (Glenary's & Keventer's)",
+          "place_type": "restaurant area",
+          "description": "The bustling pedestrian slope leading south from Chowrasta toward the Clock Tower, anchored by century-old Darjeeling institutions serving baked goods, Darjeeling tea, and mountain-view terrace breakfasts.",
+          "latitude": 27.0419,
+          "longitude": 88.2654,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1.5 hours",
+          "travel_time_from_previous": "15 minutes uphill drive/walk back to town centre",
+          "travel_mode": "Local taxi and walk",
+          "suggested_activity": "Enjoy afternoon tea, bakery treats, or Tibetan momos and thukpa along Nehru Road as evening mist settles over the ridge.",
+          "entry_fee": 0,
+          "practical_notes": "Hiring a local cab back uphill from Happy Valley Tea Estate is recommended, as the return walk up T.P. Banerjee Road is steep."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_035_02",
+      "itinerary_id": "itin_035_3d",
+      "destination_id": "dest_035",
+      "destination_slug": "darjeeling",
+      "day_number": 2,
+      "day_title": "Tiger Hill Sunrise, Ghoom Monastery, Batasia Loop & UNESCO Toy Train",
+      "day_description": "Start before dawn for the iconic sunrise over Mount Kanchenjunga from Tiger Hill, descend through Ghoom Monastery and the Batasia Loop railway spiral, and ride the UNESCO World Heritage Darjeeling Himalayan Railway.",
+      "stops": [
+        {
+          "stop_id": "stop_035_05",
+          "stop_order": 1,
+          "place_name": "Tiger Hill Sunrise Observatory",
+          "place_type": "viewpoint",
+          "description": "The highest point in the immediate Darjeeling hills at 2,590 metres (8,500 feet) inside Senchal Wildlife Sanctuary, renowned for dawn views where first sunlight turns the snow-capped Kanchenjunga massif pink and gold, with Mount Everest visible on exceptionally clear mornings.",
+          "latitude": 26.9949,
+          "longitude": 88.2852,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1.5 hours",
+          "travel_time_from_previous": "40 minutes (approx. 11–13 km south of Darjeeling town via Ghoom and Senchal Road)",
+          "travel_mode": "Pre-booked cab or shared sunrise jeep",
+          "suggested_activity": "Arrive 30–45 minutes before sunrise, secure a spot on the open viewing deck or observatory tower, and watch first light illuminate the Eastern Himalayas over hot tea.",
+          "entry_fee": 20,
+          "practical_notes": "Depart Darjeeling between 3:30 AM and 4:15 AM to avoid heavy traffic bottlenecks. GTA gate fee is ₹20 per person (open deck is free; indoor observatory gallery seats cost ₹20–₹40 extra). Plastic-free zone; carry cash and heavy winter woollens."
+        },
+        {
+          "stop_id": "stop_035_06",
+          "stop_order": 2,
+          "place_name": "Yiga Choeling Monastery (Old Ghoom Monastery)",
+          "place_type": "temple",
+          "description": "Founded in 1850 by Lama Sherab Gyatso at 2,400 metres in Ghoom, this historic Gelugpa Tibetan Buddhist monastery enshrines a 15-foot gilded clay statue of Maitreya Buddha (the Coming Buddha) alongside rare Buddhist manuscripts.",
+          "latitude": 27.0076,
+          "longitude": 88.2452,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "45 minutes",
+          "travel_time_from_previous": "20 minutes downhill drive from Tiger Hill via Ghoom",
+          "travel_mode": "Cab or shared jeep",
+          "suggested_activity": "Spin the exterior prayer wheels, view the 15-foot Maitreya Buddha statue inside the main prayer hall, and observe morning monastic rituals.",
+          "entry_fee": 0,
+          "practical_notes": "Open daily roughly 9:00 AM–6:00 PM (early morning exterior access during sunrise circuits); admission is free, with small fees (₹10–₹50) if taking indoor photos or videos."
+        },
+        {
+          "stop_id": "stop_035_07",
+          "stop_order": 3,
+          "place_name": "Batasia Loop & Gorkha War Memorial",
+          "place_type": "attraction",
+          "description": "A remarkable 1919 spiral engineering loop on the Darjeeling Himalayan Railway where the narrow-gauge track makes a complete 360-degree turn around a landscaped 50,000-square-foot eco-garden and 1995 Gorkha War Memorial.",
+          "latitude": 27.0155,
+          "longitude": 88.2478,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "45 minutes",
+          "travel_time_from_previous": "10 minutes (approx. 2.5 km north of Ghoom along Hill Cart Road)",
+          "travel_mode": "Cab or shared jeep",
+          "suggested_activity": "Walk through the landscaped garden paths, pay respects at the Gorkha War Memorial, browse the adjacent crafts stalls, and enjoy 360-degree views of Kanchenjunga.",
+          "entry_fee": 20,
+          "practical_notes": "Open daily 6:00 AM–5:00 PM; ₹20 per person road-counter admission (waived for Toy Train joy ride passengers)."
+        },
+        {
+          "stop_id": "stop_035_08",
+          "stop_order": 4,
+          "place_name": "Darjeeling Himalayan Railway (DHR) Toy Train Joy Ride",
+          "place_type": "activity",
+          "description": "Inscribed as a UNESCO World Heritage Site, the 1881 2-foot narrow-gauge mountain railway runs a scenic 2-hour round-trip joy ride from Darjeeling Station to Ghoom (India's highest railway station at 2,258 m) and back, halting at Batasia Loop and the Ghum DHR Museum.",
+          "latitude": 27.0431,
+          "longitude": 88.2611,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "2 hours",
+          "travel_time_from_previous": "20 minutes drive from Batasia Loop back to Darjeeling Railway Station (5 km)",
+          "travel_mode": "Cab to station, then heritage narrow-gauge train",
+          "suggested_activity": "Board an afternoon DHR joy ride from Darjeeling Station (DJ), enjoy the 10-minute photo halt at Batasia Loop, and visit the railway museum at Ghoom Station during the 30-minute turnaround.",
+          "entry_fee": 1000,
+          "practical_notes": "Must be pre-booked online via IRCTC (station code DJ). Fares are approximately ₹1,000 per person for diesel first-class coaches and ₹1,500–₹1,600 per person for steam-hauled coaches (includes Ghum Museum entry and Batasia Loop stop)."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_035_03",
+      "itinerary_id": "itin_035_3d",
+      "destination_id": "dest_035",
+      "destination_slug": "darjeeling",
+      "day_number": 3,
+      "day_title": "Himalayan Wildlife, Mountaineering Heritage, Peace Pagoda & Rock Garden",
+      "day_description": "Dedicate your final day to high-altitude wildlife conservation at Padmaja Naidu Zoological Park and the Himalayan Mountaineering Institute, Tibetan craft heritage, the hilltop Japanese Peace Pagoda, and a scenic valley drive to Barbotey Rock Garden.",
+      "stops": [
+        {
+          "stop_id": "stop_035_09",
+          "stop_order": 1,
+          "place_name": "Padmaja Naidu Himalayan Zoological Park & Himalayan Mountaineering Institute (HMI)",
+          "place_type": "nature",
+          "description": "India's largest high-altitude zoological park at 2,134 metres (7,000 feet) on Jawahar Parbat, internationally acclaimed for captive breeding of red pandas and snow leopards, sharing its campus with the historic Himalayan Mountaineering Institute founded by Tenzing Norgay and Jawaharlal Nehru in 1954.",
+          "latitude": 27.0583,
+          "longitude": 88.2547,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "2.5 hours",
+          "travel_time_from_previous": "10 minutes drive (approx. 2.5 km north of Chowrasta via Jawahar Parbat)",
+          "travel_mode": "Local taxi",
+          "suggested_activity": "Arrive at 8:30 AM opening when red pandas and snow leopards are most active, then tour the HMI Mountaineering Museum displaying Everest expedition gear and Tenzing Norgay memorabilia.",
+          "entry_fee": 110,
+          "practical_notes": "Open Friday to Wednesday, 8:30 AM–4:00 PM; strictly closed on Thursdays. Official combined ticket is ₹110 for Indian/SAARC adults (₹180 for foreign nationals; children under 6 free; ₹10 camera fee). Plastic bags and bottles are prohibited."
+        },
+        {
+          "stop_id": "stop_035_10",
+          "stop_order": 2,
+          "place_name": "Tibetan Refugee Self Help Centre",
+          "place_type": "attraction",
+          "description": "Established in October 1959 on the hillside spur of Lebong, this rehabilitation centre preserves traditional Tibetan craftsmanship through hand-knotted woollen carpets, woodcarving, leatherwork, and a small photo exhibition.",
+          "latitude": 27.0616,
+          "longitude": 88.2685,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "15 minutes drive (approx. 3 km via Lebong Cart Road)",
+          "travel_mode": "Local taxi",
+          "suggested_activity": "Walk through the weaving and craft workshops to see artisans hand-knotting Tibetan carpets and browse authentic fair-trade handicrafts.",
+          "entry_fee": 0,
+          "practical_notes": "Typically open Monday to Saturday from 9:00 AM to 4:00 PM (closed Sundays); free entry."
+        },
+        {
+          "stop_id": "stop_035_11",
+          "stop_order": 3,
+          "place_name": "Japanese Peace Pagoda & Nipponzan Myohoji Temple",
+          "place_type": "temple",
+          "description": "Standing 28.5 metres tall on the forested slopes of Jalapahar Hill, this gleaming white stupa built under Japanese Buddhist monk Nichidatsu Fujii showcases four gilded avatars of Buddha and commands sweeping views over Darjeeling and Mount Kanchenjunga.",
+          "latitude": 27.0282,
+          "longitude": 88.2591,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "20 minutes drive across town to Jalapahar Hill (approx. 5 km)",
+          "travel_mode": "Local taxi",
+          "suggested_activity": "Walk up from the parking gate to circumambulate the Peace Pagoda, admire the four golden Buddha reliefs, and visit the adjacent wooden Japanese Buddhist Temple.",
+          "entry_fee": 0,
+          "practical_notes": "Open daily 4:30 AM–7:00 PM; free entry. Shoes must be removed before entering the temple prayer hall and pagoda deck, and silence is requested."
+        },
+        {
+          "stop_id": "stop_035_12",
+          "stop_order": 4,
+          "place_name": "Barbotey Rock Garden",
+          "place_type": "nature",
+          "description": "A multi-tiered terraced rock and flower garden built around the cascading Chunnu Summer Falls in a scenic tea-garden valley roughly 10 km below Darjeeling town.",
+          "latitude": 27.0185,
+          "longitude": 88.2345,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1.5 hours (plus 40 minutes return drive to Darjeeling town)",
+          "travel_time_from_previous": "35 minutes drive down steep hairpin bends (approx. 9 km from Jalapahar)",
+          "travel_mode": "Reserved local taxi",
+          "suggested_activity": "Climb the terraced stone bridges beside the waterfall, enjoy tea and momos at the entrance stalls, and return uphill to Darjeeling town before dusk.",
+          "entry_fee": 20,
+          "practical_notes": "Open daily roughly 10:00 AM–5:00 PM; entry is ₹10–₹20 for Indian visitors. Always book a round-trip cab with waiting time, as return taxis are unavailable at the valley bottom."
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "image_id": "img_035_01",
+      "destination_id": "dest_035",
+      "destination_slug": "darjeeling",
+      "image_type": "cover",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Kangchenjunga_view_from_Darjeeling.jpg",
+      "local_image_path": "assets/images/places/img_035_01.jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Kangchenjunga_view_from_Darjeeling.jpg",
+      "creator": "EJH (Ej.horstman)",
+      "license": "Public Domain (PD-self)",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "attribution_required": false
+    },
+    {
+      "image_id": "img_035_02",
+      "destination_id": "dest_035",
+      "destination_slug": "darjeeling",
+      "image_type": "attraction",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Darjeeling_Himalayan_Railway.jpg",
+      "local_image_path": "assets/images/places/img_035_02.jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Darjeeling_Himalayan_Railway.jpg",
+      "creator": "Mjanich",
+      "license": "Creative Commons Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "attribution_required": true
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "src_035_01",
+      "destination_id": "dest_035",
+      "destination_slug": "darjeeling",
+      "source_title": "Darjeeling Tourism | Places to Visit | Incredible India",
+      "source_url": "https://www.incredibleindia.gov.in/en/west-bengal/darjeeling",
+      "publisher": "Ministry of Tourism, Government of India",
+      "source_type": "official",
+      "claims_supported": [
+        "Darjeeling's heritage as 'Queen of the Hills', history from 1835, and Tibetan cultural heritage",
+        "Monthly temperature range (-0.4°C to 23.1°C) and primary access via Bagdogra International Airport (IXB) and New Jalpaiguri Junction (NJP)",
+        "Overview of major attractions including Darjeeling Himalayan Railway, Happy Valley Tea Estate, Tiger Hill, Observatory Hill, Peace Pagoda, and Padmaja Naidu Himalayan Zoological Park"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_035_02",
+      "destination_id": "dest_035",
+      "destination_slug": "darjeeling",
+      "source_title": "Demography | Darjeeling District, Government of West Bengal",
+      "source_url": "https://darjeeling.gov.in/demography/",
+      "publisher": "District Administration Darjeeling, Government of West Bengal",
+      "source_type": "government",
+      "claims_supported": [
+        "Darjeeling town elevation (6,710 ft / 2,045 m), annual rainfall (3,092 mm across 126 rainy days), and mean temperature figures"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_035_03",
+      "destination_id": "dest_035",
+      "destination_slug": "darjeeling",
+      "source_title": "Darjeeling - Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Darjeeling",
+      "publisher": "Wikipedia",
+      "source_type": "research",
+      "claims_supported": [
+        "Verified main town coordinates of Darjeeling (27°02'15\"N 88°15'47\"E / 27.0375, 88.2631) and average elevation (2,045 m)"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_035_04",
+      "destination_id": "dest_035",
+      "destination_slug": "darjeeling",
+      "source_title": "Fees and Timing - Padmaja Naidu Himalayan Zoological Park",
+      "source_url": "https://www.darjeelingzoo.in/?tab=Time",
+      "publisher": "Padmaja Naidu Himalayan Zoological Park, Government of West Bengal",
+      "source_type": "official",
+      "claims_supported": [
+        "Official visiting hours (8:30 AM–4:00 PM Friday–Wednesday; closed Thursdays)",
+        "Official entry fees (₹110 Indian/SAARC adults, ₹180 foreign nationals, children under 6 free, ₹10 camera fee)"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_035_05",
+      "destination_id": "dest_035",
+      "destination_slug": "darjeeling",
+      "source_title": "Observatory Hill & Mahakal Temple | Darjeeling District, Government of West Bengal",
+      "source_url": "https://darjeeling.gov.in/tourist-place/observatory-hill-mahakal-temple/",
+      "publisher": "District Administration Darjeeling, Government of West Bengal",
+      "source_type": "government",
+      "claims_supported": [
+        "Location above Chowrasta at 2,134 m (7,000 ft), views of Mount Kanchenjunga, and history of Bhutia Busty monastery and Mahakal Temple"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_035_06",
+      "destination_id": "dest_035",
+      "destination_slug": "darjeeling",
+      "source_title": "Darjeeling Toy Train 2026–27: Joy Ride Fares, Timings & Booking",
+      "source_url": "https://tripontrail.in/blog/darjeeling-toy-train-joy-ride-booking",
+      "publisher": "TripOnTrail",
+      "source_type": "tourism",
+      "claims_supported": [
+        "Darjeeling Himalayan Railway 2-hour round-trip joy ride route (Darjeeling–Batasia Loop–Ghoom–Darjeeling) and 2026 fare ranges (approx. ₹800–₹1,000 diesel, ₹1,300–₹1,600 steam)"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_035_07",
+      "destination_id": "dest_035",
+      "destination_slug": "darjeeling",
+      "source_title": "Batasia Loop - Spiral Railway & War Memorial in Darjeeling",
+      "source_url": "https://northbengaltourism.com/batasia-loop/",
+      "publisher": "North Bengal Tourism",
+      "source_type": "tourism",
+      "claims_supported": [
+        "Batasia Loop visiting hours (6:00 AM–5:00 PM daily), ₹20 road entry fee (free for Toy Train passengers), and 1995 Gorkha War Memorial details"
+      ],
+      "accessed_date": "2026-12-10"
+    }
+  ]
+}

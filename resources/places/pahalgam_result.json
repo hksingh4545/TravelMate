@@ -1,0 +1,429 @@
+{
+  "destination": {
+    "destination_id": "dest_011",
+    "destination_slug": "pahalgam",
+    "destination_name": "Pahalgam",
+    "state_or_ut": "Jammu and Kashmir",
+    "country": "India",
+    "region": "North India",
+    "short_description": "A scenic alpine resort town along the Lidder River in Jammu and Kashmir's Anantnag district, famed for pine-clad meadows, Aru and Betaab valleys, and as the traditional base for the Amarnath Yatra.",
+    "description": "Situated at around 2,130–2,200 metres elevation at the confluence of the East and West Lidder rivers in Anantnag district, Pahalgam—literally 'Village of Shepherds'—is one of Kashmir's premier mountain resorts. Framed by dense fir, pine, and deodar forests and snow-dusted Himalayan peaks, it serves as the gateway to Betaab Valley, Aru Valley, Chandanwari, and Baisaran meadow, as well as the starting point for treks toward Kolahoi Glacier, Tarsar–Marsar lakes, and the annual Amarnath Yatra pilgrimage.",
+    "best_months": [
+      4,
+      5,
+      6,
+      9,
+      10
+    ],
+    "recommended_days": 3,
+    "best_time_to_visit": "April to June and September to October offer the most pleasant weather (daytime highs around 15°C–25°C) with lush green meadows, clear valley roads, and open access to Aru, Betaab, and Chandanwari. July and August bring monsoon showers and heavy Amarnath Yatra pilgrim traffic around Chandanwari and Nunwan. November to March brings heavy winter snowfall and sub-zero nights, ideal for snow scenery around town and Aru, though Chandanwari and high-altitude trails often close due to snow accumulation.",
+    "known_for": [
+      "Lidder River valley walks and pine-forested mountain scenery",
+      "Day excursions to Aru Valley, Betaab Valley, and Chandanwari ('ABC circuit')",
+      "Pony rides and alpine meadows at Baisaran ('Mini Switzerland')",
+      "Traditional starting base for the annual Amarnath Yatra pilgrimage",
+      "Trekking gateway to Kolahoi Glacier, Lidderwat, and Tarsar–Marsar lakes",
+      "18-hole Lidder Valley Golf Course and heritage Mamaleshwar Temple"
+    ],
+    "travel_tips": [
+      "Outside tourist cabs from Srinagar or Jammu are prohibited on Pahalgam's internal sightseeing routes; hire an authorized local cab at the Pahalgam Taxi Union stand near the main bridge using the official rate card.",
+      "Carry government-issued photo IDs for all travellers, as security checkpoints verify vehicles heading toward Aru, Betaab Valley, and Chandanwari.",
+      "Keep sufficient cash on hand for Betaab Valley entry tickets, parking fees, and pony rides, as digital payments can fail due to weak mobile reception in upper valleys.",
+      "If visiting during the July–August Amarnath Yatra window, expect strict traffic regulation and restricted tourist access at Chandanwari.",
+      "Confirm local security advisories and access status for upper meadow trails like Baisaran before setting out, and start sightseeing before 9:30 AM to beat peak-day queues."
+    ],
+    "latitude": 34.01,
+    "longitude": 75.19,
+    "coordinate_verified": true
+  },
+  "cost_estimate": {
+    "destination_id": "dest_011",
+    "destination_slug": "pahalgam",
+    "currency": "INR",
+    "cost_basis": "Estimated per-person costs in INR for a 3-day / 2-night stay in Pahalgam assuming 2 adults sharing a double room and splitting local union cab fares. Budget tier uses basic guesthouses/budget inns (INR 1,200/night per room), local dhabas, a shared/small union cab for the Aru–Betaab–Chandanwari circuit (INR 2,100 total split 2 ways), and walking in town. Moderate tier uses 3-star/JKTDC hotels (INR 3,500/night per room), casual restaurants, and a private union sedan/SUV for the ABC circuit (INR 2,600 total split 2 ways) plus a Baisaran pony ride. Premium tier uses 4- to 5-star riverside/golf-view resorts (INR 12,000/night per room), resort dining, and private union Innova/Crysta transfers across two sightseeing days (INR 6,500 total split 2 ways). Estimates reflect standard/shoulder season (April, September–October) and exclude Srinagar–Pahalgam intercity transfers; peak May–June and Yatra periods carry 25%–50% higher hotel rates.",
+    "traveller_count": 2,
+    "recommended_days": 3,
+    "budget": {
+      "accommodation": 1200,
+      "food": 1350,
+      "local_transport": 1350,
+      "activities_and_entry_fees": 200,
+      "miscellaneous": 300,
+      "total_per_person": 4400
+    },
+    "moderate": {
+      "accommodation": 3500,
+      "food": 2700,
+      "local_transport": 1800,
+      "activities_and_entry_fees": 1800,
+      "miscellaneous": 600,
+      "total_per_person": 10400
+    },
+    "premium": {
+      "accommodation": 12000,
+      "food": 6000,
+      "local_transport": 3600,
+      "activities_and_entry_fees": 3000,
+      "miscellaneous": 1500,
+      "total_per_person": 26100
+    }
+  },
+  "itinerary_template": {
+    "itinerary_id": "itin_011_3d",
+    "destination_id": "dest_011",
+    "destination_slug": "pahalgam",
+    "template_name": "Classic Pahalgam, ABC Valleys & Baisaran 3-Day Retreat",
+    "duration_days": 3,
+    "overview": "A well-paced 3-day mountain itinerary combining riverside walks, the ancient Mamaleshwar Temple, and local market exploration in Pahalgam town on Day 1, a full-day union-cab circuit through Aru Valley, Betaab Valley, and Chandanwari on Day 2, and a morning meadow excursion to Baisaran before onward departure on Day 3.",
+    "route_summary": "Day 1: Pahalgam Arrival, Lidder River Promenade, Mamaleshwar Temple & Main Market -> Day 2: Aru Valley, Betaab Valley & Chandanwari ('ABC Circuit') -> Day 3: Baisaran Valley Meadow, Lidder Valley Golf Course Viewpoint & Departure",
+    "suitable_for": [
+      "Couples",
+      "Families",
+      "Nature lovers",
+      "Photographers",
+      "First-time Kashmir visitors"
+    ],
+    "difficulty_level": "Easy"
+  },
+  "itinerary_days": [
+    {
+      "itinerary_day_id": "day_011_01",
+      "itinerary_id": "itin_011_3d",
+      "destination_id": "dest_011",
+      "destination_slug": "pahalgam",
+      "day_number": 1,
+      "day_title": "Lidder River Walk, Mamaleshwar Temple & Pahalgam Market",
+      "day_description": "Arrive in Pahalgam from Srinagar, settle into your riverside hotel, and spend an easy afternoon walking along the Lidder River, visiting the ancient stone Mamaleshwar Temple, and exploring the main bazaar.",
+      "stops": [
+        {
+          "stop_id": "stop_011_01",
+          "stop_order": 1,
+          "place_name": "Lidder River Promenade & Rafting Stretch",
+          "place_type": "nature",
+          "description": "Crystal-clear glacial river rushing over smooth boulders through the heart of Pahalgam, lined with pine groves and riverside walking paths.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "10 minutes from Pahalgam Main Bus Stand",
+          "travel_mode": "Walk or local taxi",
+          "suggested_activity": "Stroll along the riverbank boulders, enjoy riverside photography, and acclimatize to the 2,200 m mountain air.",
+          "entry_fee": 0,
+          "practical_notes": "River currents are fast and icy year-round; stay on dry banks and avoid slippery wet rocks."
+        },
+        {
+          "stop_id": "stop_011_02",
+          "stop_order": 2,
+          "place_name": "Mamaleshwar Temple",
+          "place_type": "temple",
+          "description": "Small, historic stone Shiva shrine across the Lidder River near Mamal village, traditionally dated to around 400 AD and mentioned in Kalhana's Rajatarangini.",
+          "latitude": 34.009771,
+          "longitude": 75.311833,
+          "coordinate_verified": true,
+          "estimated_visit_duration": "30 minutes",
+          "travel_time_from_previous": "10 minutes",
+          "travel_mode": "Walk or short auto/taxi",
+          "suggested_activity": "Visit the ancient stone sanctum and freshwater spring basin while enjoying quiet views back across the Lidder stream.",
+          "entry_fee": 0,
+          "practical_notes": "Remove footwear before entering the shrine precincts and ask permission before photographing inside."
+        },
+        {
+          "stop_id": "stop_011_03",
+          "stop_order": 3,
+          "place_name": "Pahalgam Main Market & Lavender Park",
+          "place_type": "market",
+          "description": "Central town promenade featuring landscaped riverside flower beds alongside shops selling Kashmiri shawls, saffron, walnuts, and local bakery treats.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour 30 minutes",
+          "travel_time_from_previous": "10 minutes",
+          "travel_mode": "Walk",
+          "suggested_activity": "Walk through Lavender Park in late afternoon and sample Kashmiri wazwan or kahwa at main-road restaurants.",
+          "entry_fee": null,
+          "practical_notes": "Book your next morning's Pahalgam Taxi Union cab in advance at the stand near the main bridge to avoid peak-hour queues."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_011_02",
+      "itinerary_id": "itin_011_3d",
+      "destination_id": "dest_011",
+      "destination_slug": "pahalgam",
+      "day_number": 2,
+      "day_title": "Aru Valley, Betaab Valley & Chandanwari ('ABC Circuit')",
+      "day_description": "Hire an authorized Pahalgam union taxi for the classic full-day three-valley excursion into the upper Lidder and Aru basins.",
+      "stops": [
+        {
+          "stop_id": "stop_011_04",
+          "stop_order": 1,
+          "place_name": "Aru Valley",
+          "place_type": "nature",
+          "description": "High-altitude pastoral village and alpine meadow 12 km northwest of Pahalgam at 2,414 m, serving as the trailhead for Kolahoi Glacier and Tarsar–Marsar treks.",
+          "latitude": 34.0908,
+          "longitude": 75.2633,
+          "coordinate_verified": true,
+          "estimated_visit_duration": "1 hour 30 minutes",
+          "travel_time_from_previous": "35 minutes from Pahalgam Taxi Stand",
+          "travel_mode": "Pahalgam Union Taxi",
+          "suggested_activity": "Walk across the open grassy slopes above Aru village, take a short pony ride, and enjoy tea overlooking pine-clad ridges.",
+          "entry_fee": null,
+          "practical_notes": "Outside vehicles are barred; standard union cab packages allow roughly 1 hour of waiting time per valley unless negotiated."
+        },
+        {
+          "stop_id": "stop_011_05",
+          "stop_order": 2,
+          "place_name": "Betaab Valley",
+          "place_type": "attraction",
+          "description": "Lush manicured meadow and deodar grove bisected by the East Lidder River along the Chandanwari road, famous as a Bollywood filming location.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour 30 minutes",
+          "travel_time_from_previous": "45 minutes via Pahalgam junction",
+          "travel_mode": "Pahalgam Union Taxi",
+          "suggested_activity": "Cross the wooden footbridges over the glacial stream, stroll the riverside lawns, and picnic beneath snow-dusted peaks.",
+          "entry_fee": 100,
+          "practical_notes": "Gate typically operates 8:00 AM to sunset; adult ticket is INR 100 (INR 50 child 6–12) payable in cash only at the entrance."
+        },
+        {
+          "stop_id": "stop_011_06",
+          "stop_order": 3,
+          "place_name": "Chandanwari",
+          "place_type": "viewpoint",
+          "description": "Scenic valley floor at the end of the motorable road (~16 km from Pahalgam), renowned for lingering spring snow bridges and as the starting point of the Amarnath Yatra trek.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "25 minutes",
+          "travel_mode": "Pahalgam Union Taxi",
+          "suggested_activity": "View the snow-fed Lidder headwaters and surrounding glaciers before driving back to Pahalgam town (40–45 minutes).",
+          "entry_fee": 0,
+          "practical_notes": "Inaccessible in heavy winter snow (December–March) and restricted to registered pilgrims during the July–August Amarnath Yatra."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_011_03",
+      "itinerary_id": "itin_011_3d",
+      "destination_id": "dest_011",
+      "destination_slug": "pahalgam",
+      "day_number": 3,
+      "day_title": "Baisaran Meadow, Golf Course Views & Departure",
+      "day_description": "Spend your final morning exploring the pine-ringed meadow of Baisaran and viewing the Lidder Valley Golf Course before departing for Srinagar.",
+      "stops": [
+        {
+          "stop_id": "stop_011_07",
+          "stop_order": 1,
+          "place_name": "Baisaran Valley",
+          "place_type": "nature",
+          "description": "Expansive green clearing surrounded by dense pine forests at around 2,400 m elevation above Pahalgam, popularly dubbed 'Mini Switzerland'.",
+          "latitude": 34.003056,
+          "longitude": 75.333889,
+          "coordinate_verified": true,
+          "estimated_visit_duration": "2 hours",
+          "travel_time_from_previous": "45 minutes from Pahalgam Pony Stand",
+          "travel_mode": "Pony ride or uphill forest trek (5 km)",
+          "suggested_activity": "Take a regulated union pony ride or hike up the forest trail to enjoy panoramic views of Pahalgam town and the Lidder valley.",
+          "entry_fee": null,
+          "practical_notes": "Official Pahalgam Pony Union return rate to Baisaran (including 1-hour waiting) is INR 1,500 per pony; check local access and weather advisories before departure as forest tracks get muddy after rain."
+        },
+        {
+          "stop_id": "stop_011_08",
+          "stop_order": 2,
+          "place_name": "Lidder Valley Golf Course (Pahalgam Golf Course)",
+          "place_type": "attraction",
+          "description": "Scenic 18-hole plateau golf course framed by towering conifers and mountain ridges on the edge of Pahalgam town.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "45 minutes",
+          "travel_time_from_previous": "45 minutes return to town plus 10 minutes drive",
+          "travel_mode": "Pony/walk plus local taxi",
+          "suggested_activity": "Admire the manicured mountain fairways and have lunch before starting the 2.5–3 hour road journey back to Srinagar.",
+          "entry_fee": null,
+          "practical_notes": "Playing access requires prior permission and green fees through J&K Tourism/golf club authorities; exterior viewpoints are easily enjoyed from the perimeter road."
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "image_id": "img_011_01",
+      "destination_id": "dest_011",
+      "destination_slug": "pahalgam",
+      "image_type": "Cover",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Lidder_river_in_pahalgam.jpg",
+      "local_image_path": "assets/images/places/img_011_01.jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Lidder_river_in_pahalgam.jpg",
+      "creator": "Akshey25",
+      "license": "Creative Commons Attribution 3.0 Unported",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "attribution_required": true
+    },
+    {
+      "image_id": "img_011_02",
+      "destination_id": "dest_011",
+      "destination_slug": "pahalgam",
+      "image_type": "destination",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Pahalgam_River_near_Lidder_Valley.jpg",
+      "local_image_path": "assets/images/places/img_011_02.jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Pahalgam_River_near_Lidder_Valley.jpg",
+      "creator": "Itzseoprasoon",
+      "license": "Creative Commons Attribution-Share Alike 4.0 International",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution_required": true
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "src_011_01",
+      "destination_id": "dest_011",
+      "destination_slug": "pahalgam",
+      "source_title": "Pahalgam - Directorate of Tourism Kashmir",
+      "source_url": "https://kashmirtourismofficial.com/pahalgam.html",
+      "publisher": "Directorate of Tourism, Jammu & Kashmir",
+      "source_type": "official",
+      "claims_supported": [
+        "Altitude (2,130 m), Anantnag district location, Lidder and Sheshnag river confluence, and Amarnath Yatra base camp role",
+        "Distance and road access from Srinagar International Airport (95 km, ~2.5–3 hours) and JKSRTC bus connectivity",
+        "Seasonal winter snow conditions (November–March) and local handicrafts/market notes"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_011_02",
+      "destination_id": "dest_011",
+      "destination_slug": "pahalgam",
+      "source_title": "PAHALGAM | Book Hotels in Kashmir & Jammu through JKTDC",
+      "source_url": "https://www.jktdc.co.in/info.aspx?id=7",
+      "publisher": "Jammu & Kashmir Tourism Development Corporation (JKTDC)",
+      "source_type": "government",
+      "claims_supported": [
+        "Cool summer maximum temperature around 25°C, 95 km distance from Srinagar, and JKTDC government accommodation tariff benchmarks (INR 2,000–4,900/night)"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_011_03",
+      "destination_id": "dest_011",
+      "destination_slug": "pahalgam",
+      "source_title": "Pahalgam - Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Pahalgam",
+      "publisher": "Wikipedia",
+      "source_type": "research",
+      "claims_supported": [
+        "Main town coordinates (34.01°N, 75.19°E), 2,200 m elevation, East and West Lidder confluence, 16 km distance to Chandanwari, and 18-hole Lidder Valley Golf Course"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_011_04",
+      "destination_id": "dest_011",
+      "destination_slug": "pahalgam",
+      "source_title": "Rates for various Tourism Services at Pahalgam",
+      "source_url": "https://www.jammukashmircablecar.com/pub/pdf/Pahalgam-Tourism-Ratelist.pdf",
+      "publisher": "J&K Tourism / Pahalgam Rate List",
+      "source_type": "official",
+      "claims_supported": [
+        "Official Pahalgam Pony Union return rate of INR 1,500 for Baisaran Valley (5 km, including 1-hour waiting) and INR 250/hour extra waiting",
+        "Official local cab tariff structure for Aru, Betaab Valley, and Chandanwari circuit (INR 2,000–3,000 depending on vehicle class)"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_011_05",
+      "destination_id": "dest_011",
+      "destination_slug": "pahalgam",
+      "source_title": "Aru, Betaab or Chandanwari: Which Pahalgam Valley?",
+      "source_url": "https://viakashmir.in/blog/aru-valley-betaab-valley-chandanwari-guide",
+      "publisher": "Via Kashmir",
+      "source_type": "tourism",
+      "claims_supported": [
+        "Mandatory switch to Pahalgam union taxis for Aru, Betaab, and Chandanwari",
+        "Betaab Valley 2026 gate entry fee of INR 100 per adult and ~8:00 AM to evening operating hours",
+        "Chandanwari pilgrim-only RFID restriction during the July–August Amarnath Yatra window"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_011_06",
+      "destination_id": "dest_011",
+      "destination_slug": "pahalgam",
+      "source_title": "Aru, Jammu and Kashmir - Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Aru,_Jammu_and_Kashmir",
+      "publisher": "Wikipedia",
+      "source_type": "research",
+      "claims_supported": [
+        "Aru Valley coordinates (34°5′27″N 75°15′48″E / 34.0908, 75.2633), elevation (2,414 m), 12 km distance from Pahalgam, and trek base role for Kolahoi Glacier and Tarsar–Marsar"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_011_07",
+      "destination_id": "dest_011",
+      "destination_slug": "pahalgam",
+      "source_title": "Baisaran Valley - Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Baisaran_Valley",
+      "publisher": "Wikipedia",
+      "source_type": "research",
+      "claims_supported": [
+        "Baisaran Valley coordinates (34°00′11″N 75°20′02″E), ~2,400 m elevation, and 5–7 km distance from Pahalgam"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_011_08",
+      "destination_id": "dest_011",
+      "destination_slug": "pahalgam",
+      "source_title": "Mamal Temple - Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Mamal_Temple",
+      "publisher": "Wikipedia",
+      "source_type": "research",
+      "claims_supported": [
+        "Mamaleshwar Temple coordinates (34.009771°N 75.311833°E), ~400 AD historical dating, and Shiva shrine details"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_011_09",
+      "destination_id": "dest_011",
+      "destination_slug": "pahalgam",
+      "source_title": "Hotels in Pahalgam from ₹3,002 - Trivago India",
+      "source_url": "https://www.trivago.in/en-IN/odr/hotels-pahalgam-india?search=200-425996",
+      "publisher": "Trivago India",
+      "source_type": "tourism",
+      "claims_supported": [
+        "Pahalgam 3-star to 5-star hotel nightly tariff benchmarks used in moderate and premium per-person cost calculations"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_011_10",
+      "destination_id": "dest_011",
+      "destination_slug": "pahalgam",
+      "source_title": "File:Lidder river in pahalgam.jpg - Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lidder_river_in_pahalgam.jpg",
+      "publisher": "Wikimedia Commons",
+      "source_type": "research",
+      "claims_supported": [
+        "Verification of cover image creator (Akshey25) and CC BY 3.0 license"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_011_11",
+      "destination_id": "dest_011",
+      "destination_slug": "pahalgam",
+      "source_title": "File:Pahalgam River near Lidder Valley.jpg - Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pahalgam_River_near_Lidder_Valley.jpg",
+      "publisher": "Wikimedia Commons",
+      "source_type": "research",
+      "claims_supported": [
+        "Verification of destination image creator (Itzseoprasoon) and CC BY-SA 4.0 license"
+      ],
+      "accessed_date": "2026-12-10"
+    }
+  ]
+}

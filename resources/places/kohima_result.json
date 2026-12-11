@@ -1,0 +1,388 @@
+{
+  "destination": {
+    "destination_id": "dest_048",
+    "destination_slug": "kohima",
+    "destination_name": "Kohima",
+    "state_or_ut": "Nagaland",
+    "country": "India",
+    "region": "Northeast India",
+    "short_description": "The scenic hilltop capital of Nagaland in the Barail Range, famed for its WWII heritage, vibrant Angami Naga culture, Hornbill Festival at Kisama, Khonoma Green Village, and treks to Dzükou Valley.",
+    "description": "Kohima (locally known as Kewhira) is the hilly capital city of Nagaland, situated at an elevation of around 1,444 meters in the foothills of the Japfü section of the Barail Range. Originally established as a British administrative center in 1879, Kohima is globally renowned as the site of the pivotal 1944 Battle of Kohima during World War II, commemorated at the terraced Kohima War Cemetery on Garrison Hill. Beyond its wartime history, Kohima serves as the cultural gateway to Nagaland's 16 major indigenous tribes—showcased at the Nagaland State Museum, the lively Naga Bazaar, the architectural Cathedral of Mary Help of Christians, and the Naga Heritage Village at Kisama (12 km south), which hosts the annual Hornbill Festival every December. Surrounding Kohima are misty mountain trails and pioneering community-conservation villages, including Khonoma (Asia's first green village) and the high-altitude rolling meadows of Dzükou Valley.",
+    "best_months": [
+      10,
+      11,
+      12,
+      2,
+      3,
+      4
+    ],
+    "recommended_days": 3,
+    "best_time_to_visit": "October to April offers crisp, dry mountain weather ideal for sightseeing, village walks, and trekking, with December (1–10) standing out for the renowned Hornbill Festival at Kisama (daytime highs around 17–18°C, chilly nights near 7°C). Spring (March–April) brings blooming rhododendrons and pleasant daytime temperatures. Heavy monsoon rains between May and September cause landslides along the Dimapur–Kohima highway and slippery trails, though June–September sees seasonal wildflowers in Dzükou Valley.",
+    "known_for": [
+      "Kohima War Cemetery and 1944 Battle of Kohima WWII heritage",
+      "Hornbill Festival at Naga Heritage Village, Kisama (December 1–10)",
+      "Khonoma Village (Asia's first green village and Angami warrior citadel)",
+      "Dzükou Valley high-altitude trekking trail",
+      "Nagaland State Museum and traditional Naga tribal culture",
+      "Cathedral of Mary Help of Christians and Kohima Village (Bara Basti)"
+    ],
+    "travel_tips": [
+      "Non-indigenous Indian citizens must obtain a Nagaland Inner Line Permit (ILP) online at ilp.nagaland.gov.in (INR 200 for 30-day tourist validity) before entering Nagaland; foreign tourists require a Tourist ILP (INR 500) and Protected Area Permit (PAP, relaxed annually from November 26 to December 15).",
+      "Dimapur (74 km / ~2.5–3 hours by road) is the nearest airport and broad-gauge railhead; take shared Tata Sumo taxis (INR 300–400 per seat) or private cabs to reach Kohima.",
+      "Observe Sunday closures across Kohima and surrounding villages—churches are active, while shops, markets, Khonoma village tours, and many eateries remain closed on Sundays.",
+      "Carry sufficient physical cash (INR 5,000–10,000), as ATMs and digital payments are unreliable outside central Kohima in villages like Khonoma, Viswema, and Jakhama.",
+      "Book hotels, homestays, and cabs at least 2 to 3 months in advance if visiting during the Hornbill Festival (December 1–10), when rates surge and rooms sell out quickly."
+    ],
+    "latitude": 25.67,
+    "longitude": 94.1,
+    "coordinate_verified": true
+  },
+  "cost_estimate": {
+    "destination_id": "dest_048",
+    "destination_slug": "kohima",
+    "currency": "INR",
+    "cost_basis": "Estimated per-person costs for a 3-day / 2-night trip based on 2 adults sharing a double room in Kohima, excluding intercity flights/trains to Dimapur. Official 2026 tariffs included: Nagaland Domestic Tourist ILP (INR 200 per person via ilp.nagaland.gov.in), Nagaland State Museum (INR 10–20 per person), Khonoma Village eco-development entry (INR 50–100 per person + INR 500 shared mandatory local guide), Kisama Heritage Village / Hornbill Festival daytime entry (INR 150 per person in 2026; off-season entry nominal ~INR 20–50), and Dzükou Valley entry (INR 30–180 per person). Lodging, Naga meals, and local shared Sumo/private cab costs are estimated from 2026 travel benchmarks; note that Hornbill Festival week (Dec 1–10) increases room and taxi costs by 40–80%.",
+    "traveller_count": 2,
+    "recommended_days": 3,
+    "budget": {
+      "accommodation": 1100,
+      "food": 1000,
+      "local_transport": 1300,
+      "activities_and_entry_fees": 600,
+      "miscellaneous": 400,
+      "total_per_person": 4400
+    },
+    "moderate": {
+      "accommodation": 3200,
+      "food": 2100,
+      "local_transport": 3400,
+      "activities_and_entry_fees": 800,
+      "miscellaneous": 700,
+      "total_per_person": 10200
+    },
+    "premium": {
+      "accommodation": 7800,
+      "food": 3900,
+      "local_transport": 6500,
+      "activities_and_entry_fees": 1500,
+      "miscellaneous": 1300,
+      "total_per_person": 21000
+    }
+  },
+  "itinerary_template": {
+    "itinerary_id": "itin_048_3d",
+    "destination_id": "dest_048",
+    "destination_slug": "kohima",
+    "template_name": "3-Day Kohima Heritage, Khonoma Green Village & Dzükou Trail",
+    "duration_days": 3,
+    "overview": "A well-paced three-day itinerary blending Kohima's WWII memorials, tribal museums, and cathedral architecture on Day 1, a cultural and ecological immersion in Angami-heritage Khonoma Village on Day 2, and a southern circuit to Kisama Heritage Village and the Dzükou Valley viewpoint trail on Day 3.",
+    "route_summary": "Day 1: Kohima War Cemetery -> Nagaland State Museum -> Kohima Village (Bara Basti) -> Naga Bazaar -> Cathedral of Mary Help of Christians. Day 2: Khonoma Green Village & Forts -> Khonoma Rice Terraces & Tragopan Sanctuary Gate -> Return to Kohima. Day 3: Naga Heritage Village (Kisama) -> Viswema Trailhead / Dzükou Valley Viewpoint Hike -> Return to Kohima.",
+    "suitable_for": [
+      "Cultural and history travellers",
+      "Nature lovers and day hikers",
+      "Festival travellers (December Hornbill Festival)",
+      "Couples and small groups"
+    ],
+    "difficulty_level": "Moderate"
+  },
+  "itinerary_days": [
+    {
+      "itinerary_day_id": "day_048_01",
+      "itinerary_id": "itin_048_3d",
+      "destination_id": "dest_048",
+      "destination_slug": "kohima",
+      "day_number": 1,
+      "day_title": "WWII History, Tribal Ethnography & Kohima Town Landmarks",
+      "day_description": "Begin in central Kohima at the Commonwealth War Cemetery on Garrison Hill, explore the ethnographic collections of the Nagaland State Museum and historic Kohima Village, browse the bustling Naga Bazaar, and end at the hillside Cathedral of Mary Help of Christians.",
+      "stops": [
+        {
+          "stop_id": "stop_048_01",
+          "stop_order": 1,
+          "place_name": "Kohima War Cemetery",
+          "place_type": "attraction",
+          "description": "Terraced Commonwealth War Graves Commission memorial on Garrison Hill honoring 1,420 Allied soldiers buried here and 917 Hindu and Sikh soldiers cremated after the 1944 Battle of Kohima, featuring the famous Kohima Epitaph.",
+          "latitude": 25.66736,
+          "longitude": 94.10373,
+          "coordinate_verified": true,
+          "estimated_visit_duration": "1.5 hours",
+          "travel_time_from_previous": "0 mins (starting point in central Kohima)",
+          "travel_mode": "Walk / Local Taxi",
+          "suggested_activity": "Walk up the manicured stone terraces to the historic Deputy Commissioner's tennis court battle lines and the Kohima Cremation Memorial at the summit.",
+          "entry_fee": 0,
+          "practical_notes": "Open daily 9:00 AM to 4:00 PM (closes around 3:30 PM in winter). Free entry; steep terraced steps limit wheelchair access."
+        },
+        {
+          "stop_id": "stop_048_02",
+          "stop_order": 2,
+          "place_name": "Nagaland State Museum",
+          "place_type": "museum",
+          "description": "Premier state ethnographic repository on Upper Bayavü Hill showcasing traditional attire, hornbill headdresses, ancestral weapons, carved wooden log drums, and model morungs of Nagaland's 16 major tribes.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1.5 hours",
+          "travel_time_from_previous": "10 minutes",
+          "travel_mode": "Local Taxi / Auto-rickshaw",
+          "suggested_activity": "Tour the tribe-by-tribe costume and jewelry galleries and inspect the massive carved ceremonial village log drum outside.",
+          "entry_fee": 20,
+          "practical_notes": "Open roughly 9:30 AM to 3:00/3:30 PM; closed on Sundays, 2nd & 4th Saturdays, and state holidays. Entry is INR 10–20 for Indians (INR 50 for foreigners) plus INR 50 camera fee."
+        },
+        {
+          "stop_id": "stop_048_03",
+          "stop_order": 3,
+          "place_name": "Kohima Village (Bara Basti)",
+          "place_type": "attraction",
+          "description": "Historic Angami Naga settlement in northeastern Kohima—among the largest traditional villages in Asia—featuring ornate carved wooden clan gates (Kharu) adorned with mithun horn motifs and traditional houses.",
+          "latitude": 25.675,
+          "longitude": 94.111944,
+          "coordinate_verified": true,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "10 minutes",
+          "travel_mode": "Local Taxi / Walk",
+          "suggested_activity": "Walk through the traditional khels (clan sectors) to admire carved wooden ceremonial gates and panoramic views over Kohima town.",
+          "entry_fee": 0,
+          "practical_notes": "Respect private residential spaces and ask permission before photographing elders or homes."
+        },
+        {
+          "stop_id": "stop_048_04",
+          "stop_order": 4,
+          "place_name": "Naga Bazaar (Super Market Area)",
+          "place_type": "market",
+          "description": "Kohima's vibrant indigenous produce and craft market where local vendors sell smoked meats, fermented bamboo shoots, Raja Mircha (king chillies), wild herbs, and handwoven Naga shawls.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "10 minutes",
+          "travel_mode": "Local Taxi / Walk",
+          "suggested_activity": "Browse authentic Naga culinary ingredients and tribal textiles, and sample local Naga thali or smoked pork dishes at a nearby eatery.",
+          "entry_fee": 0,
+          "practical_notes": "Closed on Sundays. Carry small cash denominations for market purchases."
+        },
+        {
+          "stop_id": "stop_048_05",
+          "stop_order": 5,
+          "place_name": "Cathedral of Mary Help of Christians",
+          "place_type": "temple",
+          "description": "Landmark Catholic cathedral perched on Aradurah Hill, blending traditional Naga architectural motifs with modern design and housing one of the largest carved wooden crucifixes in Asia.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "45 minutes",
+          "travel_time_from_previous": "15 minutes",
+          "travel_mode": "Local Taxi",
+          "suggested_activity": "Admire the indigenous Naga-inspired roof structure, stained glass panels, and sunset views over the Kohima valley.",
+          "entry_fee": 0,
+          "practical_notes": "Dress modestly and maintain silence inside the sanctuary, especially during evening Mass."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_048_02",
+      "itinerary_id": "itin_048_3d",
+      "destination_id": "dest_048",
+      "destination_slug": "kohima",
+      "day_number": 2,
+      "day_title": "Khonoma Green Village & Angami Terraced Highlands",
+      "day_description": "Take a scenic morning drive 20 km west of Kohima to Khonoma—Asia's first green village—to explore its 19th-century stone forts, ceremonial gates, alder-agroforestry terraced fields, and community conservation sanctuary.",
+      "stops": [
+        {
+          "stop_id": "stop_048_06",
+          "stop_order": 1,
+          "place_name": "Khonoma Green Village & Semoma Fort",
+          "place_type": "attraction",
+          "description": "700-year-old Angami Naga village renowned for banning hunting and logging in 1998 and for its historic stone battlements (Semoma, Merhüma, and Pitroma forts) that resisted British expeditions from 1832 to 1880.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "2.5 hours",
+          "travel_time_from_previous": "50 minutes",
+          "travel_mode": "Private Cab / Shared Sumo",
+          "suggested_activity": "Register at the village entrance kiosk, hire a compulsory local Angami guide, and walk through the historic forts, morungs, and carved clan gates.",
+          "entry_fee": 50,
+          "practical_notes": "Village eco-development entry is INR 50 for Indians (INR 100 for foreigners) plus a mandatory local guide fee of INR 500 per group. Closed to tourist tours on Sundays; no ATMs in Khonoma."
+        },
+        {
+          "stop_id": "stop_048_07",
+          "stop_order": 2,
+          "place_name": "Khonoma Rice Terraces & Tragopan Sanctuary Edge",
+          "place_type": "nature",
+          "description": "Sculpted hillside paddy terraces integrated with nitrogen-fixing Himalayan alder trees, bordering the 20 sq km Khonoma Nature Conservation and Tragopan Sanctuary.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "2 hours",
+          "travel_time_from_previous": "15 minutes",
+          "travel_mode": "Walk",
+          "suggested_activity": "Take a guided nature walk along the terraced valley trails for birdwatching and enjoy a traditional home-cooked Angami lunch in the village.",
+          "entry_fee": 0,
+          "practical_notes": "Return drive to Kohima takes about 50 minutes in the late afternoon. Deep entry into the Tragopan Sanctuary requires prior village council permission and a specialized birding guide."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_048_03",
+      "itinerary_id": "itin_048_3d",
+      "destination_id": "dest_048",
+      "destination_slug": "kohima",
+      "day_number": 3,
+      "day_title": "Kisama Naga Heritage Village & Dzükou Valley Trail",
+      "day_description": "Head south along NH-2 to explore the tribal morungs and WWII museum at Kisama Heritage Village before continuing to Viswema for a scenic mountain hike toward the Dzükou Valley ridge.",
+      "stops": [
+        {
+          "stop_id": "stop_048_08",
+          "stop_order": 1,
+          "place_name": "Naga Heritage Village, Kisama",
+          "place_type": "attraction",
+          "description": "Permanent cultural complex 12 km south of Kohima featuring traditional tribal morungs (youth dormitories) of all major Naga tribes, an amphitheater, and the World War II Museum.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "2 hours",
+          "travel_time_from_previous": "30 minutes",
+          "travel_mode": "Private Cab / Shared Taxi",
+          "suggested_activity": "Explore the distinct architectural morungs of each Naga tribe and tour the WWII Museum relics (10:00 AM to 4:00 PM).",
+          "entry_fee": 150,
+          "practical_notes": "During the Hornbill Festival (December 1–10), daytime admission is INR 150 per person (evening music festival INR 250 separate). Off-season entry is nominal (~INR 20–50)."
+        },
+        {
+          "stop_id": "stop_048_09",
+          "stop_order": 2,
+          "place_name": "Viswema Trailhead & Dzükou Valley Ridge Hike",
+          "place_type": "nature",
+          "description": "Gateway village (~22–25 km south of Kohima) leading to the high-altitude Dzükou Valley (2,438 m) on the Nagaland–Manipur border, celebrated for rolling bamboo-grass hills and seasonal wildflowers.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "4 hours",
+          "travel_time_from_previous": "25 minutes (plus 30-minute 4x4 approach to climb point)",
+          "travel_mode": "Private Cab / Local 4x4 Sumo + Trek",
+          "suggested_activity": "Register at the Viswema Rest House, hire a local 4x4 cab to the motorable roadhead, and hike up the stone stairway to the upper ridge viewpoint (or continue into the valley if camping overnight).",
+          "entry_fee": 50,
+          "practical_notes": "Valley registration/entry fee is roughly INR 30–180 per person, plus INR 800–1,000 shared local taxi from Viswema highway to the climb start. A full trek to the Dzükou Guest House takes 4–5 hours one way; day-trippers should turn back by 1:30 PM to return to Kohima (45–60 mins drive) before dark."
+        }
+      ]
+    }
+  ],
+  "images": [
+      {
+          "image_id": "img_048_01",
+          "destination_id": "dest_048",
+          "destination_slug": "kohima",
+          "image_type": "destination",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Kohima_City.jpeg",
+          "local_image_path": "assets/images/places/img_048_01.jpeg",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File:Kohima_City.jpeg",
+          "creator": "PP Yoonus",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "attribution_required": true
+      }
+  ],
+  "sources": [
+    {
+      "source_id": "src_048_01",
+      "destination_id": "dest_048",
+      "destination_slug": "kohima",
+      "source_title": "Kohima - Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Kohima",
+      "publisher": "Wikipedia",
+      "source_type": "research",
+      "claims_supported": [
+        "Kohima coordinates (25.67 N, 94.10 E), elevation (1,444 m), Barail Range foothills geography, 1879 establishment, and capital status in Nagaland."
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_048_02",
+      "destination_id": "dest_048",
+      "destination_slug": "kohima",
+      "source_title": "Kohima district - Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Kohima_district",
+      "publisher": "Wikipedia",
+      "source_type": "research",
+      "claims_supported": [
+        "Overview and distances from Kohima to Dzükou Valley (25 km south), Khonoma Village (20 km west), Kisama Heritage Village (12–13 km south), Nagaland State Museum, and Kohima War Cemetery."
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_048_03",
+      "destination_id": "dest_048",
+      "destination_slug": "kohima",
+      "source_title": "Nagaland ILP Fees - Official Inner Line Permit Portal",
+      "source_url": "https://ilp.nagaland.gov.in/fees",
+      "publisher": "Government of Nagaland",
+      "source_type": "government",
+      "claims_supported": [
+        "Official Nagaland Inner Line Permit (ILP) fees: Domestic Tourist INR 200 (30 days), Foreign Tourist INR 500 (30 days), and Student INR 0."
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_048_04",
+      "destination_id": "dest_048",
+      "destination_slug": "kohima",
+      "source_title": "Apply New ILP (Inner Line Permit) - Nagaland ILP",
+      "source_url": "https://ilp.nagaland.gov.in/ilp/apply",
+      "publisher": "Government of Nagaland",
+      "source_type": "government",
+      "claims_supported": [
+        "Mandatory Protected Area Permit (PAP) requirement for foreign tourists and annual Ministry of Home Affairs relaxation window from November 26 to December 15."
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_048_05",
+      "destination_id": "dest_048",
+      "destination_slug": "kohima",
+      "source_title": "Kohima War Cemetery | Cemetery Details | CWGC",
+      "source_url": "https://www.cwgc.org/visit-us/find-cemeteries-memorials/cemetery-details/2058100/kohima-war-cemetery/",
+      "publisher": "Commonwealth War Graves Commission",
+      "source_type": "official",
+      "claims_supported": [
+        "Kohima War Cemetery GPS coordinates (25.66736, 94.10373), daily visiting hours (09:00–16:00), and free public admission."
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_048_06",
+      "destination_id": "dest_048",
+      "destination_slug": "kohima",
+      "source_title": "Hornbill Festival 2026: Dates, Entry Fee, ILP & How to Reach",
+      "source_url": "https://visit-nagaland.com/explore/hornbill/",
+      "publisher": "Visit Nagaland",
+      "source_type": "publication",
+      "claims_supported": [
+        "Hornbill Festival 2026 dates (December 1–10, 2026) at Kisama Heritage Village, 2026 ticket prices (INR 150 daytime entry, INR 250 evening music), NST shuttle fares, and December temperature averages (high 17.5°C, low 6.9°C)."
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_048_07",
+      "destination_id": "dest_048",
+      "destination_slug": "kohima",
+      "source_title": "Dzukou Valley Trek Guide 2026 — Best Time, Route, Permit & Cost",
+      "source_url": "https://www.northeasttourspackages.in/blog/dzukou-valley-trek-guide",
+      "publisher": "NE Travel Team",
+      "source_type": "publication",
+      "claims_supported": [
+        "Dzükou Valley elevation (2,438 m), Viswema and Zakhama trailhead logistics, trek duration (4–5 hours to guest house), seasonal suitability, and entry fee benchmarks."
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_048_08",
+      "destination_id": "dest_048",
+      "destination_slug": "kohima",
+      "source_title": "A Complete Guide to Khonoma Village in Nagaland",
+      "source_url": "https://buoyantlifestyles.com/a-complete-guide-to-khonoma-village-in-nagaland/",
+      "publisher": "Buoyant Lifestyles",
+      "source_type": "publication",
+      "claims_supported": [
+        "Khonoma Green Village distance from Kohima (20 km), Sunday closure rules, entry fees (INR 50–100), and mandatory local village guide fee (INR 500)."
+      ],
+      "accessed_date": "2026-12-10"
+    }
+  ]
+}

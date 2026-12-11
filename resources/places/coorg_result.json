@@ -1,0 +1,415 @@
+{
+  "destination": {
+    "destination_id": "dest_029",
+    "destination_slug": "coorg",
+    "destination_name": "Coorg",
+    "state_or_ut": "Karnataka",
+    "country": "India",
+    "region": "South India",
+    "short_description": "Misty Western Ghats hill district in Karnataka officially named Kodagu, celebrated for lush coffee and spice plantations, waterfalls, sacred Kaveri river shrines, and Kodava heritage.",
+    "description": "Coorg (officially Kodagu) is a verdant highland district in the Western Ghats of southwestern Karnataka, anchored by its district headquarters Madikeri at an elevation of around 1,170 metres (3,840 feet). Often dubbed the 'Scotland of India' and the 'Coffee Capital of Karnataka', Coorg is renowned for shade-grown Arabica and Robusta coffee estates, pepper and cardamom plantations, misty viewpoints such as Raja's Seat and Mandalpatti, cascading waterfalls like Abbey Falls and Iruppu Falls, the sacred source of the Kaveri River at Talakaveri, wildlife sanctuaries, and the Golden Temple of Namdroling Monastery in nearby Bylakuppe.",
+    "best_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "recommended_days": 3,
+    "best_time_to_visit": "October to March is the best season to visit Coorg, offering crisp, pleasant temperatures (11°C–27°C), clear valley views, and ideal conditions for sightseeing, coffee plantation walks, and trekking. April and May are moderately warm (up to 27°C–30°C) and popular for summer hill-station escapes. June to September brings heavy Southwest Monsoon rains (over 3,800 mm annually in Madikeri), turning waterfalls and hills emerald green while making trekking trails slippery and prone to leeches and dense fog.",
+    "known_for": [
+      "Shade-grown coffee plantations, pepper, and cardamom spice estates",
+      "Raja's Seat panoramic valley viewpoint and Madikeri Fort heritage",
+      "Abbey Falls and Iruppu Falls surrounded by Western Ghats greenery",
+      "Talakaveri and Bhagamandala, the sacred origin and confluence of the Kaveri River",
+      "Dubare Elephant Camp along the Kaveri River and river rafting",
+      "Namdroling Monastery (Golden Temple) in the Bylakuppe Tibetan settlement",
+      "Mandalpatti Peak 4x4 off-road viewpoint and Tadiandamol trekking",
+      "Distinct Kodava culture, traditional attire, and cuisine such as Pandi Curry, Kadambuttu, and Coorg honey and filter coffee"
+    ],
+    "travel_tips": [
+      "Coorg has no railway station or airport; plan road transfers from Mysuru (approx. 120 km / 3 hours), Kannur International Airport (approx. 80–90 km / 2.5 hours), or Bengaluru (approx. 255 km / 5.5–6 hours).",
+      "Hire a private cab or self-drive vehicle for sightseeing, as attractions such as Talakaveri, Dubare, and Mandalpatti are spread across hilly terrain with infrequent local public transport.",
+      "Carry cash in small denominations for entry tickets, parking fees, local markets, and remote viewpoints where mobile network and UPI connectivity frequently drop.",
+      "Book Karnataka Forest Department trekking permits online in advance via the official Aranya Vihaara portal if planning guided forest treks such as Tadiandamol or Nishani Motte.",
+      "Pack a light jacket or sweater for chilly mornings and evenings (winter minimums drop near 11°C), sturdy grip shoes, and insect/leech protection during monsoon and post-monsoon months."
+    ],
+    "latitude": 12.4209,
+    "longitude": 75.7397,
+    "coordinate_verified": true
+  },
+  "cost_estimate": {
+    "destination_id": "dest_029",
+    "destination_slug": "coorg",
+    "currency": "INR",
+    "cost_basis": "Estimated per-person costs in INR for a 3-day, 2-night trip based on 2 adults travelling together (twin-sharing accommodation and shared local cab/auto transport split between 2 travellers). Covers stay in Madikeri or a coffee estate homestay, daily meals, local sightseeing transport, monument/park entry fees, and optional jeep/camp activities. Excludes intercity travel to/from Coorg (Bengaluru, Mysuru, or Kannur). Peak weekend and December holiday rates can increase hotel and cab costs by 25%–50%.",
+    "traveller_count": 2,
+    "recommended_days": 3,
+    "budget": {
+      "accommodation": 2200,
+      "food": 1500,
+      "local_transport": 1800,
+      "activities_and_entry_fees": 600,
+      "miscellaneous": 500,
+      "total_per_person": 6600
+    },
+    "moderate": {
+      "accommodation": 4800,
+      "food": 2400,
+      "local_transport": 3500,
+      "activities_and_entry_fees": 1500,
+      "miscellaneous": 800,
+      "total_per_person": 13000
+    },
+    "premium": {
+      "accommodation": 12000,
+      "food": 4500,
+      "local_transport": 5500,
+      "activities_and_entry_fees": 3000,
+      "miscellaneous": 1500,
+      "total_per_person": 26500
+    }
+  },
+  "itinerary_template": {
+    "itinerary_id": "itin_029_3d",
+    "destination_id": "dest_029",
+    "destination_slug": "coorg",
+    "template_name": "Coorg Coffee Estates, Sacred Kaveri & Eastern Monasteries (3 Days)",
+    "duration_days": 3,
+    "overview": "A geographically logical 3-day Coorg itinerary starting with Madikeri town heritage and Abbey Falls on Day 1, heading southwest to the sacred Kaveri origin at Talakaveri and Bhagamandala on Day 2, and concluding on Day 3 along the eastern Kushalnagar-Bylakuppe corridor featuring Dubare Elephant Camp and Namdroling Monastery.",
+    "route_summary": "Day 1: Madikeri Fort -> Omkareshwara Temple -> Abbey Falls -> Raja's Seat Sunset | Day 2: Bhagamandala (Bhagandeshwara Temple & Triveni Sangam) -> Talakaveri Temple -> Coffee & Spice Plantation Walk | Day 3: Dubare Elephant Camp -> Kaveri Nisargadhama -> Namdroling Monastery (Golden Temple), Bylakuppe",
+    "suitable_for": [
+      "Couples",
+      "Families",
+      "Weekend road-trippers from Bengaluru and Mysuru",
+      "Nature and coffee lovers",
+      "First-time visitors to Kodagu"
+    ],
+    "difficulty_level": "Easy"
+  },
+  "itinerary_days": [
+    {
+      "itinerary_day_id": "day_029_01",
+      "itinerary_id": "itin_029_3d",
+      "destination_id": "dest_029",
+      "destination_slug": "coorg",
+      "day_number": 1,
+      "day_title": "Madikeri Royal Heritage, Abbey Falls & Raja's Seat Sunset",
+      "day_description": "Settle into Madikeri, explore its 17th-to-19th-century fort and temple landmarks, visit the plantation-framed Abbey Falls, and catch sunset over the Western Ghats from Raja's Seat.",
+      "stops": [
+        {
+          "stop_id": "stop_029_01",
+          "stop_order": 1,
+          "place_name": "Madikeri Fort & Palace Museum",
+          "place_type": "museum",
+          "description": "Originally founded as a mud fort by Mudduraja in 1681 and rebuilt in granite by Tipu Sultan, this hilltop complex houses a colonial-era palace, stone elephant statues, a 1933 clock tower, and a museum inside the 1855 Gothic-style St. Mark's Church.",
+          "latitude": 12.4215,
+          "longitude": 75.7386,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "0 minutes (starting point in central Madikeri)",
+          "travel_mode": "Walk or auto-rickshaw",
+          "suggested_activity": "Walk the granite ramparts and browse the museum's Kodagu royal weaponry, inscriptions, and Field Marshal K.M. Cariappa exhibits.",
+          "entry_fee": 0,
+          "practical_notes": "Open Tuesday to Sunday from 10:00 AM to 5:30 PM; closed on Mondays and government holidays. Free entry with nominal parking charges."
+        },
+        {
+          "stop_id": "stop_029_02",
+          "stop_order": 2,
+          "place_name": "Omkareshwara Temple",
+          "place_type": "temple",
+          "description": "Built in 1820 by King Lingarajendra II, this serene Shiva temple blends Kerala and Indo-Islamic architectural styles with a central dome, four corner turrets, and a large freshwater tank teeming with fish.",
+          "latitude": 12.4203,
+          "longitude": 75.7434,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "45 minutes",
+          "travel_time_from_previous": "5 minutes (approx. 1 km)",
+          "travel_mode": "Walk or auto-rickshaw",
+          "suggested_activity": "Visit the sanctum, read the copper-plate inscription above the entrance, and walk around the peaceful temple tank before lunch in Madikeri town.",
+          "entry_fee": 0,
+          "practical_notes": "Open daily roughly 6:30 AM–12:00 PM and 5:00 PM–8:00 PM. Dress modestly and remove footwear outside."
+        },
+        {
+          "stop_id": "stop_029_03",
+          "stop_order": 3,
+          "place_name": "Abbey Falls",
+          "place_type": "nature",
+          "description": "A dramatic 70-foot waterfall nestled inside a working private coffee, cardamom, and pepper plantation roughly 6–8 km from Madikeri, viewed from an elevated hanging bridge opposite the cascade.",
+          "latitude": 12.4547,
+          "longitude": 75.7169,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1.5 hours",
+          "travel_time_from_previous": "20 minutes (approx. 7 km)",
+          "travel_mode": "Taxi or auto-rickshaw",
+          "suggested_activity": "Walk down roughly 200 paved steps through aromatic coffee and pepper estates to the viewing bridge for misty waterfall photography.",
+          "entry_fee": 15,
+          "practical_notes": "Open daily from 9:00 AM to 5:00 PM. Entry ticket is nominal (around ₹10–₹20 per person; cash only) plus ₹50 vehicle parking. Bathing under the falls is prohibited."
+        },
+        {
+          "stop_id": "stop_029_04",
+          "stop_order": 4,
+          "place_name": "Raja's Seat",
+          "place_type": "viewpoint",
+          "description": "A historic four-pillared pavilion set amid manicured flower gardens on Stuart Hill, once used by the Haleri kings of Kodagu to watch sunsets over the Western Ghats valleys.",
+          "latitude": 12.4146,
+          "longitude": 75.7365,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1.5 hours",
+          "travel_time_from_previous": "20 minutes (approx. 7.5 km)",
+          "travel_mode": "Taxi or auto-rickshaw",
+          "suggested_activity": "Arrive around 4:30 PM to stroll the seasonal gardens, watch sunset over the mist-filled valleys, and stay for the evening musical fountain show.",
+          "entry_fee": 20,
+          "practical_notes": "Open daily from 9:00 AM to 8:00 PM (early morning entry also available for sunrise). Entry fee is nominal (₹10–₹20 per person, cash preferred)."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_029_02",
+      "itinerary_id": "itin_029_3d",
+      "destination_id": "dest_029",
+      "destination_slug": "coorg",
+      "day_number": 2,
+      "day_title": "Bhagamandala, Sacred Talakaveri & Coffee Estate Trail",
+      "day_description": "Drive southwest through winding hill roads to Triveni Sangam in Bhagamandala and the sacred Kaveri river source high in the Brahmagiri Hills at Talakaveri, returning for an afternoon coffee and spice plantation tour.",
+      "stops": [
+        {
+          "stop_id": "stop_029_05",
+          "stop_order": 1,
+          "place_name": "Sri Bhagandeshwara Temple & Triveni Sangam (Bhagamandala)",
+          "place_type": "temple",
+          "description": "Located at the sacred confluence (Triveni Sangam) of the Kaveri, Kannike, and mythical subterranean Sujyoti rivers, featuring a multi-shrine Kerala-style temple complex.",
+          "latitude": 12.3879,
+          "longitude": 75.5312,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "55 minutes (approx. 36 km southwest of Madikeri)",
+          "travel_mode": "Taxi or private car",
+          "suggested_activity": "Visit the Triveni Sangam riverbank first, then offer prayers at the Bhagandeshwara, Subrahmanya, Mahavishnu, and Ganapathi shrines before ascending to Talakaveri.",
+          "entry_fee": 0,
+          "practical_notes": "Open daily roughly 6:30 AM–1:30 PM and 3:00 PM–8:00 PM. Free admission; modest clothing required."
+        },
+        {
+          "stop_id": "stop_029_06",
+          "stop_order": 2,
+          "place_name": "Talakaveri Temple & Brahmagiri Viewpoint",
+          "place_type": "temple",
+          "description": "Perched at 1,276 metres on the Brahmagiri Hills, Talakaveri is revered as the birthplace of the River Kaveri at the Brahmakundike spring, framed by sweeping Western Ghats ridges.",
+          "latitude": 12.3853,
+          "longitude": 75.4906,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1.5 to 2 hours",
+          "travel_time_from_previous": "20 minutes (approx. 8–9 km uphill ghat drive from Bhagamandala)",
+          "travel_mode": "Taxi or private car",
+          "suggested_activity": "Offer prayers at Brahmakundike and Goddess Kaveriamma shrine, then climb the ~400 stone steps behind the temple to the Brahmagiri summit viewpoint.",
+          "entry_fee": 0,
+          "practical_notes": "Temple hours are 6:00 AM to 6:00 PM (no entry overnight). Free entry with ₹20 parking fee; shorts and skirts are prohibited, and men must remove shirts near the main kundike."
+        },
+        {
+          "stop_id": "stop_029_07",
+          "stop_order": 3,
+          "place_name": "Coorg Coffee & Spice Plantation Tour (Madikeri–Suntikoppa Belt)",
+          "place_type": "activity",
+          "description": "Working shade-grown Arabica and Robusta coffee estates intercropped with black pepper, cardamom, vanilla, and orange trees.",
+          "latitude": 12.4468,
+          "longitude": 75.8185,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1.5 to 2 hours",
+          "travel_time_from_previous": "1 hour 15 minutes (approx. 52 km return via Madikeri)",
+          "travel_mode": "Taxi or private car",
+          "suggested_activity": "Join a guided estate walk to learn about coffee harvesting, pulping, roasting, and spice cultivation, followed by a fresh Coorg filter coffee tasting.",
+          "entry_fee": 200,
+          "practical_notes": "Guided estate walks at commercial plantations typically cost ₹150–₹300 per person (often complimentary if staying at a plantation homestay). Carry cash for buying estate-roasted coffee, pepper, and forest honey."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_029_03",
+      "itinerary_id": "itin_029_3d",
+      "destination_id": "dest_029",
+      "destination_slug": "coorg",
+      "day_number": 3,
+      "day_title": "Dubare Elephant Camp, Nisargadhama & Bylakuppe Golden Temple",
+      "day_description": "Head east toward Kushalnagar for morning elephant interactions along the Kaveri River at Dubare, stroll through the bamboo island of Kaveri Nisargadhama, and conclude at the vibrant Tibetan Buddhist Namdroling Monastery.",
+      "stops": [
+        {
+          "stop_id": "stop_029_08",
+          "stop_order": 1,
+          "place_name": "Dubare Elephant Camp",
+          "place_type": "nature",
+          "description": "A riverside forest camp on the banks of the Kaveri River run by the Karnataka Forest Department and Jungle Lodges, historically home to elephants trained for Mysuru Dasara.",
+          "latitude": 12.3702,
+          "longitude": 75.9056,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "2 hours",
+          "travel_time_from_previous": "50 minutes (approx. 30 km southeast of Madikeri)",
+          "travel_mode": "Taxi or private car",
+          "suggested_activity": "Arrive by 9:00 AM to observe morning elephant bathing and feeding sessions with forest mahouts, followed by optional coracle boating or mild river rafting when water levels permit.",
+          "entry_fee": 50,
+          "practical_notes": "Morning visitor session runs strictly from 9:00 AM to 11:00 AM (evening session 4:30 PM–5:30 PM). Basic entry/river-crossing boat tickets are nominal (₹20–₹50 each), while optional elephant bathing/feeding tickets range from ₹80 to ₹300 per person."
+        },
+        {
+          "stop_id": "stop_029_09",
+          "stop_order": 2,
+          "place_name": "Kaveri Nisargadhama",
+          "place_type": "nature",
+          "description": "A 64-acre river island formed by the Kaveri River near Kushalnagar, accessed via a hanging rope bridge and filled with thick bamboo groves, sandalwood, teak, and a deer park.",
+          "latitude": 12.4453,
+          "longitude": 75.9369,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 to 1.5 hours",
+          "travel_time_from_previous": "25 minutes (approx. 14 km)",
+          "travel_mode": "Taxi or private car",
+          "suggested_activity": "Cross the suspension bridge, walk the shaded bamboo trails, spot spotted deer and rabbits, and have lunch in nearby Kushalnagar.",
+          "entry_fee": 10,
+          "practical_notes": "Open daily from 9:00 AM to 5:00 PM. Nominal adult entry fee (around ₹10–₹20); avoid feeding wildlife."
+        },
+        {
+          "stop_id": "stop_029_10",
+          "stop_order": 3,
+          "place_name": "Namdroling Monastery (Golden Temple), Bylakuppe",
+          "place_type": "temple",
+          "description": "Located in Bylakuppe—one of India's largest Tibetan settlements—this renowned Nyingma Tibetan Buddhist monastery features towering 58-to-60-foot gilded statues of Guru Padmasambhava, Buddha Shakyamuni, and Buddha Amitayus.",
+          "latitude": 12.4316,
+          "longitude": 75.9685,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1.5 hours",
+          "travel_time_from_previous": "15 minutes (approx. 6 km)",
+          "travel_mode": "Taxi or private car",
+          "suggested_activity": "Admire the intricate Tibetan murals and golden statues inside Padmasambhava Buddhist Vihara, spin the prayer wheels, and enjoy Tibetan momos or thukpa at nearby Bylakuppe cafes before departing toward Mysuru or Bengaluru.",
+          "entry_fee": 0,
+          "practical_notes": "Open daily from 9:00 AM to 6:00 PM with free admission (nominal parking and shoe-rack charges apply). Maintain silence inside the prayer hall and avoid flash photography during monastic chanting."
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "image_id": "img_029_01",
+      "destination_id": "dest_029",
+      "destination_slug": "coorg",
+      "image_type": "cover",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Aerial_view_of_Coorg.jpg",
+      "local_image_path": "assets/images/places/img_029_01.jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Coorg.jpg",
+      "creator": "KshitizBathwal",
+      "license": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution_required": true
+    },
+    {
+      "image_id": "img_029_02",
+      "destination_id": "dest_029",
+      "destination_slug": "coorg",
+      "image_type": "attraction",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Abbey_Falls_in_Madikeri_%2C_Coorg.jpg",
+      "local_image_path": "assets/images/places/img_029_02.jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Abbey_Falls_in_Madikeri_,_Coorg.jpg",
+      "creator": "Ashwinstein",
+      "license": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution_required": true
+    },
+    {
+      "image_id": "img_029_03",
+      "destination_id": "dest_029",
+      "destination_slug": "coorg",
+      "image_type": "destination",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Clouds_in_Coorg.jpg",
+      "local_image_path": "assets/images/places/img_029_03.jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Clouds_in_Coorg.jpg",
+      "creator": "Raviasha",
+      "license": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution_required": true
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "src_029_01",
+      "destination_id": "dest_029",
+      "destination_slug": "coorg",
+      "source_title": "Coorg (Kodagu) | Best Places to Visit, Things to Do & Travel Guide",
+      "source_url": "https://karnatakatourism.org/en/destinations/coorg/",
+      "publisher": "Department of Tourism, Government of Karnataka",
+      "source_type": "official",
+      "claims_supported": [
+        "Official Kodagu (Coorg) classification in Western Ghats, recommended 3-day duration, and October to March best visiting season",
+        "Major attractions including Abbey Falls (70 ft), Dubare Elephant Camp, Namdroling Monastery, Raja's Seat, and Omkareshwara Temple (1820)",
+        "Kodava cultural heritage"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_029_02",
+      "destination_id": "dest_029",
+      "destination_slug": "coorg",
+      "source_title": "Madikeri",
+      "source_url": "https://en.wikipedia.org/wiki/Madikeri",
+      "publisher": "Wikipedia",
+      "source_type": "research",
+      "claims_supported": [
+        "Verified coordinates of Madikeri (12.4209°N, 75.7397°E) and elevation of 1,170 m (3,840 ft)",
+        "Temperature ranges (January minimum ~11°C, summer maximum 24°C–27°C) and heavy Southwest Monsoon rainfall (>3,800 mm/year)",
+        "Nearest airport connectivity (Kannur International Airport ~80 km)"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_029_03",
+      "destination_id": "dest_029",
+      "destination_slug": "coorg",
+      "source_title": "Budget Friendly Coorg Trip Cost 2026",
+      "source_url": "https://www.bajajfinserv.in/cost-for-coorg-trip",
+      "publisher": "Bajaj Finserv",
+      "source_type": "publication",
+      "claims_supported": [
+        "2026 accommodation ranges from ₹1,000/night for homestays to ₹5,000+/night for resorts",
+        "Daily food estimates (₹500–₹1,000 per person) and activity costs (₹500–₹2,000 per person)",
+        "Lack of direct railway station or airport in Coorg and road access from Mysuru, Bengaluru, and Mangaluru"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_029_04",
+      "destination_id": "dest_029",
+      "destination_slug": "coorg",
+      "source_title": "Coorg Trip Cost 2026: Real Budget for 2, 3 and 4 Days",
+      "source_url": "https://explorekarnataka.in/coorg-trip-cost/",
+      "publisher": "Explore Karnataka",
+      "source_type": "tourism",
+      "claims_supported": [
+        "2026 comparative 3-day, 2-night trip budgets for 2 travellers across budget, mid-range, and plantation resort tiers"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_029_05",
+      "destination_id": "dest_029",
+      "destination_slug": "coorg",
+      "source_title": "Dubare Elephant Camp Coorg (Entry Fee, Timings)",
+      "source_url": "https://coorgtourism.co.in/dubare-elephant-camp-coorg",
+      "publisher": "Coorg Tourism",
+      "source_type": "tourism",
+      "claims_supported": [
+        "Dubare Elephant Camp morning (9:00 AM–11:00 AM) and evening (4:30 PM–5:30 PM) visiting windows",
+        "Entry ticket (₹20–₹50) and optional elephant bathing/feeding activity charges"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_029_06",
+      "destination_id": "dest_029",
+      "destination_slug": "coorg",
+      "source_title": "Namdroling Monastery Golden Temple Bylakuppe",
+      "source_url": "https://www.dreamyvacations.in/blog/namdroling-monastery-golden-temple-guide",
+      "publisher": "Dreamy Vacations",
+      "source_type": "tourism",
+      "claims_supported": [
+        "Namdroling Monastery location in Bylakuppe 6 km from Kushalnagar",
+        "Free visitor entry and daily 9:00 AM–6:00 PM visiting hours"
+      ],
+      "accessed_date": "2026-12-10"
+    }
+  ]
+}

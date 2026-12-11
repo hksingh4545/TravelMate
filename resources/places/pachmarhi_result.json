@@ -1,0 +1,413 @@
+{
+  "destination": {
+    "destination_id": "dest_052",
+    "destination_slug": "pachmarhi",
+    "destination_name": "Pachmarhi",
+    "state_or_ut": "Madhya Pradesh",
+    "country": "India",
+    "region": "Central India",
+    "short_description": "Madhya Pradesh's only hill station, known as 'Satpura ki Rani' (Queen of Satpura), nestled inside the UNESCO-designated Pachmarhi Biosphere Reserve with sandstone caves, waterfalls, colonial heritage, and Dhoopgarh peak.",
+    "description": "Pachmarhi is a lush, plateau-valley cantonment hill station situated at an elevation of 1,067 metres in the Mahadeo Hills of the Satpura Range in Madhya Pradesh's Narmadapuram (formerly Hoshangabad) district. Wholly encompassed by the UNESCO Pachmarhi Biosphere Reserve and the Satpura Tiger Reserve, it was developed as a British sanatorium and summer capital after Captain James Forsyth documented the plateau in 1857. Pachmarhi blends rich mythological and prehistoric heritage—including the rock-cut Pandav Caves, ancient rock shelters, and sacred Shiva cave shrines like Jatashankar and Bada Mahadev—with dramatic natural landmarks such as Bee Falls, Rajat Prapat (Silver Falls), Apsara Vihar, Handi Khoh gorge, and Dhoopgarh (1,352 metres), the highest peak in Madhya Pradesh.",
+    "best_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      10,
+      11,
+      12
+    ],
+    "recommended_days": 3,
+    "best_time_to_visit": "October to June is officially recommended for full sightseeing access, with October to February offering crisp, cool mountain weather (8°C to 24°C) ideal for viewpoints, cave shrines, and forest trails, and March to June providing a pleasant summer retreat (22°C to 35°C) compared to the Central Indian plains. During the monsoon (July to September), waterfalls swell dramatically, but heavy rains frequently close forest tracks, waterfalls, and Dhoopgarh routes.",
+    "known_for": [
+      "Dhoopgarh Peak (highest point in Madhya Pradesh at 1,352 m)",
+      "Bee Falls, Rajat Prapat (Silver Falls), and Apsara Vihar waterfalls",
+      "Pandav Caves and ancient Satpura rock paintings",
+      "Jatashankar and Bada Mahadev sacred cave shrines",
+      "Bison Lodge Museum and colonial cantonment architecture",
+      "UNESCO Pachmarhi Biosphere Reserve and Satpura Tiger Reserve excursions"
+    ],
+    "travel_tips": [
+      "Private vehicles are not permitted inside Pachmarhi's protected forest sightseeing zones (such as Dhoopgarh, Bee Falls, Reechgarh, and Rajat Prapat); obtain forest entry permits, registered guides, and an open Gypsy at Bison Lodge Museum (visit the evening prior or before 8:30 AM to beat queues).",
+      "Carry sufficient cash for forest permits, guide charges, and Gypsy payments at Bison Lodge and forest checkpoints, as digital payments and mobile networks are unreliable inside forest zones.",
+      "Wear sturdy, slip-resistant walking shoes, as major attractions like Bee Falls, Jatashankar Cave, and Rajat Prapat require descending and climbing steep stone steps and rocky trails.",
+      "Note that Bison Lodge Museum is closed on Mondays and Priyadarshini Point is closed on Wednesdays; plan your circuit accordingly.",
+      "Reach Pachmarhi via Pipariya Railway Station (about 50–54 km downhill, 1.5–2 hours by taxi or bus) or Raja Bhoj Airport in Bhopal (around 210–222 km)."
+    ],
+    "latitude": 22.4667,
+    "longitude": 78.411,
+    "coordinate_verified": true
+  },
+  "cost_estimate": {
+    "destination_id": "dest_052",
+    "destination_slug": "pachmarhi",
+    "currency": "INR",
+    "cost_basis": "Estimated per-person costs for a 3-day / 2-night trip based on 2 adults sharing a double room in Pachmarhi, excluding intercity transit to/from Pipariya or Bhopal. Official 2026 forest tariffs verified from Satpura Tiger Reserve / Bison Lodge guidelines include Satpura buffer-zone vehicle permit (INR 1,200 per light vehicle up to 6 persons), compulsory registered guide (INR 600–800 per Gypsy), and individual viewpoint/forest entry fees (INR 15–110 per person). Local Gypsy hire (INR 2,000–3,000 per full-day tour for up to 6 passengers; split between 2 travellers in moderate/premium or shared among 6 in budget), lodging (including MPSTDC benchmarks), and meals are estimated from 2026 travel listings.",
+    "traveller_count": 2,
+    "recommended_days": 3,
+    "budget": {
+      "accommodation": 1200,
+      "food": 1000,
+      "local_transport": 1400,
+      "activities_and_entry_fees": 650,
+      "miscellaneous": 350,
+      "total_per_person": 4600
+    },
+    "moderate": {
+      "accommodation": 3600,
+      "food": 1800,
+      "local_transport": 3200,
+      "activities_and_entry_fees": 1400,
+      "miscellaneous": 600,
+      "total_per_person": 10600
+    },
+    "premium": {
+      "accommodation": 8500,
+      "food": 3200,
+      "local_transport": 4800,
+      "activities_and_entry_fees": 2500,
+      "miscellaneous": 1200,
+      "total_per_person": 20200
+    }
+  },
+  "itinerary_template": {
+    "itinerary_id": "itin_052_3d",
+    "destination_id": "dest_052",
+    "destination_slug": "pachmarhi",
+    "template_name": "3-Day Pachmarhi Waterfalls, Caves & Satpura Peaks Circuit",
+    "duration_days": 3,
+    "overview": "A well-paced three-day itinerary covering Pachmarhi's in-town colonial and mythological landmarks on Day 1, the mandatory open-Gypsy forest circuit of waterfalls, gorges, and Dhoopgarh sunset on Day 2, and the Mahadeo hill cave shrines and plateau viewpoints on Day 3.",
+    "route_summary": "Day 1: Bison Lodge Museum -> Pandav Caves -> Jatashankar Cave Temple -> Christ Church & Pachmarhi Lake. Day 2: Bee Falls -> Reechgarh Cave -> Apsara Vihar & Rajat Prapat -> Dhoopgarh Sunset Point. Day 3: Handi Khoh -> Priyadarshini (Forsyth) Point -> Bada Mahadev & Gupt Mahadev -> Rajendragiri Sunset Garden.",
+    "suitable_for": [
+      "Nature and waterfall lovers",
+      "Families and couples",
+      "Weekend travellers from Bhopal, Jabalpur, and Nagpur",
+      "Pilgrims and heritage enthusiasts"
+    ],
+    "difficulty_level": "Moderate"
+  },
+  "itinerary_days": [
+    {
+      "itinerary_day_id": "day_052_01",
+      "itinerary_id": "itin_052_3d",
+      "destination_id": "dest_052",
+      "destination_slug": "pachmarhi",
+      "day_number": 1,
+      "day_title": "Colonial Heritage, Pandav Caves & Jatashankar Shrine",
+      "day_description": "Begin in Pachmarhi town by arranging your forest permit and Gypsy for the next day at Bison Lodge Museum, then explore nearby heritage caves, the ravine shrine of Jatashankar, and colonial cantonment landmarks.",
+      "stops": [
+        {
+          "stop_id": "stop_052_01",
+          "stop_order": 1,
+          "place_name": "Bison Lodge Museum",
+          "place_type": "museum",
+          "description": "Built in 1862 by Captain James Forsyth, Pachmarhi's oldest structure serves as a natural history interpretation centre and the mandatory forest permit and open-Gypsy booking office.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "0 mins (starting point in Pachmarhi town)",
+          "travel_mode": "Auto-rickshaw / Walk",
+          "suggested_activity": "Explore Satpura flora, fauna, and geological exhibits and book your forest entry permit, registered guide, and open Gypsy for Day 2.",
+          "entry_fee": 0,
+          "practical_notes": "Museum entry is free, while forest sightseeing permits (INR 110–660 per person/vehicle depending on zone) and guide/Gypsy bookings are paid at separate counters in cash. Closed on Mondays."
+        },
+        {
+          "stop_id": "stop_052_02",
+          "stop_order": 2,
+          "place_name": "Pandav Caves",
+          "place_type": "attraction",
+          "description": "Five ancient rock-cut sandstone dwellings carved into a low hillock surrounded by landscaped gardens, locally associated with the Pandava brothers' exile and historically linked to 9th–10th century Buddhist monks.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "10 minutes",
+          "travel_mode": "Auto-rickshaw / Cab",
+          "suggested_activity": "Inspect the five rock-cut chambers—including Draupadi Kuti and Bhima Kothari—and climb the ridge path for panoramic views of the Pachmarhi valley.",
+          "entry_fee": 0,
+          "practical_notes": "Open daily 8:00 AM to 6:00 PM; entry to the caves and adjoining Pandava Garden is free."
+        },
+        {
+          "stop_id": "stop_052_03",
+          "stop_order": 3,
+          "place_name": "Jatashankar Cave Temple",
+          "place_type": "temple",
+          "description": "Sacred natural sandstone cave shrine dedicated to Lord Shiva tucked inside a cool, boulder-strewn ravine, featuring 108 natural stalagmite lingams bathed by the perennial Gupt Ganga spring.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1.5 hours",
+          "travel_time_from_previous": "15 minutes",
+          "travel_mode": "Auto-rickshaw / Cab",
+          "suggested_activity": "Descend the stone steps into the shaded gorge, view the natural rock formations and twin cold/warm spring ponds, and offer prayers at the cave shrine.",
+          "entry_fee": 0,
+          "practical_notes": "Requires descending and climbing roughly 100–150 steep stone steps; wear comfortable footwear and watch for monkeys near the entrance."
+        },
+        {
+          "stop_id": "stop_052_04",
+          "stop_order": 4,
+          "place_name": "Christ Church & Pachmarhi Lake",
+          "place_type": "attraction",
+          "description": "1875 Gothic-style colonial sandstone church featuring Belgian stained-glass windows, located near Pachmarhi Lake in the cantonment area.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1.5 hours",
+          "travel_time_from_previous": "10 minutes",
+          "travel_mode": "Auto-rickshaw / Cab",
+          "suggested_activity": "Admire the pillarless vaulted ceiling of Christ Church and unwind by Pachmarhi Lake with optional paddle boating before browsing the evening market.",
+          "entry_fee": 0,
+          "practical_notes": "Church entry is free; optional paddle boating at Pachmarhi Lake costs extra on-site."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_052_02",
+      "itinerary_id": "itin_052_3d",
+      "destination_id": "dest_052",
+      "destination_slug": "pachmarhi",
+      "day_number": 2,
+      "day_title": "Satpura Forest Gypsy Tour: Waterfalls, Caves & Dhoopgarh Sunset",
+      "day_description": "Board your registered open Gypsy with a forest guide for Pachmarhi's signature forest circuit—visiting cascading waterfalls, natural caverns, and culminating with sunset atop Dhoopgarh.",
+      "stops": [
+        {
+          "stop_id": "stop_052_05",
+          "stop_order": 1,
+          "place_name": "Bee Falls (Jamuna Prapat)",
+          "place_type": "nature",
+          "description": "Pachmarhi's most famous 35-metre (150-foot) perennial waterfall plunging down dark layered cliffs into clear rocky bathing pools amidst dense Sal forest.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "2 hours",
+          "travel_time_from_previous": "20 minutes",
+          "travel_mode": "Registered Open Gypsy",
+          "suggested_activity": "Walk down the forest trail and stone staircase to bathe in the cool lower pool and photograph the cascade.",
+          "entry_fee": 15,
+          "practical_notes": "Covered under the Bison Lodge forest permit (individual entry approx. INR 15). Soap and shampoo are strictly prohibited as the stream supplies Pachmarhi's drinking water; watch for wild honeybee hives on upper cliffs."
+        },
+        {
+          "stop_id": "stop_052_06",
+          "stop_order": 2,
+          "place_name": "Reechgarh Cave",
+          "place_type": "nature",
+          "description": "Massive natural amphitheatre-like sandstone cavern formed by wind and water erosion, historically known as a shelter for sloth bears.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "45 minutes",
+          "travel_time_from_previous": "20 minutes",
+          "travel_mode": "Registered Open Gypsy",
+          "suggested_activity": "Walk through the cool cavernous rock tunnel with your forest guide and observe the dramatic vertical sandstone walls.",
+          "entry_fee": null,
+          "practical_notes": "Included in the Bison Lodge forest sightseeing permit; open roughly 8:00 AM to 4:00 PM."
+        },
+        {
+          "stop_id": "stop_052_07",
+          "stop_order": 3,
+          "place_name": "Apsara Vihar & Rajat Prapat (Silver Falls)",
+          "place_type": "nature",
+          "description": "Twin forest attractions linked by a scenic woodland trail: Apsara Vihar is a gentle 30-foot cascade feeding a shallow emerald 'fairy pool', while nearby Rajat Prapat plunges 107 metres (351 feet) in a single silver streak.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "2 hours",
+          "travel_time_from_previous": "25 minutes",
+          "travel_mode": "Registered Open Gypsy + Forest Trail Walk",
+          "suggested_activity": "Hike down to Apsara Vihar pool and continue along the guided trail to the viewpoint overlooking Rajat Prapat.",
+          "entry_fee": null,
+          "practical_notes": "Covered under the Bison Lodge forest permit. The trail to Rajat Prapat is rocky and steep in stretches; wear gripping shoes and follow guide instructions near cliff edges."
+        },
+        {
+          "stop_id": "stop_052_08",
+          "stop_order": 4,
+          "place_name": "Dhoopgarh (Dhupgarh) Peak",
+          "place_type": "viewpoint",
+          "description": "The highest peak in Madhya Pradesh and the Satpura Range at 1,352 metres (4,436 feet), offering sweeping 360-degree views over forested ridges and valleys.",
+          "latitude": 22.449444,
+          "longitude": 78.373056,
+          "coordinate_verified": true,
+          "estimated_visit_duration": "1.5 hours",
+          "travel_time_from_previous": "30 minutes",
+          "travel_mode": "Registered Open Gypsy",
+          "suggested_activity": "Arrive by 4:45 PM to watch sunset over the Satpura ranges and explore the small summit display.",
+          "entry_fee": null,
+          "practical_notes": "Only registered Gypsies with forest permits are allowed up to Dhoopgarh; carry a light jacket as temperatures drop briskly after sunset."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_052_03",
+      "itinerary_id": "itin_052_3d",
+      "destination_id": "dest_052",
+      "destination_slug": "pachmarhi",
+      "day_number": 3,
+      "day_title": "Deep Gorges, Mahadeo Cave Shrines & Plateau Viewpoints",
+      "day_description": "Spend your final day exploring Pachmarhi's dramatic ravines, the sacred Shiva shrines of the Mahadeo Hills, and sunset viewpoints before departing downhill.",
+      "stops": [
+        {
+          "stop_id": "stop_052_09",
+          "stop_order": 1,
+          "place_name": "Handi Khoh",
+          "place_type": "viewpoint",
+          "description": "Dramatic 300-foot-deep V-shaped precipice flanked by dense Sal forest, steeped in local folklore and echoing acoustics.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "45 minutes",
+          "travel_time_from_previous": "15 minutes",
+          "travel_mode": "Taxi / Cab",
+          "suggested_activity": "Take in the sheer cliff drop from the fenced viewpoint and enjoy hot tea from local stalls.",
+          "entry_fee": 0,
+          "practical_notes": "Located about 4 km from Pachmarhi town; open roughly 7:00 AM to 5:00 PM."
+        },
+        {
+          "stop_id": "stop_052_10",
+          "stop_order": 2,
+          "place_name": "Priyadarshini (Forsyth) Point",
+          "place_type": "viewpoint",
+          "description": "Historic lookout from where Captain James Forsyth first surveyed the Pachmarhi plateau in 1857, offering wide views of Handi Khoh gorge and the Mahadeo hills.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "45 minutes",
+          "travel_time_from_previous": "10 minutes",
+          "travel_mode": "Taxi / Cab",
+          "suggested_activity": "Walk the short paved path to the viewpoint pavilion for morning photography.",
+          "entry_fee": 0,
+          "practical_notes": "Closed on Wednesdays; open 9:00 AM to 6:00 PM on other days."
+        },
+        {
+          "stop_id": "stop_052_11",
+          "stop_order": 3,
+          "place_name": "Bada Mahadev & Gupt Mahadev Caves",
+          "place_type": "temple",
+          "description": "Pair of revered Shiva cave shrines in the Mahadeo Hills—Bada Mahadev features a 60-foot cavern with water dripping onto a natural Shivalinga, while Gupt Mahadev requires squeezing through a narrow 40-foot rock crevice.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1.5 hours",
+          "travel_time_from_previous": "20 minutes",
+          "travel_mode": "Taxi / Cab",
+          "suggested_activity": "Visit Bada Mahadev's sacred kund and walk through the narrow rock passage of Gupt Mahadev (fit travellers can also hike the 1,300 steps up to Chauragarh Temple if adding extra time).",
+          "entry_fee": 0,
+          "practical_notes": "Mobile network is unavailable in this forest stretch; queues can form at Gupt Mahadev because only a few visitors fit inside the narrow cleft at a time."
+        },
+        {
+          "stop_id": "stop_052_12",
+          "stop_order": 4,
+          "place_name": "Rajendragiri Sunset Garden",
+          "place_type": "viewpoint",
+          "description": "Landscaped hilltop garden named after India's first President, Dr. Rajendra Prasad, offering accessible panoramic views of the Satpura peaks.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "25 minutes",
+          "travel_mode": "Taxi / Cab",
+          "suggested_activity": "Stroll through the manicured gardens and watch the late-afternoon light over the Satpura hills before returning to town.",
+          "entry_fee": 0,
+          "practical_notes": "Easily accessible by standard car or auto-rickshaw without needing a forest Gypsy permit."
+        }
+      ]
+    }
+  ],
+  "images": [
+      {
+          "image_id": "img_052_01",
+          "destination_id": "dest_052",
+          "destination_slug": "pachmarhi",
+          "image_type": "destination",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Pachmarhi_valley_Madhya_Pradesh_INDIA.jpg",
+          "local_image_path": "assets/images/places/img_052_01.jpg",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File:Pachmarhi_valley_Madhya_Pradesh_INDIA.jpg",
+          "creator": "Abhayashok",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "attribution_required": true
+      }
+  ],
+  "sources": [
+    {
+      "source_id": "src_052_01",
+      "destination_id": "dest_052",
+      "destination_slug": "pachmarhi",
+      "source_title": "Top Pachmarhi Tourist Places (2026) | Waterfalls in Pachmarhi | MP Tourism",
+      "source_url": "https://www.mptourism.com/destination-panchmarhi.php",
+      "publisher": "Madhya Pradesh Tourism Board",
+      "source_type": "official",
+      "claims_supported": [
+        "Pachmarhi overview ('Satpura ki Rani'), UNESCO Biosphere Reserve and Satpura National Park status, key attractions (Pandav Caves, Dhoopgarh at 1,350 m, Jata Shankar, Christ Church, Silver Falls, Apsara Vihar, Bee Falls), and rail/air access via Pipariya (54 km) and Bhopal (222 km)."
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_052_02",
+      "destination_id": "dest_052",
+      "destination_slug": "pachmarhi",
+      "source_title": "MPSTDC Pachmarhi Destination Guide",
+      "source_url": "https://mpstdc.com/destinations/pachmarhi",
+      "publisher": "Madhya Pradesh State Tourism Development Corporation (MPSTDC)",
+      "source_type": "government",
+      "claims_supported": [
+        "Recommended duration (3–4 days), best visiting window (October–June, avoiding July–September monsoon), and MPSTDC heritage bungalow properties in Pachmarhi."
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_052_03",
+      "destination_id": "dest_052",
+      "destination_slug": "pachmarhi",
+      "source_title": "Pachmarhi - Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Pachmarhi",
+      "publisher": "Wikipedia",
+      "source_type": "research",
+      "claims_supported": [
+        "Pachmarhi coordinates (22.4667 N, 78.4110 E), elevation (1,067 m), Narmadapuram/Hoshangabad district location, Captain James Forsyth's 1857 documentation, and May 2009 UNESCO Biosphere Reserve inclusion."
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_052_04",
+      "destination_id": "dest_052",
+      "destination_slug": "pachmarhi",
+      "source_title": "Dhupgarh - Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Dhupgarh",
+      "publisher": "Wikipedia",
+      "source_type": "research",
+      "claims_supported": [
+        "Dhoopgarh coordinates (22°26'58\"N, 78°22'23\"E / 22.449444, 78.373056) and elevation (1,352 m) as the highest peak of Madhya Pradesh and the Satpura Range."
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_052_05",
+      "destination_id": "dest_052",
+      "destination_slug": "pachmarhi",
+      "source_title": "Excursion and Charges - Satpura Tiger Reserve",
+      "source_url": "https://www.satpuratigerreserve.org/excursion-and-charges",
+      "publisher": "Satpura Tiger Reserve, Madhya Pradesh Forest Department",
+      "source_type": "government",
+      "claims_supported": [
+        "Official Satpura Tiger Reserve / Pachmarhi buffer-zone vehicle permit rates (INR 1,200 per light vehicle up to 6 persons, INR 200 per single seat) and viewpoint entry structure."
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_052_06",
+      "destination_id": "dest_052",
+      "destination_slug": "pachmarhi",
+      "source_title": "Pachmarhi Gypsy Booking Online 2026: Ticket Price & Rate",
+      "source_url": "https://mptourpackages.com/pachmarhi-jabalpur-3-nights-4-days/",
+      "publisher": "MP Tour Packages",
+      "source_type": "publication",
+      "claims_supported": [
+        "2026 full-day Pachmarhi open-Gypsy sightseeing rates (INR 4,000–5,000 inclusive of permits/guide or INR 2,000–3,000 vehicle hire plus permits and INR 600–800 compulsory guide fee) and Bison Lodge booking procedure."
+      ],
+      "accessed_date": "2026-12-10"
+    }
+  ]
+}

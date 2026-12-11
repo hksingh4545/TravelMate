@@ -1,15 +1,18 @@
 import type { Session, User as SupabaseUser } from '@supabase/supabase-js';
 
 import { supabase } from '@/lib/supabase';
+import { updateProfileFields, type ProfileFields } from '@/services/profileService';
 
 export type UserProfile = {
   id: string;
-  full_name: string | null;
-  avatar_url: string | null;
+  full_name: string;
+  avatar_path: string | null;
+  bio: string | null;
+  home_city: string | null;
   created_at: string;
 };
 
-const profileColumns = 'id, full_name, avatar_url, created_at';
+const profileColumns = 'id, full_name, avatar_path, bio, home_city, created_at';
 
 export async function registerWithEmail(
   email: string,
@@ -50,64 +53,22 @@ export async function signOutUser(): Promise<void> {
 export async function synchronizeProfile(user: SupabaseUser): Promise<UserProfile> {
   const metadataName =
     typeof user.user_metadata?.full_name === 'string' ? user.user_metadata.full_name.trim() : '';
-  const metadataAvatar =
-    typeof user.user_metadata?.avatar_url === 'string' ? user.user_metadata.avatar_url : null;
 
-  const { data: existingProfile, error: readError } = await supabase
-    .from('profiles')
-    .select(profileColumns)
-    .eq('id', user.id)
-    .maybeSingle();
-
-  if (readError) throw readError;
-
-  if (existingProfile) {
-    const updates: { full_name?: string; avatar_url?: string | null } = {};
-    if (!existingProfile.full_name && metadataName) updates.full_name = metadataName;
-    if (!existingProfile.avatar_url && metadataAvatar) updates.avatar_url = metadataAvatar;
-
-    if (Object.keys(updates).length === 0) return existingProfile;
-
-    const { data, error } = await supabase
-      .from('profiles')
-      .update(updates)
-      .eq('id', user.id)
-      .select(profileColumns)
-      .single();
-
-    if (error) throw error;
-    return data;
-  }
+  const { error: ensureError } = await supabase.rpc('ensure_my_profile', {
+    p_full_name: metadataName || null,
+  });
+  if (ensureError) throw ensureError;
 
   const { data, error } = await supabase
     .from('profiles')
-    .upsert(
-      {
-        id: user.id,
-        full_name: metadataName || null,
-        avatar_url: metadataAvatar,
-      },
-      { onConflict: 'id' },
-    )
     .select(profileColumns)
+    .eq('id', user.id)
     .single();
 
   if (error) throw error;
   return data;
 }
 
-export async function updateUserProfile(fullName: string): Promise<UserProfile> {
-  const { data: authData, error: authError } = await supabase.auth.getUser();
-  if (authError) throw authError;
-  if (!authData.user) throw new Error('You must be signed in to update your profile.');
-
-  const { data, error } = await supabase
-    .from('profiles')
-    .update({ full_name: fullName.trim() })
-    .eq('id', authData.user.id)
-    .select(profileColumns)
-    .single();
-
-  if (error) throw error;
-  return data;
+export async function updateUserProfile(fields: ProfileFields): Promise<UserProfile> {
+  return updateProfileFields(fields);
 }

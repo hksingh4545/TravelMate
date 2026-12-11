@@ -1,0 +1,470 @@
+{
+  "destination": {
+    "destination_id": "dest_023",
+    "destination_slug": "goa",
+    "destination_name": "Goa",
+    "state_or_ut": "Goa",
+    "country": "India",
+    "region": "West India",
+    "short_description": "India's premier coastal state along the Konkan coast, celebrated for its golden Arabian Sea beaches, 16th- and 17th-century Indo-Portuguese heritage, spice plantations, and Western Ghats waterfalls.",
+    "description": "Situated on India's southwestern Konkan coast between Maharashtra and Karnataka, Goa blends a 105-km coastline of lively northern beach strips and tranquil southern coves with 450 years of Indo-Portuguese architectural and culinary heritage. Centered around its riverfront capital Panaji (Panjim) and the UNESCO World Heritage churches of Old Goa, the state spans historic coastal forts like Fort Aguada and Chapora, Latin quarters such as Fontainhas, vibrant night and flea markets, and lush Western Ghats hinterland sanctuaries leading to Dudhsagar Falls.",
+    "best_months": [
+      1,
+      2,
+      3,
+      11,
+      12
+    ],
+    "recommended_days": 4,
+    "best_time_to_visit": "November to February is peak winter season with dry, sunny days (21°C–32°C), calm seas for water sports, and festive events, though hotel and rental rates peak around Christmas and New Year. March to May turns hot and humid (25°C–35°C) with lower mid-range hotel tariffs, while June to September brings heavy southwest monsoon rains that close beach shacks and Dudhsagar jeep safaris while turning the Western Ghats hinterland lush green.",
+    "known_for": [
+      "Golden Arabian Sea beaches spanning lively North Goa and serene South Goa",
+      "UNESCO World Heritage churches and convents of Old Goa, including Basilica of Bom Jesus",
+      "17th-century coastal fortifications such as Fort Aguada and Chapora Fort",
+      "Indo-Portuguese heritage quarters like Fontainhas in Panaji and Goan seafood cuisine",
+      "Dudhsagar Falls and Western Ghats spice plantations in the hinterland",
+      "Flea markets, beach shacks, water sports, and coastal nightlife"
+    ],
+    "travel_tips": [
+      "Goa has two airports—Manohar International Airport (GOX) in Mopa (North Goa) and Dabolim Airport (GOI) in South/Central Goa—plus major railheads at Madgaon (Margao), Thivim, and Karmali; pick your arrival hub to match your stay zone.",
+      "App-based ride-hailing like Uber and Ola does not operate across Goa; use the state-backed GoaMiles app, pre-agreed local taxis, or rent a licensed self-drive scooter/car with a valid driving licence and helmets.",
+      "North Goa (Calangute, Baga, Anjuna, Vagator) suits nightlife, water sports, and markets, whereas South Goa (Colva, Benaulim, Palolem, Agonda) offers quieter beaches—avoid trying to cover both ends in a single day.",
+      "Cover shoulders and knees when entering active churches and temples in Old Goa and Panaji, and observe red flags and lifeguard advisories when swimming in the Arabian Sea.",
+      "For Dudhsagar Falls (open October to May), book authorised jeep slots online in advance through GTDC/DTOA rather than arriving without a reservation."
+    ],
+    "latitude": 15.4989,
+    "longitude": 73.8278,
+    "coordinate_verified": true
+  },
+  "cost_estimate": {
+    "destination_id": "dest_023",
+    "destination_slug": "goa",
+    "currency": "INR",
+    "cost_basis": "Estimated per-person costs in INR for a 4-day / 3-night trip to Goa assuming 2 adults sharing a double room and splitting local transport. Budget tier uses guesthouses/hostel private rooms (INR 1,400/night per room), local Goan eateries/shacks, and a shared rented scooter (INR 500/day + fuel). Moderate tier uses 3-star hotels (INR 4,500/night per room), casual coastal cafes/restaurants, and a mix of shared self-drive car/scooter and local cabs. Premium tier uses 4- to 5-star beach resorts (INR 16,000/night per room), fine dining/beach clubs, and dedicated private chauffeured sedan/SUV transfers. Estimates reflect standard winter/shoulder season (November–March excluding 20 Dec–5 Jan) and exclude intercity flights or trains; Christmas/New Year peak rates can rise by 40%–80%.",
+    "traveller_count": 2,
+    "recommended_days": 4,
+    "budget": {
+      "accommodation": 2100,
+      "food": 2400,
+      "local_transport": 1100,
+      "activities_and_entry_fees": 500,
+      "miscellaneous": 500,
+      "total_per_person": 6600
+    },
+    "moderate": {
+      "accommodation": 6750,
+      "food": 5200,
+      "local_transport": 3200,
+      "activities_and_entry_fees": 1800,
+      "miscellaneous": 1000,
+      "total_per_person": 17950
+    },
+    "premium": {
+      "accommodation": 24000,
+      "food": 12000,
+      "local_transport": 8000,
+      "activities_and_entry_fees": 4500,
+      "miscellaneous": 2500,
+      "total_per_person": 51000
+    }
+  },
+  "itinerary_template": {
+    "itinerary_id": "itin_023_4d",
+    "destination_id": "dest_023",
+    "destination_slug": "goa",
+    "template_name": "Best of Goa: Heritage, North Coast, Hinterland & South Beaches (4 Days)",
+    "duration_days": 4,
+    "overview": "A well-paced 4-day Goa itinerary pairing Old Goa's UNESCO churches and Panaji's Latin Quarter with North Goa's coastal forts and beaches, a full-day Western Ghats excursion to Dudhsagar Falls and a spice plantation, and a relaxing South Goa beach day before departure.",
+    "route_summary": "Day 1: Basilica of Bom Jesus & Se Cathedral (Old Goa) -> Fontainhas Latin Quarter & Panaji Mandovi Riverfront -> Day 2: Fort Aguada & Sinquerim -> Calangute/Baga -> Anjuna & Chapora Fort Sunset -> Day 3: Dudhsagar Falls Jeep Safari (Collem) -> Ponda Spice Plantation -> Day 4: Cabo de Rama Fort -> Palolem Beach & Departure",
+    "suitable_for": [
+      "Couples",
+      "Friends",
+      "Solo travellers",
+      "Families",
+      "First-time visitors"
+    ],
+    "difficulty_level": "Easy"
+  },
+  "itinerary_days": [
+    {
+      "itinerary_day_id": "day_023_01",
+      "itinerary_id": "itin_023_4d",
+      "destination_id": "dest_023",
+      "destination_slug": "goa",
+      "day_number": 1,
+      "day_title": "Old Goa UNESCO Churches & Panaji's Latin Quarter",
+      "day_description": "Arrive in Goa, check in, and spend the afternoon exploring the monumental 16th-century churches of Old Goa before wandering the pastel lanes of Fontainhas in Panaji.",
+      "stops": [
+        {
+          "stop_id": "stop_023_01",
+          "stop_order": 1,
+          "place_name": "Basilica of Bom Jesus & Se Cathedral (Old Goa)",
+          "place_type": "attraction",
+          "description": "UNESCO World Heritage monument complex in Velha Goa featuring the baroque Basilica of Bom Jesus (housing St. Francis Xavier's relics) and the adjacent Se Cathedral.",
+          "latitude": 15.5009,
+          "longitude": 73.9116,
+          "coordinate_verified": true,
+          "estimated_visit_duration": "1 hour 45 minutes",
+          "travel_time_from_previous": "25 minutes from Panaji / 45 minutes from North Goa beaches",
+          "travel_mode": "Taxi or rented scooter/car",
+          "suggested_activity": "Tour the Basilica interior and Se Cathedral courtyard, and optionally visit the adjacent ASI Archaeological Museum.",
+          "entry_fee": 0,
+          "practical_notes": "Church entry is free (standard hours ~9:00 AM–6:30 PM; later opening on Sunday mornings for Mass). Dress modestly covering shoulders and knees; the adjacent ASI Archaeological Museum charges INR 5 and is closed on Fridays."
+        },
+        {
+          "stop_id": "stop_023_02",
+          "stop_order": 2,
+          "place_name": "Fontainhas Latin Quarter & Our Lady of the Immaculate Conception Church",
+          "place_type": "attraction",
+          "description": "Panaji's historic Indo-Portuguese heritage neighbourhood lined with ochre, cobalt, and terracotta houses, art galleries, bakeries, and the hilltop white baroque church.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour 30 minutes",
+          "travel_time_from_previous": "20 minutes",
+          "travel_mode": "Taxi or rented scooter/car",
+          "suggested_activity": "Walk the narrow heritage lanes of Fontainhas, admire the exterior of Immaculate Conception Church, and sample traditional Goan pastries.",
+          "entry_fee": 0,
+          "practical_notes": "Fontainhas is a living residential area—keep noise low and ask permission before photographing private porches."
+        },
+        {
+          "stop_id": "stop_023_03",
+          "stop_order": 3,
+          "place_name": "Panaji Mandovi Riverfront & Miramar Beach",
+          "place_type": "nature",
+          "description": "Scenic promenade along the Mandovi River estuary leading to Miramar's palm-lined golden shoreline at the river's mouth.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour 30 minutes",
+          "travel_time_from_previous": "10 minutes",
+          "travel_mode": "Taxi or rented scooter/car",
+          "suggested_activity": "Watch the sunset at Miramar Beach and enjoy a Goan fish thali or seafood dinner in Panaji.",
+          "entry_fee": 0,
+          "practical_notes": "Optional evening Mandovi river cruises depart from the Santa Monica jetty near Patto Bridge for around INR 400–600 per person."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_023_02",
+      "itinerary_id": "itin_023_4d",
+      "destination_id": "dest_023",
+      "destination_slug": "goa",
+      "day_number": 2,
+      "day_title": "North Goa Forts, Beach Belt & Sunset Viewpoints",
+      "day_description": "Explore North Goa's coastline from 17th-century Fort Aguada at Sinquerim up through Calangute, Baga, and Anjuna to a sunset viewpoint at Chapora Fort.",
+      "stops": [
+        {
+          "stop_id": "stop_023_04",
+          "stop_order": 1,
+          "place_name": "Fort Aguada & Sinquerim Point",
+          "place_type": "attraction",
+          "description": "Well-preserved 1612 Portuguese coastal fortress overlooking the confluence of the Mandovi River and Arabian Sea, featuring laterite ramparts and an 1864 lighthouse.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour 15 minutes",
+          "travel_time_from_previous": "25 minutes from Panaji / 15 minutes from Candolim",
+          "travel_mode": "Taxi or rented scooter/car",
+          "suggested_activity": "Walk the upper fort bastions for sweeping sea views and see the historic 1864 lighthouse.",
+          "entry_fee": 25,
+          "practical_notes": "Upper Fort Aguada is open roughly 9:30 AM–6:00 PM (nominal entry ~INR 20–25 for Indians, ~INR 250–300 for foreigners; carry cash). Note that the separate Lower Aguada Port & Jail Complex Museum has separate ticketing (~INR 200 Indians / INR 400 foreigners) and has faced periodic access restrictions following wall restoration."
+        },
+        {
+          "stop_id": "stop_023_05",
+          "stop_order": 2,
+          "place_name": "Calangute & Baga Beach Strip",
+          "place_type": "nature",
+          "description": "North Goa's busiest contiguous beach stretch lined with seasonal beach shacks, water-sports operators, and coastal cafes.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "2 hours",
+          "travel_time_from_previous": "20 minutes",
+          "travel_mode": "Taxi or rented scooter/car",
+          "suggested_activity": "Have lunch at a beach shack, relax by the shore, or try parasailing and jet-skiing during fair-weather months.",
+          "entry_fee": 0,
+          "practical_notes": "Beach shacks and water sports operate primarily from late October to May and close during the monsoon."
+        },
+        {
+          "stop_id": "stop_023_06",
+          "stop_order": 3,
+          "place_name": "Anjuna Beach & Flea Market Precinct",
+          "place_type": "market",
+          "description": "Rocky laterite cove famous for its bohemian heritage, cliffside cafes, and weekly Wednesday flea market.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour 30 minutes",
+          "travel_time_from_previous": "20 minutes",
+          "travel_mode": "Taxi or rented scooter/car",
+          "suggested_activity": "Stroll along the southern rocky shoreline and browse local handicrafts, clothing, and spices.",
+          "entry_fee": 0,
+          "practical_notes": "The traditional Anjuna Wednesday Flea Market runs seasonally from November through April; bargain politely at stalls."
+        },
+        {
+          "stop_id": "stop_023_07",
+          "stop_order": 4,
+          "place_name": "Chapora Fort & Vagator Cliff",
+          "place_type": "viewpoint",
+          "description": "Hilltop laterite fort ruins overlooking the Chapora River estuary and the crescent coves of Vagator Beach.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "15 minutes",
+          "travel_mode": "Taxi or rented scooter/car",
+          "suggested_activity": "Climb the short stone path to the ramparts for panoramic sunset views over Vagator and Morjim.",
+          "entry_fee": 0,
+          "practical_notes": "Wear sturdy footwear for the uneven uphill stone path and descend before dark as the fort has minimal lighting."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_023_03",
+      "itinerary_id": "itin_023_4d",
+      "destination_id": "dest_023",
+      "destination_slug": "goa",
+      "day_number": 3,
+      "day_title": "Dudhsagar Falls Jeep Safari & Hinterland Spice Plantation",
+      "day_description": "Head inland early into the Western Ghats for a forest jeep safari to Dudhsagar Falls inside Bhagwan Mahaveer Wildlife Sanctuary, followed by a traditional lunch at a Ponda spice farm.",
+      "stops": [
+        {
+          "stop_id": "stop_023_08",
+          "stop_order": 1,
+          "place_name": "Dudhsagar Falls (via Collem / Bhagwan Mahaveer Wildlife Sanctuary)",
+          "place_type": "nature",
+          "description": "Towering four-tiered 310-metre waterfall on the Mandovi River framed by Western Ghats forest and an iconic stone railway arch bridge.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "3 hours",
+          "travel_time_from_previous": "1 hour 45 minutes from Panaji / 2 hours from North Goa",
+          "travel_mode": "Private cab to Collem + authorised 4x4 forest jeep",
+          "suggested_activity": "Take the off-road 4x4 jungle safari from Collem to the waterfall base, walk the boulder trail, and view the cascade.",
+          "entry_fee": 909,
+          "practical_notes": "Open October to May only (closed during monsoon June–September). Approximate official charges total ~INR 909/person (INR 600 shared jeep seat + INR 259 forest/GTDC gate fees + INR 50 mandatory life jacket; private 7-seater jeep ~INR 4,200). Book online via GTDC/DTOA in advance; railway-track walking is strictly prohibited."
+        },
+        {
+          "stop_id": "stop_023_09",
+          "stop_order": 2,
+          "place_name": "Tropical Spice Plantation (Ponda)",
+          "place_type": "attraction",
+          "description": "Lush organic spice estate in Goa's Ponda hinterland growing black pepper, cardamom, nutmeg, vanilla, cinnamon, and cashew.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "2 hours",
+          "travel_time_from_previous": "45 minutes",
+          "travel_mode": "Private cab",
+          "suggested_activity": "Take a guided aromatic spice walk followed by a traditional Goan buffet lunch served on banana leaves.",
+          "entry_fee": 600,
+          "practical_notes": "Guided plantation tours with buffet lunch typically cost INR 500–700 per person; return drive to coastal hotels takes 45–75 minutes."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_023_04",
+      "itinerary_id": "itin_023_4d",
+      "destination_id": "dest_023",
+      "destination_slug": "goa",
+      "day_number": 4,
+      "day_title": "South Goa Cliff Fort, Palolem Cove & Departure",
+      "day_description": "Check out and travel south to experience dramatic headland views at Cabo de Rama and the calm palm-fringed crescent of Palolem Beach before onward departure.",
+      "stops": [
+        {
+          "stop_id": "stop_023_10",
+          "stop_order": 1,
+          "place_name": "Cabo de Rama Fort",
+          "place_type": "viewpoint",
+          "description": "Historic coastal headland fortress in Canacona offering dramatic cliffside views over the Arabian Sea and Pebble Beach.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "1 hour 30 minutes from Panaji / 45 minutes from Colva",
+          "travel_mode": "Private cab or rented car",
+          "suggested_activity": "Walk along the quiet cliffside ramparts and visit the small whitewashed St. Anthony Chapel inside the fort.",
+          "entry_fee": 0,
+          "practical_notes": "Carry drinking water and sun protection as shade is sparse on the headland."
+        },
+        {
+          "stop_id": "stop_023_11",
+          "stop_order": 2,
+          "place_name": "Palolem Beach",
+          "place_type": "nature",
+          "description": "Picturesque crescent-shaped bay in South Goa bordered by forested headlands, calm waters, and laid-back seaside cafes.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "2 hours 30 minutes",
+          "travel_time_from_previous": "35 minutes",
+          "travel_mode": "Private cab or rented car",
+          "suggested_activity": "Enjoy a relaxed beachfront lunch, walk the crescent shoreline, or take a short kayak/boat trip toward Butterfly Beach.",
+          "entry_fee": 0,
+          "practical_notes": "Allow 30–40 minutes from Palolem to Madgaon (Margao) railway station or 1 hour 15 minutes to Dabolim Airport (GOI) for evening departures."
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "image_id": "img_023_01",
+      "destination_id": "dest_023",
+      "destination_slug": "goa",
+      "image_type": "Cover",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Bom_Jesus_Basilica_Goa.jpg",
+      "local_image_path": "assets/images/places/img_023_01.jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Bom_Jesus_Basilica_Goa.jpg",
+      "creator": "Thomas Tholath",
+      "license": "Creative Commons Attribution-Share Alike 3.0 Unported",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "attribution_required": true
+    },
+    {
+      "image_id": "img_023_02",
+      "destination_id": "dest_023",
+      "destination_slug": "goa",
+      "image_type": "attraction",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Basilica_of_Bom_Jesus_GOA.jpg",
+      "local_image_path": "assets/images/places/img_023_02.jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Basilica_of_Bom_Jesus_GOA.jpg",
+      "creator": "DDM STUDIO",
+      "license": "Creative Commons Attribution-Share Alike 4.0 International",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution_required": true
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "src_023_01",
+      "destination_id": "dest_023",
+      "destination_slug": "goa",
+      "source_title": "Department of Tourism, Government of Goa",
+      "source_url": "https://goatourism.gov.in/",
+      "publisher": "Department of Tourism, Government of Goa",
+      "source_type": "official",
+      "claims_supported": [
+        "Official Goa state tourism governance, heritage and coastal tourism initiatives, and visitor advisories"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_023_02",
+      "destination_id": "dest_023",
+      "destination_slug": "goa",
+      "source_title": "Goa Tourism Development Corporation (GTDC)",
+      "source_url": "https://goa-tourism.com/",
+      "publisher": "Goa Tourism Development Corporation",
+      "source_type": "official",
+      "claims_supported": [
+        "Official North Goa, South Goa, and Hinterland sightseeing circuits, seasonal travel overview, and beach safety guidelines"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_023_03",
+      "destination_id": "dest_023",
+      "destination_slug": "goa",
+      "source_title": "Panaji - Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Panaji",
+      "publisher": "Wikipedia",
+      "source_type": "research",
+      "claims_supported": [
+        "State capital coordinates (15°29′56″N 73°49′40″E / 15.4989, 73.8278) and Mandovi River estuary geography"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_023_04",
+      "destination_id": "dest_023",
+      "destination_slug": "goa",
+      "source_title": "Old Goa Entry Fees and Timings for 2026",
+      "source_url": "https://old-goa.com/travel-tips/old-goa-entry-fees-and-timings/",
+      "publisher": "Old-Goa.com",
+      "source_type": "tourism",
+      "claims_supported": [
+        "Free entry to Basilica of Bom Jesus and Se Cathedral, 9:00 AM–6:30 PM visiting hours, dress code, and INR 5 ASI Archaeological Museum fee"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_023_05",
+      "destination_id": "dest_023",
+      "destination_slug": "goa",
+      "source_title": "Fort Aguada - Goa Tourism Development Corporation",
+      "source_url": "https://goa-tourism.com/siteseeing/fort-aguada/",
+      "publisher": "Goa Tourism Development Corporation",
+      "source_type": "official",
+      "claims_supported": [
+        "1612 Portuguese fort history, 1864 lighthouse, 9:30 AM–6:00 PM hours, nominal Upper Fort entry fee (~INR 20–25 Indians / INR 250–300 foreigners), and separate Lower Jail Museum ticketing"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_023_06",
+      "destination_id": "dest_023",
+      "destination_slug": "goa",
+      "source_title": "Dudhsagar Waterfalls - Government of Goa",
+      "source_url": "https://www.goa.gov.in/places/dudhsagar-waterfalls/",
+      "publisher": "Government of Goa",
+      "source_type": "official",
+      "claims_supported": [
+        "310-metre four-tiered waterfall inside Bhagwan Mahaveer Wildlife Sanctuary, October–May operating season, INR 600 shared jeep safari, INR 259 forest/GTDC fees, INR 50 life jacket fee, and ban on railway-track walking"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_023_07",
+      "destination_id": "dest_023",
+      "destination_slug": "goa",
+      "source_title": "Goa Scooter Rental Cost: Rates, Deposit & Tips - GuavaTrips",
+      "source_url": "https://www.guavatrips.com/adventure-travel/goa-scooter-rental-cost-budget-rates-rental-tips",
+      "publisher": "GuavaTrips",
+      "source_type": "transport",
+      "claims_supported": [
+        "2026 Goa scooter daily rental rates (INR 400–700 regular season; INR 800–1,200 late December peak) and deposit requirements"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_023_08",
+      "destination_id": "dest_023",
+      "destination_slug": "goa",
+      "source_title": "Best Hotels in Goa | Skyscanner India",
+      "source_url": "https://www.skyscanner.co.in/hotels/india/goa-hotels/ci-27541888",
+      "publisher": "Skyscanner India",
+      "source_type": "tourism",
+      "claims_supported": [
+        "Goa hotel nightly rate benchmarks across budget, 3-star, and 5-star properties and seasonal rate variations used in per-person cost calculations"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_023_09",
+      "destination_id": "dest_023",
+      "destination_slug": "goa",
+      "source_title": "File:Bom Jesus Basilica Goa.jpg - Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bom_Jesus_Basilica_Goa.jpg",
+      "publisher": "Wikimedia Commons",
+      "source_type": "research",
+      "claims_supported": [
+        "Verification of cover image creator (Thomas Tholath) and CC BY-SA 3.0 Unported license"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_023_10",
+      "destination_id": "dest_023",
+      "destination_slug": "goa",
+      "source_title": "File:Basilica of Bom Jesus GOA.jpg - Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Basilica_of_Bom_Jesus_GOA.jpg",
+      "publisher": "Wikimedia Commons",
+      "source_type": "research",
+      "claims_supported": [
+        "Verification of attraction image creator (DDM STUDIO) and CC BY-SA 4.0 International license"
+      ],
+      "accessed_date": "2026-12-10"
+    }
+  ]
+}

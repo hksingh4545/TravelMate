@@ -1,0 +1,477 @@
+{
+  "destination": {
+    "destination_id": "dest_024",
+    "destination_slug": "munnar",
+    "destination_name": "Munnar",
+    "state_or_ut": "Kerala",
+    "country": "India",
+    "region": "South India",
+    "short_description": "A misty Western Ghats hill station in Kerala's Idukki district, famous for rolling emerald tea estates, Nilgiri tahr grasslands at Eravikulam, and high-altitude reservoirs.",
+    "description": "Situated at around 1,532–1,600 metres above sea level at the confluence of the Muthirapuzha, Nallathanni, and Kundala rivers in the Kannan Devan Hills of Idukki district, Munnar is Kerala's premier tea-plantation hill station. Surrounded by peaks rising to Anamudi (2,695 m, South India's highest summit), the region combines colonial-era tea factories, Eravikulam National Park's endangered Nilgiri tahr habitat, twelve-yearly Neelakurinji blooms, scenic hydroelectric dams, and spice-rich forest valleys.",
+    "best_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      9,
+      10,
+      11,
+      12
+    ],
+    "recommended_days": 3,
+    "best_time_to_visit": "September to May offers pleasant hill temperatures (12°C–25°C) with crisp post-monsoon greenery from September to November, cool winter mornings from December to February (occasionally dipping to 5°C), and warm, clear days from March to May. Note that Eravikulam National Park closes annually for roughly 45–60 days during February and March for Nilgiri tahr calving, while June to August brings heavy southwest monsoon rainfall (averaging around 275 cm annually) and frequent fog.",
+    "known_for": [
+      "Endless terraced tea plantations across the Kannan Devan Hills",
+      "Eravikulam National Park and endangered Nilgiri tahr sightings",
+      "Anamudi Peak (2,695 m), the highest peak in South India",
+      "KDHP Tea Museum (Tata Tea Museum) at Nallathanni Estate",
+      "Mattupetty Dam, Echo Point, Kundala Lake, and Top Station viewpoints",
+      "Mass flowering of Neelakurinji shrubs once every twelve years"
+    ],
+    "travel_tips": [
+      "Cochin International Airport (around 110–119 km) and Aluva / Ernakulam Junction railway stations (around 110–120 km) are the nearest major gateways, taking 3.5 to 4.5 hours by winding ghat road.",
+      "Book Eravikulam National Park tickets online in advance via the official Kerala Forest Department portal (eravikulamnationalpark.in) to avoid long queues, and check February–March calving-season closure dates.",
+      "Group sightseeing by geographical direction—Top Station corridor on one day and Eravikulam/Marayoor or Pothamedu/Pallivasal on another—to minimize backtracking on narrow mountain roads.",
+      "Start sightseeing by 8:00–8:30 AM, as thick mist frequently rolls over Top Station and high ridges by mid-afternoon.",
+      "Carry a light jacket or sweater year-round, rain gear between June and November, and sufficient cash for small estate stalls and waterfall ticket counters."
+    ],
+    "latitude": 10.0892,
+    "longitude": 77.0597,
+    "coordinate_verified": true
+  },
+  "cost_estimate": {
+    "destination_id": "dest_024",
+    "destination_slug": "munnar",
+    "currency": "INR",
+    "cost_basis": "Estimated per-person costs in INR for a 3-day / 2-night Munnar trip assuming 2 adults sharing a double room and splitting local transport. Budget tier uses basic guesthouses/homestays near Munnar town (INR 1,500–1,900/night per room), local Kerala meals/canteens, and KSRTC buses/auto-rickshaws. Moderate tier uses 3-star hotels (INR 3,500/night per room), casual restaurants, and a shared private hatchback/sedan sightseeing cab (INR 2,500–2,800/day for 2 full sightseeing days). Premium tier uses 4- to 5-star tea-estate resorts (INR 12,000/night per room), resort dining, and a dedicated private sedan/SUV across 3 days. Estimates reflect standard season (September–November, February–April) and exclude intercity transfers from Kochi/Aluva; peak December–January and May tariffs can increase by 25%–40%.",
+    "traveller_count": 2,
+    "recommended_days": 3,
+    "budget": {
+      "accommodation": 1700,
+      "food": 1200,
+      "local_transport": 900,
+      "activities_and_entry_fees": 500,
+      "miscellaneous": 300,
+      "total_per_person": 4600
+    },
+    "moderate": {
+      "accommodation": 3500,
+      "food": 2700,
+      "local_transport": 2800,
+      "activities_and_entry_fees": 1100,
+      "miscellaneous": 600,
+      "total_per_person": 10700
+    },
+    "premium": {
+      "accommodation": 12000,
+      "food": 6000,
+      "local_transport": 5250,
+      "activities_and_entry_fees": 2200,
+      "miscellaneous": 1500,
+      "total_per_person": 26950
+    }
+  },
+  "itinerary_template": {
+    "itinerary_id": "itin_024_3d",
+    "destination_id": "dest_024",
+    "destination_slug": "munnar",
+    "template_name": "Classic Munnar Tea Estates, Wildlife & Top Station 3-Day Escape",
+    "duration_days": 3,
+    "overview": "A well-paced 3-day itinerary organized by Munnar's main road corridors: Day 1 covers tea heritage and waterfalls around town, Day 2 follows the scenic Mattupetty–Kundala–Top Station highway to the Tamil Nadu border ridge, and Day 3 explores Eravikulam National Park's Nilgiri tahr grasslands and northern waterfalls.",
+    "route_summary": "Day 1: KDHP Tea Museum, Blossom Hydel Park, Pothamedu Viewpoint & Attukad Waterfalls -> Day 2: KFDC Floriculture Centre, Mattupetty Dam, Echo Point, Kundala Lake & Top Station -> Day 3: Eravikulam National Park (Rajamalai) & Lakkam Waterfalls",
+    "suitable_for": [
+      "Couples",
+      "Families",
+      "Nature and wildlife lovers",
+      "First-time visitors",
+      "Photographers"
+    ],
+    "difficulty_level": "Easy"
+  },
+  "itinerary_days": [
+    {
+      "itinerary_day_id": "day_024_01",
+      "itinerary_id": "itin_024_3d",
+      "destination_id": "dest_024",
+      "destination_slug": "munnar",
+      "day_number": 1,
+      "day_title": "Tea Heritage, Riverside Gardens & Valley Viewpoints",
+      "day_description": "Arrive in Munnar and spend the day exploring nearby plantations, Kerala's first tea museum, a riverside botanical park, and misty southwestern valley viewpoints.",
+      "stops": [
+        {
+          "stop_id": "stop_024_01",
+          "stop_order": 1,
+          "place_name": "KDHP Tea Museum (Tata Tea Museum)",
+          "place_type": "museum",
+          "description": "Located at Kannan Devan Hills Plantations' Nallathanni Estate just outside Munnar town, showcasing vintage 19th-century tea-processing machinery, colonial memorabilia, and live tea production.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour 30 minutes",
+          "travel_time_from_previous": "10 minutes from Munnar Town",
+          "travel_mode": "Auto-rickshaw or taxi",
+          "suggested_activity": "Watch the history documentary, observe orthodox tea processing, and sample fresh high-grown Nilgiri/Munnar teas.",
+          "entry_fee": 150,
+          "practical_notes": "Open 9:00 AM–5:00 PM; closed on Mondays and public holidays (such as Good Friday). Additional camera fee (around INR 20–30) applies."
+        },
+        {
+          "stop_id": "stop_024_02",
+          "stop_order": 2,
+          "place_name": "The Blossom Hydel Park",
+          "place_type": "nature",
+          "description": "A 16-acre landscaped garden along the Muthirapuzha River operated by Kerala Hydel Tourism, featuring floral beds, shaded walking trails, and gentle riverside views.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "15 minutes",
+          "travel_mode": "Auto-rickshaw or taxi",
+          "suggested_activity": "Stroll through the flower gardens and along the Muthirapuzha riverbank.",
+          "entry_fee": 80,
+          "practical_notes": "Open 9:00 AM–7:30 PM daily; optional boating, aquarium, and adventure rides carry separate charges."
+        },
+        {
+          "stop_id": "stop_024_03",
+          "stop_order": 3,
+          "place_name": "Pothamedu Viewpoint",
+          "place_type": "viewpoint",
+          "description": "Panoramic ridge viewpoint southwest of Munnar overlooking undulating tea, coffee, and cardamom plantations across the Muthirapuzha valley.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "45 minutes",
+          "travel_time_from_previous": "15 minutes",
+          "travel_mode": "Auto-rickshaw or taxi",
+          "suggested_activity": "Enjoy sweeping valley vistas and stop at a hillside tea stall for cardamom tea.",
+          "entry_fee": 0,
+          "practical_notes": "Free entry; best visited before heavy late-afternoon mist sets in."
+        },
+        {
+          "stop_id": "stop_024_04",
+          "stop_order": 4,
+          "place_name": "Attukad Waterfalls",
+          "place_type": "nature",
+          "description": "Multi-tiered mountain cascade plunging down rocky cliffs amidst dense greenery and tea estates along the Pallivasal stretch.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "45 minutes",
+          "travel_time_from_previous": "15 minutes",
+          "travel_mode": "Auto-rickshaw or taxi",
+          "suggested_activity": "View the waterfall from the narrow bridge and hillside viewpoints before returning to Munnar town (20–25 mins).",
+          "entry_fee": 0,
+          "practical_notes": "Approach road is narrow with tight bends; flow is strongest from June to December and lighter in peak dry summer."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_024_02",
+      "itinerary_id": "itin_024_3d",
+      "destination_id": "dest_024",
+      "destination_slug": "munnar",
+      "day_number": 2,
+      "day_title": "Mattupetty Dam, Kundala Lake & Top Station Corridor",
+      "day_description": "Drive east along the scenic Munnar–Top Station Highway through tea gardens and eucalyptus forests up to the Kerala–Tamil Nadu border viewpoint.",
+      "stops": [
+        {
+          "stop_id": "stop_024_05",
+          "stop_order": 1,
+          "place_name": "KFDC Floriculture Centre (Rose Garden)",
+          "place_type": "attraction",
+          "description": "Hillside botanical garden on Mattupetty Road maintained by the Kerala Forest Development Corporation, showcasing roses, dahlias, orchids, and herbal plants.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "45 minutes",
+          "travel_time_from_previous": "10 minutes from Munnar Town",
+          "travel_mode": "Private taxi",
+          "suggested_activity": "Walk through the terraced floral greenhouses and outdoor beds in the crisp morning light.",
+          "entry_fee": 50,
+          "practical_notes": "Open daily 8:00 AM–6:00 PM; visiting early keeps you ahead of mid-morning tour groups."
+        },
+        {
+          "stop_id": "stop_024_06",
+          "stop_order": 2,
+          "place_name": "Mattupetty Dam",
+          "place_type": "attraction",
+          "description": "1953 concrete gravity dam across the Muthirapuzha basin surrounded by wooded hills and tea estates, offering lakeside walks and DTPC/Hydel boating.",
+          "latitude": 10.106,
+          "longitude": 77.124,
+          "coordinate_verified": true,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "25 minutes",
+          "travel_mode": "Private taxi",
+          "suggested_activity": "Walk across the dam crest and optionally take a short motorboat or pedal-boat ride on the reservoir.",
+          "entry_fee": 40,
+          "practical_notes": "Boating operates roughly 9:30 AM–5:00 PM (per-boat charges range from INR 400 for pedal boats to INR 1,080–1,400 for speedboats)."
+        },
+        {
+          "stop_id": "stop_024_07",
+          "stop_order": 3,
+          "place_name": "Echo Point",
+          "place_type": "viewpoint",
+          "description": "Scenic lakeside bend on the way toward Kundala where shouts reverberate off the surrounding forested slopes.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "30 minutes",
+          "travel_time_from_previous": "15 minutes",
+          "travel_mode": "Private taxi",
+          "suggested_activity": "Test the natural acoustic echo across the water and enjoy mountain views.",
+          "entry_fee": 30,
+          "practical_notes": "Roadside parking can get congested on weekends; keep stops brief so you reach Top Station before afternoon clouds."
+        },
+        {
+          "stop_id": "stop_024_08",
+          "stop_order": 4,
+          "place_name": "Kundala Dam & Lake",
+          "place_type": "nature",
+          "description": "Arch-style dam and tranquil reservoir framed by rolling grasslands and cherry-blossom trees, offering pedal boats and Kashmiri-style shikara rides.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "45 minutes",
+          "travel_time_from_previous": "20 minutes",
+          "travel_mode": "Private taxi",
+          "suggested_activity": "Enjoy a peaceful lakeside walk or a 30-minute pedal-boat or shikara ride.",
+          "entry_fee": 0,
+          "practical_notes": "Lakeside entry is free (open ~9:00 AM–5:00 PM); boat rentals cost roughly INR 100–200 per boat."
+        },
+        {
+          "stop_id": "stop_024_09",
+          "stop_order": 5,
+          "place_name": "Top Station",
+          "place_type": "viewpoint",
+          "description": "Historic upper terminal of the former Kundala Valley Railway on the Kerala–Tamil Nadu border (~32 km from Munnar), offering dramatic views over the Theni valley.",
+          "latitude": 10.1247,
+          "longitude": 77.2444,
+          "coordinate_verified": true,
+          "estimated_visit_duration": "1 hour 15 minutes",
+          "travel_time_from_previous": "30 minutes",
+          "travel_mode": "Private taxi",
+          "suggested_activity": "Descend the stone steps to the lower cliff-edge viewpoint for panoramic Western Ghats and Tamil Nadu valley vistas.",
+          "entry_fee": 40,
+          "practical_notes": "Open 6:00 AM–6:00 PM; nominal viewpoint maintenance fee (~INR 25–40) is collected at the gate. Allow 1 hour 15 minutes for the return drive to Munnar."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_024_03",
+      "itinerary_id": "itin_024_3d",
+      "destination_id": "dest_024",
+      "destination_slug": "munnar",
+      "day_number": 3,
+      "day_title": "Eravikulam National Park & Lakkam Waterfalls",
+      "day_description": "Head north on the Munnar–Udumalpet Road to spot endangered Nilgiri tahr in Eravikulam National Park and visit a forest waterfall before departure.",
+      "stops": [
+        {
+          "stop_id": "stop_024_10",
+          "stop_order": 1,
+          "place_name": "Eravikulam National Park (Rajamalai)",
+          "place_type": "nature",
+          "description": "Kerala's first national park (97 sq km) protecting high-altitude shola-grassland ecosystems, the largest surviving population of endangered Nilgiri tahr, and views of Anamudi Peak.",
+          "latitude": 10.2,
+          "longitude": 77.083,
+          "coordinate_verified": true,
+          "estimated_visit_duration": "3 hours",
+          "travel_time_from_previous": "30 minutes from Munnar Town",
+          "travel_mode": "Private taxi plus mandatory park shuttle bus",
+          "suggested_activity": "Ride the forest department minibus up the Rajamalai ghat road and walk the designated visitor trail to spot Nilgiri tahr.",
+          "entry_fee": 200,
+          "practical_notes": "Official online portal lists INR 200 for Indian adults (INR 500 foreign nationals) plus INR 50 reservation fee; closed annually for ~45–60 days in February–March for Nilgiri tahr calving. Private vehicles are not permitted inside the tourism zone."
+        },
+        {
+          "stop_id": "stop_024_11",
+          "stop_order": 2,
+          "place_name": "Lakkam Waterfalls",
+          "place_type": "nature",
+          "description": "Crystal-clear mountain stream originating from the Eravikulam plateau and cascading over rocky ledges into shallow forest pools along the Marayoor road.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "30 minutes",
+          "travel_mode": "Private taxi",
+          "suggested_activity": "Walk the short stepped forest path to view the cascade and relax by the lower stream pools before returning toward Munnar (45 mins) or departing onward.",
+          "entry_fee": 50,
+          "practical_notes": "Open roughly 8:00 AM–4:30 PM; carry cash for the nominal entry ticket (~INR 20–50) and stay within permitted lower viewing zones."
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "image_id": "img_024_01",
+      "destination_id": "dest_024",
+      "destination_slug": "munnar",
+      "image_type": "Cover",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Munnar_tea_plantations.jpg",
+      "local_image_path": "assets/images/places/img_024_01.jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Munnar_tea_plantations.jpg",
+      "creator": "Pavel Suprun (Superka)",
+      "license": "Creative Commons Attribution-Share Alike 3.0 Unported",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "attribution_required": true
+    },
+    {
+      "image_id": "img_024_02",
+      "destination_id": "dest_024",
+      "destination_slug": "munnar",
+      "image_type": "destination",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Tea_plantation_in_Munnar.jpg",
+      "local_image_path": "assets/images/places/img_024_02.jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Tea_plantation_in_Munnar.jpg",
+      "creator": "Jakub Michankow",
+      "license": "Creative Commons Attribution 2.0 Generic",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "attribution_required": true
+    },
+    {
+      "image_id": "img_024_03",
+      "destination_id": "dest_024",
+      "destination_slug": "munnar",
+      "image_type": "attraction",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Nilgiri_Tahr_Eravikulam_National_Park.jpg",
+      "local_image_path": "assets/images/places/img_024_03.jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Nilgiri_Tahr_Eravikulam_National_Park.jpg",
+      "creator": "Asheen Anoop",
+      "license": "Creative Commons Attribution-Share Alike 4.0 International",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution_required": true
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "src_024_01",
+      "destination_id": "dest_024",
+      "destination_slug": "munnar",
+      "source_title": "Munnar | Hill Station of Kerala in Idukki | National Park | Tea Garden | Kerala Tourism",
+      "source_url": "https://www.keralatourism.org/destination/munnar/202/",
+      "publisher": "Department of Tourism, Government of Kerala",
+      "source_type": "official",
+      "claims_supported": [
+        "Location in Idukki district at around 1,600 m elevation at the confluence of Muthirapuzha, Nallathanni, and Kundala rivers",
+        "Major attractions including Tea Museum, Eravikulam National Park (97 sq km, Nilgiri tahr, Neelakurinji), Mattupetty, Top Station, and Anamudi Peak"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_024_02",
+      "destination_id": "dest_024",
+      "destination_slug": "munnar",
+      "source_title": "Munnar, Hill station, Location, Tea plantations, Idukki, Kerala",
+      "source_url": "https://www.keralatourism.org/munnar/location-munnar.php",
+      "publisher": "Department of Tourism, Government of Kerala",
+      "source_type": "official",
+      "claims_supported": [
+        "Regional altitude range (1,500–2,500 m), average annual rainfall (275 cm), Anamudi elevation (2,695 m), and distance from Cochin International Airport (119 km) and Ernakulam Junction (120 km)"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_024_03",
+      "destination_id": "dest_024",
+      "destination_slug": "munnar",
+      "source_title": "Munnar - Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Munnar",
+      "publisher": "Wikipedia",
+      "source_type": "research",
+      "claims_supported": [
+        "Main town coordinates (10°05'21\"N, 77°03'35\"E / 10.0892, 77.0597), town elevation (1,532 m), and seasonal temperature ranges"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_024_04",
+      "destination_id": "dest_024",
+      "destination_slug": "munnar",
+      "source_title": "Eravikulam National Park : Online Booking System",
+      "source_url": "https://eravikulamnationalpark.in/",
+      "publisher": "Department of Forests and Wildlife, Government of Kerala",
+      "source_type": "official",
+      "claims_supported": [
+        "Official Eravikulam National Park entry fees (INR 200 Indian adults, INR 500 foreign nationals, INR 50 reservation fee) and February–March calving-season closure period"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_024_05",
+      "destination_id": "dest_024",
+      "destination_slug": "munnar",
+      "source_title": "Mattupetty Dam - Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Mattupetty_Dam",
+      "publisher": "Wikipedia",
+      "source_type": "research",
+      "claims_supported": [
+        "Mattupetty Dam coordinates (10.106°N, 77.124°E) and 1953 commissioning details"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_024_06",
+      "destination_id": "dest_024",
+      "destination_slug": "munnar",
+      "source_title": "Mattupetty Dam Boating, Timings and the Road from Munnar",
+      "source_url": "https://www.mangocabs.in/travel/munnar/mattupetty-dam",
+      "publisher": "Mango Cabs",
+      "source_type": "transport",
+      "claims_supported": [
+        "Mattupetty Dam boating timings (9:30 AM–5:00 PM), KSEB Sun Moon Valley entry pass (INR 40), and per-boat DTPC/KSEB boating tariffs"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_024_07",
+      "destination_id": "dest_024",
+      "destination_slug": "munnar",
+      "source_title": "Munnar Day Sightseeing Package and Taxi Rentals",
+      "source_url": "https://maharanacabs.in/munnar-sightseeing-taxi-tour",
+      "publisher": "Maharana Cabs",
+      "source_type": "transport",
+      "claims_supported": [
+        "Local Munnar full-day sightseeing taxi rates (INR 2,500–2,800 hatchback/sedan; INR 3,500 Innova)"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_024_08",
+      "destination_id": "dest_024",
+      "destination_slug": "munnar",
+      "source_title": "File:Munnar tea plantations.jpg - Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Munnar_tea_plantations.jpg",
+      "publisher": "Wikimedia Commons",
+      "source_type": "research",
+      "claims_supported": [
+        "Verification of cover image creator (Pavel Suprun / Superka) and CC BY-SA 3.0 Unported license"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_024_09",
+      "destination_id": "dest_024",
+      "destination_slug": "munnar",
+      "source_title": "File:Tea plantation in Munnar.jpg - Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tea_plantation_in_Munnar.jpg",
+      "publisher": "Wikimedia Commons",
+      "source_type": "research",
+      "claims_supported": [
+        "Verification of destination image creator (Jakub Michankow) and CC BY 2.0 Generic license"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_024_10",
+      "destination_id": "dest_024",
+      "destination_slug": "munnar",
+      "source_title": "File:Nilgiri Tahr Eravikulam National Park.jpg - Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Nilgiri_Tahr_Eravikulam_National_Park.jpg",
+      "publisher": "Wikimedia Commons",
+      "source_type": "research",
+      "claims_supported": [
+        "Verification of attraction image creator (Asheen Anoop) and CC BY-SA 4.0 International license"
+      ],
+      "accessed_date": "2026-12-10"
+    }
+  ]
+}

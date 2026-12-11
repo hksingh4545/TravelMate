@@ -1,0 +1,461 @@
+{
+  "destination": {
+    "destination_id": "dest_028",
+    "destination_slug": "ooty",
+    "destination_name": "Ooty",
+    "state_or_ut": "Tamil Nadu",
+    "country": "India",
+    "region": "South India",
+    "short_description": "Premier hill station in Tamil Nadu's Nilgiri Hills, known as the Queen of Hill Stations for its colonial gardens, tea estates, Doddabetta Peak, Ooty Lake, and UNESCO-listed Nilgiri Mountain Railway.",
+    "description": "Ooty (officially Udhagamandalam) is the district headquarters of the Nilgiris in Tamil Nadu, situated at an elevation of 2,240 metres (7,350 feet) in the Nilgiri Biosphere Reserve of the Western Ghats. Developed in the early 19th century as a British summer retreat, the town blends colonial-era heritage with rolling tea plantations, eucalyptus and shola forests, terraced botanical gardens, and scenic mountain lakes. Key highlights include the 55-acre Government Botanical Garden, Doddabetta Peak (the highest summit in Tamil Nadu at 2,637 metres), Ooty Lake, the UNESCO World Heritage-listed Nilgiri Mountain Railway ('Toy Train') connecting Mettupalayam and Coonoor to Ooty, and nearby viewpoints and cascades along the Pykara and Coonoor circuits.",
+    "best_months": [
+      3,
+      4,
+      5,
+      6,
+      9,
+      10,
+      11
+    ],
+    "recommended_days": 3,
+    "best_time_to_visit": "March to June offers pleasant spring and early-summer weather (12°C–25°C) and hosts the annual Ooty Summer Festival and Flower Show in May, though crowds and accommodation rates peak during this period. September to November brings crisp post-monsoon greenery and clear valley views with fewer crowds. December to February is chilly (dropping close to 0°C–5°C at night with morning ground frost), while June to August experiences Southwest Monsoon rains and mist that can trigger occasional Nilgiri Mountain Railway disruptions.",
+    "known_for": [
+      "UNESCO World Heritage Nilgiri Mountain Railway (Ooty Toy Train)",
+      "Government Botanical Garden (55 acres) and annual May Flower Show",
+      "Doddabetta Peak (2,637 m), the highest peak in Tamil Nadu",
+      "Ooty Lake and Pykara Lake boating",
+      "Nilgiri Orthodox and CTC tea plantations, factories, and museums",
+      "Government Rose Garden with over 20,000 rose plants",
+      "Coonoor excursions including Sim's Park, Lamb's Rock, and Dolphin's Nose",
+      "Homemade Nilgiri chocolates, eucalyptus oil, and Toda tribal heritage"
+    ],
+    "travel_tips": [
+      "Non-local tourist vehicles (all vehicles without TN-43 registration) must obtain a free mandatory Nilgiris E-Pass online at epass.tnega.org (or tnepass.tn.gov.in) before reaching district checkposts; daily vehicle quotas are capped at 6,000 on weekdays and 8,000 on weekends.",
+      "If driving from Mysuru/Bandipur via the steep 36-hairpin Kalhatti Ghat Road, note that tourist vehicular access is restricted to 200 vehicles on weekdays and 500 on weekends between 10:00 AM and 4:00 PM only; use the Gudalur route outside those hours.",
+      "Book Nilgiri Mountain Railway (Toy Train) tickets via IRCTC up to 60 days in advance, especially for the scenic Mettupalayam–Coonoor–Ooty morning run, or opt for the shorter 70-to-75-minute Coonoor–Ooty stretch.",
+      "Visit Doddabetta Peak before 9:00 AM to enjoy clear 360-degree views before midday mist rolls in and to avoid narrow-road traffic jams.",
+      "Carry warm woollens or a windproof jacket year-round for chilly mornings and evenings at 2,240+ metres, plus cash in small denominations for government attraction entry, camera fees, and refundable boat deposits."
+    ],
+    "latitude": 11.41,
+    "longitude": 76.7,
+    "coordinate_verified": true
+  },
+  "cost_estimate": {
+    "destination_id": "dest_028",
+    "destination_slug": "ooty",
+    "currency": "INR",
+    "cost_basis": "Estimated per-person costs in INR for a 3-day, 2-night trip based on 2 adults sharing a twin/double room and splitting private local cab or sightseeing expenses where applicable. Excludes intercity travel to Coimbatore or Mettupalayam. Official monument, garden, boat house, and Indian Railways Nilgiri Mountain Railway fares are combined with estimated accommodation, dining, and local cab/auto rates. Peak summer (April–June) and long weekends can increase accommodation and cab costs by 30%–70%.",
+    "traveller_count": 2,
+    "recommended_days": 3,
+    "budget": {
+      "accommodation": 2200,
+      "food": 1350,
+      "local_transport": 1100,
+      "activities_and_entry_fees": 650,
+      "miscellaneous": 400,
+      "total_per_person": 5700
+    },
+    "moderate": {
+      "accommodation": 5500,
+      "food": 2400,
+      "local_transport": 2800,
+      "activities_and_entry_fees": 1150,
+      "miscellaneous": 750,
+      "total_per_person": 12600
+    },
+    "premium": {
+      "accommodation": 16000,
+      "food": 4800,
+      "local_transport": 5200,
+      "activities_and_entry_fees": 1800,
+      "miscellaneous": 1500,
+      "total_per_person": 29300
+    }
+  },
+  "itinerary_template": {
+    "itinerary_id": "itin_028_3d",
+    "destination_id": "dest_028",
+    "destination_slug": "ooty",
+    "template_name": "Ooty Gardens, Doddabetta, Pykara & Coonoor Toy Train (3 Days)",
+    "duration_days": 3,
+    "overview": "A well-paced 3-day Nilgiris itinerary covering Ooty's flagship gardens, Doddabetta Peak, and Ooty Lake on Day 1, the scenic Ooty–Mysore Road pine forest and Pykara Lake circuit on Day 2, and a heritage Nilgiri Mountain Railway ride paired with Coonoor's tea estates and viewpoints on Day 3.",
+    "route_summary": "Day 1: Doddabetta Peak -> The Tea Factory & Tea Museum -> Government Botanical Garden -> Government Rose Garden -> Ooty Lake | Day 2: Wenlock Downs / 9th Mile Shooting Point -> Pine Forest -> Pykara Waterfalls -> Pykara Lake Boat House | Day 3: Nilgiri Mountain Railway (Ooty to Coonoor) -> Sim's Park -> Lamb's Rock -> Dolphin's Nose -> Return to Ooty",
+    "suitable_for": [
+      "Couples and honeymooners",
+      "Families with children",
+      "Nature and photography enthusiasts",
+      "First-time South India hill-station visitors",
+      "Heritage railway fans"
+    ],
+    "difficulty_level": "Easy"
+  },
+  "itinerary_days": [
+    {
+      "itinerary_day_id": "day_028_01",
+      "itinerary_id": "itin_028_3d",
+      "destination_id": "dest_028",
+      "destination_slug": "ooty",
+      "day_number": 1,
+      "day_title": "Doddabetta Summit, Tea Heritage, Colonial Gardens & Ooty Lake",
+      "day_description": "Start early at Doddabetta Peak for clear mountain vistas before mist gathers, descend via the Doddabetta Tea Factory and Ooty's two landmark horticulture gardens, and conclude with late-afternoon boating on Ooty Lake.",
+      "stops": [
+        {
+          "stop_id": "stop_028_01",
+          "stop_order": 1,
+          "place_name": "Doddabetta Peak",
+          "place_type": "viewpoint",
+          "description": "At 2,637 metres (8,652 feet) above sea level, Doddabetta is the highest peak in the Nilgiri Hills and Tamil Nadu, standing at the junction of the Western and Eastern Ghats with a TTDC Telescope House.",
+          "latitude": 11.4008,
+          "longitude": 76.7358,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "0 minutes (starting point; approx. 25–30 minutes / 9.5 km uphill from Ooty town centre)",
+          "travel_mode": "Taxi or private car",
+          "suggested_activity": "Arrive around 8:00 AM, walk the short paved uphill path from the gate to the summit watchtower, and view Ooty, Coonoor, and Ketti Valley through the TTDC Telescope House.",
+          "entry_fee": 20,
+          "practical_notes": "Open daily 8:00 AM–5:00 PM. Entry fees are reported between ₹10 and ₹30 per adult (separate ₹10–₹50 camera/parking fees); single-use plastics are strictly banned."
+        },
+        {
+          "stop_id": "stop_028_02",
+          "stop_order": 2,
+          "place_name": "The Tea Factory & The Tea Museum",
+          "place_type": "museum",
+          "description": "A working tea-processing facility and museum on Doddabetta Road showcasing live CTC tea production from green leaf to grading alongside Nilgiri tea history and a chocolate-making section.",
+          "latitude": 11.4068,
+          "longitude": 76.7235,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "15 minutes (approx. 5 km downhill toward Ooty)",
+          "travel_mode": "Taxi or private car",
+          "suggested_activity": "Walk the elevated factory viewing gallery, browse vintage tea machinery in the museum, and enjoy the complimentary cup of freshly brewed Nilgiri tea included with entry.",
+          "entry_fee": 20,
+          "practical_notes": "Open daily 9:00 AM–6:00 PM; ₹20 adult entry includes a sample tea cup (adjacent chocolate factory tour carries a separate nominal ticket)."
+        },
+        {
+          "stop_id": "stop_028_03",
+          "stop_order": 3,
+          "place_name": "Government Botanical Garden",
+          "place_type": "nature",
+          "description": "Laid out in 1848 across 55 terraced acres on the lower slopes of Doddabetta, housing over 1,000 plant species, a 20-million-year-old fossilized tree trunk, a Fern House, and a formal Italian Garden.",
+          "latitude": 11.4189,
+          "longitude": 76.7114,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1.5 to 2 hours",
+          "travel_time_from_previous": "15 minutes (approx. 4 km)",
+          "travel_mode": "Taxi or auto-rickshaw",
+          "suggested_activity": "Explore the Lower Garden's petrified tree trunk, the 127-species Fern House, the symmetrical Italian Garden, and the Toda mund on the upper terrace.",
+          "entry_fee": 50,
+          "practical_notes": "Open daily 7:00 AM/8:00 AM–6:30 PM. Standard adult entry is ₹50–₹100 (higher during the annual May Flower Show); still cameras cost ₹50 and video cameras ₹100."
+        },
+        {
+          "stop_id": "stop_028_04",
+          "stop_order": 4,
+          "place_name": "Government Rose Garden",
+          "place_type": "nature",
+          "description": "Spanning five curving hillside terraces on Elk Hill at 2,200 metres elevation, this Tamil Nadu Horticulture Department garden displays over 20,000 rose plants across more than 2,800 varieties.",
+          "latitude": 11.4046,
+          "longitude": 76.709,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "10 minutes (approx. 2.5 km via Charing Cross)",
+          "travel_mode": "Auto-rickshaw or taxi",
+          "suggested_activity": "Stroll the five terraced rose beds and climb to the Nila Maadam observation deck for panoramic views over Ooty town, followed by lunch near Charing Cross.",
+          "entry_fee": 40,
+          "practical_notes": "Open daily 7:00 AM–6:30 PM; adult entry is typically ₹30–₹75 depending on season, plus ₹50 for still/DSLR cameras."
+        },
+        {
+          "stop_id": "stop_028_05",
+          "stop_order": 5,
+          "place_name": "Ooty Lake & TTDC Boat House",
+          "place_type": "activity",
+          "description": "A 65-acre artificial lake constructed in 1824 by John Sullivan and surrounded by eucalyptus groves, featuring a TTDC boat house and lakeside promenade.",
+          "latitude": 11.4052,
+          "longitude": 76.6873,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1.5 hours",
+          "travel_time_from_previous": "15 minutes (approx. 3.5 km)",
+          "travel_mode": "Auto-rickshaw or taxi",
+          "suggested_activity": "Rent a 2-seater pedal boat or rowboat for 30 minutes before sunset and watch the blue-and-cream Nilgiri Mountain Railway pass along the eastern shoreline.",
+          "entry_fee": 20,
+          "practical_notes": "Open daily 9:00 AM–6:00 PM (boating closes at 5:30 PM). Lake entry is ₹20 for Indian adults (₹560 for foreign nationals); 30-minute pedal boats cost ₹350–₹450 plus a 100% refundable cash security deposit."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_028_02",
+      "itinerary_id": "itin_028_3d",
+      "destination_id": "dest_028",
+      "destination_slug": "ooty",
+      "day_number": 2,
+      "day_title": "Pykara Circuit: Grassy Downs, Pine Forest & Pykara Lake",
+      "day_description": "Head northwest along the scenic Ooty–Mysore Road (NH 181) to explore rolling shola grasslands, towering pine plantations, terraced waterfalls, and boat rides on Pykara Lake.",
+      "stops": [
+        {
+          "stop_id": "stop_028_06",
+          "stop_order": 1,
+          "place_name": "Wenlock Downs (9th Mile Shooting Point)",
+          "place_type": "viewpoint",
+          "description": "Expansive undulating meadowlands carpeted in emerald grass and bordered by shola forests along the Ooty–Mysore Road, a classic filming location for Indian cinema.",
+          "latitude": 11.438,
+          "longitude": 76.634,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "45 minutes",
+          "travel_time_from_previous": "30 minutes (approx. 14 km northwest of Ooty town)",
+          "travel_mode": "Taxi or private car",
+          "suggested_activity": "Walk up the gentle grassy hillock for sweeping 360-degree views of the Nilgiri plateau and Toda grazing lands.",
+          "entry_fee": 20,
+          "practical_notes": "Morning light before 11:00 AM provides the clearest views; wear grippy footwear as dewy grass slopes can be slippery."
+        },
+        {
+          "stop_id": "stop_028_07",
+          "stop_order": 2,
+          "place_name": "Ooty Pine Forest (Payyambally / Kamaraj Sagar Road)",
+          "place_type": "nature",
+          "description": "A dense plantation of towering pine trees rising from mossy hillsides overlooking Kamaraj Sagar (Sandynallah) reservoir along the Pykara route.",
+          "latitude": 11.4445,
+          "longitude": 76.647,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "45 minutes",
+          "travel_time_from_previous": "15 minutes (approx. 5 km)",
+          "travel_mode": "Taxi or private car",
+          "suggested_activity": "Walk down the shaded needle-carpeted trails toward the reservoir edge for quiet forest photography.",
+          "entry_fee": 10,
+          "practical_notes": "Nominal forest entry ticket (around ₹5–₹20); avoid descending steep slopes during rain."
+        },
+        {
+          "stop_id": "stop_028_08",
+          "stop_order": 3,
+          "place_name": "Pykara Waterfalls",
+          "place_type": "nature",
+          "description": "A series of multi-tiered cascades on the sacred Pykara River (considered sacred by the indigenous Toda people), culminating in two main drops of 55 metres and 61 metres.",
+          "latitude": 11.4646,
+          "longitude": 76.6012,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "20 minutes (approx. 9 km further northwest)",
+          "travel_mode": "Taxi or private car",
+          "suggested_activity": "Follow the forest walkway and wooden viewing decks to see both the upper and lower cascades surrounded by dense Nilgiri woods.",
+          "entry_fee": 20,
+          "practical_notes": "Water flow is strongest from July to January and gentler in March–May; stay behind fenced viewpoints as rocks are slick."
+        },
+        {
+          "stop_id": "stop_028_09",
+          "stop_order": 4,
+          "place_name": "Pykara Lake & TTDC Boat House",
+          "place_type": "activity",
+          "description": "A tranquil, forest-rimmed reservoir on the Pykara River located 2 km from the falls, offering organized boat rides in a quieter setting than Ooty Lake.",
+          "latitude": 11.454,
+          "longitude": 76.6065,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1.5 hours",
+          "travel_time_from_previous": "10 minutes (approx. 2.5 km)",
+          "travel_mode": "Taxi or private car",
+          "suggested_activity": "Take a scenic boat ride across the shola-bordered reservoir, then return 21 km (approx. 45 minutes) to Ooty town for dinner.",
+          "entry_fee": 20,
+          "practical_notes": "Following an October 2026 Madras High Court ecological directive, visitor access is capped and restricted to 10:00 AM–4:00 PM with prior booking and eco-friendly boat regulations; confirm current slot rules before visiting."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_028_03",
+      "itinerary_id": "itin_028_3d",
+      "destination_id": "dest_028",
+      "destination_slug": "ooty",
+      "day_number": 3,
+      "day_title": "Nilgiri Mountain Railway Toy Train & Coonoor Viewpoints",
+      "day_description": "Board the morning UNESCO-listed Nilgiri Mountain Railway from Udhagamandalam to Coonoor, explore Sim's Park and lush tea gardens, and visit Lamb's Rock and Dolphin's Nose before returning to Ooty.",
+      "stops": [
+        {
+          "stop_id": "stop_028_10",
+          "stop_order": 1,
+          "place_name": "Nilgiri Mountain Railway (Udhagamandalam to Coonoor)",
+          "place_type": "activity",
+          "description": "A 19-km metre-gauge heritage rail journey on the 1908 UNESCO World Heritage Nilgiri Mountain Railway, winding through eucalyptus woods, tunnels, and terraced tea estates between Ooty and Coonoor.",
+          "latitude": 11.4063,
+          "longitude": 76.6952,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour 5 minutes",
+          "travel_time_from_previous": "0 minutes (board at Udhagamandalam Railway Station on the 9:15 AM departure to Coonoor)",
+          "travel_mode": "Heritage train",
+          "suggested_activity": "Ride the 9:15 AM Udhagamandalam–Coonoor passenger train (arriving 10:20 AM) in First Class or Second Class for open-window views of Lovedale, Wellington, and Nilgiri tea hills.",
+          "entry_fee": 160,
+          "practical_notes": "Official Coonoor–Ooty fares are ₹160 (Second Class) and ₹365 (First Class); book via IRCTC up to 60 days ahead or queue early for limited unreserved counter tickets. Arrange a cab to meet you at Coonoor station."
+        },
+        {
+          "stop_id": "stop_028_11",
+          "stop_order": 2,
+          "place_name": "Sim's Park, Coonoor",
+          "place_type": "nature",
+          "description": "A 12-hectare terraced botanical park established in 1874 in Upper Coonoor, home to over 1,000 species of mature trees, a glasshouse, rose terraces, and a small boating pond.",
+          "latitude": 11.3563,
+          "longitude": 76.7981,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 to 1.5 hours",
+          "travel_time_from_previous": "15 minutes (approx. 3.5 km uphill from Coonoor Railway Station)",
+          "travel_mode": "Taxi or auto-rickshaw",
+          "suggested_activity": "Walk the shaded botanical trails past century-old conifers, camellias, and tree ferns, then have lunch in Coonoor.",
+          "entry_fee": 75,
+          "practical_notes": "Open daily 7:00 AM–6:30 PM; adult entry is ₹75 and children ₹40 (plus separate camera charges)."
+        },
+        {
+          "stop_id": "stop_028_12",
+          "stop_order": 3,
+          "place_name": "Lamb's Rock & Dolphin's Nose Viewpoints",
+          "place_type": "viewpoint",
+          "description": "Twin cliffside viewpoints set amid working tea estates roughly 8–12 km from Coonoor town, offering dramatic drops into the Coimbatore plains, Hulical Ravine, and distant views of Catherine Falls.",
+          "latitude": 11.3475,
+          "longitude": 76.832,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1.5 hours",
+          "travel_time_from_previous": "25 minutes (approx. 8 km from Sim's Park to Lamb's Rock, plus 10 minutes onward to Dolphin's Nose)",
+          "travel_mode": "Taxi",
+          "suggested_activity": "Stop first at Lamb's Rock for valley views, continue through emerald tea plantations to Dolphin's Nose, and drive back to Ooty (approx. 50 minutes / 21 km) by evening.",
+          "entry_fee": 30,
+          "practical_notes": "Nominal ₹30–₹40 viewpoint entry; visit before 3:30 PM as afternoon mist frequently obscures the ravine."
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "image_id": "img_028_01",
+      "destination_id": "dest_028",
+      "destination_slug": "ooty",
+      "image_type": "cover",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Botanical_Garden_ooty.jpg",
+      "local_image_path": "assets/images/places/img_028_01.jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Botanical_Garden_ooty.jpg",
+      "creator": "Mohammed Faris",
+      "license": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution_required": true
+    },
+    {
+      "image_id": "img_028_02",
+      "destination_id": "dest_028",
+      "destination_slug": "ooty",
+      "image_type": "attraction",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Nilgiri_Mountain_Railway.jpg",
+      "local_image_path": "assets/images/places/img_028_02.jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Nilgiri_Mountain_Railway.jpg",
+      "creator": "Nsmohan",
+      "license": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution_required": true
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "src_028_01",
+      "destination_id": "dest_028",
+      "destination_slug": "ooty",
+      "source_title": "Ooty | Udhagamandalam | Hill stations in Tamil Nadu",
+      "source_url": "https://www.tamilnadutourism.tn.gov.in/destinations/ooty",
+      "publisher": "Department of Tourism, Government of Tamil Nadu",
+      "source_type": "official",
+      "claims_supported": [
+        "Ooty (Udhagamandalam) overview as the Queen of Hill Stations in the Nilgiris",
+        "Major attractions including Government Botanical Garden (55 acres), Ooty Lake (1824), Pine Forest, Doddabetta, and Toy Train",
+        "Nearest airport (Coimbatore International Airport, ~88 km) and railway access"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_028_02",
+      "destination_id": "dest_028",
+      "destination_slug": "ooty",
+      "source_title": "Ooty - Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Ooty",
+      "publisher": "Wikipedia",
+      "source_type": "research",
+      "claims_supported": [
+        "Verified coordinates of Ooty town (11.41°N, 76.70°E) and elevation (2,240 m / 7,350 ft)",
+        "Geography within the Nilgiri Biosphere Reserve and distances to Doddabetta (10 km), Ooty Lake (65 acres), and Pykara Falls (19 km, 55 m and 61 m cascades)"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_028_03",
+      "destination_id": "dest_028",
+      "destination_slug": "ooty",
+      "source_title": "TN ePass - Nilgiris Vehicle E-Pass Portal",
+      "source_url": "https://tnepass.tn.gov.in/",
+      "publisher": "Government of Tamil Nadu",
+      "source_type": "government",
+      "claims_supported": [
+        "Mandatory e-Pass requirement for vehicles entering the Nilgiris",
+        "Kalhatti Ghat Road vehicular restriction (200 vehicles on weekdays, 500 on weekends, 10:00 AM–4:00 PM only)"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_028_04",
+      "destination_id": "dest_028",
+      "destination_slug": "ooty",
+      "source_title": "Ooty E-Pass 2026 — How to Apply, Price, Login, Status & Latest Rules",
+      "source_url": "https://ootymade.com/pages/how-to-apply-for-ooty-e-pass-online-latest-updates-news",
+      "publisher": "OotyMade",
+      "source_type": "tourism",
+      "claims_supported": [
+        "Year-round enforcement of free Nilgiris E-Pass for non-TN-43 vehicles via epass.tnega.org",
+        "Daily vehicle entry caps of 6,000 on weekdays and 8,000 on weekends"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_028_05",
+      "destination_id": "dest_028",
+      "destination_slug": "ooty",
+      "source_title": "Ooty Boat House 2026 — Ticket Price, Timings & Booking",
+      "source_url": "https://ootymade.com/blogs/ootymade/ooty-boat-house-lake-timings-ticket-price",
+      "publisher": "OotyMade",
+      "source_type": "tourism",
+      "claims_supported": [
+        "Ooty Boat House operating hours (9:00 AM–6:00 PM; boating until 5:30 PM)",
+        "Entry fees (₹20 Indian adults, ₹560 foreign nationals) and pedal/row/motorboat rental rates plus refundable security deposit policy"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_028_06",
+      "destination_id": "dest_028",
+      "destination_slug": "ooty",
+      "source_title": "Ooty Toy Train (Ticket Cost, Booking, Timings & Route)",
+      "source_url": "https://ootytourism.co.in/ooty-toy-train-mountain-railway",
+      "publisher": "Ooty Tourism",
+      "source_type": "tourism",
+      "claims_supported": [
+        "Nilgiri Mountain Railway 46-km route from Mettupalayam to Ooty via Coonoor",
+        "Daily Udhagamandalam–Coonoor train timetable including the 9:15 AM departure arriving Coonoor at 10:20 AM"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_028_07",
+      "destination_id": "dest_028",
+      "destination_slug": "ooty",
+      "source_title": "Botanical Gardens Ooty (Timings, Entry Fee & Entrance Ticket Cost)",
+      "source_url": "https://ootytourism.co.in/ooty-botanical-gardens",
+      "publisher": "Ooty Tourism",
+      "source_type": "tourism",
+      "claims_supported": [
+        "Government Botanical Garden five sections (Lower Garden, New Garden, Italian Garden, Conservatory, Nurseries) and 127 fern species",
+        "Operating hours (7:00 AM–6:30 PM) and camera fees (₹50 still, ₹100 video)"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_028_08",
+      "destination_id": "dest_028",
+      "destination_slug": "ooty",
+      "source_title": "Sim's Park Coonoor (Entry Fee, Timings, Images & Location)",
+      "source_url": "https://ootytourism.co.in/sims-park-coonoor",
+      "publisher": "Ooty Tourism",
+      "source_type": "tourism",
+      "claims_supported": [
+        "Sim's Park 12-hectare layout, operating hours (7:00 AM–6:30 PM), and entry fees (₹75 adults, ₹40 children)"
+      ],
+      "accessed_date": "2026-12-10"
+    }
+  ]
+}

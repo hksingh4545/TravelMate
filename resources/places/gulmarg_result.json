@@ -1,0 +1,406 @@
+{
+  "destination": {
+    "destination_id": "dest_010",
+    "destination_slug": "gulmarg",
+    "destination_name": "Gulmarg",
+    "state_or_ut": "Jammu and Kashmir",
+    "country": "India",
+    "region": "North India",
+    "short_description": "A bowl-shaped alpine meadow and premier Himalayan ski resort at 2,650 metres in Jammu and Kashmir's Baramulla district, renowned for the Gulmarg Gondola, Apharwat Peak, and wildflower pastures.",
+    "description": "Gulmarg—meaning 'Meadow of Flowers' in Kashmiri and originally known as Gaurimarg—lies in a cup-shaped valley of the Pir Panjal Range at around 2,650 metres elevation in Baramulla district, about 50–56 km southwest of Srinagar. Established as a summer resort in 1927 and now one of Asia's best-known winter sports hubs, it pairs snow-covered slopes and powder skiing from December to March with lush green meadows, a historic 18-hole golf course, Victorian-era St. Mary's Church, Maharani Temple, and two-phase cable car access up to Kongdoori and Apharwat Peak.",
+    "best_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      9,
+      10,
+      12
+    ],
+    "recommended_days": 3,
+    "best_time_to_visit": "December to March is prime winter season for heavy snowfall, skiing, snowboarding, and snow activities (-8°C to 5°C), while April to June brings blooming wildflower meadows and pleasant daytime weather (15°C–25°C) ideal for sightseeing, golf, and alpine walks. September to November offers crisp autumn air and clear Himalayan views; July and August bring monsoon showers and occasional cloud cover, though the valley stays lush.",
+    "known_for": [
+      "Gulmarg Gondola (one of the world's highest two-phase passenger cable cars)",
+      "Powder skiing, snowboarding, and winter snow sports (December–March)",
+      "Apharwat Peak and seasonal high-altitude Alpather Lake",
+      "Lush summer wildflower meadows and the 18-hole Gulmarg Golf Course",
+      "Victorian-era St. Mary's Church and historic Maharani (Shiv) Temple",
+      "Proximity to Tangmarg and frozen/cascading Drung Waterfall"
+    ],
+    "travel_tips": [
+      "Book Gulmarg Gondola Phase 1 and Phase 2 e-tickets online in advance via the official Jammu & Kashmir Cable Car Corporation portal (jammukashmircablecar.com) and carry a valid photo ID; verify live operational status before travel.",
+      "Outside commercial vehicles from Srinagar are generally restricted from local sightseeing loops inside Gulmarg; visitors either hire a local union cab or pony, or park/transfer at Tangmarg (10–13 km below) during heavy winter snow when 4x4/chained vehicles are mandatory.",
+      "Confirm all pony ride and sledge charges against the official displayed Jammu & Kashmir Tourism rate board before starting to avoid overcharging.",
+      "Acclimatize gradually before riding Phase 2 of the Gondola toward Apharwat Peak (nearly 4,000 m), and carry layered thermals, windproof jackets, UV sunglasses, sunscreen, and waterproof footwear year-round.",
+      "Obtain prior local police permission at Gulmarg Police Station if planning to visit restricted border-proximate sectors such as Buta Pathri."
+    ],
+    "latitude": 34.05,
+    "longitude": 74.38,
+    "coordinate_verified": true
+  },
+  "cost_estimate": {
+    "destination_id": "dest_010",
+    "destination_slug": "gulmarg",
+    "currency": "INR",
+    "cost_basis": "Estimated per-person costs in INR for a 3-day / 2-night trip to Gulmarg assuming 2 adults sharing a double room and splitting local cab transfers. Budget tier uses basic guesthouses/hotels in Tangmarg or budget lodges near Gulmarg (INR 2,200/night per room), local dhabas, shared Tangmarg–Gulmarg taxis, and Phase 1 Gondola. Moderate tier uses 3-star Gulmarg hotels (INR 6,500/night per room), casual restaurants, a shared private local union sightseeing cab, and Phase 1 + Phase 2 Gondola tickets. Premium tier uses luxury mountain resorts in Gulmarg (INR 22,000/night per room), resort dining, dedicated private chained/4x4 transfers, Phase 1 + Phase 2 Gondola, and guided snow/pony experiences. Excludes intercity travel to/from Srinagar; peak winter (late Dec–Feb) and May–June holiday tariffs can rise 25%–50%.",
+    "traveller_count": 2,
+    "recommended_days": 3,
+    "budget": {
+      "accommodation": 2200,
+      "food": 1500,
+      "local_transport": 1200,
+      "activities_and_entry_fees": 1000,
+      "miscellaneous": 400,
+      "total_per_person": 6300
+    },
+    "moderate": {
+      "accommodation": 6500,
+      "food": 3300,
+      "local_transport": 2500,
+      "activities_and_entry_fees": 2200,
+      "miscellaneous": 800,
+      "total_per_person": 15300
+    },
+    "premium": {
+      "accommodation": 22000,
+      "food": 7500,
+      "local_transport": 5500,
+      "activities_and_entry_fees": 5000,
+      "miscellaneous": 2000,
+      "total_per_person": 42000
+    }
+  },
+  "itinerary_template": {
+    "itinerary_id": "itin_010_3d",
+    "destination_id": "dest_010",
+    "destination_slug": "gulmarg",
+    "template_name": "Classic Gulmarg Meadows, Gondola & Drung Waterfall 3-Day Getaway",
+    "duration_days": 3,
+    "overview": "A well-paced 3-day itinerary covering Drung Waterfall on the Tangmarg ascent, central Gulmarg's heritage churches, temples, and golf course meadows, a full morning ascending the two-phase Gulmarg Gondola to Kongdoori and Apharwat Peak, and an offbeat meadow walk to Strawberry Valley before departure.",
+    "route_summary": "Day 1: Tangmarg & Drung Waterfall -> Gulmarg Meadows, Maharani Temple & St. Mary's Church -> Day 2: Gulmarg Gondola Phase 1 (Kongdoori) & Phase 2 (Apharwat Peak) -> Gulmarg Golf Course -> Day 3: Strawberry Valley & Outer Circle Walk -> Departure via Tangmarg",
+    "suitable_for": [
+      "Couples",
+      "Families",
+      "Winter sports and snow enthusiasts",
+      "Nature lovers",
+      "First-time visitors"
+    ],
+    "difficulty_level": "Easy"
+  },
+  "itinerary_days": [
+    {
+      "itinerary_day_id": "day_010_01",
+      "itinerary_id": "itin_010_3d",
+      "destination_id": "dest_010",
+      "destination_slug": "gulmarg",
+      "day_number": 1,
+      "day_title": "Tangmarg Ascent, Drung Waterfall & Gulmarg Meadow Landmarks",
+      "day_description": "Stop at Drung Waterfall near Tangmarg while ascending from Srinagar, check into your Gulmarg hotel, and explore the iconic meadow landmarks on foot.",
+      "stops": [
+        {
+          "stop_id": "stop_010_01",
+          "stop_order": 1,
+          "place_name": "Drung Waterfall (Tangmarg)",
+          "place_type": "nature",
+          "description": "A dramatic cascade fed by mountain glaciers near Tangmarg on the Ferozpur stream that turns into towering icicle formations during peak winter.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "45 minutes",
+          "travel_time_from_previous": "15 minutes from Tangmarg town",
+          "travel_mode": "Local union taxi or ATV",
+          "suggested_activity": "Walk down to the stream viewpoint for photography and hot Kashmiri kahwa from streamside stalls.",
+          "entry_fee": 0,
+          "practical_notes": "Rocky paths near the falls become slippery in winter ice; wear shoes with strong grip and confirm local union cab fare from Tangmarg beforehand."
+        },
+        {
+          "stop_id": "stop_010_02",
+          "stop_order": 2,
+          "place_name": "Gulmarg Main Meadow & Market",
+          "place_type": "nature",
+          "description": "The central bowl-shaped alpine meadow framed by conifer-clad Pir Panjal slopes, serving as Gulmarg's walking, pony-riding, and snow-play hub.",
+          "latitude": 34.05,
+          "longitude": 74.38,
+          "coordinate_verified": true,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "30 minutes",
+          "travel_mode": "Taxi (4x4/chained in winter)",
+          "suggested_activity": "Check in, take an introductory walk across the open meadow, and enjoy a warm Kashmiri lunch.",
+          "entry_fee": 0,
+          "practical_notes": "Outside cabs drop guests at hotel zones; use walking paths or rate-board-approved ponies for short meadow circuits."
+        },
+        {
+          "stop_id": "stop_010_03",
+          "stop_order": 3,
+          "place_name": "Maharani Temple (Shiv Mandir)",
+          "place_type": "temple",
+          "description": "A picturesque red-roofed hillock temple built in 1915 during Dogra rule, visible from across the Gulmarg meadows.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "30 minutes",
+          "travel_time_from_previous": "10 minutes",
+          "travel_mode": "Walk",
+          "suggested_activity": "Climb the short steps to the temple courtyard for panoramic views over the golf course and bowl.",
+          "entry_fee": 0,
+          "practical_notes": "Generally open 6:00 AM to 9:00 PM; remove footwear before entering the shrine."
+        },
+        {
+          "stop_id": "stop_010_04",
+          "stop_order": 4,
+          "place_name": "St. Mary's Church",
+          "place_type": "attraction",
+          "description": "A grey-stone Victorian-era church built in the early 20th century with stained-glass windows and steep wooden roofs set quietly beside the meadow.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "30 minutes",
+          "travel_time_from_previous": "10 minutes",
+          "travel_mode": "Walk",
+          "suggested_activity": "Admire the heritage stone-and-timber architecture surrounded by pine groves in late afternoon light.",
+          "entry_fee": 0,
+          "practical_notes": "Reached via a short footpath across the golf course meadow; interior access depends on caretaker hours."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_010_02",
+      "itinerary_id": "itin_010_3d",
+      "destination_id": "dest_010",
+      "destination_slug": "gulmarg",
+      "day_number": 2,
+      "day_title": "Gulmarg Gondola to Kongdoori & Apharwat Peak",
+      "day_description": "Dedicate the morning to riding both phases of the Gulmarg Gondola for high-altitude Himalayan views and snow activities, followed by a relaxed afternoon around the historic golf course.",
+      "stops": [
+        {
+          "stop_id": "stop_010_05",
+          "stop_order": 1,
+          "place_name": "Gulmarg Gondola Base Station to Kongdoori (Phase 1)",
+          "place_type": "activity",
+          "description": "First stage of the Jammu & Kashmir Cable Car Corporation gondola lifting passengers over pine forests to the bowl-shaped Kongdoori station.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour 30 minutes",
+          "travel_time_from_previous": "10 minutes from central hotels",
+          "travel_mode": "Walk or local taxi",
+          "suggested_activity": "Board an early forenoon cabin to Kongdoori for valley views, beginner ski slopes, or snow play.",
+          "entry_fee": 800,
+          "practical_notes": "Reported 2026 Phase 1 round-trip ticket is ~INR 800–810 per person (book online at jammukashmircablecar.com); boarding starts around 8:30 AM and operations are weather- and safety-clearance dependent."
+        },
+        {
+          "stop_id": "stop_010_06",
+          "stop_order": 2,
+          "place_name": "Apharwat Peak Ridge Station (Gondola Phase 2)",
+          "place_type": "viewpoint",
+          "description": "High-altitude upper gondola terminal near 3,980–4,200 m on the shoulder of Apharwat Peak, offering sweeping vistas of the Pir Panjal and Greater Himalayan peaks.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour 30 minutes",
+          "travel_time_from_previous": "15 minutes",
+          "travel_mode": "Cable car (Gondola Phase 2)",
+          "suggested_activity": "Take in 360-degree Himalayan views, snowfields, and (in summer, for fit hikers) views toward the Alpather Lake trail.",
+          "entry_fee": 1000,
+          "practical_notes": "Reported 2026 Phase 2 round-trip ticket is ~INR 1,000–1,010 per person (requires valid Phase 1 ticket); thin air and sub-zero winds are common, so limit exertion and dress warmly."
+        },
+        {
+          "stop_id": "stop_010_07",
+          "stop_order": 3,
+          "place_name": "Gulmarg Golf Course",
+          "place_type": "attraction",
+          "description": "Historic 18-hole golf course originally established in 1904 at 2,650 m, ranking among the world's highest green golf courses during summer and transforming into a ski field in winter.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "25 minutes (including return Gondola descent)",
+          "travel_mode": "Cable car and walk",
+          "suggested_activity": "Stroll along the perimeter path and historic clubhouse grounds in the late afternoon.",
+          "entry_fee": null,
+          "practical_notes": "Playable golf season runs April to October; green fees and club rentals apply separately for golfers."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_010_03",
+      "itinerary_id": "itin_010_3d",
+      "destination_id": "dest_010",
+      "destination_slug": "gulmarg",
+      "day_number": 3,
+      "day_title": "Strawberry Valley, Outer Circle Walk & Departure",
+      "day_description": "Spend a peaceful final morning exploring Gulmarg's quieter pine-fringed meadows along Alva Farm Road and the Outer Circle Walk before descending to Tangmarg and Srinagar.",
+      "stops": [
+        {
+          "stop_id": "stop_010_08",
+          "stop_order": 1,
+          "place_name": "Strawberry Valley",
+          "place_type": "nature",
+          "description": "A tranquil undulating alpine meadow and strawberry farm tucked behind deodar woods along Alva Farm Road, away from the Gondola crowds.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour 30 minutes",
+          "travel_time_from_previous": "15 minutes from Gulmarg Market",
+          "travel_mode": "Local union taxi, pony, or 40-minute walk",
+          "suggested_activity": "Enjoy a quiet morning nature walk, landscape photography, and fresh seasonal berries in late spring/summer.",
+          "entry_fee": 0,
+          "practical_notes": "Covered under snow in winter; in summer, follow displayed local union rates if hiring a pony or cab."
+        },
+        {
+          "stop_id": "stop_010_09",
+          "stop_order": 2,
+          "place_name": "Gulmarg Outer Circle Walk",
+          "place_type": "nature",
+          "description": "A scenic pine-shaded loop road encircling the Gulmarg valley with views of Nanga Parbat on clear mornings and tranquil forest glades.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "10 minutes",
+          "travel_mode": "Walk",
+          "suggested_activity": "Walk a 2–3 km stretch of the forest loop before returning to check out and depart down toward Tangmarg (20–25 mins) and Srinagar (1.5–2 hours).",
+          "entry_fee": 0,
+          "practical_notes": "Ideal before noon when mountain skies are clearest; allow extra buffer time for afternoon traffic near Tangmarg and Srinagar."
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "image_id": "img_010_01",
+      "destination_id": "dest_010",
+      "destination_slug": "gulmarg",
+      "image_type": "Cover",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Gulmarg_hill_Station.jpg",
+      "local_image_path": "assets/images/places/img_010_01.jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Gulmarg_hill_Station.jpg",
+      "creator": "Poet Shankar Gurjar",
+      "license": "Creative Commons Attribution-Share Alike 4.0 International",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution_required": true
+    },
+    {
+      "image_id": "img_010_02",
+      "destination_id": "dest_010",
+      "destination_slug": "gulmarg",
+      "image_type": "attraction",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Gulmarg.JPG",
+      "local_image_path": "assets/images/places/img_010_02.jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Gulmarg.JPG",
+      "creator": "Codik",
+      "license": "Creative Commons Attribution-Share Alike 3.0 Unported",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "attribution_required": true
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "src_010_01",
+      "destination_id": "dest_010",
+      "destination_slug": "gulmarg",
+      "source_title": "Gulmarg - Directorate of Tourism Kashmir",
+      "source_url": "https://kashmirtourismofficial.com/gulmarg.html",
+      "publisher": "Directorate of Tourism, Jammu & Kashmir",
+      "source_type": "official",
+      "claims_supported": [
+        "Base altitude (2,650 m), distance from Srinagar (51 km), seasonal temperature ranges, and best seasons",
+        "Major attractions including Gulmarg Gondola (Phase 1 Kongdoori and Phase 2 Apharwat), skiing season (December–March), 18-hole Gulmarg Golf Course (established 1904, open April–October), and Alpather Lake"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_010_02",
+      "destination_id": "dest_010",
+      "destination_slug": "gulmarg",
+      "source_title": "Gulmarg | Official website of District Baramulla | India",
+      "source_url": "https://baramulla.nic.in/tourist-place/gulmarg/",
+      "publisher": "District Administration Baramulla, Government of Jammu & Kashmir",
+      "source_type": "government",
+      "claims_supported": [
+        "Historical etymology ('Gaurimarg' renamed by Yousuf Shah Chak), location in Baramulla district, and road/airport connectivity via Srinagar"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_010_03",
+      "destination_id": "dest_010",
+      "destination_slug": "gulmarg",
+      "source_title": "Gulmarg - Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Gulmarg",
+      "publisher": "Wikipedia",
+      "source_type": "research",
+      "claims_supported": [
+        "Verified coordinates (34.05°N, 74.38°E), Pir Panjal Range geography, and Gulmarg Wildlife Sanctuary context"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_010_04",
+      "destination_id": "dest_010",
+      "destination_slug": "gulmarg",
+      "source_title": "Jammu & Kashmir Cable Car Corporation - Gulmarg Gondola",
+      "source_url": "https://www.jammukashmircablecar.com/",
+      "publisher": "Jammu & Kashmir Cable Car Corporation (JKCCC)",
+      "source_type": "official",
+      "claims_supported": [
+        "Official Gondola boarding schedule (8:30 AM Phase 1, 9:15 AM Phase 2), online ticket booking portal, and JK Tourism Gulmarg service rate-list requirement"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_010_05",
+      "destination_id": "dest_010",
+      "destination_slug": "gulmarg",
+      "source_title": "Gulmarg Gondola Phase 1 vs Phase 2: 2026 Guide",
+      "source_url": "https://www.xogul.in/post/gulmarg-gondola-phase-1-vs-phase-2",
+      "publisher": "XOGUL",
+      "source_type": "publication",
+      "claims_supported": [
+        "Reported 2026 adult ticket rates (~INR 800–810 for Phase 1 and ~INR 1,000–1,010 for Phase 2)"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_010_06",
+      "destination_id": "dest_010",
+      "destination_slug": "gulmarg",
+      "source_title": "Places to Visit in Gulmarg - Info on Gulmarg Tourist Places",
+      "source_url": "https://www.thomascook.in/india-tourism/gulmarg-tourism/places-to-visit-in-gulmarg",
+      "publisher": "Thomas Cook India",
+      "source_type": "tourism",
+      "claims_supported": [
+        "Details on Maharani Temple (1915), St. Mary's Church, Strawberry Valley, Drung Waterfall, and Outer Circle Walk"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_010_07",
+      "destination_id": "dest_010",
+      "destination_slug": "gulmarg",
+      "source_title": "File:Gulmarg hill Station.jpg - Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gulmarg_hill_Station.jpg",
+      "publisher": "Wikimedia Commons",
+      "source_type": "research",
+      "claims_supported": [
+        "Verification of cover image creator (Poet Shankar Gurjar) and CC BY-SA 4.0 license"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_010_08",
+      "destination_id": "dest_010",
+      "destination_slug": "gulmarg",
+      "source_title": "File:Gulmarg.JPG - Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gulmarg.JPG",
+      "publisher": "Wikimedia Commons",
+      "source_type": "research",
+      "claims_supported": [
+        "Verification of Gulmarg ski-lift/piste image creator (Codik) and CC BY-SA 3.0 license"
+      ],
+      "accessed_date": "2026-12-10"
+    }
+  ]
+}

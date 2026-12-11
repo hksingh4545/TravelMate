@@ -1,0 +1,362 @@
+{
+  "destination": {
+    "destination_id": "dest_053",
+    "destination_slug": "kanha-national-park",
+    "destination_name": "Kanha National Park",
+    "state_or_ut": "Madhya Pradesh",
+    "country": "India",
+    "region": "Central India",
+    "short_description": "Madhya Pradesh's largest national park and Project Tiger reserve in the Maikal hills of the Satpura range, renowned for dense sal forests, grassy meadows, Bengal tigers, and the revival of the hard-ground barasingha.",
+    "description": "Kanha National Park, officially known as Kanha Tiger Reserve (and historically Kanha-Kisli National Park), spans a 940 sq. km core area across Mandla and Balaghat districts in the Maikal range of Madhya Pradesh, surrounded by a 1,067 sq. km buffer zone and the adjoining 110.74 sq. km Phen Wildlife Sanctuary. Created as a wildlife sanctuary in 1933, upgraded to a national park in 1955, and designated among the original Project Tiger reserves in 1973, Kanha is world-famous for saving the endemic hard-ground barasingha (swamp deer)—now the reserve's official mascot, Bhoorsingh—from near extinction. Its sweeping sal and bamboo forests, open meadows (maidans), and riverine valleys sustain Bengal tigers, Indian leopards, dholes (wild dogs), gaur, sloth bears, and over 300 bird species across four core safari zones (Kanha, Kisli, Mukki, and Sarhi) and four buffer zones (Khatia, Khapa, Sijhora, and Phen).",
+    "best_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "recommended_days": 3,
+    "best_time_to_visit": "Core safari zones open from October 1 to June 30 (closed during the monsoon from July 1 to September 30, though select buffer zones operate year-round). October to March offers crisp winter mornings (4°C to 25°C) and lush post-monsoon greenery ideal for birding and comfortable game drives, while April to June brings hot summer days (up to 42°C) that concentrate tigers and barasingha around shrinking waterholes.",
+    "known_for": [
+      "Bengal tiger safaris across Kanha, Kisli, Mukki, and Sarhi core zones",
+      "Conservation success of the endemic hard-ground barasingha (swamp deer)",
+      "Expansive sal (Shorea robusta) forests and open grassy meadows",
+      "Bamni Dadar (Sunset Point) panoramic forest viewpoint",
+      "Kanha Museum and Tribal Museum in Baherakhar showcasing Baiga and Gond heritage",
+      "Buffer-zone nature trails, night safaris, and birdwatching along the Banjar River"
+    ],
+    "travel_tips": [
+      "Book core-zone jeep permits online via forest.mponline.gov.in as soon as the 120-day booking window opens at 11:00 AM daily; vehicle hire and mandatory forest guide fees are paid separately at the entry gate.",
+      "Do not schedule an afternoon core safari on Wednesdays, as all Madhya Pradesh tiger reserve core zones remain closed every Wednesday afternoon (and full-day on Holi and Diwali); buffer zones remain open.",
+      "Book accommodation near your assigned entry gate—Khatia Gate (Mandla side, closest to Jabalpur) serves Kisli, Kanha, Sarhi, and Khatia buffer, while Mukki Gate (Balaghat side, convenient from Nagpur/Raipur) serves Mukki, Kanha, and Khapa buffer.",
+      "Carry the exact original government photo ID entered during online permit registration, and pack layered winter woollens or windproof jackets for open-Gypsy morning drives between November and February.",
+      "Reach your entry gate at least 30 to 45 minutes before the scheduled morning entry slot (5:30 AM to 6:20 AM depending on the month) for permit verification and Gypsy allotment."
+    ],
+    "latitude": 22.2275,
+    "longitude": 80.645,
+    "coordinate_verified": true
+  },
+  "cost_estimate": {
+    "destination_id": "dest_053",
+    "destination_slug": "kanha-national-park",
+    "currency": "INR",
+    "cost_basis": "Estimated per-person costs for a 3-day / 2-night trip based on 2 adults sharing a double room near Khatia or Mukki gate, completing 3 jeep safaris (2 core + 1 buffer) plus local gate transfers. Official 2026 MP Forest Department core-zone permits are INR 2,640 (weekday) to INR 3,300 (weekend/premium) per full 6-seater vehicle (or INR 440–550 per single seat), plus INR 50 portal charge, separate open-Gypsy hire (estimated INR 3,000–4,000 per round), and mandatory forest guide fee (estimated INR 600 per round). Budget tier assumes single-seat/shared safari seats and budget guesthouses; moderate and premium tiers assume private 6-seater Gypsy hire split between 2 travellers and mid-range or luxury jungle lodges.",
+    "traveller_count": 2,
+    "recommended_days": 3,
+    "budget": {
+      "accommodation": 1600,
+      "food": 1200,
+      "local_transport": 800,
+      "activities_and_entry_fees": 3900,
+      "miscellaneous": 500,
+      "total_per_person": 8000
+    },
+    "moderate": {
+      "accommodation": 5000,
+      "food": 2500,
+      "local_transport": 1500,
+      "activities_and_entry_fees": 9500,
+      "miscellaneous": 1000,
+      "total_per_person": 19500
+    },
+    "premium": {
+      "accommodation": 16000,
+      "food": 5500,
+      "local_transport": 3000,
+      "activities_and_entry_fees": 12500,
+      "miscellaneous": 2000,
+      "total_per_person": 39000
+    }
+  },
+  "itinerary_template": {
+    "itinerary_id": "itin_053_3d",
+    "destination_id": "dest_053",
+    "destination_slug": "kanha-national-park",
+    "template_name": "3-Day Kanha Core & Buffer Safari and Tribal Heritage Circuit",
+    "duration_days": 3,
+    "overview": "A realistic three-day wildlife and cultural circuit combining morning and afternoon jeep safaris across Kanha's premier core zones (Kisli, Kanha, and Mukki) with buffer-zone nature walks, sunset viewpoints, and Baiga-Gond tribal heritage stops.",
+    "route_summary": "Day 1: Khatia Gate & Interpretation Centre -> Khatia Buffer Zone Afternoon Safari -> Local Gond & Baiga Cultural Evening. Day 2: Kisli & Kanha Core Zone Morning Safari (with Kanha Museum & Bamni Dadar) -> Banjar River Buffer Nature Walk. Day 3: Mukki Core Zone Morning Safari -> Tribal Museum at Baherakhar -> Return / Departure.",
+    "suitable_for": [
+      "Wildlife enthusiasts and photographers",
+      "Nature lovers and birdwatchers",
+      "Families with children",
+      "Weekend travellers from Jabalpur, Nagpur, and Raipur"
+    ],
+    "difficulty_level": "Easy"
+  },
+  "itinerary_days": [
+    {
+      "itinerary_day_id": "day_053_01",
+      "itinerary_id": "itin_053_3d",
+      "destination_id": "dest_053",
+      "destination_slug": "kanha-national-park",
+      "day_number": 1,
+      "day_title": "Arrival at Khatia Gate & Khatia Buffer Zone Safari",
+      "day_description": "Check in near Khatia Gate on the Mandla side, get oriented at the forest interpretation centre, and head out for an afternoon game drive in the expansive Khatia buffer forest before an evening cultural performance.",
+      "stops": [
+        {
+          "stop_id": "stop_053_01",
+          "stop_order": 1,
+          "place_name": "Khatia Gate & Interpretation Centre",
+          "place_type": "attraction",
+          "description": "Primary western entry gateway to Kanha Tiger Reserve in Mandla district, featuring a forest interpretation centre introducing Kanha's ecology, tiger conservation history, and safari guidelines.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "45 minutes",
+          "travel_time_from_previous": "0 mins (starting point near Khatia lodges)",
+          "travel_mode": "Walk / Local Cab",
+          "suggested_activity": "Review trail maps, inspect wildlife exhibits at the Khatia Interpretation Centre, and complete permit verification for the afternoon safari.",
+          "entry_fee": 0,
+          "practical_notes": "Most lodges in Khatia village lie within 1 to 3 km of the gate. Carry original government photo IDs for all travellers."
+        },
+        {
+          "stop_id": "stop_053_02",
+          "stop_order": 2,
+          "place_name": "Khatia Buffer Zone Afternoon Jeep Safari",
+          "place_type": "nature",
+          "description": "Kanha's largest buffer zone spanning 357 sq. km of mixed deciduous and sal woodland bordering the core reserve, known for leopard, sloth bear, jackal, wild boar, and woodland bird sightings.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "3 hours",
+          "travel_time_from_previous": "5 minutes",
+          "travel_mode": "Open Safari Gypsy",
+          "suggested_activity": "Take a guided evening open-Gypsy drive along forested buffer tracks and waterholes.",
+          "entry_fee": null,
+          "practical_notes": "Evening entry runs 3:00 PM to 6:00/6:30 PM (3:30 PM to 7:00 PM in Apr–Jun). Buffer safaris remain open even on Wednesday afternoons when core zones close; permit + Gypsy + guide total roughly INR 4,500–6,500 per vehicle."
+        },
+        {
+          "stop_id": "stop_053_03",
+          "stop_order": 3,
+          "place_name": "Khatia Village Baiga & Gond Cultural Evening",
+          "place_type": "activity",
+          "description": "Community-led evening folk dance and storytelling session showcasing the traditional Karma and Saila dances of the indigenous Baiga and Gond communities of the Maikal hills.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1.5 hours",
+          "travel_time_from_previous": "10 minutes",
+          "travel_mode": "Local Cab / Resort Transfer",
+          "suggested_activity": "Watch traditional Baiga folk music and dance and browse local Gond paintings and bamboo crafts.",
+          "entry_fee": null,
+          "practical_notes": "Typically hosted at eco-resorts or village community venues around Khatia between 7:00 PM and 8:30 PM; often included in resort stays or priced around INR 200–400 per person."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_053_02",
+      "itinerary_id": "itin_053_3d",
+      "destination_id": "dest_053",
+      "destination_slug": "kanha-national-park",
+      "day_number": 2,
+      "day_title": "Kisli & Kanha Core Zone Safari, Kanha Museum & Banjar River Walk",
+      "day_description": "Start before dawn for a flagship core-zone safari through the sal forests and open meadows of Kisli and Kanha, stopping inside the park at Kanha Museum and Bamni Dadar viewpoint, followed by a peaceful afternoon riverside nature walk.",
+      "stops": [
+        {
+          "stop_id": "stop_053_04",
+          "stop_order": 1,
+          "place_name": "Kisli & Kanha Core Zone Morning Safari",
+          "place_type": "nature",
+          "description": "Heart of Kanha Tiger Reserve comprising towering sal groves, Nakti Ghati Anicut, and expansive grasslands where Bengal tigers, hard-ground barasingha, gaur, and dholes are most frequently sighted.",
+          "latitude": 22.2275,
+          "longitude": 80.645,
+          "coordinate_verified": true,
+          "estimated_visit_duration": "4.5 hours",
+          "travel_time_from_previous": "10 minutes",
+          "travel_mode": "Open Safari Gypsy",
+          "suggested_activity": "Track tiger alarm calls at dawn across Kanha meadows and stop at designated rest points during the morning round.",
+          "entry_fee": 2640,
+          "practical_notes": "Official 2026 Indian core-zone vehicle permit is INR 2,640 on weekdays and INR 3,300 on weekends (plus INR 50 portal fee), excluding Gypsy hire (INR 3,000–4,000) and mandatory guide (INR 600). Morning entry opens 5:30–6:20 AM by season."
+        },
+        {
+          "stop_id": "stop_053_05",
+          "stop_order": 2,
+          "place_name": "Kanha Museum & Bamni Dadar Viewpoint (Inside Core Zone)",
+          "place_type": "museum",
+          "description": "Forest Department natural history museum inside the Kanha core zone displaying wildlife skeletons, park history, and conservation archives, paired with the elevated Bamni Dadar plateau overlooking the forest canopy.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "45 minutes",
+          "travel_time_from_previous": "0 mins (visited during the morning core safari round)",
+          "travel_mode": "Open Safari Gypsy",
+          "suggested_activity": "Stretch your legs during the mid-safari breakfast break at Kanha Museum and scan the meadows below Bamni Dadar for sambar, barking deer, and raptors.",
+          "entry_fee": 0,
+          "practical_notes": "Accessible only with a valid core-zone safari permit; this is one of the few designated zones inside the core forest where visitors may step out of the Gypsy."
+        },
+        {
+          "stop_id": "stop_053_06",
+          "stop_order": 3,
+          "place_name": "Banjar River Buffer Nature & Birding Trail",
+          "place_type": "nature",
+          "description": "Guided walking trail along the riparian corridor of the Banjar River on the park's buffer fringe, ideal for spotting kingfishers, orioles, raptors, and medicinal forest flora on foot.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "2 hours",
+          "travel_time_from_previous": "25 minutes (from Khatia Gate exit)",
+          "travel_mode": "Local Cab + Guided Walk",
+          "suggested_activity": "Take a slow afternoon guided birdwatching and botany walk along the Banjar riverbank.",
+          "entry_fee": null,
+          "practical_notes": "Organized through local forest committees (such as the Bamhni village committee) or resort naturalists; wear muted earth-toned clothing and walking shoes."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_053_03",
+      "itinerary_id": "itin_053_3d",
+      "destination_id": "dest_053",
+      "destination_slug": "kanha-national-park",
+      "day_number": 3,
+      "day_title": "Mukki Core Zone Safari & Baherakhar Tribal Museum",
+      "day_description": "Experience the dense southern bamboo forests and waterholes of Mukki Zone on your final morning game drive, followed by a visit to the Baiga and Gond Tribal Museum near Mukki before onward departure.",
+      "stops": [
+        {
+          "stop_id": "stop_053_07",
+          "stop_order": 1,
+          "place_name": "Mukki Core Zone Morning Jeep Safari",
+          "place_type": "nature",
+          "description": "Southern core safari zone in Balaghat district celebrated for lush bamboo-mixed forests, perennial waterholes, high tiger density, sloth bears, and hard-ground barasingha herds.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "5 hours",
+          "travel_time_from_previous": "1 hour 15 minutes (from Khatia to Mukki Gate, or 10 minutes if staying at Mukki)",
+          "travel_mode": "Local Cab + Open Safari Gypsy",
+          "suggested_activity": "Explore Mukki's Babathenga and Sondar meadows on a morning core-zone game drive.",
+          "entry_fee": 2640,
+          "practical_notes": "To avoid an early 4:30 AM transfer from Khatia, consider staying Night 2 near Mukki Gate or booking Mukki Zone entry from Khatia Gate if permitted on your ticket. Same core permit tariff (INR 2,640 weekday / INR 3,300 weekend per vehicle)."
+        },
+        {
+          "stop_id": "stop_053_08",
+          "stop_order": 2,
+          "place_name": "Tribal Museum, Baherakhar (Near Mukki Gate)",
+          "place_type": "museum",
+          "description": "Community-focused ethnographic museum near Mukki Gate established with support from The Corbett Foundation, preserving traditional Baiga and Gond artefacts, agricultural tools, jewellery, and wall art.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "15 minutes",
+          "travel_mode": "Local Cab",
+          "suggested_activity": "Tour the curated Baiga and Gond cultural galleries and pick up authentic local handicrafts before departing toward Jabalpur, Nagpur, or Raipur.",
+          "entry_fee": null,
+          "practical_notes": "Located on the Mukki-Baihar road; ideal final stop after brunch before the 3.5 to 5-hour road transfer to Jabalpur (160 km) or Nagpur (270 km)."
+        }
+      ]
+    }
+  ],
+  "images": [
+      {
+          "image_id": "img_053_01",
+          "destination_id": "dest_053",
+          "destination_slug": "kanha-national-park",
+          "image_type": "destination",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Tiger_in_Kanha_national_park.jpg",
+          "local_image_path": "assets/images/places/img_053_01.jpg",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File:Tiger_in_Kanha_national_park.jpg",
+          "creator": "Kalyan Varma",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "attribution_required": true
+      }
+  ],
+  "sources": [
+    {
+      "source_id": "src_053_01",
+      "destination_id": "dest_053",
+      "destination_slug": "kanha-national-park",
+      "source_title": "Kanha Tiger Reserve - MP Forest eBrochure",
+      "source_url": "https://forest.mponline.gov.in/eBrochure/eBrochureDetailsV2.aspx?parkid=2",
+      "publisher": "Madhya Pradesh Forest Department (MPOnline)",
+      "source_type": "government",
+      "claims_supported": [
+        "Official list of 4 core zones (Kanha, Kisli, Mukki, Sarhi), 3 buffer zones (Khatia, Khapa, Sijhora), and Phen Sanctuary, daily vehicle carrying capacities, entry gates, and forest rest house contact details."
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_053_02",
+      "destination_id": "dest_053",
+      "destination_slug": "kanha-national-park",
+      "source_title": "Forest Department Madhya Pradesh - Safari Booking Portal & Timings",
+      "source_url": "https://forest.mponline.gov.in/",
+      "publisher": "Madhya Pradesh Forest Department",
+      "source_type": "government",
+      "claims_supported": [
+        "Official park entry and exit timings effective October 2026 across seasonal brackets (Oct–Nov, Dec–Jan, Feb–Mar, Apr–Jun) and re-ticket permit booking rules."
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_053_03",
+      "destination_id": "dest_053",
+      "destination_slug": "kanha-national-park",
+      "source_title": "Kanha Tiger Reserve - Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Kanha_Tiger_Reserve",
+      "publisher": "Wikipedia",
+      "source_type": "research",
+      "claims_supported": [
+        "Verified geographic coordinates (22°13'39\"N 80°38'42\"E / 22.2275, 80.645), 940 sq. km core area and 1,067 sq. km buffer zone across Mandla and Balaghat districts, 1933/1955/1973 gazette milestones, sal forest flora, and Bhoorsingh the Barasingha mascot."
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_053_04",
+      "destination_id": "dest_053",
+      "destination_slug": "kanha-national-park",
+      "source_title": "Kanha National Park & Tiger Reserve | Jungle Safari",
+      "source_url": "https://www.mptourism.com/destination-kanha-national-park.php",
+      "publisher": "Madhya Pradesh Tourism Development Corporation (MP Tourism)",
+      "source_type": "official",
+      "claims_supported": [
+        "Monsoon closure of core zones with year-round buffer zone access, entry gate connectivity from Jabalpur, Nagpur, and Raipur, and Kanha Museum overview."
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_053_05",
+      "destination_id": "dest_053",
+      "destination_slug": "kanha-national-park",
+      "source_title": "Kanha Jeep Safari: Fees, Timings, Zones & Canter Seats",
+      "source_url": "https://www.tigersafarisinindia.com/kanha/jeep-and-canter-safari",
+      "publisher": "Tiger Safaris in India",
+      "source_type": "publication",
+      "claims_supported": [
+        "2026 core-zone Indian permit rates (INR 2,640 weekday / INR 3,300 weekend per 6-seater vehicle), separate gate-side Gypsy and guide fee structure, Wednesday afternoon core closure, and Holi/Diwali closures."
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_053_06",
+      "destination_id": "dest_053",
+      "destination_slug": "kanha-national-park",
+      "source_title": "Kanha Nearby Attractions: Mandla, Phen & Amarkantak",
+      "source_url": "https://www.tigersafarisinindia.com/kanha/nearby-attractions",
+      "publisher": "Tiger Safaris in India",
+      "source_type": "publication",
+      "claims_supported": [
+        "Kanha Museum inside core zone, Bamni Dadar sunset viewpoint, Bamhni village committee 5 km Banjar River nature walk, and distances to Jabalpur and Mandla."
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_053_07",
+      "destination_id": "dest_053",
+      "destination_slug": "kanha-national-park",
+      "source_title": "Kanha Museum, Tribal Museum & Ramnagar",
+      "source_url": "https://surwahi.com/blogs/museums-and-heritage-near-kanha",
+      "publisher": "Surwahi Social Ecoestate",
+      "source_type": "publication",
+      "claims_supported": [
+        "Locations and visitor details for Kanha Museum inside Kanha zone, Khatia Gate Interpretation Centre, and the Baiga and Gond Tribal Museum at Baherakhar near Mukki."
+      ],
+      "accessed_date": "2026-12-10"
+    }
+  ]
+}

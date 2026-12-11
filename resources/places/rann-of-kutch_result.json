@@ -1,0 +1,474 @@
+{
+  "destination": {
+    "destination_id": "dest_021",
+    "destination_slug": "rann-of-kutch",
+    "destination_name": "Rann of Kutch",
+    "state_or_ut": "Gujarat",
+    "country": "India",
+    "region": "West India",
+    "short_description": "A vast seasonal salt marsh in Gujarat's Kutch district that transforms into a dazzling expanse of crystalline white salt flats every winter, celebrated through Rann Utsav, artisan villages, Kalo Dungar, and the UNESCO-listed Harappan city of Dholavira.",
+    "description": "Spanning roughly 26,000 sq km across India's Kutch district (with a minor section extending into Pakistan's Sindh province) and divided into the Great Rann of Kutch and Little Rann of Kutch, the Rann of Kutch is one of the world's largest seasonal salt deserts. Flooded by monsoon waters from July to September, the flat saline clay pan dries between November and February into a cracked white salt crust centered around Dhordo village—host of Gujarat Tourism's annual Rann Utsav tent-city festival—surrounded by Banni grasslands, mud-built bhunga artisan hamlets, Kalo Dungar, the scenic Road to Heaven causeway, and the ancient Indus Valley city of Dholavira.",
+    "best_months": [
+      1,
+      2,
+      11,
+      12
+    ],
+    "recommended_days": 3,
+    "best_time_to_visit": "November to February is the prime window when monsoon waters recede to reveal crisp white salt flats, daytime temperatures stay pleasant (20°C–28°C), nights turn chilly (8°C–14°C), and Rann Utsav runs at Dhordo (1 November 2026 to 7 March 2027). Full-moon nights in December, January, and February are especially prized for moonlit desert views. March turns hot (35°C+), April to June brings extreme desert heat (40°C+), and July to September submerges the salt pan under monsoon floodwaters.",
+    "known_for": [
+      "Crystalline white salt desert flats at Dhordo in the Great Rann of Kutch",
+      "Rann Utsav cultural festival and luxury tent-city experience",
+      "Full-moon night views across the luminous white salt expanse",
+      "Banni handicraft villages (Hodka, Nirona, Bhirandiyara) famous for Rogan art, Kutchi embroidery, and mud bhungas",
+      "Kalo Dungar (Black Hill), the highest viewpoint overlooking the Rann",
+      "Scenic Road to Heaven causeway across Khavda–Dholavira salt marshes",
+      "UNESCO World Heritage Harappan archaeological site of Dholavira"
+    ],
+    "travel_tips": [
+      "Obtain a mandatory White Rann Entry Permit (INR 100 per Indian adult, INR 50 for ages 6–12, plus INR 50 for a 4-wheeler) online in advance or at the Bhirandiyara BSF checkpost with an original government photo ID (Aadhaar, Passport, Voter ID, or Driving Licence; PAN card is generally not accepted).",
+      "Use Bhuj (about 81–85 km from Dhordo) as your rail, air, and road gateway; public buses beyond Bhuj are infrequent, so pre-book a private cab or Rann Utsav scheduled transfer.",
+      "Pack layered clothing: winter afternoons are sunny and warm, but temperatures drop sharply after sunset and during early-morning sunrise visits on the open salt flats.",
+      "Book accommodation and cabs months ahead for full-moon dates and the December–January peak, when Tent City packages and local bhunga stays sell out and surge in price.",
+      "Carry offline maps, sunglasses, sunscreen, and cash, as mobile signal drops across remote Banni and Khadir Bet stretches and ATMs are scarce outside Bhuj."
+    ],
+    "latitude": 24.086389,
+    "longitude": 70.637778,
+    "coordinate_verified": true
+  },
+  "cost_estimate": {
+    "destination_id": "dest_021",
+    "destination_slug": "rann-of-kutch",
+    "currency": "INR",
+    "cost_basis": "Estimated per-person costs in INR for a 3-day / 2-night Rann of Kutch trip assuming 2 adults sharing a double room/tent and splitting local cab or shared transport from Bhuj. Budget tier uses basic village homestays/guesthouses near Hodka/Gorewali/Bhuj (INR 2,500/night per room), local Kutchi eateries, and shared jeeps/buses. Moderate tier uses mid-range bhunga resorts near Dhordo/Dholavira (INR 4,500/night per room with breakfast), casual restaurants, and a shared private sedan for 3 days (roughly INR 3,200/day split between 2). Premium tier reflects official Rann Utsav Tent City AC Swiss Cottage / Premium Tent twin-sharing packages starting at INR 8,300–9,300 + 18% GST per person per night (inclusive of meals and Bhuj transfers) plus a dedicated private SUV for Dholavira sightseeing. Estimates reflect non-full-moon winter season (Nov–Feb); full-moon and Dec 20–Jan 5 peak rates rise 25%–50%. Excludes intercity travel to/from Bhuj.",
+    "traveller_count": 2,
+    "recommended_days": 3,
+    "budget": {
+      "accommodation": 2500,
+      "food": 1500,
+      "local_transport": 2200,
+      "activities_and_entry_fees": 350,
+      "miscellaneous": 450,
+      "total_per_person": 7000
+    },
+    "moderate": {
+      "accommodation": 4500,
+      "food": 2600,
+      "local_transport": 4800,
+      "activities_and_entry_fees": 700,
+      "miscellaneous": 900,
+      "total_per_person": 13500
+    },
+    "premium": {
+      "accommodation": 20000,
+      "food": 2500,
+      "local_transport": 6500,
+      "activities_and_entry_fees": 1500,
+      "miscellaneous": 1500,
+      "total_per_person": 32000
+    }
+  },
+  "itinerary_template": {
+    "itinerary_id": "itin_021_3d",
+    "destination_id": "dest_021",
+    "destination_slug": "rann-of-kutch",
+    "template_name": "White Rann, Banni Craft Villages & Dholavira 3-Day Expedition",
+    "duration_days": 3,
+    "overview": "A 3-day circuit starting from Bhuj that pairs sunset and moonlit walks on the White Rann at Dhordo with Banni artisan villages, panoramic views from Kalo Dungar, the scenic Road to Heaven causeway, and the UNESCO-listed Harappan ruins of Dholavira.",
+    "route_summary": "Day 1: Bhuj -> Bhirandiyara Permit Checkpost -> Hodka Craft Village -> White Rann Sunset Point (Dhordo) -> Rann Utsav Cultural Evening -> Day 2: White Rann Sunrise -> Nirona Artisan Village -> Kalo Dungar -> Road to Heaven -> Dholavira -> Day 3: Dholavira Harappan Archaeological Site & Museum -> Return to Bhuj",
+    "suitable_for": [
+      "Couples",
+      "Families",
+      "Culture and heritage enthusiasts",
+      "Photographers",
+      "Road-trip travellers"
+    ],
+    "difficulty_level": "Easy"
+  },
+  "itinerary_days": [
+    {
+      "itinerary_day_id": "day_021_01",
+      "itinerary_id": "itin_021_3d",
+      "destination_id": "dest_021",
+      "destination_slug": "rann-of-kutch",
+      "day_number": 1,
+      "day_title": "Gateway to the White Rann, Banni Crafts & Sunset at Dhordo",
+      "day_description": "Travel north from Bhuj across the Banni grasslands, clear the BSF permit checkpoint at Bhirandiyara, explore traditional bhunga craft hubs, and watch sunset over the salt flats at Dhordo.",
+      "stops": [
+        {
+          "stop_id": "stop_021_01",
+          "stop_order": 1,
+          "place_name": "Bhirandiyara Checkpost & Sweet Stalls",
+          "place_type": "attraction",
+          "description": "Mandatory BSF permit verification post on the Bhuj–Dhordo highway, also famous locally for freshly made Kutchi mawa (milk fudge).",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "30 minutes",
+          "travel_time_from_previous": "1 hour from Bhuj",
+          "travel_mode": "Private cab or shared jeep",
+          "suggested_activity": "Verify or obtain your White Rann Entry Permit with original government ID and sample fresh Kutchi mawa.",
+          "entry_fee": 100,
+          "practical_notes": "Official White Rann permit fee is INR 100 per adult (INR 50 for ages 6–12) plus INR 50 per four-wheeler; expect 30–90 minute queues on winter weekends if applying offline."
+        },
+        {
+          "stop_id": "stop_021_02",
+          "stop_order": 2,
+          "place_name": "Hodka Craft Village",
+          "place_type": "attraction",
+          "description": "Traditional Banni settlement known for mud-and-mirrorwork bhunga architecture, leather craft, and Meghwal embroidery.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "20 minutes",
+          "travel_mode": "Private cab",
+          "suggested_activity": "Check into a nearby bhunga stay and browse handmade leatherwork and mirror-embroidered textiles directly from local artisans.",
+          "entry_fee": 0,
+          "practical_notes": "Carry cash for direct artisan purchases as mobile payment networks are intermittent."
+        },
+        {
+          "stop_id": "stop_021_03",
+          "stop_order": 3,
+          "place_name": "White Rann Sunset Point (Dhordo)",
+          "place_type": "nature",
+          "description": "The iconic white salt pan of the Great Rann of Kutch at Dhordo, offering uninterrupted horizon views as the setting sun turns the salt crust gold and pink.",
+          "latitude": 23.830475,
+          "longitude": 69.512506,
+          "coordinate_verified": true,
+          "estimated_visit_duration": "2 hours",
+          "travel_time_from_previous": "25 minutes",
+          "travel_mode": "Private cab and camel cart or battery shuttle",
+          "suggested_activity": "Walk out onto the crystalline salt flats before sunset and stay after dusk on full-moon nights.",
+          "entry_fee": 0,
+          "practical_notes": "Covered by the Bhirandiyara permit (no second entry ticket); private vehicles stop at the parking zone, with camel carts and shuttles operating the final stretch."
+        },
+        {
+          "stop_id": "stop_021_04",
+          "stop_order": 4,
+          "place_name": "Rann Utsav Cultural Haat & Tent City Grounds (Dhordo)",
+          "place_type": "activity",
+          "description": "Seasonal festival hub beside the White Rann featuring Kutchi folk music, Siddi Dhamal dance performances, craft bazaars, and regional dining.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "2 hours",
+          "travel_time_from_previous": "10 minutes",
+          "travel_mode": "Shuttle or walk",
+          "suggested_activity": "Attend evening folk performances, explore the craft bazaar, and enjoy a traditional Kutchi bajra rotla dinner.",
+          "entry_fee": 0,
+          "practical_notes": "Active during the Rann Utsav season (November to early March); non-resident visitors can access the public craft bazaar and cultural arena."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_021_02",
+      "itinerary_id": "itin_021_3d",
+      "destination_id": "dest_021",
+      "destination_slug": "rann-of-kutch",
+      "day_number": 2,
+      "day_title": "Sunrise Salt Flats, Kalo Dungar & Road to Heaven to Dholavira",
+      "day_description": "Catch dawn over the White Rann, visit Nirona's heritage artisans and Kalo Dungar's summit viewpoint, then drive across the dramatic salt-marsh causeway to Khadir Bet Island.",
+      "stops": [
+        {
+          "stop_id": "stop_021_05",
+          "stop_order": 1,
+          "place_name": "White Rann Sunrise Viewpoint (Dhordo)",
+          "place_type": "nature",
+          "description": "Early-morning perspective of the salt desert when cool air, low mist, and quiet crowds highlight the geometric salt polygons.",
+          "latitude": 23.830475,
+          "longitude": 69.512506,
+          "coordinate_verified": true,
+          "estimated_visit_duration": "1 hour 15 minutes",
+          "travel_time_from_previous": "15 minutes from Dhordo/Hodka stays",
+          "travel_mode": "Private cab",
+          "suggested_activity": "Arrive 20 minutes before sunrise for crisp morning light and photography.",
+          "entry_fee": 0,
+          "practical_notes": "Winter mornings at 6:30 AM can dip below 10°C; bring a warm jacket and windcheater."
+        },
+        {
+          "stop_id": "stop_021_06",
+          "stop_order": 2,
+          "place_name": "Nirona Artisan Village",
+          "place_type": "attraction",
+          "description": "Historic craft village celebrated for centuries-old Rogan castor-oil fabric painting, copper-coated bells, and lacquered woodwork.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour 15 minutes",
+          "travel_time_from_previous": "1 hour",
+          "travel_mode": "Private cab",
+          "suggested_activity": "Watch live Rogan painting and copper-bell crafting demonstrations in family workshops.",
+          "entry_fee": 0,
+          "practical_notes": "Workshops welcome visitors free of charge; authentic Rogan pieces are heirloom-priced."
+        },
+        {
+          "stop_id": "stop_021_07",
+          "stop_order": 3,
+          "place_name": "Kalo Dungar (Black Hill)",
+          "place_type": "viewpoint",
+          "description": "The highest point in Kutch at roughly 462 metres, crowned by a 400-year-old Dattatreya temple and panoramic lookouts over the Great Rann.",
+          "latitude": 23.9344982,
+          "longitude": 69.8144835,
+          "coordinate_verified": true,
+          "estimated_visit_duration": "1 hour 15 minutes",
+          "travel_time_from_previous": "1 hour 15 minutes",
+          "travel_mode": "Private cab",
+          "suggested_activity": "Take in sweeping elevated views of the white salt plains meeting the horizon and visit the Dattatreya shrine.",
+          "entry_fee": 0,
+          "practical_notes": "Retain your Bhirandiyara permit receipt, as BSF personnel recheck permits along the Khavda–Kalo Dungar route."
+        },
+        {
+          "stop_id": "stop_021_08",
+          "stop_order": 4,
+          "place_name": "Road to Heaven (Khavda–Dholavira Causeway)",
+          "place_type": "viewpoint",
+          "description": "A striking 30 km straight highway stretch cutting directly across shallow white salt pans and turquoise water sheets linking Khavda to Khadir Bet.",
+          "latitude": 23.8091659,
+          "longitude": 69.9346817,
+          "coordinate_verified": true,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "1 hour",
+          "travel_mode": "Private cab",
+          "suggested_activity": "Drive across the salt-lake causeway in late afternoon light and stop safely at designated shoulders for photographs.",
+          "entry_fee": 0,
+          "practical_notes": "No fuel stations, shops, or restrooms exist along the 30 km causeway; refuel at Khavda and reach Dholavira before dark."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_021_03",
+      "itinerary_id": "itin_021_3d",
+      "destination_id": "dest_021",
+      "destination_slug": "rann-of-kutch",
+      "day_number": 3,
+      "day_title": "UNESCO Harappan City of Dholavira & Return to Bhuj",
+      "day_description": "Explore the 4,500-year-old Indus Valley metropolis of Dholavira and its ASI site museum in the morning before driving back to Bhuj for onward departure.",
+      "stops": [
+        {
+          "stop_id": "stop_021_09",
+          "stop_order": 1,
+          "place_name": "Dholavira Harappan Archaeological Site",
+          "place_type": "attraction",
+          "description": "UNESCO World Heritage Site on Khadir Bet Island showcasing fortified Harappan urban planning, stepwells, reservoirs, and the famous ten-signboard inscription.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "2 hours",
+          "travel_time_from_previous": "15 minutes from Dholavira homestays/resorts",
+          "travel_mode": "Private cab",
+          "suggested_activity": "Walk through the Citadel, Middle Town, Lower Town, and ancient rock-cut water reservoirs with a local guide.",
+          "entry_fee": 25,
+          "practical_notes": "ASI entry is INR 25 for Indian citizens and INR 300 for foreign nationals (children under 15 free); visit early before midday sun."
+        },
+        {
+          "stop_id": "stop_021_10",
+          "stop_order": 2,
+          "place_name": "Dholavira Archaeological Museum & Fossil Park",
+          "place_type": "museum",
+          "description": "ASI-managed museum beside the excavation site displaying Harappan seals, pottery, beads, and copper tools, paired with nearby Jurassic-era wood fossils.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "5 minutes",
+          "travel_mode": "Walk",
+          "suggested_activity": "Examine excavated Indus Valley artifacts to contextualize the ruins, then depart for Bhuj.",
+          "entry_fee": 5,
+          "practical_notes": "Museum ticket is INR 5; the return drive from Dholavira to Bhuj takes roughly 4 to 4.5 hours (about 215–220 km), so leave by noon for evening trains or flights."
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "image_id": "img_021_01",
+      "destination_id": "dest_021",
+      "destination_slug": "rann-of-kutch",
+      "image_type": "Cover",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Sunset_at_Rann_of_Kutch%2C_Dhordo%2C_Gujarat.jpg",
+      "local_image_path": "assets/images/places/img_021_01.jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Sunset_at_Rann_of_Kutch,_Dhordo,_Gujarat.jpg",
+      "creator": "NandaMunish",
+      "license": "Creative Commons Attribution-Share Alike 4.0 International",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution_required": true
+    },
+    {
+      "image_id": "img_021_02",
+      "destination_id": "dest_021",
+      "destination_slug": "rann-of-kutch",
+      "image_type": "destination",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/46/%27WHITE_DESERT%27_at_Dhordo_in_Great_Rann_of_Kutch.JPG",
+      "local_image_path": "assets/images/places/img_021_02.jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:%27WHITE_DESERT%27_at_Dhordo_in_Great_Rann_of_Kutch.JPG",
+      "creator": "Rudolph.A.furtado",
+      "license": "Creative Commons CC0 1.0 Universal Public Domain Dedication",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution_required": false
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "src_021_01",
+      "destination_id": "dest_021",
+      "destination_slug": "rann-of-kutch",
+      "source_title": "Great Rann of Kutch - Gujarat Tourism",
+      "source_url": "https://gujarattourism.com/kutch-zone/kutch/great-rann-of-kutch.html",
+      "publisher": "Tourism Corporation of Gujarat Limited (TCGL)",
+      "source_type": "official",
+      "claims_supported": [
+        "Seasonal monsoon flooding and winter salt-crust formation",
+        "Gateway distance from Bhuj airport and railway station (85 km)",
+        "Banni tribal bhunga hamlets, Rogan painting, embroidery crafts, Kalo Dungar, and nearby attractions"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_021_02",
+      "destination_id": "dest_021",
+      "destination_slug": "rann-of-kutch",
+      "source_title": "Rann Utsav - Gujarat Tourism",
+      "source_url": "https://gujarattourism.com/fair-and-festival/rann-utsav.html",
+      "publisher": "Tourism Corporation of Gujarat Limited (TCGL)",
+      "source_type": "official",
+      "claims_supported": [
+        "Rann Utsav 2026-27 official festival dates (1 November 2026 to 7 March 2027) at Dhordo village",
+        "Cultural programming, crafts, and festival background"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_021_03",
+      "destination_id": "dest_021",
+      "destination_slug": "rann-of-kutch",
+      "source_title": "Road Through Heaven Kutch, Dholavira - Gujarat Tourism",
+      "source_url": "https://gujarattourism.com/kutch-zone/kutch/Kutch.html",
+      "publisher": "Tourism Corporation of Gujarat Limited (TCGL)",
+      "source_type": "official",
+      "claims_supported": [
+        "30 km scenic stretch between Khavda and Dholavira across the Great Rann salt marsh"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_021_04",
+      "destination_id": "dest_021",
+      "destination_slug": "rann-of-kutch",
+      "source_title": "Rann of Kutch - Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Rann_of_Kutch",
+      "publisher": "Wikipedia",
+      "source_type": "research",
+      "claims_supported": [
+        "Total area (26,000 sq km), subdivision into Great Rann and Little Rann of Kutch, and geographic boundaries in Gujarat and Sindh"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_021_05",
+      "destination_id": "dest_021",
+      "destination_slug": "rann-of-kutch",
+      "source_title": "Rann of Kutch - Simple English Wikipedia",
+      "source_url": "https://simple.wikipedia.org/wiki/Rann_of_Kutch",
+      "publisher": "Wikipedia",
+      "source_type": "research",
+      "claims_supported": [
+        "Verified geographic coordinates for Rann of Kutch (24°05′11″N 70°38′16″E)"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_021_06",
+      "destination_id": "dest_021",
+      "destination_slug": "rann-of-kutch",
+      "source_title": "1 Night / 2 Days Packages | Kutch Tent City Price and Booking 2026-2027",
+      "source_url": "https://www.rannutsav.com/packagetour2.php",
+      "publisher": "Rann Utsav - The Tent City",
+      "source_type": "tourism",
+      "claims_supported": [
+        "2026-27 twin-sharing per-person tariffs (INR 6,300 Non-AC Swiss Cottage, INR 8,300 Deluxe AC Swiss Cottage, INR 9,300 Premium Tent, INR 10,300 Super Premium Tent)",
+        "Scheduled Bhuj–Dhordo transfer timings and 85 km / 1 hr 45 min transit benchmark"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_021_07",
+      "destination_id": "dest_021",
+      "destination_slug": "rann-of-kutch",
+      "source_title": "Rann of Kutch Permit Booking Guide 2026-27 | Fees & Online Link",
+      "source_url": "https://www.rannutsavstays.com/collections/rann-of-kutch-permit-booking-guide",
+      "publisher": "Rann Utsav Stays",
+      "source_type": "tourism",
+      "claims_supported": [
+        "Bhirandiyara BSF checkpost location (55 km from Bhuj, 30 km before Dhordo)",
+        "White Rann permit fees (INR 100 adult, INR 50 child 6–12, INR 50 four-wheeler) and accepted government ID rules"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_021_08",
+      "destination_id": "dest_021",
+      "destination_slug": "rann-of-kutch",
+      "source_title": "Dholavira UNESCO Site Guide 2026",
+      "source_url": "https://sonalshakti.com/blog/dholavira-unesco-site/",
+      "publisher": "Sonal Shakti",
+      "source_type": "publication",
+      "claims_supported": [
+        "Dholavira ASI archaeological site entry fees (INR 25 Indian citizens, INR 300 foreign visitors)"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_021_09",
+      "destination_id": "dest_021",
+      "destination_slug": "rann-of-kutch",
+      "source_title": "Dholavira Archeological Museum Guide: Ticket Price, How to Reach",
+      "source_url": "https://dholavira.co.in/dholavira-archeological-museum/",
+      "publisher": "Dholavira Guide",
+      "source_type": "tourism",
+      "claims_supported": [
+        "Dholavira Archaeological Museum ASI entry fee (INR 5)"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_021_10",
+      "destination_id": "dest_021",
+      "destination_slug": "rann-of-kutch",
+      "source_title": "Bhuj to Dhordo Cab Fare & Distance - CabBazar",
+      "source_url": "https://cabbazar.com/taxi/cab/bhuj-to-dhordo",
+      "publisher": "CabBazar",
+      "source_type": "transport",
+      "claims_supported": [
+        "Bhuj to Dhordo road distance (81 km) and sedan/SUV cab fare benchmarks (INR 2,000–2,700)"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_021_11",
+      "destination_id": "dest_021",
+      "destination_slug": "rann-of-kutch",
+      "source_title": "File:Sunset at Rann of Kutch, Dhordo, Gujarat.jpg - Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sunset_at_Rann_of_Kutch,_Dhordo,_Gujarat.jpg",
+      "publisher": "Wikimedia Commons",
+      "source_type": "research",
+      "claims_supported": [
+        "Verification of cover image creator (NandaMunish) and CC BY-SA 4.0 license"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_021_12",
+      "destination_id": "dest_021",
+      "destination_slug": "rann-of-kutch",
+      "source_title": "File:'WHITE DESERT' at Dhordo in Great Rann of Kutch.JPG - Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%27WHITE_DESERT%27_at_Dhordo_in_Great_Rann_of_Kutch.JPG",
+      "publisher": "Wikimedia Commons",
+      "source_type": "research",
+      "claims_supported": [
+        "Verification of destination image creator (Rudolph.A.furtado) and CC0 1.0 Public Domain license"
+      ],
+      "accessed_date": "2026-12-10"
+    }
+  ]
+}

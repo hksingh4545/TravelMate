@@ -10,6 +10,13 @@ import {
   UserProfile,
 } from '@/services/authService';
 import { supabase } from '@/lib/supabase';
+import {
+  deleteProfilePhoto,
+  uploadProfilePhoto,
+  type ProfileFields,
+  type ProfilePhotoResult,
+} from '@/services/profileService';
+import type { ProcessedProfileImage } from '@/utils/profile-image';
 
 type AuthContextValue = {
   session: Session | null;
@@ -19,7 +26,10 @@ type AuthContextValue = {
   signUp: (email: string, password: string, fullName: string) => Promise<boolean>;
   signIn: (email: string, password: string) => Promise<void>;
   signOut: () => Promise<void>;
-  updateProfile: (fullName: string) => Promise<void>;
+  refreshProfile: () => Promise<void>;
+  updateProfile: (fields: ProfileFields) => Promise<void>;
+  saveProfilePhoto: (image: ProcessedProfileImage) => Promise<ProfilePhotoResult>;
+  deletePhoto: () => Promise<ProfilePhotoResult>;
 };
 
 const AuthContext = createContext<AuthContextValue | undefined>(undefined);
@@ -34,9 +44,15 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   const [isLoading, setIsLoading] = useState(true);
   const [profileError, setProfileError] = useState<string | null>(null);
   const profileRequestId = useRef(0);
+  const activeUserId = useRef<string | null>(null);
 
   const applySession = useCallback(async (nextSession: Session | null) => {
     const requestId = ++profileRequestId.current;
+    const nextUserId = nextSession?.user.id ?? null;
+    if (activeUserId.current !== nextUserId) {
+      activeUserId.current = nextUserId;
+      setProfile(null);
+    }
     setSession(nextSession);
     setProfileError(null);
 
@@ -109,20 +125,82 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   const signOut = useCallback(async () => {
     await signOutUser();
     profileRequestId.current += 1;
+    activeUserId.current = null;
     setSession(null);
     setProfile(null);
     setProfileError(null);
     setIsLoading(false);
   }, []);
 
-  const updateProfile = useCallback(async (fullName: string) => {
-    const updatedProfile = await updateUserProfile(fullName);
-    setProfile(updatedProfile);
+  const refreshProfile = useCallback(async () => {
+    const { data, error } = await supabase.auth.getUser();
+    if (error) {
+      setProfileError(getErrorMessage(error));
+      return;
+    }
+    if (!data.user) {
+      setProfileError('You must be signed in to refresh your profile.');
+      return;
+    }
+
+    const requestId = profileRequestId.current;
+    try {
+      const updatedProfile = await synchronizeProfile(data.user);
+      if (requestId === profileRequestId.current && activeUserId.current === data.user.id) {
+        setProfile(updatedProfile);
+        setProfileError(null);
+      }
+    } catch (error) {
+      if (requestId === profileRequestId.current && activeUserId.current === data.user.id) {
+        setProfileError(getErrorMessage(error));
+      }
+    }
+  }, []);
+
+  const updateProfile = useCallback(async (fields: ProfileFields) => {
+    const updatedProfile = await updateUserProfile(fields);
+    if (activeUserId.current === updatedProfile.id) setProfile(updatedProfile);
+  }, []);
+
+  const saveProfilePhoto = useCallback(async (image: ProcessedProfileImage) => {
+    const result = await uploadProfilePhoto(image);
+    if (activeUserId.current === result.profile.id) setProfile(result.profile);
+    return result;
+  }, []);
+
+  const deletePhoto = useCallback(async () => {
+    const result = await deleteProfilePhoto();
+    if (activeUserId.current === result.profile.id) setProfile(result.profile);
+    return result;
   }, []);
 
   const value = useMemo<AuthContextValue>(
-    () => ({ session, profile, isLoading, profileError, signUp, signIn, signOut, updateProfile }),
-    [isLoading, profile, profileError, session, signIn, signOut, signUp, updateProfile],
+    () => ({
+      session,
+      profile,
+      isLoading,
+      profileError,
+      signUp,
+      signIn,
+      signOut,
+      refreshProfile,
+      updateProfile,
+      saveProfilePhoto,
+      deletePhoto,
+    }),
+    [
+      deletePhoto,
+      isLoading,
+      profile,
+      profileError,
+      refreshProfile,
+      saveProfilePhoto,
+      session,
+      signIn,
+      signOut,
+      signUp,
+      updateProfile,
+    ],
   );
 
   return <AuthContext.Provider value={value}>{children}</AuthContext.Provider>;

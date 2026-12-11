@@ -1,0 +1,292 @@
+{
+  "destination": {
+    "destination_id": "dest_041",
+    "destination_slug": "nalanda",
+    "destination_name": "Nalanda",
+    "state_or_ut": "Bihar",
+    "country": "India",
+    "region": "East India",
+    "short_description": "A historic centre of learning in Bihar famed for the UNESCO World Heritage ruins of ancient Nalanda Mahavihara, alongside sacred Buddhist, Jain, and Hindu heritage sites.",
+    "description": "Nalanda, located in Bihar's Magadha region about 90 km southeast of Patna and 12–16 km north of Rajgir, was home to Nalanda Mahavihara—one of the greatest monastic and scholastic institutions of the ancient world, often described as the world's first residential university. Flourishing from the 5th century CE (founded under Gupta ruler Kumaragupta I, with monastic roots dating back to the 3rd century BCE) until around the 13th century CE, it attracted thousands of monks and scholars from across Asia, including the Chinese pilgrim Xuanzang (Hiuen Tsang). Today, visitors explore the 23-hectare UNESCO-listed red-brick ruins of monasteries and temples, the ASI Archaeological Museum, the Xuanzang Memorial Hall, the sacred Black Buddha Temple, Bargaon Sun Temple, and nearby Jain pilgrimage sites at Kundalpur and Pawapuri.",
+    "best_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "recommended_days": 1,
+    "best_time_to_visit": "October to March is the best season to visit Nalanda, offering cool mornings and pleasant daytime temperatures (11°C to 31°C) suitable for walking through the open, unshaded brick ruins. Summers (April to June) reach 36°C to 42°C, while the monsoon (July to September) brings heavy rainfall and high humidity.",
+    "known_for": [
+      "Archaeological Site of Nalanda Mahavihara (UNESCO World Heritage Site)",
+      "Ancient monastic viharas and the Great Stupa of Sariputra (Site 3)",
+      "Nalanda Archaeological Museum (ASI)",
+      "Xuanzang (Hiuen Tsang) Memorial Hall",
+      "Black Buddha Temple (Telia Bhairav) and Bargaon Sun Temple",
+      "Proximity to Jain pilgrimage centres at Kundalpur and Pawapuri"
+    ],
+    "travel_tips": [
+      "Visit the Nalanda Mahavihara ruins early in the morning (around 9:00 AM) as the expansive brick complex has minimal shade and gets warm by midday.",
+      "Avoid planning a trip on Fridays if you want to see the Nalanda Archaeological Museum, as the museum is closed every Friday while the ruins remain open daily.",
+      "Purchase your ASI monument ticket online via the official ASI QR portal (INR 35 online vs INR 40 at the gate for Indian/SAARC/BIMSTEC visitors) to skip ticket counter queues.",
+      "Hire an ASI-approved guide at the ruins gate (typically INR 300–500) because on-site interpretive signage across the monasteries and stupas is limited.",
+      "Hire an e-rickshaw or auto-rickshaw for a half-day loop connecting the ruins, Xuanzang Memorial Hall, Black Buddha Temple, and Kundalpur (1.6 km away), as village lanes are narrow for large cars."
+    ],
+    "latitude": 25.13662,
+    "longitude": 85.442608,
+    "coordinate_verified": true
+  },
+  "cost_estimate": {
+    "destination_id": "dest_041",
+    "destination_slug": "nalanda",
+    "currency": "INR",
+    "cost_basis": "Estimated per-person costs for a 1-day / 1-night visit (or full-day excursion with overnight stay in the Nalanda–Rajgir belt) based on 2 adults sharing a double room and splitting shared local transport and guide fees. Excludes intercity travel to/from Nalanda. Official attraction tariffs verified for 2026 include Nalanda Mahavihara ruins (INR 40 at gate / INR 35 online for Indian/SAARC/BIMSTEC citizens; INR 600 at gate / INR 550 online for foreign citizens), Nalanda Archaeological Museum (INR 5 Indian / INR 100 foreign), Xuanzang Memorial Hall (INR 10–20 estimated/gate ticket), and Black Buddha Temple / Kundalpur Jain Temple (free). Accommodation, meals, guide, and auto/cab rates are estimated from 2026 local benchmarks.",
+    "traveller_count": 2,
+    "recommended_days": 1,
+    "budget": {
+      "accommodation": 400,
+      "food": 300,
+      "local_transport": 250,
+      "activities_and_entry_fees": 65,
+      "miscellaneous": 135,
+      "total_per_person": 1150
+    },
+    "moderate": {
+      "accommodation": 1200,
+      "food": 650,
+      "local_transport": 600,
+      "activities_and_entry_fees": 265,
+      "miscellaneous": 285,
+      "total_per_person": 3000
+    },
+    "premium": {
+      "accommodation": 3000,
+      "food": 1300,
+      "local_transport": 1400,
+      "activities_and_entry_fees": 500,
+      "miscellaneous": 500,
+      "total_per_person": 6700
+    }
+  },
+  "itinerary_template": {
+    "itinerary_id": "itin_041_1d",
+    "destination_id": "dest_041",
+    "destination_slug": "nalanda",
+    "template_name": "1-Day Nalanda UNESCO Heritage & Sacred Circuit",
+    "duration_days": 1,
+    "overview": "A comprehensive single-day cultural and spiritual itinerary covering the UNESCO-listed Nalanda Mahavihara ruins, the ASI Archaeological Museum, sacred shrines in Bargaon, the Xuanzang Memorial Hall, and nearby Jain pilgrimage sites at Kundalpur and Pawapuri.",
+    "route_summary": "Nalanda Mahavihara Ruins -> Nalanda Archaeological Museum -> Black Buddha Temple & Bargaon Surya Mandir -> Xuanzang Memorial Hall -> Kundalpur Digambar Jain Temple -> Pawapuri Jal Mandir.",
+    "suitable_for": [
+      "History and archaeology enthusiasts",
+      "Buddhist and Jain pilgrims",
+      "Cultural travellers",
+      "Day-trippers from Patna, Rajgir, or Bodh Gaya"
+    ],
+    "difficulty_level": "Easy"
+  },
+  "itinerary_days": [
+    {
+      "itinerary_day_id": "day_041_01",
+      "itinerary_id": "itin_041_1d",
+      "destination_id": "dest_041",
+      "destination_slug": "nalanda",
+      "day_number": 1,
+      "day_title": "Ancient Nalanda Mahavihara, Museum & Jain Pilgrimage Circuit",
+      "day_description": "Begin early at the UNESCO World Heritage ruins of Nalanda Mahavihara and the opposite ASI Museum, explore Bargaon's historic Black Buddha and Sun temples, visit the Xuanzang Memorial Hall, and conclude with Jain heritage landmarks at Kundalpur and Pawapuri.",
+      "stops": [
+        {
+          "stop_id": "stop_041_01",
+          "stop_order": 1,
+          "place_name": "Archaeological Site of Nalanda Mahavihara",
+          "place_type": "attraction",
+          "description": "UNESCO World Heritage Site preserving the excavated red-brick remains of 11 monasteries (viharas), 14 temples, votive stupas, and the towering Great Stupa of Sariputra (Site 3) from the 5th–13th centuries CE.",
+          "latitude": 25.13662,
+          "longitude": 85.442608,
+          "coordinate_verified": true,
+          "estimated_visit_duration": "2 hours",
+          "travel_time_from_previous": "0 mins (starting point in Nalanda)",
+          "travel_mode": "E-rickshaw / Auto-rickshaw",
+          "suggested_activity": "Walk the north-south axial pathway with an ASI guide to explore Monastery 1, the Great Stupa of Sariputra, and stucco-carved shrines.",
+          "entry_fee": 40,
+          "practical_notes": "Open daily 9:00 AM to 5:00 PM. Entry is INR 40 at the counter (INR 35 online) for Indian/SAARC/BIMSTEC citizens and INR 600 (INR 550 online) for foreign visitors; children under 15 enter free."
+        },
+        {
+          "stop_id": "stop_041_02",
+          "stop_order": 2,
+          "place_name": "Nalanda Archaeological Museum",
+          "place_type": "museum",
+          "description": "ASI site museum established in 1917 directly opposite the main ruins, displaying ~350 excavated Buddhist and Hindu stone sculptures, Nalanda bronzes, terracotta plaques, coins, and monastic seals.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "3 minutes",
+          "travel_mode": "Walk",
+          "suggested_activity": "View the four galleries featuring Pala-era bronzes, crowned Buddha images, and two massive ancient storage jars excavated from the university.",
+          "entry_fee": 5,
+          "practical_notes": "Open 9:00 AM to 5:00 PM; closed on Fridays. Separate ticket of INR 5 for Indians and INR 100 for foreign nationals."
+        },
+        {
+          "stop_id": "stop_041_03",
+          "stop_order": 3,
+          "place_name": "Black Buddha Temple (Telia Bhairav) & Bargaon Surya Mandir",
+          "place_type": "temple",
+          "description": "Living shrine near Temple 14 housing an ancient 9-foot black basalt statue of Buddha in Bhumisparsha Mudra (revered locally as Telia Baba), paired with the historic Bargaon Sun Temple beside a sacred tank.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "45 minutes",
+          "travel_time_from_previous": "5 minutes",
+          "travel_mode": "Walk / E-rickshaw",
+          "suggested_activity": "Observe the Pala-period black basalt Buddha sculpture and walk to the adjacent Surya Mandir complex in Bargaon village.",
+          "entry_fee": 0,
+          "practical_notes": "Free entry; remove footwear before entering shrine precincts and respect active local worship."
+        },
+        {
+          "stop_id": "stop_041_04",
+          "stop_order": 4,
+          "place_name": "Xuanzang (Hiuen Tsang) Memorial Hall",
+          "place_type": "museum",
+          "description": "Chinese-architecture memorial hall built in 1984 in honour of 7th-century Chinese scholar-monk Xuanzang, who studied and taught at Nalanda and documented its academic life.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "45 minutes",
+          "travel_time_from_previous": "8 minutes",
+          "travel_mode": "E-rickshaw / Auto-rickshaw",
+          "suggested_activity": "Explore galleries showcasing Xuanzang's Silk Road travel maps, translated Buddhist manuscripts, murals, and the bronze bell inscribed with the Heart Sutra.",
+          "entry_fee": 10,
+          "practical_notes": "Located about 2 km from the ruins near Nava Nalanda Mahavihara; generally open 9:00 AM to 5:00 PM with a nominal INR 10–20 gate fee (free on select days)."
+        },
+        {
+          "stop_id": "stop_041_05",
+          "stop_order": 5,
+          "place_name": "Kundalpur Digambar Jain Temple",
+          "place_type": "temple",
+          "description": "Revered Jain pilgrimage complex in Kundalpur village (1.6 km from Nalanda ruins), believed by Digambar Jains to be the birthplace of the 24th Tirthankara, Lord Mahavira.",
+          "latitude": 25.147455,
+          "longitude": 85.447984,
+          "coordinate_verified": true,
+          "estimated_visit_duration": "45 minutes",
+          "travel_time_from_previous": "10 minutes",
+          "travel_mode": "E-rickshaw / Auto-rickshaw",
+          "suggested_activity": "Visit the ornate marble temple dedicated to Lord Mahavira and the adjacent Trikal Chaubisi shrine housing 72 Jina images.",
+          "entry_fee": 0,
+          "practical_notes": "Free entry; modest dress is required inside temple premises."
+        },
+        {
+          "stop_id": "stop_041_06",
+          "stop_order": 6,
+          "place_name": "Pawapuri Jal Mandir",
+          "place_type": "temple",
+          "description": "Iconic white marble Jain temple set on an island in the middle of a lotus-filled lake, marking the cremation and Nirvana site of Lord Mahavira in 527 BCE.",
+          "latitude": 25.09143,
+          "longitude": 85.538979,
+          "coordinate_verified": true,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "33 minutes",
+          "travel_mode": "Auto-rickshaw / Cab",
+          "suggested_activity": "Walk across the 600-foot stone causeway to Jal Mandir for late-afternoon darshan, then visit nearby Gaon Mandir and Samosharan Temple before returning.",
+          "entry_fee": 0,
+          "practical_notes": "Located ~18 km from Kundalpur (~13–20 km from Nalanda). Free entry; allow ~30 minutes for the return drive to Nalanda or Rajgir."
+        }
+      ]
+    }
+  ],
+  "images": [
+      {
+          "image_id": "img_041_01",
+          "destination_id": "dest_041",
+          "destination_slug": "nalanda",
+          "image_type": "destination",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Nalanda_ruins_and_archaeological_site_2.jpg",
+          "local_image_path": "assets/images/places/img_041_01.jpg",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File:Nalanda_ruins_and_archaeological_site_2.jpg",
+          "creator": "Prince Roy",
+          "license": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0",
+          "attribution_required": true
+      }
+  ],
+  "sources": [
+    {
+      "source_id": "src_041_01",
+      "destination_id": "dest_041",
+      "destination_slug": "nalanda",
+      "source_title": "Archaeological Site of Nalanda Mahavihara at Nalanda, Bihar - UNESCO World Heritage Centre",
+      "source_url": "https://whc.unesco.org/en/list/1502/",
+      "publisher": "UNESCO World Heritage Centre",
+      "source_type": "official",
+      "claims_supported": [
+        "UNESCO World Heritage inscription (2016), coordinates (N25 8 12 E85 26 38), 23 ha property area, 3rd century BCE to 13th century CE chronology, and architectural layout of 11 viharas and 14 temples."
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_041_02",
+      "destination_id": "dest_041",
+      "destination_slug": "nalanda",
+      "source_title": "Places of Interest | District Nalanda, Government of Bihar | India",
+      "source_url": "https://nalanda.nic.in/en/places-of-interest/",
+      "publisher": "District Administration Nalanda, Government of Bihar",
+      "source_type": "government",
+      "claims_supported": [
+        "Official Nalanda tourist circuit attractions including Ancient Nalanda University Ruins, Sanghralya (Museum), Black Buddha, Hiuen Tsang Memorial, Badgaon sites, and Kundalpur."
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_041_03",
+      "destination_id": "dest_041",
+      "destination_slug": "nalanda",
+      "source_title": "Black Buddha | District Nalanda, Government of Bihar | India",
+      "source_url": "https://nalanda.nic.in/en/tourist-place/black-buddha/",
+      "publisher": "District Administration Nalanda, Government of Bihar",
+      "source_type": "government",
+      "claims_supported": [
+        "Black Buddha temple location near Temple 14 and Ruins of Nalanda University, local name Telia Bhairav, and Bhumisparsha Mudra statue details."
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_041_04",
+      "destination_id": "dest_041",
+      "destination_slug": "nalanda",
+      "source_title": "Jain Mandir, Kundalpur | District Nalanda, Government of Bihar | India",
+      "source_url": "https://nalanda.nic.in/en/tourist-place/jain-mandir-kundalpur/",
+      "publisher": "District Administration Nalanda, Government of Bihar",
+      "source_type": "government",
+      "claims_supported": [
+        "Kundalpur Digambar Jain Temple distance (1.6 km from Nalanda ruins), association with Lord Mahavira's birthplace, and 72 Jinas temple."
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_041_05",
+      "destination_id": "dest_041",
+      "destination_slug": "nalanda",
+      "source_title": "Nalanda - Bihar Travel Guide",
+      "source_url": "https://www.bihartravel.org/destinations/nalanda",
+      "publisher": "Bihar Travel",
+      "source_type": "tourism",
+      "claims_supported": [
+        "Entry tariffs for Nalanda Mahavihara ruins (INR 40 gate / INR 35 online for Indian/SAARC; INR 600 gate / INR 550 online for foreigners; under-15 free), Archaeological Museum timings (closed Fridays), and guide fee benchmarks."
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_041_06",
+      "destination_id": "dest_041",
+      "destination_slug": "nalanda",
+      "source_title": "Best Time To Visit Nalanda > Weather, Temperature & Season",
+      "source_url": "https://www.holidify.com/places/nalanda/best-time-to-visit.html",
+      "publisher": "Holidify",
+      "source_type": "publication",
+      "claims_supported": [
+        "October to March best visiting window and monthly temperature/rainfall patterns in Nalanda."
+      ],
+      "accessed_date": "2026-12-10"
+    }
+  ]
+}

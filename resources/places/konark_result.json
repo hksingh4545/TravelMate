@@ -1,0 +1,365 @@
+{
+  "destination": {
+    "destination_id": "dest_038",
+    "destination_slug": "konark",
+    "destination_name": "Konark",
+    "state_or_ut": "Odisha",
+    "country": "India",
+    "region": "East India",
+    "short_description": "Coastal heritage town in Odisha's Puri district renowned for its 13th-century UNESCO World Heritage Sun Temple, Blue Flag Chandrabhaga Beach, and classical dance and sand art festivals.",
+    "description": "Konark (historically known as Arkakshetra) is a coastal town in the Puri district of Odisha along the Bay of Bengal, forming the eastern vertex of Odisha's Golden Triangle alongside Bhubaneswar and Puri. Celebrated worldwide for the 13th-century Konark Sun Temple—built by King Narasimhadeva I of the Eastern Ganga dynasty in the shape of a colossal stone chariot for the Sun God Surya—Konark also offers clean Bay of Bengal beaches at Chandrabhaga and Astaranga, river-mouth shrines like Maa Ramachandi Temple, ancient Buddhist monastic ruins at Kuruma, and major annual cultural showcases including the Konark Dance Festival and International Sand Art Festival.",
+    "best_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "recommended_days": 2,
+    "best_time_to_visit": "October to March is the best season to visit Konark, offering pleasant daytime temperatures (18°C–30°C), low humidity, clear skies for architectural photography, and major festivals such as the Konark Festival and International Sand Art Festival in early December as well as Magha Saptami in January–February. April to June is hot and humid, while July to September brings heavy Southwest Monsoon rains and occasional Bay of Bengal cyclonic weather.",
+    "known_for": [
+      "13th-century Konark Sun Temple (UNESCO World Heritage Site and 'Black Pagoda')",
+      "24 intricately carved stone sundial chariot wheels and seven stone horses",
+      "Chandrabhaga Beach (India's first Blue Flag certified beach)",
+      "Annual Konark Dance Festival and International Sand Art Festival (December 1–5)",
+      "Arunodya 3D projection-mapping Light and Sound Show at the Sun Temple",
+      "ASI Archaeological Museum and Indian Oil Foundation Interpretation Centre",
+      "Scenic Puri–Konark Marine Drive and Maa Ramachandi Temple"
+    ],
+    "travel_tips": [
+      "Visit the Konark Sun Temple right at sunrise (6:00 AM–8:30 AM) or late afternoon for warm golden-hour light on the carvings, smaller crowds, and cooler stone walkways.",
+      "Book ASI monument tickets online in advance (₹35 online vs. ₹40 at the counter for Indian, SAARC, and BIMSTEC citizens) to skip ticket queues.",
+      "Wear socks or comfortable slip-on footwear with thick soles, as stone pathways inside the temple complex heat up rapidly after 9:30 AM.",
+      "Note that the ASI Archaeological Museum is closed every Friday, while the Konark Sun Temple remains open all seven days of the week.",
+      "Konark has no railway station or airport; plan road transfers from Puri (approx. 35 km via Marine Drive) or Bhubaneswar (approx. 65 km) and carry cash/UPI for local auto-rickshaws and beach eateries."
+    ],
+    "latitude": 19.8908,
+    "longitude": 86.1003,
+    "coordinate_verified": true
+  },
+  "cost_estimate": {
+    "destination_id": "dest_038",
+    "destination_slug": "konark",
+    "currency": "INR",
+    "cost_basis": "Estimated per-person costs in INR for a 2-day, 1-night trip based on 2 adults travelling together (twin-sharing accommodation and shared local auto-rickshaw/cab transport split between 2 travellers). Includes official ASI monument and museum entry tickets and Light & Sound Show charges alongside estimated accommodation, dining, and local travel expenses. Excludes intercity flights/trains to Bhubaneswar or Puri. Tariffs rise by 25%–50% during early December festival dates (Dec 1–5) and late-December holiday weeks.",
+    "traveller_count": 2,
+    "recommended_days": 2,
+    "budget": {
+      "accommodation": 900,
+      "food": 900,
+      "local_transport": 700,
+      "activities_and_entry_fees": 250,
+      "miscellaneous": 250,
+      "total_per_person": 3000
+    },
+    "moderate": {
+      "accommodation": 2200,
+      "food": 1600,
+      "local_transport": 1500,
+      "activities_and_entry_fees": 450,
+      "miscellaneous": 450,
+      "total_per_person": 6200
+    },
+    "premium": {
+      "accommodation": 5500,
+      "food": 3200,
+      "local_transport": 3000,
+      "activities_and_entry_fees": 900,
+      "miscellaneous": 900,
+      "total_per_person": 13500
+    }
+  },
+  "itinerary_template": {
+    "itinerary_id": "itin_038_2d",
+    "destination_id": "dest_038",
+    "destination_slug": "konark",
+    "template_name": "Konark UNESCO Chariot Temple, Coastal Shrines & Sunlit Beaches (2 Days)",
+    "duration_days": 2,
+    "overview": "A well-paced 2-day coastal heritage itinerary covering sunrise at Chandrabhaga Beach, the UNESCO World Heritage Konark Sun Temple, on-site archaeological museums, the evening Arunodya Light and Sound Show, ancient Buddhist ruins at Kuruma, Maa Ramachandi Temple, and a sunset finale at Astaranga Beach.",
+    "route_summary": "Day 1: Chandrabhaga Beach Sunrise -> Konark Sun Temple -> ASI Archaeological Museum & Interpretation Centre -> Konark Light & Sound Show | Day 2: Kuruma Buddhist Heritage Site -> Maa Ramachandi Temple & Beach -> Astaranga Beach Sunset",
+    "suitable_for": [
+      "History and architecture enthusiasts",
+      "Couples",
+      "Families",
+      "Photographers",
+      "Cultural and weekend travellers"
+    ],
+    "difficulty_level": "Easy"
+  },
+  "itinerary_days": [
+    {
+      "itinerary_day_id": "day_038_01",
+      "itinerary_id": "itin_038_2d",
+      "destination_id": "dest_038",
+      "destination_slug": "konark",
+      "day_number": 1,
+      "day_title": "Chandrabhaga Sunrise, Konark Sun Temple & Evening Light Show",
+      "day_description": "Start at dawn on the golden sands of Chandrabhaga Beach, spend the morning exploring the monumental stone chariot of the Konark Sun Temple and its adjacent archaeological museums, and return after dusk for the Arunodya 3D Light and Sound Show.",
+      "stops": [
+        {
+          "stop_id": "stop_038_01",
+          "stop_order": 1,
+          "place_name": "Chandrabhaga Beach",
+          "place_type": "nature",
+          "description": "A clean Bay of Bengal shoreline roughly 3 km east of the Sun Temple, recognized as India's first Blue Flag certified beach and celebrated for uninterrupted coastal sunrises and the annual Magha Saptami and International Sand Art festivals.",
+          "latitude": 19.8669,
+          "longitude": 86.1156,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1.5 hours",
+          "travel_time_from_previous": "0 minutes (starting point; approx. 10 minutes by auto-rickshaw from Konark town centre)",
+          "travel_mode": "Auto-rickshaw or taxi",
+          "suggested_activity": "Watch the sunrise over the Bay of Bengal, stroll along the Blue Flag boardwalk, and enjoy morning sea breezes before heading to the Sun Temple.",
+          "entry_fee": 0,
+          "practical_notes": "Open 24 hours; general beach access is free, though nominal parking or Blue Flag amenity fees may apply at designated gates. Swim only within lifeguard-marked zones."
+        },
+        {
+          "stop_id": "stop_038_02",
+          "stop_order": 2,
+          "place_name": "Konark Sun Temple",
+          "place_type": "temple",
+          "description": "A 13th-century UNESCO World Heritage Site built around 1250 CE by Eastern Ganga King Narasimhadeva I, sculpted as a colossal 24-wheeled stone chariot drawn by seven horses for the Sun God Surya.",
+          "latitude": 19.8874,
+          "longitude": 86.0946,
+          "coordinate_verified": true,
+          "estimated_visit_duration": "2.5 to 3 hours",
+          "travel_time_from_previous": "10 minutes (approx. 3 km)",
+          "travel_mode": "Auto-rickshaw or taxi",
+          "suggested_activity": "Hire a licensed ASI guide (approx. ₹300–₹500) to examine the 24 sundial chariot wheels, seven horses, Jagamohana audience hall, pillared Natamandira, three directional Surya sculptures, and Mayadevi Temple ruins.",
+          "entry_fee": 40,
+          "practical_notes": "Open daily from 6:00 AM to 8:00 PM (no weekly closure). Official ASI entry fee is ₹40 at the counter (₹35 online) for Indian, SAARC, and BIMSTEC citizens, ₹600 (₹550 online) for other foreign nationals, and free for children under 15. Drones are prohibited."
+        },
+        {
+          "stop_id": "stop_038_03",
+          "stop_order": 3,
+          "place_name": "ASI Archaeological Museum & Konark Interpretation Centre",
+          "place_type": "museum",
+          "description": "Two neighboring museum complexes just outside the Sun Temple compound: the 1968 ASI Museum displaying over 260 recovered Kalinga sculptures across four galleries, and the air-conditioned Indian Oil Foundation Interpretation Centre featuring scale models and historical films.",
+          "latitude": 19.8888,
+          "longitude": 86.0981,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1.5 hours",
+          "travel_time_from_previous": "5 minutes",
+          "travel_mode": "Walk",
+          "suggested_activity": "View fallen temple sculptures, reconstructed chariot wheels, and Surya statues at eye level in the ASI Museum, then watch the short orientation film at the Interpretation Centre before having lunch in Konark Market.",
+          "entry_fee": 30,
+          "practical_notes": "The ASI Archaeological Museum operates 9:00 AM–5:00 PM and is closed on Fridays (nominal entry reported at ₹10–₹30; free under 15). The adjacent Indian Oil Foundation Interpretation Centre operates daily 9:00 AM–5:00 PM (entry ₹30–₹50)."
+        },
+        {
+          "stop_id": "stop_038_04",
+          "stop_order": 4,
+          "place_name": "Konark Sun Temple Light & Sound Show (Arunodya)",
+          "place_type": "activity",
+          "description": "An open-air 3D projection-mapping and laser show staged inside the Sun Temple lawns, narrating the legends of King Narasimhadeva I, chief architect Bishu Maharana, Dharmapada, and Samba.",
+          "latitude": 19.8874,
+          "longitude": 86.0946,
+          "coordinate_verified": true,
+          "estimated_visit_duration": "45 minutes",
+          "travel_time_from_previous": "5 minutes (after afternoon hotel/cafe rest in Konark town)",
+          "travel_mode": "Walk or auto-rickshaw",
+          "suggested_activity": "Attend the evening projection-mapping show using wireless multilingual headphones (English, Hindi, and Odia).",
+          "entry_fee": 50,
+          "practical_notes": "Runs in two evening slots: 6:30 PM and 7:20 PM (December–February) or 7:30 PM and 8:20 PM (March–November). Separate show tickets (approx. ₹50–₹70 for Indian visitors; ₹600–₹630 for foreign visitors per Odisha Tourism) must be bought separately from daytime monument tickets."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_038_02",
+      "itinerary_id": "itin_038_2d",
+      "destination_id": "dest_038",
+      "destination_slug": "konark",
+      "day_number": 2,
+      "day_title": "Kuruma Buddhist Ruins, Maa Ramachandi Estuary & Astaranga Sunset",
+      "day_description": "Explore Konark's lesser-known archaeological and coastal circuit on Day 2, visiting the 9th-century Buddhist monastery excavation at Kuruma, the scenic Kushabhadra River estuary at Maa Ramachandi Temple, and the quiet fishing shoreline of Astaranga Beach.",
+      "stops": [
+        {
+          "stop_id": "stop_038_05",
+          "stop_order": 1,
+          "place_name": "Kuruma Buddhist Heritage Site",
+          "place_type": "attraction",
+          "description": "An ASI-protected 8th–10th century brick Buddhist monastic complex excavated in the 1970s roughly 7–8 km from Konark, housing a shrine with a large seated Buddha in Bhumisparsha mudra and images of Avalokiteshvara and Heruka.",
+          "latitude": 19.8565,
+          "longitude": 86.0528,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "20 minutes (approx. 8 km from Konark town)",
+          "travel_mode": "Auto-rickshaw or taxi",
+          "suggested_activity": "Walk around the excavated brick monastery courtyard and monk cells and view the medieval Buddhist stone sculptures inside the village shrine.",
+          "entry_fee": 0,
+          "practical_notes": "Open during daylight hours with free entry; located in a quiet rural village with no commercial cafes, so carry drinking water and hire a round-trip auto-rickshaw or cab."
+        },
+        {
+          "stop_id": "stop_038_06",
+          "stop_order": 2,
+          "place_name": "Maa Ramachandi Temple & Ramachandi Beach",
+          "place_type": "temple",
+          "description": "An ancient Shakti shrine dedicated to Goddess Ramachandi—revered as the presiding deity of Konark—perched where the Kushabhadra River meets the Bay of Bengal along the Puri–Konark Marine Drive.",
+          "latitude": 19.8548,
+          "longitude": 86.0598,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1.5 hours",
+          "travel_time_from_previous": "15 minutes (approx. 6 km)",
+          "travel_mode": "Auto-rickshaw or taxi",
+          "suggested_activity": "Visit the riverside temple, walk across the sandbar where the Kushabhadra River enters the sea, and have a traditional Odia lunch back near Konark or along Marine Drive.",
+          "entry_fee": 0,
+          "practical_notes": "Free entry; river-mouth currents can be strong during high tide, so avoid wading into deep water."
+        },
+        {
+          "stop_id": "stop_038_07",
+          "stop_order": 3,
+          "place_name": "Astaranga Beach",
+          "place_type": "nature",
+          "description": "A tranquil, casuarina-fringed fishing beach roughly 25–30 km northeast of Konark near the Devi River mouth, whose Odia name literally translates to 'colorful sunset'.",
+          "latitude": 19.9695,
+          "longitude": 86.2655,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "2 hours",
+          "travel_time_from_previous": "50 minutes (approx. 32 km via Konark–Kakatpur–Astaranga road)",
+          "travel_mode": "Taxi",
+          "suggested_activity": "Walk along the uncrowded shoreline, observe traditional wooden fishing boats returning with the evening catch, and stay until dusk for sunset views before returning to Konark or continuing onward.",
+          "entry_fee": 0,
+          "practical_notes": "Free entry; Odisha Tourism lists visiting hours from 5:00 AM to 6:00 PM. Very limited commercial facilities exist directly on the sand, so arrange a round-trip cab in advance."
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "image_id": "img_038_01",
+      "destination_id": "dest_038",
+      "destination_slug": "konark",
+      "image_type": "cover",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/49/KONARK_SUN_Temple.jpg",
+      "local_image_path": "assets/images/places/img_038_01.jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:KONARK_SUN_Temple.jpg",
+      "creator": "Arpan Mahajan (Coolarpi07)",
+      "license": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution_required": true
+    },
+    {
+      "image_id": "img_038_02",
+      "destination_id": "dest_038",
+      "destination_slug": "konark",
+      "image_type": "attraction",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Sun_temple_Konark.JPG",
+      "local_image_path": "assets/images/places/img_038_02.jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Sun_temple_Konark.JPG",
+      "creator": "Anshika42",
+      "license": "Creative Commons Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "attribution_required": true
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "src_038_01",
+      "destination_id": "dest_038",
+      "destination_slug": "konark",
+      "source_title": "Odisha Tourism: Konark Sun Temple UNESCO World Heritage",
+      "source_url": "https://odishatourism.gov.in/en/places/konark-sun-temple",
+      "publisher": "Department of Tourism, Government of Odisha",
+      "source_type": "official",
+      "claims_supported": [
+        "13th-century construction by King Narasimha Deva I of the Eastern Ganga dynasty and architect Sibei Samantaray",
+        "Kalinga chariot design with 24 sundial wheels and seven stone horses",
+        "Best time to visit (October–February), daily hours (6:00 AM–8:00 PM), and seasonal Light & Sound Show timings"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_038_02",
+      "destination_id": "dest_038",
+      "destination_slug": "konark",
+      "source_title": "Sun Temple, Konarak - Archaeological Survey of India",
+      "source_url": "https://asi.nic.in/pages/WorldHeritageKonarak",
+      "publisher": "Archaeological Survey of India (ASI)",
+      "source_type": "government",
+      "claims_supported": [
+        "Official ASI entry fees: Rs. 40 cash / Rs. 35 online for Indian, SAARC, and BIMSTEC citizens; Rs. 550 online (Rs. 600 counter) for other foreign visitors; free for children under 15",
+        "Opening hours from sunrise to sunset and details of Mayadevi Temple / Temple No. 3 sculptures housed in the Archaeological Museum"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_038_03",
+      "destination_id": "dest_038",
+      "destination_slug": "konark",
+      "source_title": "Odisha Tourism: Chandrabhaga Beach & Sunrise Coast",
+      "source_url": "https://odishatourism.gov.in/en/places/chandrabhaga-beach",
+      "publisher": "Department of Tourism, Government of Odisha",
+      "source_type": "official",
+      "claims_supported": [
+        "Chandrabhaga Beach location near Konark Sun Temple, 24-hour access, free entry, and October–February peak season",
+        "Magha Saptami solar festival and International Sand Art Festival celebrations"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_038_04",
+      "destination_id": "dest_038",
+      "destination_slug": "konark",
+      "source_title": "Odisha Tourism: Konark Festival & International Sand Art Festival",
+      "source_url": "https://odishatourism.gov.in/en/konark-festival",
+      "publisher": "Department of Tourism, Government of Odisha",
+      "source_type": "official",
+      "claims_supported": [
+        "Annual Konark Dance Festival and International Sand Art Festival dates (December 1–5) and ticket rates (Rs. 100 per person)",
+        "Connectivity distances from Biju Patnaik International Airport, Bhubaneswar (approx. 65 km) and Puri/Bhubaneswar railway stations"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_038_05",
+      "destination_id": "dest_038",
+      "destination_slug": "konark",
+      "source_title": "Odisha Tourism: Light & Sound Shows (Konark Arunodya)",
+      "source_url": "https://odishatourism.gov.in/en/light-sound-shows",
+      "publisher": "Department of Tourism, Government of Odisha",
+      "source_type": "official",
+      "claims_supported": [
+        "Arunodya 3D projection mapping duration (40–45 minutes), languages (English, Hindi, Odia), seasonal show slots, and ticket price ranges (Rs. 50–70 Indian; Rs. 600–630 foreign)"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_038_06",
+      "destination_id": "dest_038",
+      "destination_slug": "konark",
+      "source_title": "Odisha Tourism: Astaranga Beach Sunsets & Coastal Haven",
+      "source_url": "https://odishatourism.gov.in/en/places/astaranga-beach",
+      "publisher": "Department of Tourism, Government of Odisha",
+      "source_type": "official",
+      "claims_supported": [
+        "Astaranga Beach sunset reputation, free entry, 5:00 AM–6:00 PM visiting hours, and October–March best season"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_038_07",
+      "destination_id": "dest_038",
+      "destination_slug": "konark",
+      "source_title": "Konark - Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Konark",
+      "publisher": "Wikipedia",
+      "source_type": "research",
+      "claims_supported": [
+        "Verified coordinates of Konark town (19°53′27″N 86°06′01″E / 19.8908, 86.1003) and distance from Bhubaneswar (65 km)"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_038_08",
+      "destination_id": "dest_038",
+      "destination_slug": "konark",
+      "source_title": "Kuruma Odisha | Buddhist Heritage Tourism in Odisha",
+      "source_url": "https://www.tourmyindia.com/states/odisha/kuruma.html",
+      "publisher": "Tour My India",
+      "source_type": "tourism",
+      "claims_supported": [
+        "Kuruma 9th–10th century Buddhist monastery excavation (1971–1975), Bhumisparsha mudra Buddha sculpture, and distance of 8 km from Konark Sun Temple"
+      ],
+      "accessed_date": "2026-12-10"
+    }
+  ]
+}

@@ -1,0 +1,359 @@
+{
+  "destination": {
+    "destination_id": "dest_022",
+    "destination_slug": "gir-national-park",
+    "destination_name": "Gir National Park",
+    "state_or_ut": "Gujarat",
+    "country": "India",
+    "region": "West India",
+    "short_description": "Spread across 1,412 sq km in Gujarat's Saurashtra peninsula, Gir National Park and Wildlife Sanctuary (Sasan Gir) is the sole wild natural habitat of the endangered Asiatic lion.",
+    "description": "Established in 1965 with a 258–259 sq km strictly protected national park core surrounded by a wider wildlife sanctuary across Junagadh, Gir Somnath, and Amreli districts, Gir National Park preserves dry deciduous teak forest, scrubland, grasslands, and the Hiran river system. Beyond its globally renowned Asiatic lion population, Gir supports Indian leopards, sambar, spotted deer (chital), nilgai, chinkara, four-horned antelope, mugger crocodiles at Kamleshwar Dam, and over 300 resident and migratory bird species, with eco-tourism managed from the gateway village of Sasan Gir.",
+    "best_months": [
+      1,
+      2,
+      3,
+      4,
+      11,
+      12
+    ],
+    "recommended_days": 3,
+    "best_time_to_visit": "November to March offers the most comfortable weather (10°C–28°C) for morning and evening open-Gypsy safaris and birdwatching. April to mid-June is hot (up to 40°C–45°C), though wildlife congregates reliably around waterholes and Kamleshwar Dam. The core Gir Jungle Trail closes annually from June 16 to October 15 for the monsoon and breeding season, during which only the fenced Devalia Safari Park (Gir Interpretation Zone) remains open (except Wednesdays).",
+    "known_for": [
+      "Sole wild habitat in the world of the endangered Asiatic lion (Panthera leo persica)",
+      "Guided 3-hour open Maruti Gypsy safaris across designated forest trails from Sasan Gir",
+      "Devalia Safari Park (Gir Interpretation Zone) mini-bus and Gypsy safaris",
+      "Mugger crocodiles and waterbirds at Kamleshwar Dam on the Hiran River",
+      "Over 300 bird species and dry deciduous teak forest biodiversity",
+      "Easy combination with Somnath Temple and Junagadh's Girnar hills"
+    ],
+    "travel_tips": [
+      "Book Gir Jungle Trail and Devalia Safari Park e-permits well in advance exclusively through the official Gujarat Forest Department portal (girlion.gujarat.gov.in), as daily permits are capped and no on-the-spot or third-party urgent permits are valid.",
+      "Note that the online e-permit covers entry only; mandatory Gypsy vehicle hire (INR 2,500–4,500) and eco-guide fees (INR 400–700) are paid separately at the Sinh Sadan reception counter in Sasan Gir at least 15–30 minutes before departure.",
+      "Carry the exact original government-issued photo ID used during online booking (Aadhaar, Passport, Driving Licence, or Voter ID) for every traveller, as entry is strictly denied without physical ID verification.",
+      "Factor in the annual monsoon closure of the core Gir Jungle Trail from June 16 to October 15, and note that Devalia Safari Park is closed every Wednesday.",
+      "Dress in muted earthy tones, carry warm layers for chilly winter dawn safaris (December–February), and avoid unauthorized private jeep operators promising off-permit lion sightings."
+    ],
+    "latitude": 21.1356,
+    "longitude": 70.7967,
+    "coordinate_verified": true
+  },
+  "cost_estimate": {
+    "destination_id": "dest_022",
+    "destination_slug": "gir-national-park",
+    "currency": "INR",
+    "cost_basis": "Estimated per-person costs in INR for a 3-day / 2-night trip to Sasan Gir assuming 2 Indian adult travellers sharing a double room and splitting private Gypsy safari and local cab costs. Official Gujarat Forest Department weekday permit rates are used as baseline: Gir Jungle Trail e-permit is INR 800 per vehicle (up to 6 Indians; INR 1,000 on weekends/festivals) plus mandatory category-A 4-seater Gypsy hire (INR 2,500) and G2 eco-guide (INR 400), totalling INR 3,700 per safari (INR 1,850/person when split by 2). Budget tier includes 1 Gir Jungle Trail Gypsy safari + 1 Devalia mini-bus safari (INR 150/person weekday), basic guesthouse/budget resort (INR 2,000/night per room), local Gujarati thali dining, and shared auto/bus transfers. Moderate tier includes 2 Gir Jungle Trail Gypsy safaris + 1 Devalia mini-bus safari, 3-star safari resort (INR 4,200/night per room), casual restaurant meals, and a split local taxi for Sasan Gir–Somnath excursion. Premium tier includes 2 Gir Jungle Trail Gypsy safaris + 1 private Devalia Gypsy safari (INR 3,200/vehicle split by 2), 4-star resort (INR 7,500/night per room), resort dining, and dedicated AC cab transfers. Excludes intercity travel to Rajkot/Junagadh/Diu; weekend/festival permits (+25%) and Diwali/Christmas/New Year resort tariffs can increase total costs by 20%–35%.",
+    "traveller_count": 2,
+    "recommended_days": 3,
+    "budget": {
+      "accommodation": 2000,
+      "food": 1500,
+      "local_transport": 1000,
+      "activities_and_entry_fees": 2100,
+      "miscellaneous": 400,
+      "total_per_person": 7000
+    },
+    "moderate": {
+      "accommodation": 4200,
+      "food": 3000,
+      "local_transport": 2400,
+      "activities_and_entry_fees": 4050,
+      "miscellaneous": 650,
+      "total_per_person": 14300
+    },
+    "premium": {
+      "accommodation": 7500,
+      "food": 5500,
+      "local_transport": 4500,
+      "activities_and_entry_fees": 5700,
+      "miscellaneous": 1200,
+      "total_per_person": 24400
+    }
+  },
+  "itinerary_template": {
+    "itinerary_id": "itin_022_3d",
+    "destination_id": "dest_022",
+    "destination_slug": "gir-national-park",
+    "template_name": "Asiatic Lion Safari & Saurashtra Heritage 3-Day Escape",
+    "duration_days": 3,
+    "overview": "A well-paced 3-day wildlife and coastal-heritage itinerary anchored at Sasan Gir, combining two core Gir Jungle Trail open-Gypsy safaris, a guaranteed-sighting safari at Devalia Interpretation Zone, orientation exhibits at Sinh Sadan, and a half-day excursion to Somnath Temple.",
+    "route_summary": "Day 1: Arrival at Sasan Gir, Gir Orientation Centre (Sinh Sadan) & Afternoon Gir Jungle Trail Safari -> Day 2: Early Morning Gir Jungle Trail Safari (Kamleshwar Dam Route) & Afternoon Devalia Safari Park -> Day 3: Morning Excursion to Somnath Jyotirlinga Temple & Triveni Sangam -> Departure",
+    "suitable_for": [
+      "Wildlife enthusiasts",
+      "Families",
+      "Nature photographers",
+      "Couples",
+      "Weekend travellers"
+    ],
+    "difficulty_level": "Easy"
+  },
+  "itinerary_days": [
+    {
+      "itinerary_day_id": "day_022_01",
+      "itinerary_id": "itin_022_3d",
+      "destination_id": "dest_022",
+      "destination_slug": "gir-national-park",
+      "day_number": 1,
+      "day_title": "Sasan Gir Arrival, Orientation Centre & Afternoon Jungle Safari",
+      "day_description": "Arrive in Sasan Gir by midday, check in to your forest lodge, explore the conservation exhibits at Sinh Sadan, and head out for your first 3-hour open-Gypsy safari into the Gir forest.",
+      "stops": [
+        {
+          "stop_id": "stop_022_01",
+          "stop_order": 1,
+          "place_name": "Gir Orientation Centre & Sasan Gir Museum (Sinh Sadan)",
+          "place_type": "museum",
+          "description": "Forest Department interpretation hub inside the Sinh Sadan campus featuring models, photographs, and scientific displays on Gir's ecology and Asiatic lion conservation.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "10 minutes from Sasan Gir resorts/bus stand",
+          "travel_mode": "Auto-rickshaw or taxi",
+          "suggested_activity": "Review trail maps, lion conservation history, and wildlife exhibits before completing permit verification at the adjacent Sinh Sadan reception counter.",
+          "entry_fee": null,
+          "practical_notes": "Arrive at Sinh Sadan at least 30 minutes before your afternoon safari slot to verify original IDs and pay Gypsy and guide fees."
+        },
+        {
+          "stop_id": "stop_022_02",
+          "stop_order": 2,
+          "place_name": "Gir Jungle Trail (Afternoon Open-Gypsy Safari)",
+          "place_type": "activity",
+          "description": "A 3-hour guided open-top 4x4 Maruti Gypsy drive along one of 13 designated forest routes through dry deciduous teak forest and riverine scrub.",
+          "latitude": 21.1356,
+          "longitude": 70.7967,
+          "coordinate_verified": true,
+          "estimated_visit_duration": "3 hours",
+          "travel_time_from_previous": "5 minutes (departs directly from Sinh Sadan gate)",
+          "travel_mode": "Open 4x4 Safari Gypsy",
+          "suggested_activity": "Track Asiatic lions, Indian leopards, spotted deer, sambar, nilgai, and forest birds with an assigned Forest Department eco-guide.",
+          "entry_fee": 800,
+          "practical_notes": "Official Indian e-permit is INR 800/vehicle weekdays (INR 1,000 weekends/festivals; INR 7,360/9,200 for foreigners) for up to 6 persons; mandatory Gypsy (INR 2,500–4,500) and guide (INR 400–700) fees are extra. Winter slot runs 3:00 PM–6:00 PM; summer slot runs 4:00 PM–7:00 PM. Closed June 16–October 15."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_022_02",
+      "itinerary_id": "itin_022_3d",
+      "destination_id": "dest_022",
+      "destination_slug": "gir-national-park",
+      "day_number": 2,
+      "day_title": "Dawn Wilderness Safari, Kamleshwar Dam & Devalia Interpretation Zone",
+      "day_description": "Start before sunrise when big cats are most active on a second core jungle safari, relax during the warm afternoon, and visit Devalia Safari Park before sunset.",
+      "stops": [
+        {
+          "stop_id": "stop_022_03",
+          "stop_order": 1,
+          "place_name": "Gir Jungle Trail (Early Morning Safari) & Kamleshwar Dam",
+          "place_type": "nature",
+          "description": "Dawn open-Gypsy safari into the core forest zone, with eligible forest routes passing Kamleshwar Dam (Hiran-I Reservoir), famous for basking mugger crocodiles and waterbirds.",
+          "latitude": 21.1984,
+          "longitude": 70.8158,
+          "coordinate_verified": true,
+          "estimated_visit_duration": "3 hours",
+          "travel_time_from_previous": "10 minutes from Sasan Gir accommodation",
+          "travel_mode": "Open 4x4 Safari Gypsy",
+          "suggested_activity": "Experience golden-hour forest light, listen for alarm calls of langurs and deer, and scan waterholes and dam banks for lions and marsh crocodiles.",
+          "entry_fee": 800,
+          "practical_notes": "Safari routes are allotted randomly at check-in, so Kamleshwar Dam is visited only when assigned to a route covering the reservoir. Winter morning slot is 6:30 AM–9:30 AM; summer is 6:00 AM–9:00 AM."
+        },
+        {
+          "stop_id": "stop_022_04",
+          "stop_order": 2,
+          "place_name": "Devalia Safari Park (Gir Interpretation Zone)",
+          "place_type": "attraction",
+          "description": "A 412-hectare chain-link fenced eco-tourism zone located 12 km west of Sasan Gir, replicating Gir's habitats with high probability of spotting free-roaming Asiatic lions and leopards.",
+          "latitude": 21.1645,
+          "longitude": 70.7064,
+          "coordinate_verified": true,
+          "estimated_visit_duration": "1 hour 30 minutes",
+          "travel_time_from_previous": "25 minutes from Sasan Gir",
+          "travel_mode": "Private taxi or auto-rickshaw + Forest Department mini-bus/Gypsy",
+          "suggested_activity": "Take a 30–45 minute Forest Department mini-bus tour or 55-minute private Gypsy drive inside the double-gated reserve for close-range wildlife photography.",
+          "entry_fee": 150,
+          "practical_notes": "Closed every Wednesday; open during monsoon months when the main park closes. Mini-bus permit is INR 150/Indian weekday (INR 190 weekend; INR 3,680/4,600 foreigner); private Gypsy permit is INR 800/1,000 plus vehicle and guide fees."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_022_03",
+      "itinerary_id": "itin_022_3d",
+      "destination_id": "dest_022",
+      "destination_slug": "gir-national-park",
+      "day_number": 3,
+      "day_title": "Somnath Jyotirlinga Temple & Triveni Sangam Excursion",
+      "day_description": "Check out after breakfast and drive south to the Arabian Sea coast at Prabhas Patan (Somnath) to visit the historic Somnath Temple and sacred river confluence before onward departure.",
+      "stops": [
+        {
+          "stop_id": "stop_022_05",
+          "stop_order": 1,
+          "place_name": "Somnath Jyotirlinga Temple",
+          "place_type": "temple",
+          "description": "Iconic seaside Chalukya-style stone temple on the Arabian Sea shore in Prabhas Patan, revered as the first among the twelve sacred Jyotirlinga shrines of Lord Shiva.",
+          "latitude": 20.888,
+          "longitude": 70.4013,
+          "coordinate_verified": true,
+          "estimated_visit_duration": "1 hour 30 minutes",
+          "travel_time_from_previous": "1 hour 15 minutes from Sasan Gir (approx. 45 km)",
+          "travel_mode": "Private taxi or state bus",
+          "suggested_activity": "Attend darshan, admire the coastal architecture overlooking the Arabian Sea, and walk the seaside promenade.",
+          "entry_fee": 0,
+          "practical_notes": "Mobile phones, cameras, smartwatches, and bags are prohibited inside the temple complex and must be deposited in free cloakroom lockers outside."
+        },
+        {
+          "stop_id": "stop_022_06",
+          "stop_order": 2,
+          "place_name": "Triveni Sangam Ghat, Somnath",
+          "place_type": "viewpoint",
+          "description": "Sacred confluence where the Hiran, Kapila, and mythical Saraswati rivers meet the Arabian Sea just east of Somnath Temple.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "45 minutes",
+          "travel_time_from_previous": "10 minutes from Somnath Temple",
+          "travel_mode": "Auto-rickshaw or private taxi",
+          "suggested_activity": "Walk along the ghats, observe migratory seagulls, and conclude your trip before transferring to Veraval railway station (7 km) or Diu/Rajkot airports.",
+          "entry_fee": 0,
+          "practical_notes": "Veraval Junction is about 15 minutes away for overnight trains to Ahmedabad/Mumbai; Diu Airport is roughly 2 hours east along the coast."
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "image_id": "img_022_01",
+      "destination_id": "dest_022",
+      "destination_slug": "gir-national-park",
+      "image_type": "Cover",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Asiatic_Lions_in_Gir_National_Park.jpg",
+      "local_image_path": "assets/images/places/img_022_01.jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Asiatic_Lions_in_Gir_National_Park.jpg",
+      "creator": "Rhea Bose",
+      "license": "Creative Commons Attribution-Share Alike 4.0 International",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution_required": true
+    },
+    {
+      "image_id": "img_022_02",
+      "destination_id": "dest_022",
+      "destination_slug": "gir-national-park",
+      "image_type": "destination",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Asiatic_Lions_in_Gir%2C_Gujarat.jpg",
+      "local_image_path": "assets/images/places/img_022_02.jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Asiatic_Lions_in_Gir,_Gujarat.jpg",
+      "creator": "Sujan Bandyopadhyay",
+      "license": "Creative Commons Attribution-Share Alike 4.0 International",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution_required": true
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "src_022_01",
+      "destination_id": "dest_022",
+      "destination_slug": "gir-national-park",
+      "source_title": "Gir National Park - Gujarat Tourism",
+      "source_url": "https://gujarattourism.com/saurashtra/gir-somnath/gir-national-park.html",
+      "publisher": "Tourism Corporation of Gujarat Limited (TCGL)",
+      "source_type": "official",
+      "claims_supported": [
+        "1,412 sq km sanctuary area, 259 sq km core national park area, 1965 establishment, and Asiatic lion habitat overview",
+        "Annual monsoon closure from June 16 to October 15 and winter best visiting window (November to March)",
+        "Devalia Interpretation Zone location 12 km west of Sasan Gir and 4.12 sq km fenced area"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_022_02",
+      "destination_id": "dest_022",
+      "destination_slug": "gir-national-park",
+      "source_title": "Booking for Gir Jungle Safari - Gir Online Permit Booking System",
+      "source_url": "https://girlion.gujarat.gov.in/GirJungleTrailBooking.aspx",
+      "publisher": "Gujarat Forest Department (GSLCS)",
+      "source_type": "government",
+      "claims_supported": [
+        "Official Gir Jungle Safari winter (6:30–9:30 AM, 9:00 AM–12:00 PM, 3:00–6:00 PM) and summer (6:00–9:00 AM, 9:00 AM–12:00 PM, 4:00–7:00 PM) timings",
+        "Official Indian e-permit fees (INR 800 weekday / INR 1,000 weekend & festival for up to 6 persons) and foreign national fees (INR 7,360 / INR 9,200)",
+        "Separate mandatory Gypsy vehicle charges (INR 2,500 4-seater, INR 3,500 6-seater, INR 4,500 8-seater) and eco-guide charges (INR 400–700)"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_022_03",
+      "destination_id": "dest_022",
+      "destination_slug": "gir-national-park",
+      "source_title": "Devalia Park Bus Safari & Gypsy Safari - Gir Online Permit Booking System",
+      "source_url": "https://girlion.gujarat.gov.in/GIZDevaliaBusBooking.aspx",
+      "publisher": "Gujarat Forest Department (GSLCS)",
+      "source_type": "government",
+      "claims_supported": [
+        "Official Devalia Park Mini Bus Safari tariffs (INR 150 Indian weekday / INR 190 weekend; INR 3,680 / INR 4,600 foreign nationals)",
+        "Wednesday weekly closure of Devalia Safari Park"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_022_04",
+      "destination_id": "dest_022",
+      "destination_slug": "gir-national-park",
+      "source_title": "Gir National Park - Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Gir_National_Park",
+      "publisher": "Wikipedia",
+      "source_type": "research",
+      "claims_supported": [
+        "Verified geographic coordinates (21°08′08″N 70°47′48″E) and Junagadh, Gir Somnath, and Amreli district coverage"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_022_05",
+      "destination_id": "dest_022",
+      "destination_slug": "gir-national-park",
+      "source_title": "Resorts in Sasan Gir - MakeMyTrip",
+      "source_url": "https://www.makemytrip.com/hotels/p-resorts-in-sasan_gir.html",
+      "publisher": "MakeMyTrip",
+      "source_type": "tourism",
+      "claims_supported": [
+        "Sasan Gir nightly room tariff benchmarks across budget, mid-range 3-star, and 4-star safari resorts used in per-person cost calculations"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_022_06",
+      "destination_id": "dest_022",
+      "destination_slug": "gir-national-park",
+      "source_title": "Sasan Gir to Somnath Cab Booking Guide - MakeMyTrip",
+      "source_url": "https://www.makemytrip.com/car-rental/sasan_gir-somnath-cab-services.html",
+      "publisher": "MakeMyTrip",
+      "source_type": "transport",
+      "claims_supported": [
+        "Sasan Gir to Somnath road transfer distance (~45 km, ~1–1.25 hours) and local cab fare benchmarks"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_022_07",
+      "destination_id": "dest_022",
+      "destination_slug": "gir-national-park",
+      "source_title": "File:Asiatic Lions in Gir National Park.jpg - Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Asiatic_Lions_in_Gir_National_Park.jpg",
+      "publisher": "Wikimedia Commons",
+      "source_type": "research",
+      "claims_supported": [
+        "Verification of cover image creator (Rhea Bose) and CC BY-SA 4.0 license"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_022_08",
+      "destination_id": "dest_022",
+      "destination_slug": "gir-national-park",
+      "source_title": "File:Asiatic Lions in Gir, Gujarat.jpg - Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Asiatic_Lions_in_Gir,_Gujarat.jpg",
+      "publisher": "Wikimedia Commons",
+      "source_type": "research",
+      "claims_supported": [
+        "Verification of destination image creator (Sujan Bandyopadhyay) and CC BY-SA 4.0 license"
+      ],
+      "accessed_date": "2026-12-10"
+    }
+  ]
+}

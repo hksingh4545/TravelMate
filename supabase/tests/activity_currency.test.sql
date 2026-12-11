@@ -17,7 +17,6 @@ declare
   v_derived_trip uuid;
   v_derived_currency text;
   v_currency_default text;
-  v_constraint_def text;
   v_constraint_name text;
   v_day_trip_constraint text;
 begin
@@ -38,25 +37,72 @@ begin
     raise exception 'TEST FAILED: activities.currency_code must not have a default';
   end if;
 
-  select pg_get_constraintdef(c.oid) into v_constraint_def
-  from pg_constraint c
-  where c.conrelid='public.activities'::regclass
-    and c.conname='activities_trip_currency_fkey'
-    and c.contype='f'
-    and c.confrelid='public.trips'::regclass;
-  if v_constraint_def is null
-     or lower(v_constraint_def) not like '%foreign key (trip_id, currency_code)%'
-     or lower(v_constraint_def) not like '%references public.trips(id, currency)%' then
+  if not exists (
+    select 1
+    from pg_constraint c
+    join pg_class src on src.oid=c.conrelid
+    join pg_namespace src_ns on src_ns.oid=src.relnamespace
+    join pg_class dst on dst.oid=c.confrelid
+    join pg_namespace dst_ns on dst_ns.oid=dst.relnamespace
+    where c.conname='activities_trip_currency_fkey'
+      and c.contype='f'
+      and src_ns.nspname='public'
+      and src.relname='activities'
+      and dst_ns.nspname='public'
+      and dst.relname='trips'
+      and ARRAY(
+        select a.attname
+        from unnest(c.conkey) with ordinality as key_column(attnum,ordinality)
+        join pg_attribute a
+          on a.attrelid=c.conrelid
+         and a.attnum=key_column.attnum
+        where not a.attisdropped
+        order by key_column.ordinality
+      )=ARRAY['trip_id','currency_code']::name[]
+      and ARRAY(
+        select a.attname
+        from unnest(c.confkey) with ordinality as key_column(attnum,ordinality)
+        join pg_attribute a
+          on a.attrelid=c.confrelid
+         and a.attnum=key_column.attnum
+        where not a.attisdropped
+        order by key_column.ordinality
+      )=ARRAY['id','currency']::name[]
+      and c.confdeltype='r'
+  ) then
     raise exception 'TEST FAILED: trip/currency composite foreign key is missing or incorrect';
   end if;
 
   select c.conname into v_day_trip_constraint
   from pg_constraint c
-  where c.conrelid='public.activities'::regclass
-    and c.contype='f'
-    and c.confrelid='public.itinerary_days'::regclass
-    and lower(pg_get_constraintdef(c.oid)) like '%foreign key (itinerary_day_id, trip_id)%'
-    and lower(pg_get_constraintdef(c.oid)) like '%references public.itinerary_days(id, trip_id)%';
+  join pg_class src on src.oid=c.conrelid
+  join pg_namespace src_ns on src_ns.oid=src.relnamespace
+  join pg_class dst on dst.oid=c.confrelid
+  join pg_namespace dst_ns on dst_ns.oid=dst.relnamespace
+  where c.contype='f'
+    and src_ns.nspname='public'
+    and src.relname='activities'
+    and dst_ns.nspname='public'
+    and dst.relname='itinerary_days'
+    and ARRAY(
+      select a.attname
+      from unnest(c.conkey) with ordinality as key_column(attnum,ordinality)
+      join pg_attribute a
+        on a.attrelid=c.conrelid
+       and a.attnum=key_column.attnum
+      where not a.attisdropped
+      order by key_column.ordinality
+    )=ARRAY['itinerary_day_id','trip_id']::name[]
+    and ARRAY(
+      select a.attname
+      from unnest(c.confkey) with ordinality as key_column(attnum,ordinality)
+      join pg_attribute a
+        on a.attrelid=c.confrelid
+       and a.attnum=key_column.attnum
+      where not a.attisdropped
+      order by key_column.ordinality
+    )=ARRAY['id','trip_id']::name[]
+    and c.confdeltype='c';
   if v_day_trip_constraint is null then
     raise exception 'TEST FAILED: activity/day composite foreign key is missing or incorrect';
   end if;

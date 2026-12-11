@@ -1,0 +1,418 @@
+{
+  "destination": {
+    "destination_id": "dest_018",
+    "destination_slug": "jaisalmer",
+    "destination_name": "Jaisalmer",
+    "state_or_ut": "Rajasthan",
+    "country": "India",
+    "region": "West India",
+    "short_description": "Known as the 'Golden City' of Rajasthan, Jaisalmer rises out of the Thar Desert around the living UNESCO World Heritage Jaisalmer Fort, ornate yellow-sandstone havelis, and rolling Sam Sand Dunes.",
+    "description": "Founded in 1156 CE by Bhati Rajput ruler Rawal Jaisal on Trikuta Hill in northwestern Rajasthan, Jaisalmer is a historic desert trading outpost famed for its honey-gold sandstone architecture. Crowned by the 99-bastioned Sonar Quila (Jaisalmer Fort)—one of the world's few remaining living forts—the city blends royal palaces, 12th-to-16th-century Jain temples, intricately carved merchant mansions such as Patwon Ki Haveli, Nathmal Ki Haveli, and Salim Singh Ki Haveli, tranquil desert reservoirs like Gadisar Lake, royal cenotaphs at Bada Bagh, and Thar Desert experiences at Sam Sand Dunes and Kuldhara.",
+    "best_months": [
+      1,
+      2,
+      3,
+      10,
+      11,
+      12
+    ],
+    "recommended_days": 3,
+    "best_time_to_visit": "October to March is ideal, offering pleasant daytime temperatures (18°C–28°C) and crisp desert nights (7°C–15°C) suited for fort walks, camel safaris, and overnight desert camping, with the annual Desert Festival held around February. April to June brings extreme Thar Desert heat (38°C–46°C+) that makes daytime sightseeing exhausting, while July to September sees humid monsoon conditions and reduced desert camp operations.",
+    "known_for": [
+      "Jaisalmer Fort (Sonar Quila), a living UNESCO World Heritage hill fort",
+      "Intricately carved yellow-sandstone havelis (Patwon, Nathmal, and Salim Singh Ki Haveli)",
+      "Thar Desert camel safaris, 4x4 dune bashing, and folk-music desert camps at Sam Sand Dunes",
+      "Ornate 12th-to-16th-century Jain temples inside Jaisalmer Fort",
+      "Sunset views at Gadisar Lake and Bada Bagh royal cenotaphs",
+      "Abandoned Paliwal village ruins at Kuldhara and India-Pakistan border heritage at Tanot and Longewala"
+    ],
+    "travel_tips": [
+      "Explore Jaisalmer Fort and the old-city haveli lanes on foot or by auto-rickshaw, as streets are narrow and private cars must park outside the fort gates.",
+      "Visit the Jain temples inside Jaisalmer Fort during morning tourist hours (typically 8:00 AM–12:00 PM) and leave all leather items (belts, bags, wallets) outside.",
+      "Confirm exact inclusions in writing before booking Sam Sand Dunes desert camps, clarifying whether jeep transfers from the camp to the actual sunset dunes and camel rides are included.",
+      "Arrange round-trip transport with waiting time for outlying sites like Bada Bagh, Kuldhara, and Sam Sand Dunes, as public transport and return autos are scarce after sunset.",
+      "Carry cash in small denominations for monument counters and desert villages where mobile connectivity can drop, and pack warm layers for winter desert nights (December–February)."
+    ],
+    "latitude": 26.913,
+    "longitude": 70.915,
+    "coordinate_verified": true
+  },
+  "cost_estimate": {
+    "destination_id": "dest_018",
+    "destination_slug": "jaisalmer",
+    "currency": "INR",
+    "cost_basis": "Estimated per-person costs in INR for a 3-day / 2-night Jaisalmer trip assuming 2 adults sharing 1 city hotel night and 1 overnight Sam Sand Dunes tent package. Budget tier uses budget guesthouses/hostels (INR 1,200/night per room), local eateries, auto-rickshaws/shared desert transfers, and a standard non-AC Swiss tent package (INR 3,500/couple including camel safari, folk evening, dinner, and breakfast). Moderate tier uses 3-star heritage hotels (INR 2,600/night per room), casual rooftop restaurants, shared private cab transfers, and a deluxe desert camp package (INR 5,000/couple). Premium tier uses 4- to 5-star/luxury haveli resorts (INR 11,000/night per room), fine dining, a dedicated private sedan/SUV across 3 days, and a luxury desert camp with private 4x4 jeep dune safari (INR 12,000/couple). Estimates reflect standard winter season (October–March excluding Diwali and Dec 25–Jan 2 peak surcharges) and exclude intercity trains/flights to Jaisalmer.",
+    "traveller_count": 2,
+    "recommended_days": 3,
+    "budget": {
+      "accommodation": 2350,
+      "food": 1300,
+      "local_transport": 1300,
+      "activities_and_entry_fees": 650,
+      "miscellaneous": 400,
+      "total_per_person": 6000
+    },
+    "moderate": {
+      "accommodation": 3800,
+      "food": 2700,
+      "local_transport": 2600,
+      "activities_and_entry_fees": 1500,
+      "miscellaneous": 700,
+      "total_per_person": 11300
+    },
+    "premium": {
+      "accommodation": 11500,
+      "food": 5500,
+      "local_transport": 4800,
+      "activities_and_entry_fees": 3500,
+      "miscellaneous": 1500,
+      "total_per_person": 26800
+    }
+  },
+  "itinerary_template": {
+    "itinerary_id": "itin_018_3d",
+    "destination_id": "dest_018",
+    "destination_slug": "jaisalmer",
+    "template_name": "Golden City Fort, Havelis & Thar Desert 3-Day Experience",
+    "duration_days": 3,
+    "overview": "A well-paced 3-day itinerary combining a deep heritage walk through living Jaisalmer Fort and its royal havelis on Day 1, an afternoon desert excursion via Kuldhara to an overnight camp at Sam Sand Dunes on Day 2, and a sunrise return past Bada Bagh and Gadisar Lake on Day 3.",
+    "route_summary": "Day 1: Jaisalmer Fort (Sonar Quila), Jain Temples, Fort Palace Museum, Patwon Ki Haveli, Nathmal Ki Haveli & Salim Singh Ki Haveli -> Day 2: Gadisar Lake, Kuldhara Abandoned Village & Sam Sand Dunes Overnight Desert Camp -> Day 3: Sunrise Dunes, Bada Bagh Cenotaphs, Jaisalmer War Museum & Departure",
+    "suitable_for": [
+      "Couples",
+      "Families",
+      "Culture and heritage travellers",
+      "Photographers",
+      "First-time visitors"
+    ],
+    "difficulty_level": "Easy"
+  },
+  "itinerary_days": [
+    {
+      "itinerary_day_id": "day_018_01",
+      "itinerary_id": "itin_018_3d",
+      "destination_id": "dest_018",
+      "destination_slug": "jaisalmer",
+      "day_number": 1,
+      "day_title": "Living Jaisalmer Fort & Old-City Sandstone Havelis",
+      "day_description": "Spend the morning inside the UNESCO-listed Jaisalmer Fort exploring its Jain temples, royal palace museum, and ramparts, then walk down into the walled town to admire Jaisalmer's three most celebrated merchant havelis.",
+      "stops": [
+        {
+          "stop_id": "stop_018_01",
+          "stop_order": 1,
+          "place_name": "Jaisalmer Fort (Sonar Quila) & Jain Temples",
+          "place_type": "attraction",
+          "description": "12th-century living sandstone citadel on Trikuta Hill housing inhabited lanes, cannon viewpoints, and seven interconnected 12th-to-16th-century Jain temples.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour 30 minutes",
+          "travel_time_from_previous": "10 minutes from Jaisalmer Railway Station or central hotels",
+          "travel_mode": "Auto-rickshaw and walk",
+          "suggested_activity": "Enter through Akhai Pol and Ganesh Pol, admire the intricate yellow-sandstone carvings inside the Jain temple complex, and walk the eastern bastion ramparts.",
+          "entry_fee": 0,
+          "practical_notes": "Walking into Jaisalmer Fort is free; Jain temples are open to visitors in the morning (typically 8:00 AM–12:00 PM) and prohibit all leather items and footwear inside."
+        },
+        {
+          "stop_id": "stop_018_02",
+          "stop_order": 2,
+          "place_name": "Jaisalmer Fort Palace Museum (Raj Mahal)",
+          "place_type": "museum",
+          "description": "Former royal residence of the Bhati rulers inside the fort, featuring multi-storeyed jharokha balconies, royal reception halls, and panoramic rooftop views over the Golden City.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour 15 minutes",
+          "travel_time_from_previous": "5 minutes",
+          "travel_mode": "Walk",
+          "suggested_activity": "Tour the royal chambers, lattice-work terraces, and museum galleries showcasing Jaisalmer's martial and courtly history.",
+          "entry_fee": 200,
+          "practical_notes": "Open daily roughly 9:00 AM–6:00 PM; Indian adult tickets are around INR 200 (foreign visitors around INR 600, separate camera fee may apply)."
+        },
+        {
+          "stop_id": "stop_018_03",
+          "stop_order": 3,
+          "place_name": "Patwon Ki Haveli",
+          "place_type": "attraction",
+          "description": "Cluster of five interconnected 19th-century merchant mansions renowned for honeycombed sandstone facades, mirror-work interiors, and miniature wall paintings.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "12 minutes",
+          "travel_mode": "Walk",
+          "suggested_activity": "Explore Kothari's Patwa Haveli museum interiors and photograph the richly carved street facade.",
+          "entry_fee": 60,
+          "practical_notes": "Open roughly 9:00 AM–6:30 PM; different houses in the five-haveli cluster charge separate tickets (typically INR 50–100 for Indian visitors)."
+        },
+        {
+          "stop_id": "stop_018_04",
+          "stop_order": 4,
+          "place_name": "Nathmal Ki Haveli",
+          "place_type": "attraction",
+          "description": "Late-19th-century prime minister's residence carved simultaneously by two brothers, noted for stone elephants guarding the entrance and asymmetric floral-and-fauna reliefs.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "30 minutes",
+          "travel_time_from_previous": "8 minutes",
+          "travel_mode": "Walk",
+          "suggested_activity": "Inspect the intricate exterior stone carvings and courtyard facade.",
+          "entry_fee": 0,
+          "practical_notes": "The haveli remains partly inhabited; viewing the exterior facade is free while courtyard access may involve a nominal fee or shop visit."
+        },
+        {
+          "stop_id": "stop_018_05",
+          "stop_order": 5,
+          "place_name": "Salim Singh Ki Haveli (Jahaz Mahal)",
+          "place_type": "attraction",
+          "description": "Distinctive early-19th-century mansion built with a ship-stern facade, 38 carved balconies, and a peacock-shaped arched roof.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "45 minutes",
+          "travel_time_from_previous": "8 minutes",
+          "travel_mode": "Walk",
+          "suggested_activity": "Climb to the upper balconies for close-up views of the peacock brackets and nearby fort walls, followed by dinner at a fort-view rooftop restaurant.",
+          "entry_fee": 50,
+          "practical_notes": "Open roughly 8:00 AM–6:00 PM; entry is around INR 20–50 for Indian visitors (INR 100 for foreign visitors) plus optional camera charges."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_018_02",
+      "itinerary_id": "itin_018_3d",
+      "destination_id": "dest_018",
+      "destination_slug": "jaisalmer",
+      "day_number": 2,
+      "day_title": "Gadisar Lake, Kuldhara Ruins & Sam Sand Dunes Camp",
+      "day_description": "Begin with peaceful morning reflections at Gadisar Lake, then head west into the Thar Desert in the afternoon via the abandoned village of Kuldhara to reach Sam Sand Dunes for sunset safaris and an overnight desert camp stay.",
+      "stops": [
+        {
+          "stop_id": "stop_018_06",
+          "stop_order": 1,
+          "place_name": "Gadisar Lake",
+          "place_type": "nature",
+          "description": "Historic rain-fed reservoir on the southern edge of Jaisalmer framed by carved stone chhatris, ghats, shrines, and the Tilon Ki Pol gateway.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "10 minutes from central hotels",
+          "travel_mode": "Auto-rickshaw or taxi",
+          "suggested_activity": "Walk along the ghats in soft morning light and optionally take a short paddle-boat or rowboat ride past the water pavilions.",
+          "entry_fee": 0,
+          "practical_notes": "Lakeside entry is free (open roughly 6:00 AM–9:00 PM); boat rentals cost roughly INR 100–300 per boat depending on capacity."
+        },
+        {
+          "stop_id": "stop_018_07",
+          "stop_order": 2,
+          "place_name": "Kuldhara Abandoned Village",
+          "place_type": "attraction",
+          "description": "Ruined 13th-century settlement of the Paliwal Brahmins situated 18 km southwest of Jaisalmer, featuring preserved street grids, stone houses, and a small temple.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "45 minutes",
+          "travel_time_from_previous": "35 minutes (after afternoon hotel checkout)",
+          "travel_mode": "Private taxi",
+          "suggested_activity": "Walk through the abandoned sandstone lanes and climb the restored viewpoint terrace overlooking the surrounding desert scrub.",
+          "entry_fee": 50,
+          "practical_notes": "Open daily 8:00 AM–6:00 PM; entry is INR 50 per Indian adult (INR 100 foreign visitors) plus INR 50 per car, and night entry is strictly prohibited."
+        },
+        {
+          "stop_id": "stop_018_08",
+          "stop_order": 3,
+          "place_name": "Sam Sand Dunes & Desert Camp",
+          "place_type": "activity",
+          "description": "Sweeping wind-sculpted Thar Desert dunes roughly 40–45 km west of Jaisalmer, famous for sunset camel rides, 4x4 jeep dune bashing, and Swiss-tent desert camps.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "Overnight stay (afternoon check-in to morning)",
+          "travel_time_from_previous": "40 minutes",
+          "travel_mode": "Private taxi",
+          "suggested_activity": "Check into your desert camp, take a sunset camel or 4x4 jeep safari onto the dunes, and enjoy an evening bonfire with Manganiyar folk music and Kalbeliya dance.",
+          "entry_fee": 0,
+          "practical_notes": "No general entry ticket, though standalone camel rides cost around INR 500/person and open 4x4 jeep safaris around INR 1,500–2,000/jeep if not bundled into your camp tariff."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_018_03",
+      "itinerary_id": "itin_018_3d",
+      "destination_id": "dest_018",
+      "destination_slug": "jaisalmer",
+      "day_number": 3,
+      "day_title": "Bada Bagh Cenotaphs, Jaisalmer War Museum & Departure",
+      "day_description": "Watch sunrise over the dunes before driving back toward Jaisalmer to visit the royal sandstone cenotaphs at Bada Bagh and the Jaisalmer War Museum ahead of onward departure.",
+      "stops": [
+        {
+          "stop_id": "stop_018_09",
+          "stop_order": 1,
+          "place_name": "Bada Bagh Royal Cenotaphs",
+          "place_type": "attraction",
+          "description": "16th-to-20th-century royal necropolis 6 km north of Jaisalmer featuring intricately carved yellow-sandstone chhatris overlooking the historic Jait Bandh reservoir.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "55 minutes from Sam Sand Dunes",
+          "travel_mode": "Private taxi",
+          "suggested_activity": "Stroll among the domed royal pavilions in morning light and photograph the sandstone cenotaphs framed against the desert horizon.",
+          "entry_fee": 150,
+          "practical_notes": "Gates open 8:00 AM–6:00 PM; admission is around INR 150 for Indian adults (INR 300 foreign visitors), with an additional INR 100 fee for dedicated DSLR/mirrorless cameras."
+        },
+        {
+          "stop_id": "stop_018_10",
+          "stop_order": 2,
+          "place_name": "Jaisalmer War Museum",
+          "place_type": "museum",
+          "description": "Indian Army museum located 10 km from Jaisalmer on the Jodhpur highway, commemorating the 1965 and 1971 Indo-Pak wars and the Battle of Longewala.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour 15 minutes",
+          "travel_time_from_previous": "25 minutes",
+          "travel_mode": "Private taxi",
+          "suggested_activity": "Explore the Longewala Hall, captured tanks and aircraft exhibits, and the Honour Wall before continuing to Jaisalmer station or airport.",
+          "entry_fee": null,
+          "practical_notes": "Nominal admission ticket (typically under INR 50–100; exact current tariff unverified) and small souvenir/cafeteria facilities on site; allow 15–20 minutes back to Jaisalmer Railway Station."
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "image_id": "img_018_01",
+      "destination_id": "dest_018",
+      "destination_slug": "jaisalmer",
+      "image_type": "Cover",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Jaisalmer_Fort.jpg",
+      "local_image_path": "assets/images/places/img_018_01.jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Jaisalmer_Fort.jpg",
+      "creator": "Adrian Sulc",
+      "license": "Creative Commons Attribution-Share Alike 3.0 Unported",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "attribution_required": true
+    },
+    {
+      "image_id": "img_018_02",
+      "destination_id": "dest_018",
+      "destination_slug": "jaisalmer",
+      "image_type": "attraction",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Panoramic_view_of_Jaisalmer_Fort.jpg",
+      "local_image_path": "assets/images/places/img_018_02.jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Jaisalmer_Fort.jpg",
+      "creator": "Karanchawla30",
+      "license": "Creative Commons Attribution-Share Alike 4.0 International",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution_required": true
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "src_018_01",
+      "destination_id": "dest_018",
+      "destination_slug": "jaisalmer",
+      "source_title": "Jaisalmer - Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Jaisalmer",
+      "publisher": "Wikipedia",
+      "source_type": "research",
+      "claims_supported": [
+        "City coordinates (26.913°N, 70.915°E), elevation (225 m), founding in 1156 by Rawal Jaisal, and Jaisalmer Fort 99-bastion overview"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_018_02",
+      "destination_id": "dest_018",
+      "destination_slug": "jaisalmer",
+      "source_title": "The Golden Fort of Jaisalmer | Indian Culture Portal",
+      "source_url": "https://www.indianculture.gov.in/forts-of-india/discover-forts-of-india/title=The_Golden_Fort_of_Jaisalmer/nid=2806376",
+      "publisher": "Ministry of Culture, Government of India",
+      "source_type": "official",
+      "claims_supported": [
+        "Historical founding of Jaisalmer Fort in 1156 CE by Bhati Rajput ruler Rawal Jaisal"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_018_03",
+      "destination_id": "dest_018",
+      "destination_slug": "jaisalmer",
+      "source_title": "Jaisalmer Fort Ticket Price 2026: All Monument Entry Fees",
+      "source_url": "https://jaisalmer.net.in/jaisalmer-fort-ticket-price",
+      "publisher": "Jaisalmer.net.in",
+      "source_type": "tourism",
+      "claims_supported": [
+        "Free general entry to Jaisalmer Fort, Fort Palace Museum ticket rates (INR 200 Indian / INR 600 foreign), and morning visiting hours (8:00 AM–12:00 PM) and leather restrictions at the Jain temples"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_018_04",
+      "destination_id": "dest_018",
+      "destination_slug": "jaisalmer",
+      "source_title": "Gadisar Lake: Tickets, Timings & Travel Guide",
+      "source_url": "https://jaisalmer.net.in/places/gadisar-lake",
+      "publisher": "Jaisalmer.net.in",
+      "source_type": "tourism",
+      "claims_supported": [
+        "Gadisar Lake free entry, visiting hours (6:00 AM–9:00 PM), and paid boating options"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_018_05",
+      "destination_id": "dest_018",
+      "destination_slug": "jaisalmer",
+      "source_title": "Kuldhara Village Entry Fee: ₹50 Ticket, ₹50 Car & Sunset Timings",
+      "source_url": "https://jaisalmerinsider.com/blogs/kuldhara-village-entry-fee-and-timings",
+      "publisher": "Jaisalmer Insider",
+      "source_type": "tourism",
+      "claims_supported": [
+        "Kuldhara Village entry fee (INR 50 Indian adult / INR 100 foreign / INR 50 car), 8:00 AM–6:00 PM hours, night-entry prohibition, and 18 km distance from Jaisalmer"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_018_06",
+      "destination_id": "dest_018",
+      "destination_slug": "jaisalmer",
+      "source_title": "Sam Sand Dunes Desert Safari Jaisalmer",
+      "source_url": "https://samsanddunesdesertsafarijaisalmer.com/",
+      "publisher": "Sam Sand Dunes Desert Safari Jaisalmer",
+      "source_type": "tourism",
+      "claims_supported": [
+        "Sam Sand Dunes distance (40–45 km from Jaisalmer), overnight Swiss tent package rates (from INR 4,000/couple standard season), 4x4 jeep safari rates (INR 1,500–2,000/jeep), and city-to-camp cab transfer benchmarks"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_018_07",
+      "destination_id": "dest_018",
+      "destination_slug": "jaisalmer",
+      "source_title": "File:Jaisalmer Fort.jpg - Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Jaisalmer_Fort.jpg",
+      "publisher": "Wikimedia Commons",
+      "source_type": "research",
+      "claims_supported": [
+        "Verification of cover image creator (Adrian Sulc) and CC BY-SA 3.0 Unported license"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_018_08",
+      "destination_id": "dest_018",
+      "destination_slug": "jaisalmer",
+      "source_title": "File:Panoramic view of Jaisalmer Fort.jpg - Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Jaisalmer_Fort.jpg",
+      "publisher": "Wikimedia Commons",
+      "source_type": "research",
+      "claims_supported": [
+        "Verification of attraction image creator (Karanchawla30) and CC BY-SA 4.0 International license"
+      ],
+      "accessed_date": "2026-12-10"
+    }
+  ]
+}

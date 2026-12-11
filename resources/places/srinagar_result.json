@@ -1,0 +1,491 @@
+{
+  "destination": {
+    "destination_id": "dest_009",
+    "destination_slug": "srinagar",
+    "destination_name": "Srinagar",
+    "state_or_ut": "Jammu and Kashmir",
+    "country": "India",
+    "region": "North India",
+    "short_description": "The summer capital of Jammu and Kashmir nestled in the Kashmir Valley along the Jhelum River and Dal Lake, famed for wooden houseboats, shikara rides, terraced Mughal gardens, and Himalayan mountain views.",
+    "description": "Situated at around 1,585 metres elevation in the heart of the Kashmir Valley, Srinagar blends lakefront leisure with centuries of Mughal, Sufi, and Kashmiri artisan heritage. Visitors stay aboard cedarwood houseboats on Dal and Nigeen lakes, glide past floating gardens and lotus beds on traditional shikaras, stroll the terraced Persian-style Mughal gardens along the Zabarwan foothills, explore historic wooden mosques and hilltop shrines, and use the city as a gateway to Gulmarg, Pahalgam, and Sonamarg.",
+    "best_months": [
+      3,
+      4,
+      5,
+      6,
+      9,
+      10,
+      11
+    ],
+    "recommended_days": 4,
+    "best_time_to_visit": "March to June offers mild spring and early-summer weather (15°C–28°C), blooming orchards, and the annual Indira Gandhi Memorial Tulip Festival in late March to mid-April. September to November brings crisp dry air (10°C–20°C) and golden-crimson chinar foliage across the Mughal gardens. July and August are warm (up to 30°C) with blooming Dal Lake lotus beds, though Amarnath Yatra traffic and periodic security/airport schedules apply, while December to February is cold (-8°C to 10°C) with snow experiences.",
+    "known_for": [
+      "Shikara rides and cedarwood houseboat stays on Dal Lake and Nigeen Lake",
+      "UNESCO Tentative List Mughal Gardens: Shalimar Bagh, Nishat Bagh, Chashme Shahi, and Pari Mahal",
+      "Indira Gandhi Memorial Tulip Garden spring bloom in the Zabarwan foothills",
+      "Historic wooden architecture of Jamia Masjid and the lakeside Hazratbal Shrine",
+      "Panoramic valley vistas from Shankaracharya Temple Hill",
+      "Kashmiri Wazwan cuisine, saffron, pashmina shawls, walnut woodcarving, and papier-mache crafts"
+    ],
+    "travel_tips": [
+      "Note that out-of-state prepaid SIM cards do not work in Jammu and Kashmir; carry a postpaid SIM from any major Indian network or obtain a local tourist SIM on arrival.",
+      "Book shikara rides through your hotel/houseboat or check the J&K Tourism rate board at numbered Boulevard Road ghats (approx. INR 770–790 per hour per boat for up to 4 adults) and agree on duration and route beforehand.",
+      "Visit Jamia Masjid outside Friday afternoon congregation hours, dress modestly with head coverings for both men and women at mosques/shrines, and follow mobile/camera restrictions at Shankaracharya Temple and Hazratbal inner sanctum.",
+      "Pre-book online e-tickets for Mughal gardens and the seasonal Tulip Garden via the J&K Floriculture portal during peak April and May–June weekends to bypass ticket queues.",
+      "If adding day trips to Pahalgam or Sonamarg, budget separately for local union taxis required for internal valley circuits (such as Aru/Betaab Valley or Zero Point/Zoji La)."
+    ],
+    "latitude": 34.083656,
+    "longitude": 74.797371,
+    "coordinate_verified": true
+  },
+  "cost_estimate": {
+    "destination_id": "dest_009",
+    "destination_slug": "srinagar",
+    "currency": "INR",
+    "cost_basis": "Estimated per-person costs in INR for a 4-day / 3-night Srinagar trip assuming 2 adults sharing a double room/houseboat cabin and splitting local cab and shikara costs. Budget tier assumes budget guesthouses/standard houseboats (INR 1,400/night per room), local eateries/dhabas, auto-rickshaws/shared transport, and 1 shared shikara ride. Moderate tier assumes 3-star hotels/deluxe houseboats (INR 3,800/night per room), casual Kashmiri/multi-cuisine restaurants, and a shared private sedan for 2 sightseeing/excursion days. Premium tier assumes 4- to 5-star lakefront hotels or heritage luxury houseboats (INR 11,000/night per room), fine dining/Wazwan experiences, private SUV transfers, and extended shikara/guided excursions. Estimates reflect standard spring/autumn season (March–April, September–November) and exclude flights/trains to Srinagar; peak Tulip Festival, May–June, and year-end rates can be 20%–40% higher.",
+    "traveller_count": 2,
+    "recommended_days": 4,
+    "budget": {
+      "accommodation": 2100,
+      "food": 1800,
+      "local_transport": 1600,
+      "activities_and_entry_fees": 650,
+      "miscellaneous": 450,
+      "total_per_person": 6600
+    },
+    "moderate": {
+      "accommodation": 5700,
+      "food": 4000,
+      "local_transport": 4200,
+      "activities_and_entry_fees": 1500,
+      "miscellaneous": 900,
+      "total_per_person": 16300
+    },
+    "premium": {
+      "accommodation": 16500,
+      "food": 9000,
+      "local_transport": 7500,
+      "activities_and_entry_fees": 3000,
+      "miscellaneous": 2000,
+      "total_per_person": 38000
+    }
+  },
+  "itinerary_template": {
+    "itinerary_id": "itin_009_4d",
+    "destination_id": "dest_009",
+    "destination_slug": "srinagar",
+    "template_name": "Classic Srinagar Lakes, Mughal Gardens & Old City 4-Day Itinerary",
+    "duration_days": 4,
+    "overview": "A well-paced 4-day itinerary covering Srinagar's iconic Dal Lake shikara and houseboat experience, the Zabarwan-foothill Mughal gardens, Shankaracharya Hill, Old City heritage mosques and markets, and a scenic valley day excursion to Gulmarg or Dachigam/Nigeen before departure.",
+    "route_summary": "Day 1: Srinagar Arrival, Boulevard Road Promenade & Sunset Shikara Ride on Dal Lake -> Day 2: Shankaracharya Temple, Pari Mahal, Chashme Shahi, Nishat Bagh & Shalimar Bagh -> Day 3: Dal Lake Floating Market, Hazratbal Shrine, Jamia Masjid & Old City / Lal Chowk Bazaar -> Day 4: Nigeen Lake / Dachigam National Park Morning & Onward Departure",
+    "suitable_for": [
+      "Couples",
+      "Families",
+      "Culture and heritage travellers",
+      "Nature and photography enthusiasts",
+      "First-time visitors"
+    ],
+    "difficulty_level": "Easy"
+  },
+  "itinerary_days": [
+    {
+      "itinerary_day_id": "day_009_01",
+      "itinerary_id": "itin_009_4d",
+      "destination_id": "dest_009",
+      "destination_slug": "srinagar",
+      "day_number": 1,
+      "day_title": "Dal Lake Arrival, Boulevard Promenade & Sunset Shikara",
+      "day_description": "Arrive in Srinagar, check into your houseboat or Boulevard Road hotel, stroll along the waterfront promenade, and glide across Dal Lake by shikara at golden hour.",
+      "stops": [
+        {
+          "stop_id": "stop_009_01",
+          "stop_order": 1,
+          "place_name": "Dal Lake Boulevard Promenade (Dalgate to Ghat No. 15)",
+          "place_type": "nature",
+          "description": "Tree-lined lakeside avenue flanked by carved cedarwood houseboats, shikara ghats, and views of the Zabarwan hills.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "30 to 40 minutes from Srinagar International Airport (13–15 km)",
+          "travel_mode": "Private taxi",
+          "suggested_activity": "Check in, walk along the lakeside boulevard, and sip traditional saffron kahwa overlooking the water.",
+          "entry_fee": 0,
+          "practical_notes": "Prepaid airport taxis operate from Srinagar Airport; verify numbered ghat landmarks if staying on a houseboat."
+        },
+        {
+          "stop_id": "stop_009_02",
+          "stop_order": 2,
+          "place_name": "Dal Lake Sunset Shikara Ride (Char Chinar & Floating Gardens)",
+          "place_type": "activity",
+          "description": "Signature wooden-boat cruise past ornate houseboat rows, lotus beds, floating vegetable gardens (rad), and the four-chinar island of Char Chinar.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "2 hours",
+          "travel_time_from_previous": "5 minutes",
+          "travel_mode": "Walk to boarding ghat",
+          "suggested_activity": "Take a 2-hour sunset shikara loop around Char Chinar and the inner lake canals.",
+          "entry_fee": null,
+          "practical_notes": "J&K Tourism notified rate is approximately INR 770–790 per hour per boat (up to 4 adults); confirm total price, duration, and whether to skip floating handicraft shops before boarding."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_009_02",
+      "itinerary_id": "itin_009_4d",
+      "destination_id": "dest_009",
+      "destination_slug": "srinagar",
+      "day_number": 2,
+      "day_title": "Hilltop Temple & Terraced Mughal Gardens Circuit",
+      "day_description": "Start early with panoramic city views from Shankaracharya Hill, then trace the Zabarwan foothills northward through Pari Mahal, Chashme Shahi, Nishat Bagh, and Shalimar Bagh.",
+      "stops": [
+        {
+          "stop_id": "stop_009_03",
+          "stop_order": 1,
+          "place_name": "Shankaracharya Temple",
+          "place_type": "temple",
+          "description": "Ancient stone Shiva shrine perched atop Takht-i-Sulaiman (Shankaracharya Hill) roughly 300 metres above Srinagar, offering 360-degree views of Dal Lake and the Jhelum valley.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour 15 minutes",
+          "travel_time_from_previous": "20 minutes from Dal Lake Boulevard",
+          "travel_mode": "Private taxi plus ~243 stone steps",
+          "suggested_activity": "Climb the stone staircase to the hilltop terrace for morning views across Srinagar and pay respects at the shrine.",
+          "entry_fee": 0,
+          "practical_notes": "Open roughly 7:00 AM–5:00 PM; strict security screening applies and mobile phones, cameras, and leather items must be left in the vehicle or lockers before climbing."
+        },
+        {
+          "stop_id": "stop_009_04",
+          "stop_order": 2,
+          "place_name": "Pari Mahal",
+          "place_type": "attraction",
+          "description": "Seven-terraced 17th-century arched stone monument built by Mughal Prince Dara Shikoh as a Sufi learning center and astronomical observatory high on the Zabarwan slope.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "25 minutes",
+          "travel_mode": "Private taxi",
+          "suggested_activity": "Walk up the seven stone terraces for elevated views over Dal Lake and the Royal Springs Golf Course.",
+          "entry_fee": 50,
+          "practical_notes": "Entry fee is approximately INR 24–50 for Indian adults (INR 100–250 for foreigners); outside food and drones are prohibited."
+        },
+        {
+          "stop_id": "stop_009_05",
+          "stop_order": 3,
+          "place_name": "Chashme Shahi Garden",
+          "place_type": "attraction",
+          "description": "Intimate three-terraced Mughal garden built in 1632 around a natural cold freshwater mountain spring believed to have digestive properties.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "45 minutes",
+          "travel_time_from_previous": "10 minutes",
+          "travel_mode": "Private taxi",
+          "suggested_activity": "Stroll the terraced fountains and taste fresh mountain spring water at the upper pavilion.",
+          "entry_fee": 50,
+          "practical_notes": "Official Directorate of Floriculture adult rate is INR 50 (INR 25 children, INR 200–300 foreigners); if visiting between late March and mid-April, add the adjacent Indira Gandhi Memorial Tulip Garden (INR 75 adult)."
+        },
+        {
+          "stop_id": "stop_009_06",
+          "stop_order": 4,
+          "place_name": "Nishat Bagh",
+          "place_type": "attraction",
+          "description": "Designed in 1633 by Asif Khan across 12 zodiac-themed terraces ascending from the eastern shore of Dal Lake against the Zabarwan mountains.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour 30 minutes",
+          "travel_time_from_previous": "15 minutes",
+          "travel_mode": "Private taxi",
+          "suggested_activity": "Walk the central water channel lined with fountains and centuries-old chinar trees overlooking Dal Lake.",
+          "entry_fee": 50,
+          "practical_notes": "Official Floriculture rate is INR 50 for Indian adults, INR 25 for children under 12, and INR 200 for foreign visitors."
+        },
+        {
+          "stop_id": "stop_009_07",
+          "stop_order": 5,
+          "place_name": "Shalimar Bagh",
+          "place_type": "attraction",
+          "description": "Kashmir's largest royal Mughal garden (31 acres), laid out by Emperor Jahangir in 1619 with three terraces, 410 fountains, chini khanas, and Shah Jahan's Black Marble Pavilion.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour 30 minutes",
+          "travel_time_from_previous": "15 minutes",
+          "travel_mode": "Private taxi",
+          "suggested_activity": "Explore the Diwan-i-Aam, Diwan-i-Khas, and upper Zenana pavilion shaded by heritage chinar trees.",
+          "entry_fee": 50,
+          "practical_notes": "Official Floriculture rate is INR 50 for Indian adults (INR 25 children, INR 200 foreigners); return drive to Dal Lake/Lal Chowk takes 25–30 minutes."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_009_03",
+      "itinerary_id": "itin_009_4d",
+      "destination_id": "dest_009",
+      "destination_slug": "srinagar",
+      "day_number": 3,
+      "day_title": "Floating Market, Sacred Shrines & Old City Craft Walk",
+      "day_description": "Experience dawn trade on Dal Lake, visit Kashmir's most revered lakeside mosque and historic Old City wooden mosque, and shop for authentic Kashmiri crafts.",
+      "stops": [
+        {
+          "stop_id": "stop_009_08",
+          "stop_order": 1,
+          "place_name": "Dal Lake Floating Vegetable Market",
+          "place_type": "market",
+          "description": "Early-morning wholesale water market where local growers paddle wooden boats loaded with fresh lake produce to trade at dawn.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour 30 minutes",
+          "travel_time_from_previous": "15 to 25 minutes from houseboat/ghat",
+          "travel_mode": "Shikara",
+          "suggested_activity": "Depart around 5:30 AM–6:00 AM by shikara to watch dawn produce trading and misty mountain reflections.",
+          "entry_fee": null,
+          "practical_notes": "Requires an early-morning shikara charter (typically INR 1,000–1,650 per boat for a 2–3 hour dawn route); dress warmly as pre-sunrise air on the lake is chilly."
+        },
+        {
+          "stop_id": "stop_009_09",
+          "stop_order": 2,
+          "place_name": "Hazratbal Shrine",
+          "place_type": "temple",
+          "description": "Gleaming white-marble lakeside mosque on the northern shore of Dal Lake housing the Moi-e-Muqaddas relic, backed by mountain views.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "25 minutes from Boulevard Road ghat",
+          "travel_mode": "Private taxi or auto-rickshaw",
+          "suggested_activity": "Walk the peaceful lakeside marble courtyard and observe the distinctive Kashmiri-Mughal dome architecture.",
+          "entry_fee": 0,
+          "practical_notes": "Free entry; both men and women must cover their heads and remove footwear, and non-Muslim visitors stay within the outer courtyard rather than the inner prayer hall."
+        },
+        {
+          "stop_id": "stop_009_10",
+          "stop_order": 3,
+          "place_name": "Jamia Masjid, Nowhatta",
+          "place_type": "temple",
+          "description": "Historic 14th-century congregational mosque in Srinagar's Old City built in Indo-Saracenic style with a tranquil garden courtyard and 378 massive deodar wood pillars.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "20 minutes",
+          "travel_mode": "Private taxi or auto-rickshaw",
+          "suggested_activity": "Walk through the four-sided colonnades and quiet central courtyard between 10:00 AM and 12:30 PM.",
+          "entry_fee": 0,
+          "practical_notes": "Avoid Friday afternoon congregational prayer hours; dress modestly, carry a headscarf, and avoid photography inside active prayer areas."
+        },
+        {
+          "stop_id": "stop_009_11",
+          "stop_order": 4,
+          "place_name": "Zaina Kadal & Lal Chowk / Polo View Heritage Market",
+          "place_type": "market",
+          "description": "Srinagar's traditional Old City spice and copperware lanes transitioning to the pedestrian-friendly Polo View and Lal Chowk shopping district.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "2 hours",
+          "travel_time_from_previous": "15 minutes",
+          "travel_mode": "Auto-rickshaw or taxi",
+          "suggested_activity": "Sample an authentic Kashmiri Wazwan meal, browse GI-tagged pashmina shawls, Pampore saffron, walnuts, and papier-mache crafts.",
+          "entry_fee": 0,
+          "practical_notes": "Look for official GI-tag labels when buying high-value pashmina or saffron."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_009_04",
+      "itinerary_id": "itin_009_4d",
+      "destination_id": "dest_009",
+      "destination_slug": "srinagar",
+      "day_number": 4,
+      "day_title": "Dachigam Wildlife Sanctuary or Nigeen Lake & Departure",
+      "day_description": "Spend a serene final morning either on a guided wildlife walk in Lower Dachigam National Park or enjoying calm lakeside views at Nigeen Lake before transferring to Srinagar Airport or Railway Station.",
+      "stops": [
+        {
+          "stop_id": "stop_009_12",
+          "stop_order": 1,
+          "place_name": "Dachigam National Park (Lower Dachigam)",
+          "place_type": "nature",
+          "description": "141 sq km Zabarwan mountain reserve famous as the last viable habitat of the critically endangered Hangul (Kashmir red deer), with conifer forests, Dagwan River trails, and a trout farm.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "2 hours 30 minutes",
+          "travel_time_from_previous": "35 minutes from Dal Lake (via Harwan)",
+          "travel_mode": "Private taxi",
+          "suggested_activity": "Take an early-morning guided nature walk along Lower Dachigam's riverine forest track and trout farm.",
+          "entry_fee": 100,
+          "practical_notes": "Prior entry permit from the J&K Department of Wildlife Protection and an authorized forest guide (approx. INR 400–600) are mandatory; public entry may close temporarily during autumn Hangul rutting season (typically September–October)—substitute Nigeen Lake if closed."
+        },
+        {
+          "stop_id": "stop_009_13",
+          "stop_order": 2,
+          "place_name": "Nigeen Lake",
+          "place_type": "nature",
+          "description": "Quieter, deep-blue sister lake connected to Dal Lake by a narrow causeway, framed by willow and poplar trees and boutique houseboats.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "30 minutes",
+          "travel_mode": "Private taxi",
+          "suggested_activity": "Enjoy a relaxed lakeside brunch or short shikara paddle in a peaceful setting before airport transfer.",
+          "entry_fee": 0,
+          "practical_notes": "Allow 45–60 minutes from Nigeen Lake to Srinagar International Airport (about 20 km) plus extra time for airport security checks."
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "image_id": "img_009_01",
+      "destination_id": "dest_009",
+      "destination_slug": "srinagar",
+      "image_type": "Cover",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/View_of_Dal_Lake_with_Houseboats_and_Shikaras.jpg",
+      "local_image_path": "assets/images/places/img_009_01.jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:View_of_Dal_Lake_with_Houseboats_and_Shikaras.jpg",
+      "creator": "Vishalmgs",
+      "license": "Creative Commons Attribution-Share Alike 4.0 International",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution_required": true
+    },
+    {
+      "image_id": "img_009_02",
+      "destination_id": "dest_009",
+      "destination_slug": "srinagar",
+      "image_type": "attraction",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Shikara_Boats_-_Lifestyle_in_Dal_Lake%2C_Srinagar%2C_Kashmir%2C_India.jpg",
+      "local_image_path": "assets/images/places/img_009_02.jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Shikara_Boats_-_Lifestyle_in_Dal_Lake,_Srinagar,_Kashmir,_India.jpg",
+      "creator": "Kreativeart",
+      "license": "Creative Commons Attribution-Share Alike 4.0 International",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution_required": true
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "src_009_01",
+      "destination_id": "dest_009",
+      "destination_slug": "srinagar",
+      "source_title": "Plan Your Visit - District Srinagar, Government of Jammu and Kashmir",
+      "source_url": "https://srinagar.nic.in/plan-your-visit/",
+      "publisher": "District Administration Srinagar, Government of Jammu and Kashmir",
+      "source_type": "government",
+      "claims_supported": [
+        "Seasonal weather breakdown for Spring (Mar–May, 15°C–24°C), Summer (Jun–Aug, 20°C–30°C), Autumn (Sep–Nov, 10°C–20°C), and Winter (Dec–Feb, -8°C–10°C)"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_009_02",
+      "destination_id": "dest_009",
+      "destination_slug": "srinagar",
+      "source_title": "Shalimar Garden - District Srinagar, Government of Jammu and Kashmir",
+      "source_url": "https://srinagar.nic.in/tourist-place/shalimar-garden/",
+      "publisher": "District Administration Srinagar, Government of Jammu and Kashmir",
+      "source_type": "government",
+      "claims_supported": [
+        "Shalimar Bagh construction by Emperor Jahangir in 1619, 1630 extension under Shah Jahan, 31-acre area, three terraces, 410 fountains, Black Pavilion, and distances from Srinagar Airport (25 km), Railway Station (22 km), and Lal Chowk (14 km)"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_009_03",
+      "destination_id": "dest_009",
+      "destination_slug": "srinagar",
+      "source_title": "Mughal Gardens - Directorate of Tourism Kashmir",
+      "source_url": "https://kashmirtourismofficial.com/mughal-gardens.html",
+      "publisher": "Directorate of Tourism Kashmir",
+      "source_type": "tourism",
+      "claims_supported": [
+        "Overview and architectural highlights of Shalimar Bagh, Nishat Bagh (1633, 12 terraces), Chashme Shahi (1632, natural spring), and Pari Mahal (seven terraces)"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_009_04",
+      "destination_id": "dest_009",
+      "destination_slug": "srinagar",
+      "source_title": "Srinagar - Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Srinagar",
+      "publisher": "Wikipedia",
+      "source_type": "research",
+      "claims_supported": [
+        "Elevation (1,585 m), Union Territory of Jammu and Kashmir administrative status, and geographic coordinates (34.083656, 74.797371)"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_009_05",
+      "destination_id": "dest_009",
+      "destination_slug": "srinagar",
+      "source_title": "Dal Lake Shikara Ride Price 2026: Per Hour, Per Person, Routes and Best Time",
+      "source_url": "https://viakashmiritinerary.in/blog/dal-lake-shikara-ride-guide",
+      "publisher": "Via Kashmir",
+      "source_type": "tourism",
+      "claims_supported": [
+        "2026 Dal Lake shikara ghat rate-board pricing (approx. INR 770–790 for 1 hour per boat for up to 4 adults, INR 1,200 for 2 hours, INR 1,650 for 3-hour water market route)"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_009_06",
+      "destination_id": "dest_009",
+      "destination_slug": "srinagar",
+      "source_title": "Srinagar Taxi Rates – Updated Kashmir Taxi Fare Chart & Service",
+      "source_url": "https://www.travelhimalayas.in/transportation/taxi-rental/319-srinagar-local-taxi-rates-2015.html",
+      "publisher": "Travel Himalayas",
+      "source_type": "transport",
+      "claims_supported": [
+        "2026 Srinagar full-day local sightseeing and excursion sedan rates (INR 3,000 off-season to INR 3,500 in-season per day)"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_009_07",
+      "destination_id": "dest_009",
+      "destination_slug": "srinagar",
+      "source_title": "Jamia Masjid Srinagar 2026-27: Timings, Rules, 378 Pillars",
+      "source_url": "https://everythingkashmir.com/srinagar/jamia-masjid",
+      "publisher": "Everything Kashmir",
+      "source_type": "tourism",
+      "claims_supported": [
+        "Jamia Masjid 378 deodar pillars, free entry, recommended 10:00 AM–12:00 PM non-Friday visiting window, modest dress code, and prayer-hall photography rules"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_009_08",
+      "destination_id": "dest_009",
+      "destination_slug": "srinagar",
+      "source_title": "File:View of Dal Lake with Houseboats and Shikaras.jpg - Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:View_of_Dal_Lake_with_Houseboats_and_Shikaras.jpg",
+      "publisher": "Wikimedia Commons",
+      "source_type": "research",
+      "claims_supported": [
+        "Verification of cover image creator (Vishalmgs) and CC BY-SA 4.0 license"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_009_09",
+      "destination_id": "dest_009",
+      "destination_slug": "srinagar",
+      "source_title": "File:Shikara Boats - Lifestyle in Dal Lake, Srinagar, Kashmir, India.jpg - Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shikara_Boats_-_Lifestyle_in_Dal_Lake,_Srinagar,_Kashmir,_India.jpg",
+      "publisher": "Wikimedia Commons",
+      "source_type": "research",
+      "claims_supported": [
+        "Verification of attraction image creator (Kreativeart) and CC BY-SA 4.0 license"
+      ],
+      "accessed_date": "2026-12-10"
+    }
+  ]
+}

@@ -1,15 +1,60 @@
 import { router } from 'expo-router';
-import { useEffect } from 'react';
+import { useEffect, useMemo } from 'react';
 import { StyleSheet, Text, View } from 'react-native';
-import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
+import { Screen } from '@/components/ui/design-system';
+import { Radii, Spacing, Typography } from '@/constants/theme';
 import { useAuth } from '@/context/auth-context';
 import { useTravel } from '@/context/travel-context';
+import { useTheme } from '@/hooks/use-theme';
+
+type Theme = ReturnType<typeof useTheme>;
+
+function createStyles(theme: Theme) {
+  return StyleSheet.create({
+    content: {
+      alignItems: 'center',
+      flex: 1,
+      justifyContent: 'center',
+      padding: Spacing.four,
+    },
+    logoBubble: {
+      alignItems: 'center',
+      backgroundColor: theme.primary,
+      borderRadius: Radii.hero,
+      elevation: 8,
+      height: 104,
+      justifyContent: 'center',
+      marginBottom: Spacing.four,
+      shadowColor: theme.shadow,
+      shadowOffset: { width: 0, height: 8 },
+      shadowOpacity: 0.18,
+      shadowRadius: 16,
+      width: 104,
+    },
+    logoText: {
+      color: theme.onPrimary,
+      fontSize: 40,
+    },
+    title: {
+      ...Typography.display,
+      color: theme.text,
+      textAlign: 'center',
+    },
+    subtitle: {
+      ...Typography.bodySmall,
+      color: theme.textSecondary,
+      marginTop: Spacing.two,
+      textAlign: 'center',
+    },
+  });
+}
 
 export default function SplashScreen() {
   const { session, isLoading } = useAuth();
   const { onboardingComplete, onboardingLoaded } = useTravel();
-  const insets = useSafeAreaInsets();
+  const theme = useTheme();
+  const styles = useMemo(() => createStyles(theme), [theme]);
 
   useEffect(() => {
     if (isLoading || !onboardingLoaded) return;
@@ -28,58 +73,14 @@ export default function SplashScreen() {
   }, [isLoading, onboardingComplete, onboardingLoaded, session]);
 
   return (
-    <View
-      style={[
-        styles.container,
-        {
-          paddingTop: insets.top,
-          paddingBottom: insets.bottom,
-          paddingLeft: insets.left,
-          paddingRight: insets.right,
-        },
-      ]}
-    >
-      <View style={styles.logoBubble}>
-        <Text style={styles.logoText}>✈</Text>
+    <Screen>
+      <View style={styles.content}>
+        <View style={styles.logoBubble}>
+          <Text style={styles.logoText}>✈</Text>
+        </View>
+        <Text accessibilityRole="header" style={styles.title}>TravelMate</Text>
+        <Text style={styles.subtitle}>Plan thoughtfully. Travel together.</Text>
       </View>
-      <Text style={styles.title}>Travel Mate</Text>
-      <Text style={styles.subtitle}>Plan • Explore • Travel Together</Text>
-    </View>
+    </Screen>
   );
 }
-
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    backgroundColor: '#F8FAFC',
-    justifyContent: 'center',
-    alignItems: 'center',
-  },
-  logoBubble: {
-    width: 108,
-    height: 108,
-    borderRadius: 30,
-    backgroundColor: '#155EEF',
-    alignItems: 'center',
-    justifyContent: 'center',
-    marginBottom: 18,
-    shadowColor: '#155EEF',
-    shadowOpacity: 0.25,
-    shadowRadius: 20,
-    shadowOffset: { width: 0, height: 12 },
-  },
-  logoText: {
-    fontSize: 40,
-    color: '#fff',
-  },
-  title: {
-    fontSize: 34,
-    fontWeight: '700',
-    color: '#101828',
-  },
-  subtitle: {
-    marginTop: 8,
-    color: '#667085',
-    fontSize: 15,
-  },
-});

@@ -1,0 +1,536 @@
+{
+  "destination": {
+    "destination_id": "dest_007",
+    "destination_slug": "spiti-valley",
+    "destination_name": "Spiti Valley",
+    "state_or_ut": "Himachal Pradesh",
+    "country": "India",
+    "region": "North India",
+    "short_description": "A dramatic high-altitude cold-desert mountain valley in Himachal Pradesh's Lahaul and Spiti district, renowned for thousand-year-old Tibetan Buddhist monasteries, stark Himalayan moonscapes, high-altitude villages, and glacial lakes.",
+    "description": "Situated in northeastern Himachal Pradesh between Tibet and India at valley-floor elevations ranging from roughly 2,950 m to over 4,100 m, Spiti Valley ('The Middle Land') follows the course of the Spiti River through arid, wind-carved mountains and lush summer barley terraces. Centered on its sub-divisional headquarters at Kaza, the valley preserves ancient Gelugpa and Nyingmapa monastic heritage at Key, Tabo, and Dhankar, alongside remote high-altitude settlements such as Kibber, Langza, Hikkim, and Komic, Pin Valley National Park, and the crescent-shaped Chandratal Lake near Kunzum Pass.",
+    "best_months": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "recommended_days": 6,
+    "best_time_to_visit": "June to September is the prime window when both the Shimla–Kinnaur–Kaza highway and the high-altitude Manali–Kunzum Pass–Kaza route (as well as Chandratal Lake) are open, with daytime temperatures around 12°C–22°C and cold nights (0°C–8°C). May and October serve as crisp shoulder months with clearer skies and fewer crowds, though Kunzum Pass (4,590 m) often opens only in late May/early June and closes after fresh October/November snowfall. November to April brings sub-zero winter conditions (-15°C to 5°C); during winter the Manali–Kunzum road is closed and Spiti is accessible solely via the all-weather Shimla–Kinnaur road.",
+    "known_for": [
+      "Ancient Tibetan Buddhist monasteries including Key Monastery and 996 CE Tabo Monastery",
+      "High-altitude cold-desert moonscapes and dramatic river gorges",
+      "World's highest motorable villages and landmarks (Komic, Hikkim Post Office, Langza, Kibber, Chicham Bridge)",
+      "Chandratal Lake ('Moon Lake') and Kunzum Pass",
+      "Pin Valley National Park and rare Himalayan wildlife such as snow leopards and ibex",
+      "Trans-Himalayan road trips via the Shimla–Kinnaur and Manali–Kunzum circuits"
+    ],
+    "travel_tips": [
+      "Acclimatize gradually—entering via Shimla, Kinnaur, Nako, and Tabo allows a safer elevation gain than ascending rapidly from Manali over Kunzum Pass.",
+      "Indian citizens do not require an Inner Line Permit for Spiti Valley, whereas foreign nationals travelling along the Shimla–Kinnaur border corridor must obtain a Protected Area / Inner Line Permit (such as at Reckong Peo).",
+      "Carry ample cash from Shimla, Manali, or Reckong Peo; Kaza has the valley's only ATM and fuel station, both of which can run dry or go offline.",
+      "Expect limited mobile connectivity outside Kaza (BSNL and Jio postpaid offer the best coverage); download offline maps before departure.",
+      "Pack layered thermals, a windproof jacket, UV-blocking sunglasses, high-SPF sunscreen, lip balm, and basic altitude-sickness medication even in midsummer."
+    ],
+    "latitude": 32.24694,
+    "longitude": 78.05222,
+    "coordinate_verified": true
+  },
+  "cost_estimate": {
+    "destination_id": "dest_007",
+    "destination_slug": "spiti-valley",
+    "currency": "INR",
+    "cost_basis": "Estimated per-person costs in INR for a 6-day / 5-night Spiti Valley itinerary based in Kaza with excursions across lower and upper Spiti, assuming 2 adults sharing a double room and splitting local transport. Budget tier uses basic village homestays/guesthouses (INR 1,000/night per room, often including simple home-cooked meals), local dhabas, and HRTC public buses plus shared local cabs. Moderate tier uses standard guesthouses/3-star hotels in Kaza and Tabo (INR 3,000/night per room), local cafes/restaurants, and a shared/split local taxi for sightseeing circuits. Premium tier uses top boutique/comfort hotels and luxury camps (INR 7,500/night per room), restaurant dining, and a dedicated private high-clearance SUV across all 6 days. Estimates reflect summer/autumn season (May–October) and exclude intercity travel between Delhi/Chandigarh and the Shimla/Manali entry gateways.",
+    "traveller_count": 2,
+    "recommended_days": 6,
+    "budget": {
+      "accommodation": 2500,
+      "food": 2400,
+      "local_transport": 3200,
+      "activities_and_entry_fees": 350,
+      "miscellaneous": 550,
+      "total_per_person": 9000
+    },
+    "moderate": {
+      "accommodation": 7500,
+      "food": 4800,
+      "local_transport": 9500,
+      "activities_and_entry_fees": 700,
+      "miscellaneous": 1000,
+      "total_per_person": 23500
+    },
+    "premium": {
+      "accommodation": 18750,
+      "food": 9000,
+      "local_transport": 19000,
+      "activities_and_entry_fees": 1250,
+      "miscellaneous": 2000,
+      "total_per_person": 50000
+    }
+  },
+  "itinerary_template": {
+    "itinerary_id": "itin_007_6d",
+    "destination_id": "dest_007",
+    "destination_slug": "spiti-valley",
+    "template_name": "Essential Spiti Valley: Monasteries, High Villages & Chandratal 6-Day Circuit",
+    "duration_days": 6,
+    "overview": "A well-paced 6-day exploration entering Spiti from the lower Kinnaur side for gradual acclimatization, covering Tabo and Dhankar monasteries, Pin Valley, Kaza's upper-Spiti high-altitude villages (Key, Kibber, Chicham, Langza, Hikkim, Komic), and exiting via Losar, Kunzum Pass, and Chandratal Lake toward Manali.",
+    "route_summary": "Day 1: Sumdo Entry, Gue Monastery & Tabo Monastery -> Day 2: Dhankar Monastery & Pin Valley (Mudh) to Kaza -> Day 3: Key Monastery, Kibber Village & Chicham Bridge -> Day 4: Hikkim, Komic & Langza High-Altitude Loop -> Day 5: Kaza to Losar, Kunzum Pass & Chandratal Lake -> Day 6: Chandratal Lake Sunrise & Departure via Batal / Atal Tunnel",
+    "suitable_for": [
+      "Adventure travellers",
+      "Road-trippers and motorcyclists",
+      "Culture and heritage enthusiasts",
+      "Nature and astrophotography lovers",
+      "Couples and small groups"
+    ],
+    "difficulty_level": "Moderate"
+  },
+  "itinerary_days": [
+    {
+      "itinerary_day_id": "day_007_01",
+      "itinerary_id": "itin_007_6d",
+      "destination_id": "dest_007",
+      "destination_slug": "spiti-valley",
+      "day_number": 1,
+      "day_title": "Lower Spiti Entry: Gue Village & Ancient Tabo Monastery",
+      "day_description": "Cross into lower Spiti Valley via Sumdo (around 3,050 m) for gradual altitude acclimatization, visiting the hilltop shrine at Gue and the millennium-old mud-brick temples of Tabo.",
+      "stops": [
+        {
+          "stop_id": "stop_007_01",
+          "stop_order": 1,
+          "place_name": "Gue Monastery & Mummy Shrine",
+          "place_type": "temple",
+          "description": "Remote border village shrine situated in a side valley off the Sumdo–Tabo road, known for housing the naturally preserved 15th-century mummy of Buddhist monk Sangha Tenzin.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "45 minutes",
+          "travel_time_from_previous": "45 minutes from Sumdo checkpoint",
+          "travel_mode": "SUV or taxi",
+          "suggested_activity": "Visit the glass-encased shrine and admire views toward the surrounding arid peaks near the Tibetan border.",
+          "entry_fee": 0,
+          "practical_notes": "Indian citizens require no permit; foreign nationals must present their Protected Area / Inner Line Permit at the Sumdo check post before turning toward Gue."
+        },
+        {
+          "stop_id": "stop_007_02",
+          "stop_order": 2,
+          "place_name": "Tabo Monastery (Chos-khor)",
+          "place_type": "attraction",
+          "description": "Founded in 996 CE on the flat floor of the Spiti River valley, this Archaeological Survey of India-protected mud-brick complex is revered as the 'Ajanta of the Himalayas' for its rare early Buddhist murals and stucco sculptures.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour 30 minutes",
+          "travel_time_from_previous": "1 hour",
+          "travel_mode": "SUV or taxi",
+          "suggested_activity": "Explore the nine ancient temples and 23 chortens, and attend evening prayers if time permits.",
+          "entry_fee": 0,
+          "practical_notes": "Open daily roughly 6:00 AM–5:00 PM (up to 7:00 PM in peak summer); photography and footwear are strictly prohibited inside the historic sanctums."
+        },
+        {
+          "stop_id": "stop_007_03",
+          "stop_order": 3,
+          "place_name": "Tabo Meditation Caves & Village",
+          "place_type": "nature",
+          "description": "Hillside rock-cut meditation caves carved into the cliffside directly above Tabo village, overlooking apple orchards and the Spiti River.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "45 minutes",
+          "travel_time_from_previous": "15 minutes",
+          "travel_mode": "Walk",
+          "suggested_activity": "Take a short uphill walk to the meditation caves for sunset views over Tabo village before staying overnight at a local homestay.",
+          "entry_fee": 0,
+          "practical_notes": "Staying overnight in Tabo (~3,050 m) provides essential acclimatization before ascending to Kaza (~3,650 m)."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_007_02",
+      "itinerary_id": "itin_007_6d",
+      "destination_id": "dest_007",
+      "destination_slug": "spiti-valley",
+      "day_number": 2,
+      "day_title": "Cliffside Dhankar Monastery, Pin Valley & Kaza Arrival",
+      "day_description": "Travel upstream from Tabo to the former Spiti capital at Dhankar, detour into lush green Pin Valley, and settle into Kaza for the next three nights.",
+      "stops": [
+        {
+          "stop_id": "stop_007_04",
+          "stop_order": 1,
+          "place_name": "Dhankar Monastery",
+          "place_type": "attraction",
+          "description": "Dramatic 12th-century cliff-perched monastery and former capital of the Spiti kingdom (~3,894 m), commanding sweeping views of the confluence of the Spiti and Pin rivers.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour 30 minutes",
+          "travel_time_from_previous": "1 hour 15 minutes from Tabo",
+          "travel_mode": "SUV or taxi",
+          "suggested_activity": "Tour the old cliffside prayer rooms and rooftop viewpoint overlooking the braided river confluence.",
+          "entry_fee": 0,
+          "practical_notes": "Open roughly 8:00 AM–5:00 PM (May–October); fit and well-acclimatized travellers can add a 2–3 hour round-trip hike up to Dhankar Lake."
+        },
+        {
+          "stop_id": "stop_007_05",
+          "stop_order": 2,
+          "place_name": "Pin Valley National Park & Mudh Village",
+          "place_type": "nature",
+          "description": "Green glacial side-valley along the Pin River famous for Chamurti horses, ibex habitat, Nyingmapa Buddhist culture at Kungri, and the road-head village of Mudh.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "2 hours",
+          "travel_time_from_previous": "1 hour 30 minutes",
+          "travel_mode": "SUV or taxi",
+          "suggested_activity": "Drive along the Pin River to Mudh village, enjoy lunch at a village cafe, and walk along the riverbanks.",
+          "entry_fee": 0,
+          "practical_notes": "Mudh is the trailhead for the Pin Parvati and Pin Bhaba passes; roads are narrow and partly unmetalled."
+        },
+        {
+          "stop_id": "stop_007_06",
+          "stop_order": 3,
+          "place_name": "Kaza Main Market & Sakya Tangyud Gompa",
+          "place_type": "market",
+          "description": "Sub-divisional headquarters of Spiti (~3,650 m) serving as the valley's main hub for cafes, bakeries, fuel, medical facilities, and local handicrafts.",
+          "latitude": 32.23279,
+          "longitude": 78.06668,
+          "coordinate_verified": true,
+          "estimated_visit_duration": "1 hour 30 minutes",
+          "travel_time_from_previous": "1 hour 30 minutes",
+          "travel_mode": "SUV or taxi",
+          "suggested_activity": "Check into your hotel/homestay, stroll Kaza market for local sea-buckthorn tea and Tibetan fare, and rest early.",
+          "entry_fee": 0,
+          "practical_notes": "Refuel vehicles and withdraw cash in Kaza, as this is the only town in Spiti with a petrol pump and ATM."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_007_03",
+      "itinerary_id": "itin_007_6d",
+      "destination_id": "dest_007",
+      "destination_slug": "spiti-valley",
+      "day_number": 3,
+      "day_title": "Key Monastery, Kibber Village & Chicham Bridge Circuit",
+      "day_description": "Explore the iconic landmarks north of Kaza, pairing Spiti's largest monastic complex with high-altitude stone villages and Asia's highest suspension bridge.",
+      "stops": [
+        {
+          "stop_id": "stop_007_07",
+          "stop_order": 1,
+          "place_name": "Key (Kye) Monastery",
+          "place_type": "attraction",
+          "description": "Over 1,000-year-old hilltop Gelugpa monastery (~4,166 m) resembling a tiered fortress above the Spiti River, housing ancient murals, thangkas, manuscripts, and hundreds of resident monks.",
+          "latitude": 32.2978,
+          "longitude": 78.0119,
+          "coordinate_verified": true,
+          "estimated_visit_duration": "1 hour 30 minutes",
+          "travel_time_from_previous": "30 minutes from Kaza",
+          "travel_mode": "SUV or taxi",
+          "suggested_activity": "Climb through the labyrinthine prayer halls, view the valley from the monastery rooftops, and enjoy herbal tea offered by the monks.",
+          "entry_fee": 0,
+          "practical_notes": "Free entry; donations are appreciated. Morning visits offer the clearest mountain light and calmest atmosphere."
+        },
+        {
+          "stop_id": "stop_007_08",
+          "stop_order": 2,
+          "place_name": "Kibber Village",
+          "place_type": "attraction",
+          "description": "High-altitude agricultural village (~4,270 m) built of traditional whitewashed stone houses surrounded by green pea and barley fields within the Kibber Wildlife Sanctuary.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "25 minutes",
+          "travel_mode": "SUV or taxi",
+          "suggested_activity": "Walk through the traditional stone lanes, spot Himalayan blue sheep (bharal) on surrounding slopes, and have lunch at a local homestay.",
+          "entry_fee": 0,
+          "practical_notes": "Kibber is a renowned winter base for snow leopard expeditions (January–March)."
+        },
+        {
+          "stop_id": "stop_007_09",
+          "stop_order": 3,
+          "place_name": "Chicham Bridge",
+          "place_type": "viewpoint",
+          "description": "Celebrated as Asia's highest suspension road bridge at approximately 4,145 m (13,596 ft), spanning the dramatic 1,000-foot-deep Samba Lamba Nallah gorge between Kibber and Chicham.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "45 minutes",
+          "travel_time_from_previous": "20 minutes",
+          "travel_mode": "SUV or taxi",
+          "suggested_activity": "Walk across the prayer-flag-lined suspension bridge for vertigo-inducing gorge views before driving back to Kaza (45–60 mins).",
+          "entry_fee": 0,
+          "practical_notes": "Windy and exposed; wear warm layers and exercise caution near canyon edges."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_007_04",
+      "itinerary_id": "itin_007_6d",
+      "destination_id": "dest_007",
+      "destination_slug": "spiti-valley",
+      "day_number": 4,
+      "day_title": "High-Altitude Village Loop: Hikkim, Komic & Langza",
+      "day_description": "Complete the classic 44 km plateau circuit above Kaza, sequenced to ascend gradually via Hikkim to Komic (4,587 m) before descending through Langza.",
+      "stops": [
+        {
+          "stop_id": "stop_007_10",
+          "stop_order": 1,
+          "place_name": "Hikkim Post Office",
+          "place_type": "attraction",
+          "description": "Famous as one of the world's highest functioning post offices at roughly 4,400 m (14,435 ft), connecting remote highland villages with the rest of India.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "45 minutes",
+          "travel_time_from_previous": "45 minutes from Kaza",
+          "travel_mode": "SUV or taxi",
+          "suggested_activity": "Buy and stamp postcards to mail home from the iconic letterbox.",
+          "entry_fee": 0,
+          "practical_notes": "Postcards and stamps cost a nominal amount (INR 20–50); carry small cash notes and avoid strenuous exertion at 4,400+ m."
+        },
+        {
+          "stop_id": "stop_007_11",
+          "stop_order": 2,
+          "place_name": "Komic Village & Tangyud Monastery",
+          "place_type": "attraction",
+          "description": "One of the world's highest permanently inhabited villages connected by a motorable road (~4,587 m / 15,049 ft), home to the fortress-like 14th-century Tangyud Monastery.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "15 minutes",
+          "travel_mode": "SUV or taxi",
+          "suggested_activity": "Photograph the PWD elevation signboard, visit Tangyud Monastery, and warm up with momos or butter tea at the village cafe.",
+          "entry_fee": 0,
+          "practical_notes": "Keep your stay brief if anyone feels lightheaded, as 4,587 m is the highest overnight-inhabited point on the circuit."
+        },
+        {
+          "stop_id": "stop_007_12",
+          "stop_order": 3,
+          "place_name": "Langza Buddha Statue & Fossil Plateau",
+          "place_type": "viewpoint",
+          "description": "High-altitude village (~4,420 m) dominated by a towering golden statue of a meditating Buddha set against snow-dusted Chau Chau Kang Nilda peak and ancient Tethys Sea marine fossil beds.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour 15 minutes",
+          "travel_time_from_previous": "30 minutes",
+          "travel_mode": "SUV or taxi",
+          "suggested_activity": "Admire the Buddha statue and mountain amphitheatre, and observe local marine fossils before descending back to Kaza (40 mins).",
+          "entry_fee": 0,
+          "practical_notes": "Collecting or removing fossils is illegal and harms local heritage; view them responsibly in place."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_007_05",
+      "itinerary_id": "itin_007_6d",
+      "destination_id": "dest_007",
+      "destination_slug": "spiti-valley",
+      "day_number": 5,
+      "day_title": "Kaza to Losar, Kunzum Pass & Chandratal Lake",
+      "day_description": "Drive northwest through upper Spiti's Tud valley via Losar, cross high-altitude Kunzum Pass (4,590 m), and camp near the crescent-shaped Chandratal Lake.",
+      "stops": [
+        {
+          "stop_id": "stop_007_13",
+          "stop_order": 1,
+          "place_name": "Losar Village",
+          "place_type": "restaurant area",
+          "description": "The last major inhabited village in upper Spiti (~4,085 m) before the climb to Kunzum Pass, featuring whitewashed mud houses and riverside dhabas.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "45 minutes",
+          "travel_time_from_previous": "1 hour 45 minutes from Kaza",
+          "travel_mode": "High-clearance SUV",
+          "suggested_activity": "Stop for hot breakfast/tea, register at the police check post, and check live road conditions ahead.",
+          "entry_fee": 0,
+          "practical_notes": "Beyond Losar there are no permanent towns or fuel stations until Lahaul/Manali."
+        },
+        {
+          "stop_id": "stop_007_14",
+          "stop_order": 2,
+          "place_name": "Kunzum Pass (Kunzum La)",
+          "place_type": "viewpoint",
+          "description": "High Himalayan mountain pass at approximately 4,590 m (15,059 ft) linking Spiti Valley with Lahaul, crowned by prayer-flag chortens and the Kunzum Mata temple.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "30 minutes",
+          "travel_time_from_previous": "1 hour",
+          "travel_mode": "High-clearance SUV",
+          "suggested_activity": "Circumambulate the prayer-flag stupas for safe passage and take in views of the Bara Shigri glacier peaks.",
+          "entry_fee": 0,
+          "practical_notes": "Seasonally open typically from late May/early June to October; closed under heavy snow from November to May."
+        },
+        {
+          "stop_id": "stop_007_15",
+          "stop_order": 3,
+          "place_name": "Chandratal Lake ('Moon Lake')",
+          "place_type": "nature",
+          "description": "Crescent-shaped high-altitude glacial lake at roughly 4,300 m (14,100 ft) famous for mirror-like turquoise reflections of the Chandra Bhaga peaks and brilliant night skies.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "2 hours",
+          "travel_time_from_previous": "1 hour 30 minutes via Batal diversion",
+          "travel_mode": "High-clearance SUV plus 1 km walk",
+          "suggested_activity": "Walk the final kilometre from the parking zone to the shoreline, stroll along the lake perimeter, and check into designated seasonal camps 2–5 km away.",
+          "entry_fee": 150,
+          "practical_notes": "Wildlife sanctuary entry fee is approximately INR 150 per Indian citizen (INR 500 foreign nationals) plus vehicle fee paid in cash at Batal; lakeside camping and drones are strictly banned."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_007_06",
+      "itinerary_id": "itin_007_6d",
+      "destination_id": "dest_007",
+      "destination_slug": "spiti-valley",
+      "day_number": 6,
+      "day_title": "Chandratal Sunrise & Departure via Batal and Atal Tunnel",
+      "day_description": "Catch early morning reflections at Chandratal Lake before navigating the rugged Chandra River valley road via Batal, Chhatru, and Gramphu to exit toward Manali.",
+      "stops": [
+        {
+          "stop_id": "stop_007_16",
+          "stop_order": 1,
+          "place_name": "Batal & Chacha-Chachi Dhaba",
+          "place_type": "restaurant area",
+          "description": "Remote seasonal outpost on the Chandra River at the junction of the Chandratal link road and the Gramphu–Kaza highway.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "45 minutes",
+          "travel_time_from_previous": "1 hour from Chandratal camps",
+          "travel_mode": "High-clearance SUV",
+          "suggested_activity": "Have a warm breakfast of rajma-chawal or parathas at the iconic roadside dhaba before tackling the rocky Chhatru stretch.",
+          "entry_fee": 0,
+          "practical_notes": "Start early in the morning so glacial meltwater streams (nallahs) between Batal and Chhatru remain at lower levels. Onward drive to Manali via Atal Tunnel takes 4–5 hours."
+        }
+      ]
+    }
+  ],
+  "images": [
+      {
+          "image_id": "img_007_01",
+          "destination_id": "dest_007",
+          "destination_slug": "spiti-valley",
+          "image_type": "destination",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Spiti_Gorge_Kaza_Losar_Jun18_D72_7818.jpg",
+          "local_image_path": "assets/images/places/img_007_01.jpg",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File:Spiti_Gorge_Kaza_Losar_Jun18_D72_7818.jpg",
+          "creator": "Timothy A. Gonsalves",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "attribution_required": true
+      }
+  ],
+  "sources": [
+    {
+      "source_id": "src_007_01",
+      "destination_id": "dest_007",
+      "destination_slug": "spiti-valley",
+      "source_title": "Spiti Valley - Himachal Tourism Official Website",
+      "source_url": "https://himachaltourism.gov.in/destination/spiti-valley/",
+      "publisher": "Department of Tourism & Civil Aviation, Government of Himachal Pradesh",
+      "source_type": "official",
+      "claims_supported": [
+        "Regional overview, nearest airports (Bhuntar, Shimla) and railheads (Chandigarh, Kalka, Shimla, Jogindernagar)",
+        "Road connectivity from Manali (July–October buses) and Shimla via Kinnaur (May–October buses)",
+        "Permit policy: no permit for Indian citizens; Inner Line Permit at Reckong Peo required for foreign tourists via Shimla–Kinnaur"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_007_02",
+      "destination_id": "dest_007",
+      "destination_slug": "spiti-valley",
+      "source_title": "Tourist Places in Spiti | District Lahaul and Spiti, Government of Himachal Pradesh",
+      "source_url": "https://hplahaulspiti.nic.in/tourist-places-in-spiti/",
+      "publisher": "District Administration Lahaul and Spiti, Government of Himachal Pradesh",
+      "source_type": "government",
+      "claims_supported": [
+        "Official details and elevations for Kaza, Dhankar (3,870 m), Kunzum Pass (4,590 m), Lossar (4,085 m), Key Monastery (13,500 ft), Kibber (14,200 ft), and Pin Valley"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_007_03",
+      "destination_id": "dest_007",
+      "destination_slug": "spiti-valley",
+      "source_title": "Tabo Monastery, Spiti: History, Timings & Best Visitor Guide",
+      "source_url": "https://himtrails.in/attraction/tabo-monastery/",
+      "publisher": "HimTrails",
+      "source_type": "tourism",
+      "claims_supported": [
+        "Tabo Monastery founding (996 CE), ASI protection, free entry policy, 6:00 AM–5:00 PM timings, and Tabo Caves proximity"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_007_04",
+      "destination_id": "dest_007",
+      "destination_slug": "spiti-valley",
+      "source_title": "Langza, Komic & Hikkim Distances: The 44 km Loop from Kaza",
+      "source_url": "https://wondrr.in/blog/langza-komic-and-hikkim-the-highest-villages-in-spiti-and-ho-02xbwp",
+      "publisher": "Wondrr",
+      "source_type": "publication",
+      "claims_supported": [
+        "44 km round-trip loop distance, elevations of Hikkim (4,400 m), Komic (4,587 m), and Langza (4,420 m), and leg-by-leg driving times"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_007_05",
+      "destination_id": "dest_007",
+      "destination_slug": "spiti-valley",
+      "source_title": "Chicham Bridge Spiti Valley – Height, Route & Travel Guide",
+      "source_url": "https://knowhimachal.com/lahaul-and-spiti/spiti-valley/chicham-bridge",
+      "publisher": "Know Himachal",
+      "source_type": "tourism",
+      "claims_supported": [
+        "Chicham Bridge span (~114 m), elevation (4,145 m / 13,596 ft), 2017 inauguration, and route sequence via Key Monastery and Kibber"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_007_06",
+      "destination_id": "dest_007",
+      "destination_slug": "spiti-valley",
+      "source_title": "Kunzum Pass & Chandratal Lake Opening Date 2027",
+      "source_url": "https://awarabanjara.in/postcards/kunzum-pass-chandratal-opening-date",
+      "publisher": "Awara Banjara",
+      "source_type": "tourism",
+      "claims_supported": [
+        "Seasonal opening window for Kunzum Pass (mid-May/June to October/November) and Chandratal Lake (mid-June to early/mid-October), plus winter closure via Manali"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_007_07",
+      "destination_id": "dest_007",
+      "destination_slug": "spiti-valley",
+      "source_title": "Spiti Valley Trip Cost 2026: Budget per Person & Packages",
+      "source_url": "https://suzutravels.com/spiti-valley-trip-cost/",
+      "publisher": "Suzu Travels",
+      "source_type": "tourism",
+      "claims_supported": [
+        "2026 per-night homestay (INR 800–1,200), guesthouse (INR 1,000–2,000), Chandratal camp (INR 1,500–2,500), meal (INR 100–400), and multi-day SUV/taxi tariff benchmarks"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_007_08",
+      "destination_id": "dest_007",
+      "destination_slug": "spiti-valley",
+      "source_title": "Chandratal Opening Date 2026: Kunzum Open, Best Time & Road Status",
+      "source_url": "https://travelcoffee.in/blog/when-will-chandratal-open-in-2026-best-time-to-visit",
+      "publisher": "TravelCoffee",
+      "source_type": "tourism",
+      "claims_supported": [
+        "Chandratal Lake wildlife sanctuary entry fee (INR 150 Indian / INR 500 foreigner at Batal), camp distance rule (2–5 km away), and ban on lakeside camping and drones"
+      ],
+      "accessed_date": "2026-12-10"
+    }
+  ]
+}

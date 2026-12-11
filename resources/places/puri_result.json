@@ -1,0 +1,410 @@
+{
+  "destination": {
+    "destination_id": "dest_036",
+    "destination_slug": "puri",
+    "destination_name": "Puri",
+    "state_or_ut": "Odisha",
+    "country": "India",
+    "region": "East India",
+    "short_description": "Sacred Bay of Bengal pilgrimage city in Odisha, home to the 12th-century Shree Jagannath Temple, Golden Beach, and gateway to Konark Sun Temple, Raghurajpur, and Chilika Lake.",
+    "description": "Puri (also known as Jagannath Puri or Purusottama Kshetra) is a coastal city and district headquarters in Odisha along the Bay of Bengal, roughly 60 km south of Bhubaneswar. Revered as one of Hinduism's four Char Dham pilgrimage sites, it centers on the 12th-century Shree Jagannath Temple and its world-famous annual Ratha Yatra chariot festival. Beyond spiritual heritage and its Mahaprasad temple kitchen tradition, Puri features Blue Flag-certified Golden Beach, nearby Pattachitra artisan villages such as Raghurajpur, the 13th-century UNESCO World Heritage Konark Sun Temple 35 km northeast, and Irrawaddy dolphin habitats at Chilika Lake's Satapada lagoon 50 km southwest.",
+    "best_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "recommended_days": 3,
+    "best_time_to_visit": "October to March offers the most pleasant coastal weather (17°C–30°C), low humidity, calm seas at Golden Beach, and ideal conditions for Chilika Lake boating and Konark sightseeing. April to June is hot and humid (up to 36°C), while July to September brings monsoon rains and rougher lagoon waters—though June/July draws massive crowds for the annual Ratha Yatra festival.",
+    "known_for": [
+      "Shree Jagannath Temple (one of the four Char Dham pilgrimage sites)",
+      "Annual Ratha Yatra (Chariot Festival) along Bada Danda (Grand Road)",
+      "Puri Beach (Golden Beach) on the Bay of Bengal and sand art",
+      "Mahaprasad (Abadha) traditional temple cuisine at Ananda Bazar",
+      "Day excursions to UNESCO World Heritage Konark Sun Temple (35 km)",
+      "Chilika Lake Satapada Irrawaddy dolphin sanctuary (50 km)",
+      "Raghurajpur Heritage Crafts Village and Pattachitra scroll painting"
+    ],
+    "travel_tips": [
+      "Strictly only practicing Hindus are permitted inside Shree Jagannath Temple; non-Hindus and foreign nationals can view the exterior and Patitapabana image from outside Singhadwara (Lion Gate).",
+      "Observe the mandatory modest dress code at Shree Jagannath Temple and Gundicha Temple: shorts, half-pants, ripped jeans, mini-skirts, and sleeveless tops are prohibited.",
+      "Mobile phones, cameras, smartwatches, leather items, bags, and footwear are banned inside Shree Jagannath Temple; use the free Odisha Police cloakroom and locker counters near Singhadwara or the North Gate.",
+      "Beware of unauthorized guides or pandas demanding cash for priority darshan; general entry and darshan at Shree Jagannath Temple are completely free.",
+      "Book Konark Sun Temple ASI tickets online in advance (₹35 online vs. ₹40 cash for Indians) and hire boats at Satapada through the registered Dolphin Motor Boat Association or OTDC counters to ensure official tariffs."
+    ],
+    "latitude": 19.8177,
+    "longitude": 85.8286,
+    "coordinate_verified": true
+  },
+  "cost_estimate": {
+    "destination_id": "dest_036",
+    "destination_slug": "puri",
+    "currency": "INR",
+    "cost_basis": "Estimated per-person costs in INR for a 3-day, 2-night trip based on 2 adults travelling together (twin-sharing accommodation and shared local transport/boat charters split equally). Incorporates official ASI Konark entry fees (₹35–₹40/person), Gundicha Temple entry (₹10/person), and Satapada boat tariffs (₹200/head OTDC 1-hr shared cruise or ₹2,400–₹3,500 per private 3-hr boat split between 2 travellers), plus estimated hotel, meal, and auto/cab rates. Excludes intercity flights/trains to Bhubaneswar or Puri. Ratha Yatra (June/July) and late-December holiday surges can increase hotel tariffs by 40%–100%.",
+    "traveller_count": 2,
+    "recommended_days": 3,
+    "budget": {
+      "accommodation": 1600,
+      "food": 1350,
+      "local_transport": 1100,
+      "activities_and_entry_fees": 500,
+      "miscellaneous": 450,
+      "total_per_person": 5000
+    },
+    "moderate": {
+      "accommodation": 4200,
+      "food": 2400,
+      "local_transport": 2800,
+      "activities_and_entry_fees": 1500,
+      "miscellaneous": 800,
+      "total_per_person": 11700
+    },
+    "premium": {
+      "accommodation": 12000,
+      "food": 4800,
+      "local_transport": 5200,
+      "activities_and_entry_fees": 2500,
+      "miscellaneous": 1500,
+      "total_per_person": 26000
+    }
+  },
+  "itinerary_template": {
+    "itinerary_id": "itin_036_3d",
+    "destination_id": "dest_036",
+    "destination_slug": "puri",
+    "template_name": "Puri Sacred Heritage, Konark Sun Temple & Chilika Lagoon (3 Days)",
+    "duration_days": 3,
+    "overview": "A well-paced 3-day itinerary covering Puri's sacred temple corridor and Golden Beach on Day 1, Pattachitra folk art at Raghurajpur and the UNESCO World Heritage Konark Sun Temple on Day 2, and a morning Irrawaddy dolphin boat excursion on Chilika Lake at Satapada on Day 3.",
+    "route_summary": "Day 1: Shree Jagannath Temple -> Shree Gundicha Temple -> Puri Beach (Golden Beach) | Day 2: Raghurajpur Heritage Crafts Village -> Ramachandi Beach -> Konark Sun Temple -> Chandrabhaga Beach | Day 3: Chilika Lake (Satapada Dolphin Point & Sea Mouth) -> Return to Puri",
+    "suitable_for": [
+      "Pilgrims and spiritual travellers",
+      "Families",
+      "Couples",
+      "History and architecture enthusiasts",
+      "Art and culture seekers"
+    ],
+    "difficulty_level": "Easy"
+  },
+  "itinerary_days": [
+    {
+      "itinerary_day_id": "day_036_01",
+      "itinerary_id": "itin_036_3d",
+      "destination_id": "dest_036",
+      "destination_slug": "puri",
+      "day_number": 1,
+      "day_title": "Shree Jagannath Temple, Gundicha Temple & Golden Beach Sunset",
+      "day_description": "Begin early at the sacred Shree Jagannath Temple along Bada Danda, continue to Lord Jagannath's garden shrine at Gundicha Temple, and spend the late afternoon relaxing along Puri's Golden Beach.",
+      "stops": [
+        {
+          "stop_id": "stop_036_01",
+          "stop_order": 1,
+          "place_name": "Shree Jagannath Temple",
+          "place_type": "temple",
+          "description": "A monumental 12th-century Kalinga-style temple built by King Anantavarman Chodaganga Deva and one of India's four Char Dham pilgrimage sites, crowned by a 214-foot spire and the sacred Nila Chakra.",
+          "latitude": 19.8049,
+          "longitude": 85.818,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "2 to 2.5 hours",
+          "travel_time_from_previous": "0 minutes (starting point; approx. 10 minutes by e-rickshaw from Puri Railway Station)",
+          "travel_mode": "E-rickshaw or walk",
+          "suggested_activity": "Attend morning darshan before 8:30 AM to beat peak queues, witness the Patitapabana flag ritual, and sample traditional Mahaprasad (Abadha) at Ananda Bazar.",
+          "entry_fee": 0,
+          "practical_notes": "Open daily roughly 5:00 AM–11:00 PM (avoid 11:30 AM–2:00 PM bhog rituals). Only Hindus may enter; modest traditional attire is mandatory, and phones, cameras, bags, and footwear must be deposited at free police cloakrooms outside."
+        },
+        {
+          "stop_id": "stop_036_02",
+          "stop_order": 2,
+          "place_name": "Shree Gundicha Temple",
+          "place_type": "temple",
+          "description": "Known as the Garden House (Gundicha Ghar) of Lord Jagannath at the northeastern end of the 3-km Grand Road (Bada Danda), where the deities reside for nine days during the annual Ratha Yatra.",
+          "latitude": 19.8181,
+          "longitude": 85.8394,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "45 minutes to 1 hour",
+          "travel_time_from_previous": "10 minutes",
+          "travel_mode": "E-rickshaw or auto-rickshaw",
+          "suggested_activity": "Walk through the serene garden-enclosed Kalinga sandstone complex and view the carved chariots and sacred Indradyumna Tank nearby.",
+          "entry_fee": 10,
+          "practical_notes": "Open daily from 6:00 AM to 5:00 PM outside Ratha Yatra; general entry fee is ₹10 per person (free for children 5 and under and senior citizens 80+). Modest attire required and phones/shoes must be stored at the gate counter."
+        },
+        {
+          "stop_id": "stop_036_03",
+          "stop_order": 3,
+          "place_name": "Puri Beach (Golden Beach)",
+          "place_type": "nature",
+          "description": "Puri's lively Bay of Bengal seafront stretching along Marine Drive, celebrated for golden sands, sunrise and sunset views, sand sculptures, and Blue Flag-certified clean beach zones.",
+          "latitude": 19.7955,
+          "longitude": 85.8258,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "2 hours",
+          "travel_time_from_previous": "15 minutes",
+          "travel_mode": "Auto-rickshaw or e-rickshaw",
+          "suggested_activity": "Stroll along the Blue Flag Golden Beach promenade at sunset, view local sand art installations, and try fresh fried seafood or Odia snacks along Marine Drive.",
+          "entry_fee": 0,
+          "practical_notes": "Main public beach access is free (a nominal ₹20 conservation fee applies if entering the fenced Blue Flag zone). Strong surf and rip currents are common; swim only in designated lifeguard-patrolled sections."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_036_02",
+      "itinerary_id": "itin_036_3d",
+      "destination_id": "dest_036",
+      "destination_slug": "puri",
+      "day_number": 2,
+      "day_title": "Raghurajpur Craft Village & UNESCO Konark Sun Temple Circuit",
+      "day_description": "Explore living Pattachitra scroll-painting traditions at Raghurajpur in the morning, then drive along the scenic Puri–Konark Marine Drive to visit Ramachandi, the 13th-century Konark Sun Temple, and Chandrabhaga Beach.",
+      "stops": [
+        {
+          "stop_id": "stop_036_04",
+          "stop_order": 1,
+          "place_name": "Raghurajpur Heritage Crafts Village",
+          "place_type": "attraction",
+          "description": "India's first designated heritage crafts village located 14 km north of Puri, where nearly every household creates traditional Pattachitra cloth paintings, palm-leaf engravings (Tala Pattachitra), stone carvings, and papier-mâché masks.",
+          "latitude": 19.8886,
+          "longitude": 85.8242,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1.5 to 2 hours",
+          "travel_time_from_previous": "25 minutes (approx. 14 km north of Puri town)",
+          "travel_mode": "Taxi or auto-rickshaw",
+          "suggested_activity": "Walk the mural-painted lanes, watch Chitrakar artisans grind natural mineral and vegetable pigments, and buy authentic Pattachitra artworks directly from artists.",
+          "entry_fee": 0,
+          "practical_notes": "Open daily roughly 9:00 AM–6:00 PM with free entry. Carry cash or UPI for direct artisan purchases, as workshops are small family homes."
+        },
+        {
+          "stop_id": "stop_036_05",
+          "stop_order": 2,
+          "place_name": "Ramachandi Beach & Estuary",
+          "place_type": "nature",
+          "description": "A tranquil coastal estuary along the Puri–Konark Marine Drive where the Kushabhadra River meets the Bay of Bengal beside casuarina groves and the historic Ramachandi Shrine.",
+          "latitude": 19.8606,
+          "longitude": 86.0592,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "45 minutes",
+          "travel_time_from_previous": "45 minutes (approx. 32 km via Chandanpur and Puri–Konark Marine Drive)",
+          "travel_mode": "Taxi",
+          "suggested_activity": "Stop for coastal photography where the river estuary meets the sea and take a short break before lunch near Konark.",
+          "entry_fee": 0,
+          "practical_notes": "Free entry; avoid swimming in the estuary mouth due to shifting sandbars and strong tidal currents."
+        },
+        {
+          "stop_id": "stop_036_06",
+          "stop_order": 3,
+          "place_name": "Konark Sun Temple",
+          "place_type": "attraction",
+          "description": "A 13th-century UNESCO World Heritage monument built by King Narasimhadeva I, sculpted in the form of Surya's colossal stone chariot with 24 intricately carved sundial wheels and seven horses.",
+          "latitude": 19.8874,
+          "longitude": 86.0946,
+          "coordinate_verified": true,
+          "estimated_visit_duration": "2 hours",
+          "travel_time_from_previous": "15 minutes (approx. 7 km northeast)",
+          "travel_mode": "Taxi",
+          "suggested_activity": "Explore the Jagamohana porch, Natya Mandapa, and 24 chariot wheels in late-afternoon sunlight when low-angle rays highlight the sandstone reliefs, and hire an ASI-authorized guide.",
+          "entry_fee": 40,
+          "practical_notes": "Open daily from sunrise to sunset (approx. 6:00 AM–8:00 PM, no weekly closure). ASI entry is ₹40 cash / ₹35 online for Indian, SAARC, and BIMSTEC citizens, ₹600 for other foreign nationals, and free for children under 15. Optional evening Light & Sound Show costs ₹30–₹50."
+        },
+        {
+          "stop_id": "stop_036_07",
+          "stop_order": 4,
+          "place_name": "Chandrabhaga Beach",
+          "place_type": "nature",
+          "description": "Located 3 km east of the Konark Sun Temple, Chandrabhaga is a wide, clean shoreline celebrated for sunrise/sunset views and the annual Magha Saptami pilgrimage fair.",
+          "latitude": 19.8658,
+          "longitude": 86.1156,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "10 minutes (approx. 3 km east; followed by 50 minutes return drive to Puri)",
+          "travel_mode": "Taxi",
+          "suggested_activity": "Unwind by the sea after visiting Konark Sun Temple before driving back along Marine Drive to Puri.",
+          "entry_fee": 0,
+          "practical_notes": "Free access; minimal commercial stalls compared to Puri Beach, so carry water and return to Puri before late evening."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_036_03",
+      "itinerary_id": "itin_036_3d",
+      "destination_id": "dest_036",
+      "destination_slug": "puri",
+      "day_number": 3,
+      "day_title": "Chilika Lake Irrawaddy Dolphin Cruise at Satapada",
+      "day_description": "Take a morning road trip southwest along NH 316 to Satapada on the eastern edge of Chilika Lake—Asia's largest brackish water lagoon—for a boat safari to spot endangered Irrawaddy dolphins and visit the Sea Mouth.",
+      "stops": [
+        {
+          "stop_id": "stop_036_08",
+          "stop_order": 1,
+          "place_name": "Chilika Lake (Satapada Dolphin Sanctuary & Sea Mouth)",
+          "place_type": "nature",
+          "description": "Located 50 km southwest of Puri, Satapada is the prime gateway to Chilika Lake's brackish lagoon channels, renowned for resident Irrawaddy dolphins, winter migratory birds, Rajhans Island, and the Sea Mouth meeting the Bay of Bengal.",
+          "latitude": 19.6739,
+          "longitude": 85.4414,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "3.5 to 4 hours (including 2.5–3 hour boat safari)",
+          "travel_time_from_previous": "1 hour 20 minutes (approx. 50 km southwest from Puri town)",
+          "travel_mode": "Taxi or early-morning local bus",
+          "suggested_activity": "Board an early-morning motorboat (8:00 AM–10:30 AM for calm water and peak dolphin sightings) to Dolphin Point and the Chilika Sea Mouth sandbar.",
+          "entry_fee": null,
+          "practical_notes": "Official OTDC shared 1-hour cruises start at ₹200/person (minimum 5 passengers), while registered Dolphin Motor Boat Association private 3-hour boats cost ₹2,400–₹3,500 per boat (up to 6 adults). Life jackets are mandatory; rough water can restrict trips during July–September monsoon."
+        },
+        {
+          "stop_id": "stop_036_09",
+          "stop_order": 2,
+          "place_name": "Alarnath Temple (Brahmagiri)",
+          "place_type": "temple",
+          "description": "An ancient Vishnu shrine at Brahmagiri along the Puri–Satapada highway, deeply linked to Jagannath tradition as the shrine devotees visit during the 14-day Anavasara period before Ratha Yatra.",
+          "latitude": 19.7915,
+          "longitude": 85.6435,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "30 to 45 minutes",
+          "travel_time_from_previous": "35 minutes (approx. 25 km northeast on the return route to Puri)",
+          "travel_mode": "Taxi",
+          "suggested_activity": "Stop briefly on the return drive from Satapada to admire the historic Kalinga temple architecture and quiet village surroundings.",
+          "entry_fee": 0,
+          "practical_notes": "Free entry; closes during midday temple rest hours, so late-morning or late-afternoon visits work best before returning 25 km (40 minutes) to Puri."
+        },
+        {
+          "stop_id": "stop_036_10",
+          "stop_order": 3,
+          "place_name": "Bada Danda (Grand Road) & Swargadwar Market",
+          "place_type": "market",
+          "description": "Puri's bustling ceremonial avenue and coastal bazaar hub, lined with sweet shops selling Khaja (temple dry-sweet), appliqué handicrafts from Pipili, seashell souvenirs, and handloom textiles.",
+          "latitude": 19.8002,
+          "longitude": 85.8225,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1.5 hours",
+          "travel_time_from_previous": "40 minutes (approx. 25 km return into Puri town)",
+          "travel_mode": "Taxi or e-rickshaw",
+          "suggested_activity": "Shop for fresh Puri Khaja sweets, Sambalpuri handloom textiles, and Pipili appliqué work before concluding your trip.",
+          "entry_fee": 0,
+          "practical_notes": "No entry fee; bargaining is customary at street stalls around Swargadwar, whereas Odisha state handloom emporiums offer fixed prices."
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "image_id": "img_036_01",
+      "destination_id": "dest_036",
+      "destination_slug": "puri",
+      "image_type": "cover",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Lord_Jagannath_Temple%2C_Puri.jpg",
+      "local_image_path": "assets/images/places/img_036_01.jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Lord_Jagannath_Temple,_Puri.jpg",
+      "creator": "Kakarrote",
+      "license": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution_required": true
+    },
+    {
+      "image_id": "img_036_02",
+      "destination_id": "dest_036",
+      "destination_slug": "puri",
+      "image_type": "destination",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Puri_sea_beach_in_Puri_city_09.jpg",
+      "local_image_path": "assets/images/places/img_036_02.jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Puri_sea_beach_in_Puri_city_09.jpg",
+      "creator": "Pinakpani",
+      "license": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution_required": true
+    },
+    {
+      "image_id": "img_036_03",
+      "destination_id": "dest_036",
+      "destination_slug": "puri",
+      "image_type": "attraction",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Konark_sun_temple%2C_Odisha.jpg",
+      "local_image_path": "assets/images/places/img_036_03.jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Konark_sun_temple,_Odisha.jpg",
+      "creator": "Sk Wasikur Azmain",
+      "license": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution_required": true
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "src_036_01",
+      "destination_id": "dest_036",
+      "destination_slug": "puri",
+      "source_title": "Places of Interest | Puri",
+      "source_url": "https://puri.odisha.gov.in/en/tourism/places-of-interest",
+      "publisher": "District Administration Puri, Government of Odisha",
+      "source_type": "government",
+      "claims_supported": [
+        "Puri's status as one of India's four Char Dham pilgrimage sites (Purushottam Kshetra)",
+        "Major temples and nearby heritage attractions including Shree Jagannath Temple, Sakhigopal, and Alarnath Temple in Brahmagiri"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_036_02",
+      "destination_id": "dest_036",
+      "destination_slug": "puri",
+      "source_title": "Shree Jagannatha Temple Puri Official Portal",
+      "source_url": "https://www.shreejagannatha.in/",
+      "publisher": "Shree Jagannath Temple Administration (SJTA)",
+      "source_type": "official",
+      "claims_supported": [
+        "12th-century temple complex details, free general darshan entry, and Mahaprasad (Ananda Bazar) tradition",
+        "Temple entry restriction (Hindus only), mandatory modest dress code, and ban on mobile phones, cameras, and footwear inside premises"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_036_03",
+      "destination_id": "dest_036",
+      "destination_slug": "puri",
+      "source_title": "Sun Temple, Konarak - Archaeological Survey of India",
+      "source_url": "https://asi.nic.in/pages/WorldHeritageKonarak",
+      "publisher": "Archaeological Survey of India (ASI)",
+      "source_type": "official",
+      "claims_supported": [
+        "UNESCO World Heritage status, 13th-century Kalinga chariot architecture, and sunrise-to-sunset opening hours",
+        "Official ASI entry tariff (₹40 cash / ₹35 online for Indian, SAARC, and BIMSTEC visitors; free for children under 15)"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_036_04",
+      "destination_id": "dest_036",
+      "destination_slug": "puri",
+      "source_title": "Water Transport - OTDC - Government Of Odisha",
+      "source_url": "https://otdc.odisha.gov.in/en/light/subsubpage/water-transport",
+      "publisher": "Odisha Tourism Development Corporation (OTDC)",
+      "source_type": "government",
+      "claims_supported": [
+        "Official OTDC Satapada boat tariffs including ₹200/person (including GST) for 1-hour shared cruise (min. 5 pax) and hourly boat charter rates"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_036_05",
+      "destination_id": "dest_036",
+      "destination_slug": "puri",
+      "source_title": "Odisha Tourism: Raghurajpur Heritage Village Puri",
+      "source_url": "https://odishatourism.gov.in/en/places/raghurajpur-craft-village",
+      "publisher": "Department of Tourism, Government of Odisha",
+      "source_type": "official",
+      "claims_supported": [
+        "Location of Raghurajpur 14 km from Puri and designation as India's first heritage crafts village",
+        "Pattachitra painting, Tala Pattachitra palm-leaf engraving, Gotipua dance heritage, 9:00 AM–6:00 PM hours, and free entry"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_036_06",
+      "destination_id": "dest_036",
+      "destination_slug": "puri",
+      "source_title": "Puri (city) - Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Puri_(city)",
+      "publisher": "Wikipedia",
+      "source_type": "research",
+      "claims_supported": [
+        "Verified coordinates of Puri city (19°48'38\"N 85°49'53\"E / approx. 19.8177, 85.8286) and distance of 60 km south of Bhubaneswar"
+      ],
+      "accessed_date": "2026-12-10"
+    }
+  ]
+}

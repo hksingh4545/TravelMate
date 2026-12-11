@@ -1,0 +1,416 @@
+{
+  "destination": {
+    "destination_id": "dest_030",
+    "destination_slug": "hampi",
+    "destination_name": "Hampi",
+    "state_or_ut": "Karnataka",
+    "country": "India",
+    "region": "South India",
+    "short_description": "UNESCO World Heritage Site in Karnataka's Vijayanagara district featuring boulder-strewn hills and over 500 monumental ruins of the 14th-century Vijayanagara Empire along the Tungabhadra River.",
+    "description": "Hampi (historically Hampe or Vijayanagara) is a UNESCO World Heritage Site located along the southern bank of the Tungabhadra River in Vijayanagara district, east-central Karnataka. Once the prosperous 14th- to 16th-century capital of the Vijayanagara Empire, the 26-to-30-square-kilometre archaeological landscape preserves more than 500 Dravidian temples, royal pavilions, pillared bazaars, monolithic sculptures, aqueducts, and fortifications set amid surreal granite boulder hills. Key zones span the Sacred Centre around the living Sri Virupaksha Temple and Hemakuta Hill, the riverside Vittala Temple complex with its iconic Stone Chariot and musical pillars, the Royal Enclosure and Zenana Enclosure with Lotus Mahal and Elephant Stables, and the northern bank across the river toward Anegundi and Anjanadri Hill.",
+    "best_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "recommended_days": 3,
+    "best_time_to_visit": "October to March offers the most comfortable weather for walking, cycling, and climbing boulder hills, with daytime temperatures around 17°C to 30°C. July to September brings monsoon showers that turn the granite hills green and swell the Tungabhadra River (often halting coracle crossings). April to June is extremely hot, with daytime highs reaching 38°C to 40°C.",
+    "known_for": [
+      "UNESCO World Heritage Group of Monuments at Hampi",
+      "Vittala Temple Complex, iconic Stone Chariot, and 56 musical pillars",
+      "Sri Virupaksha Temple, one of India's oldest continuously functioning temples",
+      "Surreal granite boulder landscape and sunset viewpoints at Matanga Hill and Hemakuta Hill",
+      "Royal Enclosure, Zenana Enclosure, Lotus Mahal, and Elephant Stables",
+      "Tungabhadra River coracle crossings and Hippie Island / Anegundi heritage villages",
+      "Hampi Utsav cultural festival"
+    ],
+    "travel_tips": [
+      "Buy a single ASI composite ticket (₹35 online / ₹40 cash for Indian, SAARC, and BIMSTEC citizens; ₹550 online / ₹600 cash for foreign nationals) at Vittala Temple or Lotus Mahal, as the same-day stub covers Vittala Temple, Lotus Mahal, and Elephant Stables.",
+      "Start outdoor temple walks and hill climbs by 6:30 AM and rest between 12:30 PM and 3:30 PM, as exposed granite boulders radiate intense heat even in winter.",
+      "Note that non-vegetarian food and alcohol are prohibited inside Hampi village near Virupaksha Temple; visitors seeking wider dining options usually stay or eat across the river in Sanapur/Anegundi or in Hosapete (13 km away).",
+      "Carry sufficient cash and drinking water, as ATMs are scarce inside Hampi village and mobile connectivity can be patchy amid boulder valleys.",
+      "Check river conditions before planning a coracle crossing across the Tungabhadra, as boat operations pause during high monsoon water levels."
+    ],
+    "latitude": 15.335,
+    "longitude": 76.462,
+    "coordinate_verified": true
+  },
+  "cost_estimate": {
+    "destination_id": "dest_030",
+    "destination_slug": "hampi",
+    "currency": "INR",
+    "cost_basis": "Estimated per-person costs in INR for a 3-day, 2-night trip based on 2 adults sharing twin accommodation and splitting shared local transport (auto-rickshaw/cab charters and guides). Incorporates official ASI composite monument entry fees (₹35 online / ₹40 cash per Indian adult) alongside estimated accommodation, dining, bicycle/scooter or cab rental, and coracle ride rates. Excludes intercity trains/flights to Hosapete Junction (13 km) or nearby airports. Peak holiday periods (November–January and Hampi Utsav) can increase lodging and cab rates by 25%–50%.",
+    "traveller_count": 2,
+    "recommended_days": 3,
+    "budget": {
+      "accommodation": 2200,
+      "food": 1500,
+      "local_transport": 900,
+      "activities_and_entry_fees": 500,
+      "miscellaneous": 400,
+      "total_per_person": 5500
+    },
+    "moderate": {
+      "accommodation": 5500,
+      "food": 2700,
+      "local_transport": 2400,
+      "activities_and_entry_fees": 1200,
+      "miscellaneous": 700,
+      "total_per_person": 12500
+    },
+    "premium": {
+      "accommodation": 16000,
+      "food": 5000,
+      "local_transport": 4500,
+      "activities_and_entry_fees": 2500,
+      "miscellaneous": 1500,
+      "total_per_person": 29500
+    }
+  },
+  "itinerary_template": {
+    "itinerary_id": "itin_030_3d",
+    "destination_id": "dest_030",
+    "destination_slug": "hampi",
+    "template_name": "Hampi Sacred Centre, Royal Enclosure & Riverside Ruins (3 Days)",
+    "duration_days": 3,
+    "overview": "A geographically grouped 3-day itinerary covering Hampi's Sacred Centre and monolithic Ganesha shrines on Day 1, the Vittala Temple complex and Royal/Zenana Enclosures on Day 2, and the northern Tungabhadra bank (Anjanadri Hill, Anegundi, and Sanapur Lake) on Day 3.",
+    "route_summary": "Day 1: Sri Virupaksha Temple & Hampi Bazaar -> Hemakuta Hill & Monolithic Ganeshas -> Lakshmi Narasimha & Badavilinga -> Matanga Hill Sunset | Day 2: Vittala Temple Complex (Stone Chariot) -> Zenana Enclosure (Lotus Mahal & Elephant Stables) -> Royal Enclosure & Queen's Bath -> Archaeological Museum Kamalapur | Day 3: Anjanadri Hill Sunrise -> Anegundi Heritage Village -> Sanapur Lake Coracle & Tungabhadra Riverside",
+    "suitable_for": [
+      "History and architecture enthusiasts",
+      "Couples",
+      "Solo backpackers and photographers",
+      "Families with older children",
+      "Cultural travellers"
+    ],
+    "difficulty_level": "Moderate"
+  },
+  "itinerary_days": [
+    {
+      "itinerary_day_id": "day_030_01",
+      "itinerary_id": "itin_030_3d",
+      "destination_id": "dest_030",
+      "destination_slug": "hampi",
+      "day_number": 1,
+      "day_title": "Sacred Centre, Monolithic Sculptures & Matanga Hill Sunset",
+      "day_description": "Explore the living spiritual heart of Hampi around Virupaksha Temple, walk across the pre-Vijayanagara granite slopes of Hemakuta Hill to giant monolithic sculptures, and climb Matanga Hill for panoramic sunset views.",
+      "stops": [
+        {
+          "stop_id": "stop_030_01",
+          "stop_order": 1,
+          "place_name": "Sri Virupaksha Temple & Hampi Bazaar",
+          "place_type": "temple",
+          "description": "Hampi's oldest continuously functioning temple dedicated to Lord Shiva, featuring a 50-metre nine-tiered eastern gopuram, pillared halls, ceiling frescoes, and the colonnaded Hampi Bazaar street outside.",
+          "latitude": 15.335,
+          "longitude": 76.4599,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1.5 to 2 hours",
+          "travel_time_from_previous": "0 minutes (starting point in Hampi Bazaar; approx. 25 minutes by auto-rickshaw from Hosapete Junction)",
+          "travel_mode": "Walk or auto-rickshaw",
+          "suggested_activity": "Attend morning darshan, observe the inverted pinhole-camera shadow of the main gopuram inside the dark inner chamber, and walk the historic Hampi Bazaar colonnade.",
+          "entry_fee": 0,
+          "practical_notes": "Open daily 6:00 AM–1:00 PM and 5:00 PM–9:00 PM. Temple entry is free, though a nominal fee (around ₹50) applies for cameras and footwear must be removed at the entrance."
+        },
+        {
+          "stop_id": "stop_030_02",
+          "stop_order": 2,
+          "place_name": "Hemakuta Hill Temple Complex, Kadalekalu & Sasivekalu Ganesha",
+          "place_type": "viewpoint",
+          "description": "A gentle granite hill directly south of Virupaksha Temple dotted with early triple-chambered shrines and flanked by two colossal monolithic Ganesha statues carved from living boulders.",
+          "latitude": 15.3324,
+          "longitude": 76.4596,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1.5 hours",
+          "travel_time_from_previous": "5 minutes",
+          "travel_mode": "Walk",
+          "suggested_activity": "Walk up the stepped granite slope of Hemakuta Hill to see early Vijayanagara shrines, then visit the 15-foot Kadalekalu Ganesha and 8-foot Sasivekalu Ganesha monoliths.",
+          "entry_fee": 0,
+          "practical_notes": "Open from sunrise to sunset with free entry. Wear grippy footwear for walking across smooth granite rock faces."
+        },
+        {
+          "stop_id": "stop_030_03",
+          "stop_order": 3,
+          "place_name": "Lakshmi Narasimha Monolith & Badavilinga Temple",
+          "place_type": "attraction",
+          "description": "A dramatic 6.7-metre monolithic statue of Lord Narasimha seated on the coils of Adisesha, adjacent to the 3-metre monolithic Badavilinga Shiva lingam standing in spring water.",
+          "latitude": 15.3282,
+          "longitude": 76.4599,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "45 minutes",
+          "travel_time_from_previous": "10 minutes",
+          "travel_mode": "Walk or auto-rickshaw",
+          "suggested_activity": "Inspect the intricate Vijayanagara sculptural detailing on the Lakshmi Narasimha monolith and peer into the water-filled sanctum of Badavilinga before breaking for lunch.",
+          "entry_fee": 0,
+          "practical_notes": "Free entry from sunrise to sunset. Midday heat peaks between 12:30 PM and 3:30 PM, making this an ideal point to break for lunch and rest."
+        },
+        {
+          "stop_id": "stop_030_04",
+          "stop_order": 4,
+          "place_name": "Matanga Hill",
+          "place_type": "viewpoint",
+          "description": "The highest vantage point in central Hampi, offering a 360-degree panorama over the Tungabhadra River, Achyutaraya Temple, Virupaksha gopuram, and surrounding boulder valleys.",
+          "latitude": 15.3347,
+          "longitude": 76.4682,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1.5 hours",
+          "travel_time_from_previous": "15 minutes",
+          "travel_mode": "Auto-rickshaw to trailhead, then 25-minute boulder climb",
+          "suggested_activity": "Climb the stepped stone trail by 4:30 PM to secure a safe spot near the Veerabhadra Temple summit for sunset.",
+          "entry_fee": 0,
+          "practical_notes": "Free entry; carry a flashlight or charged phone torch to descend safely right after dusk, as the rocky path is unlit."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_030_02",
+      "itinerary_id": "itin_030_3d",
+      "destination_id": "dest_030",
+      "destination_slug": "hampi",
+      "day_number": 2,
+      "day_title": "Vittala Temple Stone Chariot & Royal Centre Monuments",
+      "day_description": "Dedicate the second day to Hampi's architectural masterpieces—the riverside Vittala Temple complex, the Indo-Islamic pavilions of the Zenana Enclosure, the ceremonial Royal Enclosure, and the Kamalapur Archaeological Museum.",
+      "stops": [
+        {
+          "stop_id": "stop_030_05",
+          "stop_order": 1,
+          "place_name": "Vijaya Vittala Temple Complex & Stone Chariot",
+          "place_type": "attraction",
+          "description": "The pinnacle of Vijayanagara temple architecture along the Tungabhadra River, renowned for its Garuda Stone Chariot shrine, Ranga Mantapa with 56 musical pillars, and King's Balance.",
+          "latitude": 15.3422,
+          "longitude": 76.4751,
+          "coordinate_verified": true,
+          "estimated_visit_duration": "2.5 hours",
+          "travel_time_from_previous": "15 minutes from Hampi Bazaar to parking lot, plus 10 minutes by electric buggy or walk",
+          "travel_mode": "Auto-rickshaw/cab and electric buggy",
+          "suggested_activity": "Arrive right at 6:00 AM–7:30 AM for soft morning light on the Stone Chariot, hire an ASI-licensed guide to understand the musical pillars and bas-reliefs, and explore the Vittala Bazaar.",
+          "entry_fee": 40,
+          "practical_notes": "Open daily 6:00 AM–6:00 PM. Official ASI composite ticket is ₹40 cash (₹35 online) for Indian/SAARC/BIMSTEC visitors and ₹600 cash (₹550 online) for foreign nationals; children under 15 enter free. Keep the ticket for same-day entry to Lotus Mahal and Elephant Stables. Electric buggy from the ticket gate costs a small extra fare (around ₹20)."
+        },
+        {
+          "stop_id": "stop_030_06",
+          "stop_order": 2,
+          "place_name": "Zenana Enclosure (Lotus Mahal & Elephant Stables)",
+          "place_type": "attraction",
+          "description": "A walled royal compound featuring the two-storey, lotus-bud-domed Lotus Mahal pavilion and the grand eleven-domed Elephant Stables blending Vijayanagara and Indo-Islamic styles.",
+          "latitude": 15.3193,
+          "longitude": 76.4716,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1.5 hours",
+          "travel_time_from_previous": "20 minutes",
+          "travel_mode": "Auto-rickshaw or taxi",
+          "suggested_activity": "Stroll the landscaped lawns between Lotus Mahal, the Watch Towers, and the Elephant Stables using your same-day ASI composite ticket.",
+          "entry_fee": 0,
+          "practical_notes": "Open daily 6:00 AM–6:00 PM. Covered under the same-day ₹40 / ₹600 ASI composite ticket purchased at Vittala Temple (no additional entry fee if visited the same day)."
+        },
+        {
+          "stop_id": "stop_030_07",
+          "stop_order": 3,
+          "place_name": "Royal Enclosure, Hazara Rama Temple & Queen's Bath",
+          "place_type": "attraction",
+          "description": "The fortified administrative seat of the Vijayanagara kings containing the Mahanavami Dibba platform, Stepped Tank (Pushkarni), Underground Shiva Temple, Ramayana-carved Hazara Rama Temple, and ornate Queen's Bath.",
+          "latitude": 15.3168,
+          "longitude": 76.4712,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "2 hours",
+          "travel_time_from_previous": "5 minutes",
+          "travel_mode": "Auto-rickshaw or walk",
+          "suggested_activity": "Climb the tiered Mahanavami Dibba, admire the symmetrical geometric Stepped Tank, examine the Ramayana frieze panels at Hazara Rama Temple, and visit the sunken Queen's Bath.",
+          "entry_fee": 0,
+          "practical_notes": "Open daily from sunrise to sunset with free entry. Carry sun protection and water as tree cover is sparse across the Royal Enclosure."
+        },
+        {
+          "stop_id": "stop_030_08",
+          "stop_order": 4,
+          "place_name": "ASI Archaeological Museum, Kamalapur",
+          "place_type": "museum",
+          "description": "An Archaeological Survey of India museum in Kamalapur displaying excavated sculptures, architectural fragments, gold and copper coins, hero stones, and a scale model of the Hampi valley.",
+          "latitude": 15.3059,
+          "longitude": 76.4735,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "10 minutes",
+          "travel_mode": "Auto-rickshaw or taxi",
+          "suggested_activity": "Examine the 3D topographical scale model of Hampi to tie together the monuments visited over the past two days.",
+          "entry_fee": 5,
+          "practical_notes": "Open 10:00 AM–5:00 PM; closed on Fridays. Nominal entry fee of ₹5 per adult (children under 15 free)."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_030_03",
+      "itinerary_id": "itin_030_3d",
+      "destination_id": "dest_030",
+      "destination_slug": "hampi",
+      "day_number": 3,
+      "day_title": "North Bank: Anjanadri Hill, Anegundi Village & Sanapur Lake",
+      "day_description": "Cross to the northern side of the Tungabhadra River (via road bridge or seasonal ferry) to climb Anjanadri Hill, explore the ancient heritage village of Anegundi, and take a traditional coracle ride at Sanapur Lake.",
+      "stops": [
+        {
+          "stop_id": "stop_030_09",
+          "stop_order": 1,
+          "place_name": "Anjanadri Hill (Hanuman Temple)",
+          "place_type": "temple",
+          "description": "A rocky hilltop shrine revered in local tradition as the birthplace of Lord Hanuman, reached by climbing roughly 575 whitewashed stone steps overlooking paddy fields and boulder ridges.",
+          "latitude": 15.3679,
+          "longitude": 76.4793,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "2 hours",
+          "travel_time_from_previous": "45 minutes by road via Bukkasagara bridge (or 25 minutes via seasonal river ferry + auto-rickshaw)",
+          "travel_mode": "Taxi or auto-rickshaw",
+          "suggested_activity": "Begin the 575-step climb around 6:00 AM for sunrise views across the Tungabhadra valley and visit the hilltop Hanuman shrine.",
+          "entry_fee": 0,
+          "practical_notes": "Free entry; open from early morning until evening. Keep snacks and loose items inside a zipped backpack, as macaques along the stairway are bold."
+        },
+        {
+          "stop_id": "stop_030_10",
+          "stop_order": 2,
+          "place_name": "Anegundi Heritage Village",
+          "place_type": "attraction",
+          "description": "A living heritage village older than Vijayanagara itself on the northern bank of the Tungabhadra, home to Gagan Mahal, Ranganatha Temple, Chintamani complex, and rural craft collectives.",
+          "latitude": 15.3514,
+          "longitude": 76.4922,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1.5 hours",
+          "travel_time_from_previous": "15 minutes",
+          "travel_mode": "Auto-rickshaw or taxi",
+          "suggested_activity": "Walk through Anegundi's quiet lanes, visit Ranganatha Temple and Gagan Mahal, and browse banana-fibre craft workshops before lunch.",
+          "entry_fee": 0,
+          "practical_notes": "Free village access; relaxed cafes near Anegundi and Virupapur Gaddi serve South Indian and continental meals."
+        },
+        {
+          "stop_id": "stop_030_11",
+          "stop_order": 3,
+          "place_name": "Sanapur Lake Coracle Ride & Boulder Coast",
+          "place_type": "activity",
+          "description": "A scenic irrigation reservoir framed by massive granite boulders on the northern bank, popular for traditional circular coracle boat rides and peaceful late-afternoon views.",
+          "latitude": 15.3586,
+          "longitude": 76.4472,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1.5 to 2 hours",
+          "travel_time_from_previous": "20 minutes",
+          "travel_mode": "Auto-rickshaw or taxi",
+          "suggested_activity": "Take a licensed circular coracle boat ride across Sanapur Lake and relax on the lakeside boulders before returning to Hosapete or Hampi for evening departure.",
+          "entry_fee": 150,
+          "practical_notes": "Coracle rides are priced by local boatmen (typically ₹100–₹200 per person for a short ride; wear provided life jackets). Swimming or cliff-jumping is strongly discouraged due to underwater rocks and safety restrictions."
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "image_id": "img_030_01",
+      "destination_id": "dest_030",
+      "destination_slug": "hampi",
+      "image_type": "cover",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Stone_Chariot_View%2C_Hampi.jpg",
+      "local_image_path": "assets/images/places/img_030_01.jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Stone_Chariot_View,_Hampi.jpg",
+      "creator": "Prashmob",
+      "license": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution_required": true
+    },
+    {
+      "image_id": "img_030_02",
+      "destination_id": "dest_030",
+      "destination_slug": "hampi",
+      "image_type": "attraction",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Virupaksha_Temple_and_Chariot_at_Hampi.jpg",
+      "local_image_path": "assets/images/places/img_030_02.jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Virupaksha_Temple_and_Chariot_at_Hampi.jpg",
+      "creator": "Naveen P.G",
+      "license": "Creative Commons Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "attribution_required": true
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "src_030_01",
+      "destination_id": "dest_030",
+      "destination_slug": "hampi",
+      "source_title": "Hampi – Places to Visit, History & Travel Guide | Karnataka Tourism",
+      "source_url": "https://karnatakatourism.org/destinations/hampi/",
+      "publisher": "Department of Tourism, Government of Karnataka",
+      "source_type": "official",
+      "claims_supported": [
+        "Overview of Hampi's Sacred Centre, Virupaksha Temple 160-foot gopuram, Hemakuta Hill, Kadalekalu and Sasivekalu Ganesha, Lakshmi Narasimha, Badavilinga, and Matanga Hill sunset",
+        "Coracle rides on Tungabhadra River and Sanapur Lake, Lotus Mahal, and proximity to Hosapete Junction (13 km)"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_030_02",
+      "destination_id": "dest_030",
+      "destination_slug": "hampi",
+      "source_title": "Best Time to Visit Hampi | Incredible India",
+      "source_url": "https://www.incredibleindia.gov.in/en/karnataka/hampi",
+      "publisher": "Ministry of Tourism, Government of India",
+      "source_type": "official",
+      "claims_supported": [
+        "Monthly temperature range (17°C–28°C in December to 24°C–39°C in April–May)",
+        "UNESCO World Heritage status, key temple complexes, and transport connectivity via Hospet Junction (HPT) and regional airports"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_030_03",
+      "destination_id": "dest_030",
+      "destination_slug": "hampi",
+      "source_title": "Hampi Entry Fee & Timings 2026: Every Monument",
+      "source_url": "https://hampicabsandtourism.com/guides/hampi-entry-fee-and-timings",
+      "publisher": "Hampi Cabs & Tourism",
+      "source_type": "tourism",
+      "claims_supported": [
+        "2026 ASI composite ticket fees for Vittala Temple, Lotus Mahal, and Elephant Stables (₹40 cash / ₹35 online for Indian/SAARC/BIMSTEC visitors; ₹600 cash / ₹550 online for foreign visitors; children under 15 free)",
+        "Opening hours for Virupaksha Temple, Vittala Temple, Zenana Enclosure, Royal Enclosure, Kamalapur Archaeological Museum (closed Fridays), and Anjanadri Hill",
+        "Local sightseeing cab charter benchmark (~₹2,500 for 8 hours / 80 km)"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_030_04",
+      "destination_id": "dest_030",
+      "destination_slug": "hampi",
+      "source_title": "Hampi Monument Timings",
+      "source_url": "https://hampi.in/hampi-monument-timings",
+      "publisher": "Hampi.in",
+      "source_type": "tourism",
+      "claims_supported": [
+        "Kamalapur Archaeological Museum ₹5 adult entry fee and Friday closure",
+        "Free entry policy for Queen's Bath and open ruins across the 26 sq km site"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_030_05",
+      "destination_id": "dest_030",
+      "destination_slug": "hampi",
+      "source_title": "Hampi (town) - Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Hampi_(town)",
+      "publisher": "Wikipedia",
+      "source_type": "research",
+      "claims_supported": [
+        "Verified main destination coordinates for Hampi (15.335°N, 76.462°E)",
+        "Administrative location in Vijayanagara district, Karnataka"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_030_06",
+      "destination_id": "dest_030",
+      "destination_slug": "hampi",
+      "source_title": "File:Stone Chariot View, Hampi.jpg - Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Stone_Chariot_View,_Hampi.jpg",
+      "publisher": "Wikimedia Commons",
+      "source_type": "research",
+      "claims_supported": [
+        "Verified coordinates of the Stone Chariot at Vittala Temple (15°20'32.168\"N, 76°28'32.689\"E / 15.3422, 76.4751)",
+        "Verified image attribution (Prashmob) and CC BY-SA 4.0 license"
+      ],
+      "accessed_date": "2026-12-10"
+    }
+  ]
+}

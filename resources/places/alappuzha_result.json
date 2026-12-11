@@ -1,0 +1,402 @@
+{
+  "destination": {
+    "destination_id": "dest_025",
+    "destination_slug": "alappuzha",
+    "destination_name": "Alappuzha",
+    "state_or_ut": "Kerala",
+    "country": "India",
+    "region": "South India",
+    "short_description": "Coastal backwater hub in Kerala known as the Venice of the East, famed for kettuvallam houseboats, palm-lined canals, Kuttanad paddy fields, and Arabian Sea beaches.",
+    "description": "Alappuzha (historically known as Alleppey) is a coastal municipality and district headquarters in Kerala, situated between the Arabian Sea and a vast network of freshwater rivers, lagoons, and canals connected to Vembanad Lake. Often referred to as the 'Venice of the East', it serves as the primary gateway to Kerala's backwater cruises on traditional thatched-roof houseboats (kettuvallams) and open shikara boats. Beyond its waterways, Alappuzha encompasses the below-sea-level farming region of Kuttanad, historic coastal landmarks such as the 1862 Alappuzha Lighthouse, quiet fishing-village beaches like Marari, ancient temples and churches, and the annual Nehru Trophy Snake Boat Race held on Punnamada Lake.",
+    "best_months": [
+      1,
+      2,
+      3,
+      10,
+      11,
+      12
+    ],
+    "recommended_days": 3,
+    "best_time_to_visit": "October to March offers the best weather with pleasant temperatures (22°C–32°C), lower humidity, calm backwaters, and ideal conditions for overnight houseboat cruises, canoeing, and beach visits. June to September brings the Southwest Monsoon, which offers lush greenery and discounted off-season rates, though heavy rain can disrupt outdoor sightseeing and houseboat navigation. April and May are hot and humid (up to 35°C).",
+    "known_for": [
+      "Kettuvallam houseboat cruises on Vembanad Lake and Punnamada Lake",
+      "Intricate network of backwater canals, lagoons, and village waterways",
+      "Kuttanad below-sea-level paddy fields ('Rice Bowl of Kerala')",
+      "Nehru Trophy Snake Boat Race (Vallam Kali) held annually in August",
+      "Alappuzha Beach and the 1862 Alappuzha Lighthouse",
+      "Marari Beach and traditional coastal fishing villages",
+      "Coir industry heritage and Ayurvedic wellness treatments",
+      "Toddy shops and local cuisine such as Karimeen Pollichathu and Kuttanadan duck curry"
+    ],
+    "travel_tips": [
+      "Book overnight houseboats well in advance between December and mid-January, when peak-season tariffs rise by 20% to 100%.",
+      "Confirm air-conditioning operating hours before booking a houseboat: Deluxe boats typically run bedroom A/C only from 9:00 PM to 6:00 AM, whereas Premium and Luxury boats offer full-time A/C.",
+      "Note that houseboats anchor from approximately 5:30 PM to 7:30 AM due to maritime safety and fishing-net regulations; combine a houseboat stay with an early-morning shikara or canoe ride to explore narrow village canals inaccessible to large houseboats.",
+      "Observe strict dress codes at major Hindu temples such as Ambalapuzha Sree Krishna Swamy Temple, where men must wear a mundu/dhoti without a shirt and women must wear traditional attire such as a saree, set-mundu, or salwar kameez.",
+      "Carry mosquito repellent, light cotton clothing, sunscreen, and cash for small village eateries, auto-rickshaws, and monument camera fees."
+    ],
+    "latitude": 9.4981,
+    "longitude": 76.3388,
+    "coordinate_verified": true
+  },
+  "cost_estimate": {
+    "destination_id": "dest_025",
+    "destination_slug": "alappuzha",
+    "currency": "INR",
+    "cost_basis": "Estimated per-person costs in INR for a 3-day, 2-night trip based on 2 adults travelling together (twin-sharing accommodation and private 1-bedroom houseboat split between 2 travellers). Assumes 1 night in a hotel/homestay/resort and 1 night aboard an overnight Alappuzha houseboat (which includes lunch, evening snacks, dinner, and breakfast per DTPC/operator norms). Excludes intercity flights or trains to Kochi/Alappuzha. Peak holiday surcharges (mid-December to early January, Onam) can increase totals by 30%–100%.",
+    "traveller_count": 2,
+    "recommended_days": 3,
+    "budget": {
+      "accommodation": 4500,
+      "food": 1200,
+      "local_transport": 900,
+      "activities_and_entry_fees": 1100,
+      "miscellaneous": 500,
+      "total_per_person": 8200
+    },
+    "moderate": {
+      "accommodation": 8000,
+      "food": 2200,
+      "local_transport": 2000,
+      "activities_and_entry_fees": 1800,
+      "miscellaneous": 1000,
+      "total_per_person": 15000
+    },
+    "premium": {
+      "accommodation": 18500,
+      "food": 4500,
+      "local_transport": 4500,
+      "activities_and_entry_fees": 3500,
+      "miscellaneous": 2000,
+      "total_per_person": 33000
+    }
+  },
+  "itinerary_template": {
+    "itinerary_id": "itin_025_3d",
+    "destination_id": "dest_025",
+    "destination_slug": "alappuzha",
+    "template_name": "Alappuzha Backwaters, Kuttanad Villages & Coastal Heritage (3 Days)",
+    "duration_days": 3,
+    "overview": "A balanced 3-day itinerary combining an overnight kettuvallam houseboat cruise across Punnamada Lake and Kuttanad canals, narrow-canal village canoeing, island birdwatching at Pathiramanal, coastal heritage landmarks in Alappuzha town, and a relaxing beach finale at Marari Beach.",
+    "route_summary": "Day 1: Punnamada Lake Boarding -> Kuttanad Backwater Houseboat Cruise -> Overnight on Houseboat | Day 2: Morning Canal Canoe/Shikara -> Revi Karunakaran Memorial Museum -> Alappuzha Lighthouse & Alappuzha Beach | Day 3: Ambalapuzha Sree Krishna Swamy Temple -> Pathiramanal Island (via Muhamma Jetty) -> Marari Beach",
+    "suitable_for": [
+      "Couples",
+      "Families",
+      "First-time Kerala visitors",
+      "Nature and photography enthusiasts",
+      "Slow-paced leisure travellers"
+    ],
+    "difficulty_level": "Easy"
+  },
+  "itinerary_days": [
+    {
+      "itinerary_day_id": "day_025_01",
+      "itinerary_id": "itin_025_3d",
+      "destination_id": "dest_025",
+      "destination_slug": "alappuzha",
+      "day_number": 1,
+      "day_title": "Punnamada Lake & Overnight Kuttanad Houseboat Cruise",
+      "day_description": "Arrive in Alappuzha by late morning, board a traditional kettuvallam houseboat at Punnamada Finishing Point, and cruise through Vembanad Lake and the below-sea-level paddy fields and canals of Kuttanad with freshly cooked Kerala meals on board.",
+      "stops": [
+        {
+          "stop_id": "stop_025_01",
+          "stop_order": 1,
+          "place_name": "Punnamada Lake (Finishing Point Jetty)",
+          "place_type": "nature",
+          "description": "An extension of Vembanad Lake that serves as Alappuzha's primary embarkation hub for houseboats and the historic venue of the annual Nehru Trophy Snake Boat Race.",
+          "latitude": 9.5035,
+          "longitude": 76.3485,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "30 minutes (boarding and jetty orientation)",
+          "travel_time_from_previous": "0 minutes (starting point; approx. 15 minutes by auto-rickshaw from Alappuzha Railway Station)",
+          "travel_mode": "Auto-rickshaw or taxi",
+          "suggested_activity": "Check in at the designated boat jetty by 11:30 AM–12:00 PM, view the Nehru Trophy finishing pavilion, and board your kettuvallam houseboat.",
+          "entry_fee": 0,
+          "practical_notes": "Confirm your exact jetty name along Finishing Point Road or Jetty Road in advance, as dozens of private and DTPC-affiliated houseboats depart simultaneously around noon."
+        },
+        {
+          "stop_id": "stop_025_02",
+          "stop_order": 2,
+          "place_name": "Kuttanad Backwaters & Vembanad Lake Cruise",
+          "place_type": "activity",
+          "description": "Kerala's 'Rice Bowl', where emerald paddy fields cultivated below sea level are separated from brackish backwater canals by earthen bunds and coconut-lined embankments.",
+          "latitude": 9.4319,
+          "longitude": 76.4369,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "21 hours (12:00 PM check-in to 9:00 AM next-day checkout)",
+          "travel_time_from_previous": "Continuous cruise departing directly from Punnamada Lake",
+          "travel_mode": "Houseboat (Kettuvallam)",
+          "suggested_activity": "Cruise past Kainakary and Kuttanad villages, enjoy a traditional Kerala Sadya-style lunch and Karimeen (pearl spot) fish fry on board, watch sunset over Vembanad Lake, and stay overnight on the anchored boat.",
+          "entry_fee": null,
+          "practical_notes": "Per DTPC and local maritime rules, houseboats cruise until around 5:30 PM, anchor overnight until 7:30 AM, and complete morning cruising before 9:00 AM checkout. Private 1-bedroom overnight houseboat tariffs typically range from ₹7,500–₹10,000 (Deluxe) to ₹12,000–₹20,000+ (Premium/Luxury) per boat including meals."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_025_02",
+      "itinerary_id": "itin_025_3d",
+      "destination_id": "dest_025",
+      "destination_slug": "alappuzha",
+      "day_number": 2,
+      "day_title": "Narrow-Canal Shikara Exploration, Museum Heritage & Alappuzha Beach",
+      "day_description": "Disembark from your houseboat in the morning, explore narrow interior canals unreachable by large houseboats on a shikara or canoe, visit Alappuzha's decorative arts museum, and spend the late afternoon at the 1862 Alappuzha Lighthouse and beach.",
+      "stops": [
+        {
+          "stop_id": "stop_025_03",
+          "stop_order": 1,
+          "place_name": "Alappuzha Interior Canals (Shikara or Country Canoe Cruise)",
+          "place_type": "activity",
+          "description": "Intimate palm-canopied village waterways where smaller low-clearance boats pass under footbridges and alongside coir-spinning yards, toddy shops, and waterfront homes.",
+          "latitude": 9.4981,
+          "longitude": 76.345,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "2 to 3 hours",
+          "travel_time_from_previous": "10 minutes walk or immediate transfer after 9:00 AM houseboat disembarkation at Punnamada/Finishing Point",
+          "travel_mode": "Shikara boat or wooden canoe",
+          "suggested_activity": "Take a 2-to-3-hour morning shikara or paddle canoe ride through narrow canals to observe village life, birdlife, and traditional coir work.",
+          "entry_fee": null,
+          "practical_notes": "DTPC shikara and motorboat tariffs start around ₹400–₹1,000 per hour depending on capacity, while private 2–3 hour shikara charters generally cost ₹1,200–₹1,800 per boat. Morning hours (9:30 AM–11:30 AM) offer cooler temperatures and softer light."
+        },
+        {
+          "stop_id": "stop_025_04",
+          "stop_order": 2,
+          "place_name": "Revi Karunakaran Memorial Museum",
+          "place_type": "museum",
+          "description": "A 28,000-square-foot private memorial museum near Power House Bridge housing three generations of global decorative art, including Swarovski crystals, documented antique ivory carvings, Tanjore paintings, porcelain, and a heritage Kerala Room.",
+          "latitude": 9.4975,
+          "longitude": 76.3325,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1.5 hours",
+          "travel_time_from_previous": "10 minutes",
+          "travel_mode": "Auto-rickshaw or taxi",
+          "suggested_activity": "Take a guided walk through the crystal, ivory, porcelain, and Kerala heritage galleries, followed by a traditional Kerala lunch at a nearby town restaurant.",
+          "entry_fee": 150,
+          "practical_notes": "Open Tuesday to Sunday from 9:00 AM to 5:00 PM (last entry around 4:00 PM); closed on Mondays. Photography is prohibited inside the galleries."
+        },
+        {
+          "stop_id": "stop_025_05",
+          "stop_order": 3,
+          "place_name": "Alappuzha Lighthouse",
+          "place_type": "viewpoint",
+          "description": "Commissioned in 1862, this 28-metre red-and-white banded masonry tower is the oldest operational lighthouse on Kerala's Arabian Sea coast and features a small maritime museum.",
+          "latitude": 9.4939,
+          "longitude": 76.3209,
+          "coordinate_verified": true,
+          "estimated_visit_duration": "45 minutes to 1 hour",
+          "travel_time_from_previous": "10 minutes",
+          "travel_mode": "Auto-rickshaw or taxi",
+          "suggested_activity": "Climb the teak spiral staircase and upper ladder to the viewing balcony for 360-degree views of the coastline, palm canopy, and town, then browse the maritime lens museum.",
+          "entry_fee": 20,
+          "practical_notes": "Open Tuesday to Sunday (9:00 AM–11:45 AM and 2:00 PM–5:00/5:30 PM; closed Mondays). Adult entry is ₹20 for Indian citizens (₹50 for foreign visitors), with small extra charges for mobile/still cameras; footwear must be left outside."
+        },
+        {
+          "stop_id": "stop_025_06",
+          "stop_order": 4,
+          "place_name": "Alappuzha Beach",
+          "place_type": "nature",
+          "description": "Alappuzha's main urban seafront along the Arabian Sea, featuring the weathered iron pilings of a 19th-century sea pier, adjacent Vijaya Beach Park, and lively evening food stalls.",
+          "latitude": 9.4926,
+          "longitude": 76.3182,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1.5 hours",
+          "travel_time_from_previous": "5 minutes",
+          "travel_mode": "Walk",
+          "suggested_activity": "Walk along the beachfront promenade past the historic pier ruins at sunset and sample local coastal snacks.",
+          "entry_fee": 0,
+          "practical_notes": "Free beach access; adjacent Sea View Park and Vijaya Beach Park charge nominal entry fees (around ₹5–₹10) if visited. Strong currents make swimming inadvisable here."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_025_03",
+      "itinerary_id": "itin_025_3d",
+      "destination_id": "dest_025",
+      "destination_slug": "alappuzha",
+      "day_number": 3,
+      "day_title": "Ambalapuzha Temple, Pathiramanal Island & Marari Beach Sunset",
+      "day_description": "Begin early with a cultural visit south to Ambalapuzha Sree Krishna Swamy Temple, head north to Muhamma jetty for a boat crossing to the bird sanctuary on Pathiramanal Island, and conclude your trip on the quiet sands of Marari Beach.",
+      "stops": [
+        {
+          "stop_id": "stop_025_07",
+          "stop_order": 1,
+          "place_name": "Ambalapuzha Sree Krishna Swamy Temple",
+          "place_type": "temple",
+          "description": "A revered 15th-century Travancore Vaishnava temple built in classic Kerala style, celebrated for its Parthasarathy Krishna idol, mural art, and traditional Ambalapuzha Palpayasam sweet milk pudding.",
+          "latitude": 9.3836,
+          "longitude": 76.3695,
+          "coordinate_verified": true,
+          "estimated_visit_duration": "1 to 1.5 hours",
+          "travel_time_from_previous": "25 minutes (approx. 14 km south of Alappuzha town via NH 66)",
+          "travel_mode": "Taxi or KSRTC bus",
+          "suggested_activity": "Attend morning darshan, admire the copper-tiled roofs and temple tank, and book a token at the temple counter before 11:00 AM if staying for noon Palpayasam distribution.",
+          "entry_fee": 0,
+          "practical_notes": "Morning darshan runs from 4:00 AM to 11:30 AM/12:15 PM (closed afternoons until 5:00 PM). Free entry; strict dress code requires men to wear a mundu/dhoti bare-chested and women to wear sarees, set-mundu, or salwar kameez."
+        },
+        {
+          "stop_id": "stop_025_08",
+          "stop_order": 2,
+          "place_name": "Pathiramanal Island (via Muhamma Boat Jetty)",
+          "place_type": "nature",
+          "description": "A tranquil, uninhabited 10-to-20-hectare island in Vembanad Lake between Muhamma and Kumarakom, sheltering over 90 resident bird species and 50 migratory species along shaded walking paths.",
+          "latitude": 9.6194,
+          "longitude": 76.3847,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1.5 hours (including round-trip boat crossing)",
+          "travel_time_from_previous": "45 minutes by road to Muhamma Jetty (approx. 28 km north via Alappuzha), plus 15 minutes by boat",
+          "travel_mode": "Taxi to Muhamma Jetty, then motorboat or shikara",
+          "suggested_activity": "Take a short boat ferry from Muhamma Boat Jetty (1.5 km offshore) and walk the shaded trails to spot herons, kingfishers, cormorants, and migratory waterfowl.",
+          "entry_fee": null,
+          "practical_notes": "Accessible only by boat during daylight hours (roughly 9:00 AM–5:00 PM); no shops or accommodation exist on the island. Island entry is reported as free to ₹50 depending on local panchayat rules, and round-trip boat hire from Muhamma/Kayippuram typically costs ₹500–₹1,000 per boat."
+        },
+        {
+          "stop_id": "stop_025_09",
+          "stop_order": 3,
+          "place_name": "Marari Beach",
+          "place_type": "nature",
+          "description": "A clean, uncommercialized stretch of golden-white Arabian Sea shoreline in Mararikulam fishing village, lined with dense coconut groves and boutique Ayurvedic resorts.",
+          "latitude": 9.6025,
+          "longitude": 76.2999,
+          "coordinate_verified": true,
+          "estimated_visit_duration": "2 to 3 hours",
+          "travel_time_from_previous": "15 minutes by boat back to Muhamma Jetty, followed by 20 minutes by road (approx. 10 km)",
+          "travel_mode": "Motorboat and taxi",
+          "suggested_activity": "Relax under the coconut palms, watch local fishermen haul in wooden boats along the shore, or book an Ayurvedic massage before watching sunset over the Arabian Sea.",
+          "entry_fee": 0,
+          "practical_notes": "Free public beach access; unlike Alappuzha Beach, Marari has gentler slopes and calmer sections suitable for cautious wading, though lifeguards are limited and monsoon swells (June–September) are unsafe for swimming."
+        }
+      ]
+    }
+  ],
+  "images": [
+      {
+          "image_id": "img_025_01",
+          "destination_id": "dest_025",
+          "destination_slug": "alappuzha",
+          "image_type": "destination",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Nedumudy_-_Houseboat.jpg",
+          "local_image_path": "assets/images/places/img_025_01.jpg",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File:Nedumudy_-_Houseboat.jpg",
+          "creator": "Ingo Mehling",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "attribution_required": true
+      }
+  ],
+  "sources": [
+    {
+      "source_id": "src_025_01",
+      "destination_id": "dest_025",
+      "destination_slug": "alappuzha",
+      "source_title": "District of Alappuzha – the backwater district of Kerala",
+      "source_url": "https://www.keralatourism.org/districts/alappuzha/",
+      "publisher": "Department of Tourism, Government of Kerala",
+      "source_type": "official",
+      "claims_supported": [
+        "Alappuzha's identity as the backwater district and 'Venice of the East'",
+        "Kuttanad as the 'Rice Bowl of Kerala' with below-sea-level polders",
+        "Major attractions including Ambalapuzha Sri Krishna Temple, Alappuzha Beach, Nehru Trophy Boat Race on Punnamada Lake, coir heritage, and local cuisine"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_025_02",
+      "destination_id": "dest_025",
+      "destination_slug": "alappuzha",
+      "source_title": "Alappuzha - a popular backwater destination in Kerala",
+      "source_url": "https://www.keralatourism.org/destination/alappuzha-beach/60/",
+      "publisher": "Department of Tourism, Government of Kerala",
+      "source_type": "official",
+      "claims_supported": [
+        "Over 900 km of interconnected canals, rivers, lakes, and inlets",
+        "Seasonal suitability: October to March as best time to visit and June to September as monsoon season",
+        "Connectivity distances from Alappuzha Railway Station (1.3 km), KSRTC Bus Stand (4 km), and Cochin International Airport (83 km)"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_025_03",
+      "destination_id": "dest_025",
+      "destination_slug": "alappuzha",
+      "source_title": "Tourist Packages | District Alappuzha, Government of Keralam",
+      "source_url": "https://alappuzha.nic.in/en/tourist-packages/",
+      "publisher": "District Administration Alappuzha (DTPC Alappuzha)",
+      "source_type": "government",
+      "claims_supported": [
+        "Official DTPC houseboat day cruise (11:30 AM–5:00 PM) and overnight cruise (12:00 PM–9:00 AM, 21 hours) schedules and included meals",
+        "Official DTPC tourist boat, shikara, and motorboat hourly tariff ranges (Rs. 400–1,000/hr)"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_025_04",
+      "destination_id": "dest_025",
+      "destination_slug": "alappuzha",
+      "source_title": "Alappuzha Houseboat Rates For One Day",
+      "source_url": "https://alleppeyhouseboatclub.com/alappuzha-houseboat-rates-for-one-day/",
+      "publisher": "Alleppey Houseboat Club",
+      "source_type": "tourism",
+      "claims_supported": [
+        "Private 1-bedroom overnight houseboat tariff ranges (Rs. 7,500+ Deluxe, Rs. 9,000+ Premium/Luxury)",
+        "A/C operating hours distinction (9:00 PM–6:00 AM for Deluxe vs. full-time for Premium/Luxury)",
+        "Evening halting schedule (5:30 PM–7:30 AM) and peak-season price hikes"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_025_05",
+      "destination_id": "dest_025",
+      "destination_slug": "alappuzha",
+      "source_title": "Revi Karunakaran Memorial Museum, Alappuzha",
+      "source_url": "https://www.keralatourism.org/destination/revi-karunakaran-memorial-museum/417/",
+      "publisher": "Department of Tourism, Government of Kerala",
+      "source_type": "official",
+      "claims_supported": [
+        "Museum size (28,000 sq ft), founding history, and collections (Swarovski crystals, ivory carvings, porcelain, Kerala Room)",
+        "Location near Power House Bridge in Alappuzha"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_025_06",
+      "destination_id": "dest_025",
+      "destination_slug": "alappuzha",
+      "source_title": "Alappuzha Lighthouse",
+      "source_url": "https://en.wikipedia.org/wiki/Alappuzha_Lighthouse",
+      "publisher": "Wikipedia",
+      "source_type": "research",
+      "claims_supported": [
+        "Verified coordinates of Alappuzha Lighthouse (9°29'38\"N 76°19'15\"E / 9.4939, 76.3209)",
+        "Construction and commissioning year (1862) and 28-metre masonry tower height"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_025_07",
+      "destination_id": "dest_025",
+      "destination_slug": "alappuzha",
+      "source_title": "Ambalappuzha Sree Krishna Swamy Temple",
+      "source_url": "https://en.wikipedia.org/wiki/Ambalappuzha_Sree_Krishna_Swamy_Temple",
+      "publisher": "Wikipedia",
+      "source_type": "research",
+      "claims_supported": [
+        "Verified coordinates of Ambalapuzha Sree Krishna Swamy Temple (9.3836°N, 76.3695°E)",
+        "15th-century construction under Chembakasserry ruler Pooradam Thirunal-Devanarayanan Thampuran"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_025_08",
+      "destination_id": "dest_025",
+      "destination_slug": "alappuzha",
+      "source_title": "Marari Beach",
+      "source_url": "https://en.wikipedia.org/wiki/Marari_Beach",
+      "publisher": "Wikipedia",
+      "source_type": "research",
+      "claims_supported": [
+        "Verified coordinates of Marari Beach (9.602527°N, 76.299877°E)",
+        "Location in Mararikulam village roughly 11 km north of Alappuzha town"
+      ],
+      "accessed_date": "2026-12-10"
+    }
+  ]
+}

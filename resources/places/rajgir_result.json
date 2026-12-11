@@ -1,0 +1,351 @@
+{
+  "destination": {
+    "destination_id": "dest_040",
+    "destination_slug": "rajgir",
+    "destination_name": "Rajgir",
+    "state_or_ut": "Bihar",
+    "country": "India",
+    "region": "East India",
+    "short_description": "An ancient valley town in Bihar's Nalanda district sacred to Buddhism, Jainism, and Hinduism, famed for its five surrounding hills, thermal springs, Mauryan ruins, and modern eco-safari attractions.",
+    "description": "Rajgir (historically Rajagriha, meaning 'House of the King') was the first capital of the ancient Magadha kingdom and a major spiritual and political hub in eastern India. Enclosed by five rocky, forested hills—Ratnagiri, Vipulagiri, Vaibhargiri, Songiri, and Udayagiri—it holds deep significance across three faiths: Gautama Buddha meditated and preached for years on Gridhakuta (Vulture's Peak) and stayed at Venu Van; Lord Mahavira spent fourteen rainy-season retreats here and the 20th Tirthankara Munisuvrata was born here; and Hindu traditions revere its therapeutic sulfur hot springs at Brahmakund and Mahabharata-era sites. Today, Rajgir blends ancient archaeological landmarks like the Cyclopean Wall, Son Bhandar Caves, and Bimbisara's Jail with modern attractions such as the Vishwa Shanti Stupa, Rajgir Ropeway, Ghora Katora Lake, Rajgir Zoo Safari, and the Glass Skywalk at Nature Safari.",
+    "best_months": [
+      1,
+      2,
+      3,
+      10,
+      11,
+      12
+    ],
+    "recommended_days": 2,
+    "best_time_to_visit": "October to March offers pleasant daytime temperatures (15°C to 28°C) and crisp mornings ideal for hill climbs, archaeological sightseeing, outdoor safaris, and bathing in the natural hot springs. Summers (April to June) see temperatures climbing up to 44°C, while the monsoon (July to September) brings heavy rainfall that can temporarily pause ropeway and glass bridge operations.",
+    "known_for": [
+      "Vishwa Shanti Stupa and Rajgir Ropeway",
+      "Gridhakuta (Vulture's Peak) and Venu Van Buddhist sites",
+      "Brahmakund and Saptadhara sulfur hot water springs",
+      "Ancient Magadha ruins, Cyclopean Wall, and Son Bhandar Caves",
+      "Jain temples across the five hills and Veerayatan Museum",
+      "Rajgir Zoo Safari, Nature Safari Glass Bridge, and Ghora Katora Lake"
+    ],
+    "travel_tips": [
+      "Book Rajgir Zoo Safari and Nature Safari (Glass Bridge) tickets online 3 to 5 days in advance via the official portal (rajgirsafari.bihar.gov.in), as offline counter quotas sell out before dawn and both parks are closed on Mondays.",
+      "Plan your Vishwa Shanti Stupa visit before 1:00 PM or after 2:00 PM, as the Rajgir Ropeway typically pauses for a midday lunch break between 1:00 PM and 2:00 PM.",
+      "Private motor vehicles are restricted inside Ghora Katora Lake; park near the Ropeway base and take the shared e-rickshaw service (around INR 100 round-trip per person).",
+      "Wear sturdy sports shoes with good grip for climbing stone steps at Gridhakuta Hill and walking on rocky trails inside Nature Safari.",
+      "Combine Rajgir with nearby UNESCO-listed Nalanda Mahavihara (12–15 km away) and Pawapuri Jal Mandir (19–38 km depending on route) if you have a third half-day."
+    ],
+    "latitude": 25.03,
+    "longitude": 85.42,
+    "coordinate_verified": true
+  },
+  "cost_estimate": {
+    "destination_id": "dest_040",
+    "destination_slug": "rajgir",
+    "currency": "INR",
+    "cost_basis": "Estimated per-person costs for a 2-day / 1-night trip based on 2 adults sharing a double room in Rajgir, traveling locally by shared e-rickshaws/tongas (budget), private auto/cab (moderate), or dedicated AC sedan/SUV (premium). Excludes intercity travel to/from Rajgir. Official attraction tariffs verified for 2026 include Rajgir Ropeway cabin (INR 120), Nature Safari + Glass Bridge package (INR 300), Zoo Safari (INR 250), Venu Van (INR 20), Veerayatan Museum (INR 50), and Ghora Katora entry + e-rickshaw + boating (INR 190). Hotel, meal, and local transport rates are estimated from 2026 booking platforms and local benchmarks.",
+    "traveller_count": 2,
+    "recommended_days": 2,
+    "budget": {
+      "accommodation": 450,
+      "food": 500,
+      "local_transport": 350,
+      "activities_and_entry_fees": 780,
+      "miscellaneous": 220,
+      "total_per_person": 2300
+    },
+    "moderate": {
+      "accommodation": 1400,
+      "food": 1100,
+      "local_transport": 900,
+      "activities_and_entry_fees": 950,
+      "miscellaneous": 450,
+      "total_per_person": 4800
+    },
+    "premium": {
+      "accommodation": 3200,
+      "food": 2200,
+      "local_transport": 1800,
+      "activities_and_entry_fees": 2500,
+      "miscellaneous": 800,
+      "total_per_person": 10500
+    }
+  },
+  "itinerary_template": {
+    "itinerary_id": "itin_040_2d",
+    "destination_id": "dest_040",
+    "destination_slug": "rajgir",
+    "template_name": "2-Day Rajgir Heritage, Spiritual & Eco-Safari Circuit",
+    "duration_days": 2,
+    "overview": "A balanced two-day itinerary covering Rajgir's ancient Magadhan archaeological ruins, sacred Buddhist, Jain, and Hindu sites, hilltop views via the Rajgir Ropeway, and modern eco-tourism at Rajgir Nature Safari, Zoo Safari, and Ghora Katora Lake.",
+    "route_summary": "Day 1: Brahmakund Hot Springs -> Venu Van -> Veerayatan Jain Museum -> Son Bhandar Caves & Maniyar Math -> Bimbisara's Jail -> Gridhakuta Hill & Vishwa Shanti Stupa. Day 2: Rajgir Zoo Safari -> Rajgir Nature Safari & Glass Bridge -> Ghora Katora Lake.",
+    "suitable_for": [
+      "Cultural and heritage travellers",
+      "Buddhist, Jain, and Hindu pilgrims",
+      "Families with children",
+      "Weekend travellers from Patna and Bihar"
+    ],
+    "difficulty_level": "Moderate"
+  },
+  "itinerary_days": [
+    {
+      "itinerary_day_id": "day_040_01",
+      "itinerary_id": "itin_040_2d",
+      "destination_id": "dest_040",
+      "destination_slug": "rajgir",
+      "day_number": 1,
+      "day_title": "Sacred Springs, Ancient Magadha Ruins & Ratnagiri Hilltop",
+      "day_description": "Explore Rajgir's historic valley floor in the morning—visiting the sacred geothermal springs, ancient rock-cut caves, and Magadhan royal ruins—before ascending Ratnagiri Hill in the afternoon for Gridhakuta Peak and the Vishwa Shanti Stupa.",
+      "stops": [
+        {
+          "stop_id": "stop_040_01",
+          "stop_order": 1,
+          "place_name": "Brahmakund & Saptadhara Hot Springs",
+          "place_type": "temple",
+          "description": "Sacred natural sulfur hot water springs emerging from seven streams (Saptadhara) at the foot of Vaibhargiri Hill, revered by Hindus, Buddhists, and Jains.",
+          "latitude": 25.012379,
+          "longitude": 85.419058,
+          "coordinate_verified": true,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "0 mins (starting point in Rajgir town)",
+          "travel_mode": "E-rickshaw / Auto-rickshaw",
+          "suggested_activity": "Take a traditional warm mineral bath at Brahmakund or Saptadhara spouts and visit the adjacent Lakshmi Narayan Temple.",
+          "entry_fee": 0,
+          "practical_notes": "General kund access is free, while upgraded bathing enclosures charge around INR 70. Visit early morning (6:30–8:00 AM) for cleaner water and fewer crowds."
+        },
+        {
+          "stop_id": "stop_040_02",
+          "stop_order": 2,
+          "place_name": "Venu Van",
+          "place_type": "attraction",
+          "description": "Lush bamboo grove and landscaped park gifted by King Bimbisara to Gautama Buddha as the first Buddhist monastery (Vihara), centered around the Karandak Tank.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "45 minutes",
+          "travel_time_from_previous": "5 minutes",
+          "travel_mode": "Walk / E-rickshaw",
+          "suggested_activity": "Stroll around the Karandak lotus pond, admire the Japanese-built Buddha statue, and enjoy the tranquil bamboo groves.",
+          "entry_fee": 20,
+          "practical_notes": "Open daily 6:00 AM to 6:00 PM. Entry is INR 20 for Indian adults, INR 10 for children, and INR 150 for foreign visitors."
+        },
+        {
+          "stop_id": "stop_040_03",
+          "stop_order": 3,
+          "place_name": "Veerayatan Jain Museum",
+          "place_type": "museum",
+          "description": "Serene cultural and educational institution featuring Brahmi Kala Mandiram, which depicts the life and teachings of the 24 Jain Tirthankaras through intricate handcrafted 3D dioramas.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "45 minutes",
+          "travel_time_from_previous": "5 minutes",
+          "travel_mode": "E-rickshaw / Auto-rickshaw",
+          "suggested_activity": "Walk through the 50 miniature art panels illustrating Jain history and Acharya Shri Chandanaji's artwork gallery.",
+          "entry_fee": 50,
+          "practical_notes": "Open daily 7:00 AM to 7:00 PM. Entry is approximately INR 50 per adult."
+        },
+        {
+          "stop_id": "stop_040_04",
+          "stop_order": 4,
+          "place_name": "Son Bhandar Caves & Maniyar Math",
+          "place_type": "attraction",
+          "description": "Twin 3rd–4th century CE rock-cut Jain chambers carved into monolithic quartzite with Mauryan-style polish and Brahmi inscriptions, located beside the cylindrical brick ruins of Maniyar Math.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "45 minutes",
+          "travel_time_from_previous": "10 minutes",
+          "travel_mode": "E-rickshaw / Auto-rickshaw",
+          "suggested_activity": "Inspect the polished interior chamber, Tirthankara relief carvings, and the legendary sealed doorway said to hide King Bimbisara's treasury.",
+          "entry_fee": 0,
+          "practical_notes": "Managed by ASI with free entry; open roughly 9:00 AM to 5:00 PM. Local guides offer brief historical tours for INR 50–100."
+        },
+        {
+          "stop_id": "stop_040_05",
+          "stop_order": 5,
+          "place_name": "Bimbisara's Jail",
+          "place_type": "attraction",
+          "description": "Ruins of the thick stone-walled enclosure where Magadhan King Bimbisara was imprisoned by his son Ajatashatru, offering a direct line of sight toward Gridhakuta Hill.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "20 minutes",
+          "travel_time_from_previous": "5 minutes",
+          "travel_mode": "E-rickshaw / Auto-rickshaw",
+          "suggested_activity": "Walk around the square stone foundation and view Gridhakuta Peak from the spot where Bimbisara watched Buddha ascend the hill.",
+          "entry_fee": 0,
+          "practical_notes": "Open-air ASI monument with no entry fee; best paired with a quick stop at nearby Jarasandha's Akhara and the Cyclopean Wall."
+        },
+        {
+          "stop_id": "stop_040_06",
+          "stop_order": 6,
+          "place_name": "Gridhakuta Hill (Vulture's Peak) & Vishwa Shanti Stupa",
+          "place_type": "viewpoint",
+          "description": "Sacred hilltop where Gautama Buddha delivered major sermons like the Lotus Sutra, topped by the 120-foot white marble World Peace Pagoda built in 1969.",
+          "latitude": 25.000409,
+          "longitude": 85.429511,
+          "coordinate_verified": true,
+          "estimated_visit_duration": "2 hours",
+          "travel_time_from_previous": "10 minutes",
+          "travel_mode": "E-rickshaw + Rajgir Ropeway",
+          "suggested_activity": "Ride the 8-seater Rajgir Ropeway cabin up Ratnagiri Hill, circumambulate the Vishwa Shanti Stupa, and walk the paved path to Gridhakuta Peak.",
+          "entry_fee": 120,
+          "practical_notes": "Stupa entry is free; round-trip Rajgir Ropeway cabin ticket is INR 120 (INR 250 for foreign nationals), operating 10:00 AM to 4:00 PM with a 1:00–2:00 PM lunch break. Dress modestly covering shoulders and knees."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_040_02",
+      "itinerary_id": "itin_040_2d",
+      "destination_id": "dest_040",
+      "destination_slug": "rajgir",
+      "day_number": 2,
+      "day_title": "Wildlife Safari, Glass Skywalk & Ghora Katora Lake",
+      "day_description": "Dedicate the second day to Rajgir's forested valleys—starting early at Rajgir Zoo Safari and the Glass Skywalk at Nature Safari before unwinding beside the mountain-ringed Ghora Katora Lake.",
+      "stops": [
+        {
+          "stop_id": "stop_040_07",
+          "stop_order": 1,
+          "place_name": "Rajgir Zoo Safari (Rajgir Wildlife Safari)",
+          "place_type": "activity",
+          "description": "Bihar's first vehicle-based wildlife safari spanning 191 hectares of Sal forest, featuring enclosed electric bus tours through open habitats of lions, tigers, leopards, sloth bears, and herbivores.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "2.5 hours",
+          "travel_time_from_previous": "15 minutes",
+          "travel_mode": "Auto-rickshaw / Cab",
+          "suggested_activity": "Take the guided glass-enclosed safari bus across all five wildlife zones and visit the interpretation centre and 180-degree theatre.",
+          "entry_fee": 250,
+          "practical_notes": "Closed on Mondays and December 25. Book online 3–5 days in advance at rajgirsafari.bihar.gov.in (INR 250 adult, INR 150 child) and arrive by 7:30–8:00 AM."
+        },
+        {
+          "stop_id": "stop_040_08",
+          "stop_order": 2,
+          "place_name": "Rajgir Nature Safari & Glass Skywalk Bridge",
+          "place_type": "adventure",
+          "description": "500-hectare eco-adventure park between Vaibhagiri and Songiri hills featuring India's second transparent glass skywalk suspended 200+ feet above a gorge and a 370-foot suspension bridge.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "2.5 hours",
+          "travel_time_from_previous": "15 minutes",
+          "travel_mode": "Auto-rickshaw / Internal Shuttle",
+          "suggested_activity": "Walk across the Glass Bridge and Suspension Bridge, explore the butterfly and cactus gardens, and try optional zip-lining or sky biking.",
+          "entry_fee": 300,
+          "practical_notes": "Closed on Mondays. Nature Safari + Glass Bridge package is INR 300 (INR 150 for children aged 2–6); optional zip-line/sky biking cost INR 100 each. Wear sports shoes and carry snacks."
+        },
+        {
+          "stop_id": "stop_040_09",
+          "stop_order": 3,
+          "place_name": "Ghora Katora Lake & Eco Park",
+          "place_type": "nature",
+          "description": "Picturesque natural horse-bowl-shaped lake surrounded on three sides by forested hills, featuring a 70-foot Buddha statue in the center and winter migratory birds.",
+          "latitude": 25.0177,
+          "longitude": 85.4954,
+          "coordinate_verified": true,
+          "estimated_visit_duration": "2 hours",
+          "travel_time_from_previous": "25 minutes (plus 20-minute e-rickshaw ride)",
+          "travel_mode": "Auto-rickshaw to Ropeway base + Shared E-rickshaw",
+          "suggested_activity": "Ride an eco-friendly e-rickshaw through the 6 km forest track, enjoy a 30-minute paddle boat ride around the Buddha statue, and relax at the eco-park.",
+          "entry_fee": 190,
+          "practical_notes": "Entry fee is INR 10 per person, shared round-trip e-rickshaw from the Ropeway road gate is INR 100 per person, and 30-minute paddle boating is INR 80 per person (total INR 190). Private petrol/diesel vehicles are prohibited inside."
+        }
+      ]
+    }
+  ],
+  "images": [
+      {
+          "image_id": "img_040_01",
+          "destination_id": "dest_040",
+          "destination_slug": "rajgir",
+          "image_type": "destination",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Ajatsatru_Stupa_-_Rajgir_-_From_North_%283%29.jpg",
+          "local_image_path": "assets/images/places/img_040_01.jpg",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File:Ajatsatru_Stupa_-_Rajgir_-_From_North_(3).jpg",
+          "creator": "Sumitsurai",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "attribution_required": true
+      }
+  ],
+  "sources": [
+    {
+      "source_id": "src_040_01",
+      "destination_id": "dest_040",
+      "destination_slug": "rajgir",
+      "source_title": "Tourist Places | District Nalanda, Government of Bihar | India",
+      "source_url": "https://nalanda.nic.in/en/tourist-places/",
+      "publisher": "District Administration Nalanda, Government of Bihar",
+      "source_type": "government",
+      "claims_supported": [
+        "Official list of major historical, religious, and eco-tourism attractions in Rajgir including Zoo Safari, Nature Safari, Maniar Math, Cyclopean Wall, Bimbisara Jail, Gridhakut Hill, and Son Bhandar Caves."
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_040_02",
+      "destination_id": "dest_040",
+      "destination_slug": "rajgir",
+      "source_title": "Ghora Katora | Bihar Tourism",
+      "source_url": "https://tourism.bihar.gov.in/en/destinations/nalanda/ghora-katora",
+      "publisher": "Department of Tourism, Government of Bihar",
+      "source_type": "official",
+      "claims_supported": [
+        "Ghora Katora Lake location, horse-bowl topography surrounded by mountains on three sides, Buddha statue, plastic-free eco-zone rules, and September to April best visiting window."
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_040_03",
+      "destination_id": "dest_040",
+      "destination_slug": "rajgir",
+      "source_title": "Rajgir - Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Rajgir",
+      "publisher": "Wikipedia",
+      "source_type": "research",
+      "claims_supported": [
+        "Rajgir coordinates (25.03000 N, 85.42000 E), Nalanda district administrative context, ancient Magadha capital history, five surrounding hills, seasonal temperature and rainfall ranges, and rail/road connectivity."
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_040_04",
+      "destination_id": "dest_040",
+      "destination_slug": "rajgir",
+      "source_title": "Vishwa Shanti Stupa, Rajgir - Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Vishwa_Shanti_Stupa,_Rajgir",
+      "publisher": "Wikipedia",
+      "source_type": "research",
+      "claims_supported": [
+        "Vishwa Shanti Stupa height (120 ft), Ratnagiri Hill elevation (400 m), 1969 inauguration by Nichidatsu Fujii, and gilded Buddha statues."
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_040_05",
+      "destination_id": "dest_040",
+      "destination_slug": "rajgir",
+      "source_title": "Rajgir Glass Bridge | Rajgir Timing, Entry Fees, Online Ticket 2026",
+      "source_url": "https://magickworld.in/rajgir-glass-bridge-ticket-timing-fees/",
+      "publisher": "MagickWorld Travel Guide",
+      "source_type": "publication",
+      "claims_supported": [
+        "2026 ticket tariffs and booking rules for Rajgir Nature Safari + Glass Bridge (INR 300 adult / INR 150 child), Rajgir Zoo Safari (INR 250), and BSTDC Rajgir Ropeway cabin fare (INR 120) and timings (10:00 AM to 4:00 PM)."
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_040_06",
+      "destination_id": "dest_040",
+      "destination_slug": "rajgir",
+      "source_title": "Ghora Katora - Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Ghora_Katora",
+      "publisher": "Wikipedia",
+      "source_type": "research",
+      "claims_supported": [
+        "Ghora Katora Lake coordinates (25.0177 N, 85.4954 E) and distance from Rajgir."
+      ],
+      "accessed_date": "2026-12-10"
+    }
+  ]
+}

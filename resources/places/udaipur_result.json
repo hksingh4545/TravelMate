@@ -1,0 +1,475 @@
+{
+  "destination": {
+    "destination_id": "dest_017",
+    "destination_slug": "udaipur",
+    "destination_name": "Udaipur",
+    "state_or_ut": "Rajasthan",
+    "country": "India",
+    "region": "West India",
+    "short_description": "Rajasthan's historic 'City of Lakes' framed by the Aravalli Hills, celebrated for its lakeside palaces, royal gardens, heritage havelis, and scenic sunset ghats.",
+    "description": "Founded in 1559 by Maharana Udai Singh II as the historic capital of the Kingdom of Mewar, Udaipur sits in a verdant basin of the Aravalli Range in southern Rajasthan. Anchored by interconnected freshwater lakes—most notably Lake Pichola and Fateh Sagar Lake—the city showcases four centuries of Rajput and Mughal-influenced palace architecture, marble pavilions, centuries-old temples, vibrant artisan bazaars, and living Mewari folk traditions.",
+    "best_months": [
+      1,
+      2,
+      3,
+      10,
+      11,
+      12
+    ],
+    "recommended_days": 3,
+    "best_time_to_visit": "October to March is the best season, bringing pleasant daytime temperatures (20°C–30°C) and crisp evenings (8°C–15°C) ideal for walking the Old City, boat rides on Lake Pichola, and sunset hill viewpoints, though peak winter holidays see high hotel rates and crowds. July to September (monsoon) turns the surrounding Aravalli hills lush green and fills the lakes—making Sajjangarh Monsoon Palace especially dramatic—with occasional rain showers. April to June is hot (35°C–42°C) during midday, though hotel rates drop significantly.",
+    "known_for": [
+      "City Palace complex overlooking the eastern shore of Lake Pichola",
+      "Romantic boat rides on Lake Pichola past Jag Mandir and Taj Lake Palace",
+      "Sunset ghats (Ambrai Ghat and Gangaur Ghat) and evening folk performances at Bagore Ki Haveli",
+      "Historic royal gardens and hill viewpoints including Saheliyon Ki Bari and Sajjangarh (Monsoon Palace)",
+      "Mewari miniature painting, silver jewellery, Pichwai art, and traditional markets around Hathi Pol and Bada Bazaar"
+    ],
+    "travel_tips": [
+      "Stay near Lal Ghat, Gangaur Ghat, or Hanuman Ghat to explore the Old City on foot; narrow lanes restrict four-wheelers, so use auto-rickshaws or walk between Old City sights.",
+      "Arrive at City Palace at opening (9:00 AM) to beat tour-group bottlenecks, and carry cash or cards as some palace counters do not accept UPI.",
+      "Pre-book online tickets or queue early (by 6:15 PM) for the 7:00 PM Dharohar folk dance show at Bagore Ki Haveli, which frequently sells out in peak season.",
+      "Reach the Sajjangarh (Monsoon Palace) base gate at least 60–90 minutes before sunset (by 4:30 PM in winter) as uphill entry closes before dusk.",
+      "Maharana Pratap Airport at Dabok is about 22 km east of the city center (35–45 minutes by cab), while Udaipur City Railway Station is 3–4 km from Lake Pichola."
+    ],
+    "latitude": 24.58,
+    "longitude": 73.68,
+    "coordinate_verified": true
+  },
+  "cost_estimate": {
+    "destination_id": "dest_017",
+    "destination_slug": "udaipur",
+    "currency": "INR",
+    "cost_basis": "Estimated per-person costs in INR for a 3-day / 2-night trip to Udaipur assuming 2 adults sharing a double room and splitting local cab/auto fares. Budget tier uses hostels/guesthouses (INR 900/night per room), local eateries/thalis, and walking plus shared/point-to-point auto-rickshaws. Moderate tier uses 3-star hotels/boutique havelis (INR 3,200/night per room), casual lakeside restaurants, and a shared AC sedan/cab for sightseeing. Premium tier uses 4- to 5-star lake-view/heritage hotels (INR 12,000/night per room), fine dining, and a dedicated private AC sedan/SUV. Estimates reflect standard winter/shoulder season (October–March) and exclude intercity flights/trains to Udaipur; peak December–February wedding/holiday dates can increase hotel tariffs by 30%–60%, while April–June summer rates drop by 30%–50%.",
+    "traveller_count": 2,
+    "recommended_days": 3,
+    "budget": {
+      "accommodation": 900,
+      "food": 1350,
+      "local_transport": 750,
+      "activities_and_entry_fees": 800,
+      "miscellaneous": 400,
+      "total_per_person": 4200
+    },
+    "moderate": {
+      "accommodation": 3200,
+      "food": 3000,
+      "local_transport": 2100,
+      "activities_and_entry_fees": 1500,
+      "miscellaneous": 700,
+      "total_per_person": 10500
+    },
+    "premium": {
+      "accommodation": 12000,
+      "food": 6500,
+      "local_transport": 3800,
+      "activities_and_entry_fees": 2500,
+      "miscellaneous": 1700,
+      "total_per_person": 26500
+    }
+  },
+  "itinerary_template": {
+    "itinerary_id": "itin_017_3d",
+    "destination_id": "dest_017",
+    "destination_slug": "udaipur",
+    "template_name": "Royal Lakes, Palaces & Aravalli Sunsets 3-Day Udaipur Itinerary",
+    "duration_days": 3,
+    "overview": "A well-paced 3-day itinerary exploring Udaipur's Old City royal palaces, temples, and Lake Pichola boat cruises on Day 1; northern gardens, Fateh Sagar Lake, and hilltop sunset views at Sajjangarh Monsoon Palace on Day 2; and Karni Mata ropeway panoramas, rural craft traditions at Shilpgram, and Old City bazaars on Day 3.",
+    "route_summary": "Day 1: City Palace, Jagdish Temple, Lake Pichola Boat Ride (Jag Mandir), Gangaur Ghat & Bagore Ki Haveli -> Day 2: Saheliyon Ki Bari, Fateh Sagar Lake & Moti Magri, Sajjangarh Monsoon Palace & Ambrai Ghat -> Day 3: Karni Mata Ropeway (Doodh Talai), Shilpgram & Hathi Pol / Bada Bazaar",
+    "suitable_for": [
+      "Couples",
+      "Families",
+      "History and architecture enthusiasts",
+      "Photographers",
+      "First-time visitors"
+    ],
+    "difficulty_level": "Easy"
+  },
+  "itinerary_days": [
+    {
+      "itinerary_day_id": "day_017_01",
+      "itinerary_id": "itin_017_3d",
+      "destination_id": "dest_017",
+      "destination_slug": "udaipur",
+      "day_number": 1,
+      "day_title": "City Palace, Old City Temples & Lake Pichola Heritage",
+      "day_description": "Spend your first day on foot around the historic eastern shore of Lake Pichola, touring Rajasthan's largest royal palace complex, Jagdish Temple, a scenic afternoon boat ride to Jag Mandir, and the evening Dharohar folk dance show.",
+      "stops": [
+        {
+          "stop_id": "stop_017_01",
+          "stop_order": 1,
+          "place_name": "City Palace Complex & Museum",
+          "place_type": "attraction",
+          "description": "Sprawling 400-year-old Mewar royal complex begun in 1559 on the east bank of Lake Pichola, uniting 11 interconnected palaces, courtyards, peacock mosaics, and museum galleries.",
+          "latitude": 24.576,
+          "longitude": 73.683,
+          "coordinate_verified": true,
+          "estimated_visit_duration": "2 hours 30 minutes",
+          "travel_time_from_previous": "10 minutes from Old City / Lal Ghat hotels",
+          "travel_mode": "Walk or auto-rickshaw",
+          "suggested_activity": "Tour the City Palace Museum courtyards (Mor Chowk, Zenana Mahal, Badi Mahal) and take in panoramic lake views from upper terraces.",
+          "entry_fee": 400,
+          "practical_notes": "Museum entry is INR 400 for adults and INR 150 for children (ages 5–18); outer grounds-only entry is INR 50 and Crystal Gallery requires a separate ticket (INR 550). Arrive at 9:00 AM to avoid tour groups."
+        },
+        {
+          "stop_id": "stop_017_02",
+          "stop_order": 2,
+          "place_name": "Jagdish Temple",
+          "place_type": "temple",
+          "description": "Grand 1651 Indo-Aryan (Māru-Gurjara) temple dedicated to Lord Vishnu, rising 79 feet above Jagdish Chowk with intricately carved pillars and stone elephants.",
+          "latitude": 24.5797,
+          "longitude": 73.6836,
+          "coordinate_verified": true,
+          "estimated_visit_duration": "40 minutes",
+          "travel_time_from_previous": "5 minutes",
+          "travel_mode": "Walk",
+          "suggested_activity": "Climb the carved marble steps to admire the exterior friezes and visit the main sanctum.",
+          "entry_fee": 0,
+          "practical_notes": "Located 150 metres outside City Palace's Badi Pol gate; closes for a midday break around 1:00 PM–4:00 PM, so visit before noon."
+        },
+        {
+          "stop_id": "stop_017_03",
+          "stop_order": 3,
+          "place_name": "Lake Pichola Boat Ride & Jag Mandir Island Palace",
+          "place_type": "activity",
+          "description": "Scenic boat cruise across Lake Pichola gliding past Taj Lake Palace to the 17th-century yellow-sandstone island palace of Jag Mandir.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour 45 minutes",
+          "travel_time_from_previous": "10 minutes",
+          "travel_mode": "Walk to Rameshwar Ghat / City Palace jetty",
+          "suggested_activity": "Board a shared boat across Lake Pichola, walk past Jag Mandir's Elephant Jetty and gardens, and photograph the City Palace skyline from the water.",
+          "entry_fee": 600,
+          "practical_notes": "Daytime shared boat excursions with Jag Mandir island access cost around INR 400–600 per adult, rising to INR 700–800 for late-afternoon/sunset slots."
+        },
+        {
+          "stop_id": "stop_017_04",
+          "stop_order": 4,
+          "place_name": "Gangaur Ghat",
+          "place_type": "viewpoint",
+          "description": "Iconic lakeside step-ghat on Lake Pichola featuring triple-arched sandstone pavilions and golden-hour views toward the Aravalli hills.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "30 minutes",
+          "travel_time_from_previous": "10 minutes",
+          "travel_mode": "Walk",
+          "suggested_activity": "Relax along the waterfront steps at sunset and watch the illuminated lakeside palaces reflect on the water.",
+          "entry_fee": 0,
+          "practical_notes": "Free entry; situated immediately beside Bagore Ki Haveli in the pedestrian Old City."
+        },
+        {
+          "stop_id": "stop_017_05",
+          "stop_order": 5,
+          "place_name": "Bagore Ki Haveli & Dharohar Folk Dance Show",
+          "place_type": "museum",
+          "description": "Restored 18th-century waterfront mansion with mirror-work rooms and a celebrated nightly courtyard performance of Rajasthani folk dances and puppetry.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour 30 minutes",
+          "travel_time_from_previous": "2 minutes",
+          "travel_mode": "Walk",
+          "suggested_activity": "Attend the 7:00 PM–8:00 PM Dharohar cultural show featuring Ghoomar, Bhavai, Chari dance, and traditional puppetry.",
+          "entry_fee": 125,
+          "practical_notes": "Daytime museum entry (9:30 AM–5:30 PM) is INR 60 (Indians) / INR 100 (foreigners); the 7:00 PM Dharohar show is INR 125 (Indians) / INR 250 (foreigners) plus camera fee. Book early or queue by 6:15 PM for floor seating."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_017_02",
+      "itinerary_id": "itin_017_3d",
+      "destination_id": "dest_017",
+      "destination_slug": "udaipur",
+      "day_number": 2,
+      "day_title": "Royal Gardens, Fateh Sagar Lake & Monsoon Palace Sunset",
+      "day_description": "Head north to explore Udaipur's 18th-century fountain garden and Fateh Sagar Lake in the morning, ascend Bansdara Peak for sunset panoramas from Sajjangarh Monsoon Palace, and end with dinner overlooking Lake Pichola at Ambrai Ghat.",
+      "stops": [
+        {
+          "stop_id": "stop_017_06",
+          "stop_order": 1,
+          "place_name": "Saheliyon Ki Bari",
+          "place_type": "attraction",
+          "description": "Historic 18th-century 'Garden of the Maidens' built by Maharana Sangram Singh II, famed for gravity-fed fountains, lotus pools, and black-and-white marble pavilions.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "15 minutes from Old City",
+          "travel_mode": "Auto-rickshaw or taxi",
+          "suggested_activity": "Stroll through the shaded lawns, lotus pond, and rain-mimicking marble fountains before midday heat.",
+          "entry_fee": 30,
+          "practical_notes": "Open 9:00 AM–7:00 PM; entry is INR 10–30 for Indian visitors and INR 50–100 for foreign nationals (cash preferred at gate)."
+        },
+        {
+          "stop_id": "stop_017_07",
+          "stop_order": 2,
+          "place_name": "Fateh Sagar Lake & Moti Magri",
+          "place_type": "nature",
+          "description": "Scenic artificial lake bordered by the Aravalli hills and a lively lakeside promenade, overlooked by the hilltop Maharana Pratap Memorial at Moti Magri.",
+          "latitude": 24.6,
+          "longitude": 73.67,
+          "coordinate_verified": true,
+          "estimated_visit_duration": "1 hour 45 minutes",
+          "travel_time_from_previous": "10 minutes",
+          "travel_mode": "Auto-rickshaw or taxi",
+          "suggested_activity": "Walk along Fateh Sagar Pal promenade, take a short boat ride to Nehru Park island, or climb Moti Magri for elevated lake views.",
+          "entry_fee": 0,
+          "practical_notes": "Promenade access is free; optional boat rides to Nehru Park or Moti Magri memorial entry carry nominal separate charges."
+        },
+        {
+          "stop_id": "stop_017_08",
+          "stop_order": 3,
+          "place_name": "Sajjangarh Palace (Monsoon Palace)",
+          "place_type": "viewpoint",
+          "description": "Hilltop white-marble palace perched at 944 metres inside Sajjangarh Wildlife Sanctuary, commanding 360-degree vistas over Udaipur's lakes and Aravalli ridges.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "2 hours",
+          "travel_time_from_previous": "25 minutes",
+          "travel_mode": "Taxi or auto-rickshaw",
+          "suggested_activity": "Ascend the winding sanctuary hill road for late-afternoon and golden-hour views across Lake Pichola and Fateh Sagar.",
+          "entry_fee": 155,
+          "practical_notes": "Base gate closes around 5:00 PM–5:30 PM, so arrive by 4:00 PM–4:30 PM; Forest Department entry plus shared hill-shuttle or private vehicle permit applies at the base gate."
+        },
+        {
+          "stop_id": "stop_017_09",
+          "stop_order": 4,
+          "place_name": "Ambrai Ghat",
+          "place_type": "viewpoint",
+          "description": "Waterfront ghat on the western shore of Lake Pichola at Hanuman Ghat, offering direct postcard views across the water to the illuminated City Palace and Taj Lake Palace.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour 15 minutes",
+          "travel_time_from_previous": "25 minutes",
+          "travel_mode": "Taxi or auto-rickshaw",
+          "suggested_activity": "Enjoy twilight views of the lit palaces across Lake Pichola followed by dinner at a lakeside rooftop restaurant.",
+          "entry_fee": 0,
+          "practical_notes": "Nominal maintenance/entry fee (around INR 10) may be collected at the ghat gate; reserve lakeside tables in advance during peak winter evenings."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_017_03",
+      "itinerary_id": "itin_017_3d",
+      "destination_id": "dest_017",
+      "destination_slug": "udaipur",
+      "day_number": 3,
+      "day_title": "Karni Mata Ropeway, Shilpgram Crafts & Old City Bazaars",
+      "day_description": "Begin with morning aerial views from the Karni Mata ropeway above Doodh Talai, explore western Indian folk crafts at Shilpgram, and spend your afternoon shopping for miniature art and textiles before departure.",
+      "stops": [
+        {
+          "stop_id": "stop_017_10",
+          "stop_order": 1,
+          "place_name": "Mansapurna Karni Mata Ropeway & Doodh Talai",
+          "place_type": "viewpoint",
+          "description": "Four-minute gondola ride ascending from Deen Dayal Upadhyay Park at Doodh Talai to Machla Magra Hill for sweeping bird's-eye views of Lake Pichola and the Old City.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour 15 minutes",
+          "travel_time_from_previous": "10 minutes from Old City",
+          "travel_mode": "Auto-rickshaw or walk",
+          "suggested_activity": "Ride the gondola to the hilltop Karni Mata Temple viewpoint for crisp morning photographs across both major lakes.",
+          "entry_fee": 185,
+          "practical_notes": "Operates 9:00 AM–8:00 PM/9:00 PM; round-trip fare is approximately INR 120–185 for Indian adults and INR 300 for foreign nationals. Morning visits avoid sunset queues."
+        },
+        {
+          "stop_id": "stop_017_11",
+          "stop_order": 2,
+          "place_name": "Shilpgram Rural Arts & Crafts Complex",
+          "place_type": "attraction",
+          "description": "Living ethnographic museum and artisan village 3 km west of Fateh Sagar showcasing traditional mud-and-thatch huts, pottery, weaving, and folk performances.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour 30 minutes",
+          "travel_time_from_previous": "25 minutes",
+          "travel_mode": "Auto-rickshaw or taxi",
+          "suggested_activity": "Walk through recreated regional dwellings from Rajasthan, Gujarat, and Maharashtra and interact with resident artisans.",
+          "entry_fee": 30,
+          "practical_notes": "Typically open 11:00 AM–7:00 PM; nominal entry around INR 30 for Indian adults and INR 50 for foreign visitors."
+        },
+        {
+          "stop_id": "stop_017_12",
+          "stop_order": 3,
+          "place_name": "Hathi Pol & Bada Bazaar",
+          "place_type": "market",
+          "description": "Bustling Old City shopping streets renowned for Mewari miniature paintings, Pichwai cloths, Bandhani textiles, mojari footwear, and silver jewellery.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "2 hours",
+          "travel_time_from_previous": "20 minutes",
+          "travel_mode": "Auto-rickshaw",
+          "suggested_activity": "Browse local craft workshops for miniature paintings and souvenirs, and sample local kachori and sweets before heading to the station or airport.",
+          "entry_fee": 0,
+          "practical_notes": "Most bazaar shops open around 10:30 AM and close by 8:30 PM; bargain politely and allow 40–45 minutes for onward transfer to Maharana Pratap Airport."
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "image_id": "img_017_01",
+      "destination_id": "dest_017",
+      "destination_slug": "udaipur",
+      "image_type": "Cover",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Lake_Palace%2C_Lake_Pichola%2C_Udaipur.jpg",
+      "local_image_path": "assets/images/places/img_017_01.jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Lake_Palace,_Lake_Pichola,_Udaipur.jpg",
+      "creator": "Clément Bardot",
+      "license": "Creative Commons Attribution-Share Alike 4.0 International",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution_required": true
+    },
+    {
+      "image_id": "img_017_02",
+      "destination_id": "dest_017",
+      "destination_slug": "udaipur",
+      "image_type": "attraction",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/74/20191207_Lake_Pichola%2C_City_Palace%2C_Udaipur%2C_1516_7254.jpg",
+      "local_image_path": "assets/images/places/img_017_02.jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:20191207_Lake_Pichola,_City_Palace,_Udaipur,_1516_7254.jpg",
+      "creator": "Jakub Hałun",
+      "license": "Creative Commons Attribution-Share Alike 4.0 International",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution_required": true
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "src_017_01",
+      "destination_id": "dest_017",
+      "destination_slug": "udaipur",
+      "source_title": "Udaipur - Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Udaipur",
+      "publisher": "Wikipedia",
+      "source_type": "research",
+      "claims_supported": [
+        "City coordinates (24.58°N, 73.68°E), founding in 1559 by Maharana Udai Singh II, southern Rajasthan location in the Aravalli Range, and distance to Maharana Pratap Airport"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_017_02",
+      "destination_id": "dest_017",
+      "destination_slug": "udaipur",
+      "source_title": "The City Palace Museum, Udaipur - Official Website",
+      "source_url": "https://citypalacemuseum.org/",
+      "publisher": "Maharana of Mewar Charitable Foundation",
+      "source_type": "official",
+      "claims_supported": [
+        "City Palace construction beginning in 1559 across 11 palaces, daily opening hours, museum admission fees (INR 400 adult / INR 150 child), Crystal Gallery tariff, and Lake Pichola boat ride structure"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_017_03",
+      "destination_id": "dest_017",
+      "destination_slug": "udaipur",
+      "source_title": "Monsoon Palace (Sajjangarh) - Rajasthan Tourism",
+      "source_url": "https://www.tourism.rajasthan.gov.in/monsoon-palace.html",
+      "publisher": "Department of Tourism, Government of Rajasthan",
+      "source_type": "official",
+      "claims_supported": [
+        "Sajjangarh Monsoon Palace hilltop setting in the Aravalli Hills, sunset and monsoon appeal, and Forest Department entry fee structure"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_017_04",
+      "destination_id": "dest_017",
+      "destination_slug": "udaipur",
+      "source_title": "Saheliyon Ki Bari - Rajasthan Tourism",
+      "source_url": "https://www.tourism.rajasthan.gov.in/udaipur.html#saheliyon-ki-bari",
+      "publisher": "Department of Tourism, Government of Rajasthan",
+      "source_type": "official",
+      "claims_supported": [
+        "18th-century royal garden history, marble pavilions and fountains, opening hours (9:00 AM–7:00 PM), and nominal admission fees"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_017_05",
+      "destination_id": "dest_017",
+      "destination_slug": "udaipur",
+      "source_title": "Bagore Ki Haveli - Incredible India",
+      "source_url": "https://www.incredibleindia.gov.in/en/rajasthan/udaipur/bagore-ki-haveli",
+      "publisher": "Ministry of Tourism, Government of India",
+      "source_type": "government",
+      "claims_supported": [
+        "18th-century Gangaur Ghat haveli museum details, museum admission (INR 60 Indian / INR 100 foreign), and nightly 7:00 PM Dharohar folk dance show"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_017_06",
+      "destination_id": "dest_017",
+      "destination_slug": "udaipur",
+      "source_title": "Jagmandir Island Palace - HRH Group of Hotels",
+      "source_url": "https://www.hrhhotels.com/hotels/jagmandir_island_palace/",
+      "publisher": "Historic Resort Hotels (HRH Group)",
+      "source_type": "official",
+      "claims_supported": [
+        "Boat-only access from Rameshwar Ghat beside City Palace and daytime boat excursion pricing (INR 600 adult)"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_017_07",
+      "destination_id": "dest_017",
+      "destination_slug": "udaipur",
+      "source_title": "Udaipur Taxi Fare and Price List 2026 - Aavre Cabs",
+      "source_url": "https://aavre.in/udaipur-taxi-fare",
+      "publisher": "Aavre Cabs",
+      "source_type": "transport",
+      "claims_supported": [
+        "Udaipur local half-day (INR 1,500) and full-day (INR 2,500) sightseeing cab rates and airport transfer benchmarks used in transport cost estimates"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_017_08",
+      "destination_id": "dest_017",
+      "destination_slug": "udaipur",
+      "source_title": "Best Hotels in Udaipur - Skyscanner India",
+      "source_url": "https://www.skyscanner.co.in/hotels/india/udaipur-hotels/ci-27547310",
+      "publisher": "Skyscanner India",
+      "source_type": "tourism",
+      "claims_supported": [
+        "Udaipur nightly accommodation tariff benchmarks across guesthouses, 3-star, 4-star, and 5-star properties used in per-person cost calculations"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_017_09",
+      "destination_id": "dest_017",
+      "destination_slug": "udaipur",
+      "source_title": "File:Lake Palace, Lake Pichola, Udaipur.jpg - Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lake_Palace,_Lake_Pichola,_Udaipur.jpg",
+      "publisher": "Wikimedia Commons",
+      "source_type": "research",
+      "claims_supported": [
+        "Verification of cover image creator (Clément Bardot) and CC BY-SA 4.0 license"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_017_10",
+      "destination_id": "dest_017",
+      "destination_slug": "udaipur",
+      "source_title": "File:20191207 Lake Pichola, City Palace, Udaipur, 1516 7254.jpg - Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20191207_Lake_Pichola,_City_Palace,_Udaipur,_1516_7254.jpg",
+      "publisher": "Wikimedia Commons",
+      "source_type": "research",
+      "claims_supported": [
+        "Verification of City Palace and Lake Pichola image creator (Jakub Hałun) and CC BY-SA 4.0 license"
+      ],
+      "accessed_date": "2026-12-10"
+    }
+  ]
+}

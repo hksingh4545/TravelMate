@@ -1,0 +1,450 @@
+{
+  "destination": {
+    "destination_id": "dest_042",
+    "destination_slug": "shillong",
+    "destination_name": "Shillong",
+    "state_or_ut": "Meghalaya",
+    "country": "India",
+    "region": "Northeast India",
+    "short_description": "The misty capital of Meghalaya perched on the Shillong Plateau, famed as the 'Scotland of the East' for its rolling pine-covered hills, cascading waterfalls, colonial heritage, vibrant music culture, and living Khasi traditions.",
+    "description": "Shillong, the state capital of Meghalaya and administrative headquarters of East Khasi Hills district, sits at an elevation of 1,495 to 1,965 metres on the Shillong Plateau in Northeast India. Nicknamed the 'Scotland of the East' by British administrators for its rolling grassy hills, pine forests, and crisp highland climate, Shillong blends colonial-era landmarks like Ward's Lake and the Cathedral of Mary Help of Christians with deep-rooted indigenous Khasi heritage preserved at the Don Bosco Museum and nearby Mawphlang Sacred Grove. Known as India's rock-music capital and home to bustling Police Bazaar and Laitumkhrah cafe hubs, Shillong also serves as the primary gateway to Umiam Lake, Elephant Falls, Laitlum Canyons, Sohra (Cherrapunji), and Dawki.",
+    "best_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "recommended_days": 3,
+    "best_time_to_visit": "October to April is the best time to visit Shillong, offering crisp, pleasant weather (6°C to 22°C), clear canyon and peak panoramas, and vibrant cultural events like the Autumn Festival and Shillong Cherry Blossom Festival in November. May brings pre-monsoon showers, while June to September sees heavy monsoon rains that swell waterfalls like Elephant Falls to peak volume but frequently shroud viewpoints in dense fog.",
+    "known_for": [
+      "Rolling pine-clad hills and 'Scotland of the East' scenery",
+      "Umiam Lake (Barapani) and Ward's Lake",
+      "Elephant Falls, Shillong Peak, and Laitlum Canyons",
+      "Don Bosco Centre for Indigenous Cultures and Khasi heritage",
+      "Vibrant live rock/indie music scene, cafes, and Police Bazaar",
+      "Gateway to Mawphlang Sacred Grove, Sohra (Cherrapunji), and Dawki"
+    ],
+    "travel_tips": [
+      "Carry original government photo ID (Aadhaar, Passport, or Voter ID) to visit Shillong Peak, which lies inside an Indian Air Force radar station, is restricted to Indian nationals, and is closed on Wednesdays.",
+      "Note weekly closures when planning city sightseeing: Lady Hydari Park is closed on Mondays, Ward's Lake is closed on Tuesdays, Shillong Peak is closed on Wednesdays, and Don Bosco Museum is closed on Sundays.",
+      "Book private cabs in advance for full-day sightseeing (typically INR 2,500–3,500 per day for a hatchback/sedan), as app-based ride-hailing is limited and outskirts like Laitlum Canyons lack frequent public transit.",
+      "Visit Laitlum Canyons and Shillong Peak between late morning and early afternoon for the highest chance of clear skies before late-afternoon hill mist rolls in.",
+      "Pack layered woollens even in spring and autumn, plus a rain jacket and non-slip shoes for wet waterfall stairs at Elephant Falls and forest trails at Mawphlang."
+    ],
+    "latitude": 25.574,
+    "longitude": 91.8968,
+    "coordinate_verified": true
+  },
+  "cost_estimate": {
+    "destination_id": "dest_042",
+    "destination_slug": "shillong",
+    "currency": "INR",
+    "cost_basis": "Estimated per-person costs for a 3-day / 2-night Shillong trip based on 2 adults sharing a twin/double room, excluding intercity flights/trains to Guwahati (95–100 km away) or Umroi Airport (30 km away). Transport assumes shared Guwahati–Shillong Sumo/taxi plus local shared cabs/walking (budget), private local hatchback/sedan sightseeing cab split between 2 travellers (moderate), or dedicated SUV/Innova with airport transfers split between 2 travellers (premium). Official attraction tariffs verified in 2026 include Ward's Lake (INR 20), Don Bosco Museum (INR 100), Shillong Peak (INR 30–50 plus mandatory local base vehicle fee), Elephant Falls (INR 20–100), Umiam Lake entry (INR 30–60), Mawphlang Sacred Grove mandatory guide (INR 350–700 per group), and free entry at Laitlum Canyons and Cathedral of Mary Help of Christians. Accommodation, meal, and cab tariffs are estimated from 2026 booking benchmarks and local taxi operators.",
+    "traveller_count": 2,
+    "recommended_days": 3,
+    "budget": {
+      "accommodation": 1300,
+      "food": 1200,
+      "local_transport": 1400,
+      "activities_and_entry_fees": 450,
+      "miscellaneous": 450,
+      "total_per_person": 4800
+    },
+    "moderate": {
+      "accommodation": 3600,
+      "food": 2400,
+      "local_transport": 3300,
+      "activities_and_entry_fees": 850,
+      "miscellaneous": 850,
+      "total_per_person": 11000
+    },
+    "premium": {
+      "accommodation": 9000,
+      "food": 4800,
+      "local_transport": 5500,
+      "activities_and_entry_fees": 1800,
+      "miscellaneous": 1400,
+      "total_per_person": 22500
+    }
+  },
+  "itinerary_template": {
+    "itinerary_id": "itin_042_3d",
+    "destination_id": "dest_042",
+    "destination_slug": "shillong",
+    "template_name": "3-Day Shillong Lakes, Heritage & Khasi Highlands Explorer",
+    "duration_days": 3,
+    "overview": "A well-paced three-day itinerary combining Shillong's scenic lakes and colonial gardens, North East India's premier ethnographic museum, panoramic ridge viewpoints at Shillong Peak and Laitlum Canyons, and an ancient Khasi sacred forest excursion.",
+    "route_summary": "Day 1: Umiam Lake (Barapani) -> Don Bosco Museum -> Cathedral of Mary Help of Christians -> Ward's Lake -> Police Bazaar. Day 2: Shillong Peak -> Elephant Falls -> Laitlum Canyons -> Laitumkhrah Cafe & Music Hub. Day 3: Mawphlang Sacred Grove -> Mawphlang Khasi Heritage Village -> Shillong Golf Links.",
+    "suitable_for": [
+      "Nature and mountain scenery lovers",
+      "Cultural and heritage travellers",
+      "Couples and families",
+      "Weekend travellers from Guwahati and Northeast India"
+    ],
+    "difficulty_level": "Easy"
+  },
+  "itinerary_days": [
+    {
+      "itinerary_day_id": "day_042_01",
+      "itinerary_id": "itin_042_3d",
+      "destination_id": "dest_042",
+      "destination_slug": "shillong",
+      "day_number": 1,
+      "day_title": "Umiam Lake, Indigenous Heritage & Colonial Shillong",
+      "day_description": "Begin along the scenic northern approach at Umiam Lake before heading into central Shillong to explore North East India's tribal heritage, neo-Gothic cathedral architecture, Ward's Lake, and Police Bazaar.",
+      "stops": [
+        {
+          "stop_id": "stop_042_01",
+          "stop_order": 1,
+          "place_name": "Umiam Lake (Barapani)",
+          "place_type": "nature",
+          "description": "Expansive man-made reservoir created in the 1960s by damming the Umiam River, surrounded by pine-forested hills roughly 15 km north of central Shillong.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1.5 hours",
+          "travel_time_from_previous": "0 mins (starting point on NH 6 north of Shillong)",
+          "travel_mode": "Private Cab / Shared Taxi",
+          "suggested_activity": "Take in panoramic views from the viewpoint, walk the lakeside promenade, or enjoy pedal boating, kayaking, or a speedboat ride at the Water Sports Complex.",
+          "entry_fee": 60,
+          "practical_notes": "Water sports operate 9:00 AM to 5:00 PM (ticket counter closes around 4:00–5:00 PM). Entry is roughly INR 30–60 per person; shared speedboats or group cruises cost INR 100–250 per person while private boats range from INR 450–1,200."
+        },
+        {
+          "stop_id": "stop_042_02",
+          "stop_order": 2,
+          "place_name": "Don Bosco Centre for Indigenous Cultures (Don Bosco Museum)",
+          "place_type": "museum",
+          "description": "Seven-storey hexagonal museum in Mawlai showcasing the costumes, musical instruments, weapons, housing styles, and cultural history of the eight North Eastern states, topped by a panoramic Skywalk.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "2 hours",
+          "travel_time_from_previous": "30 minutes",
+          "travel_mode": "Private Cab / Local Taxi",
+          "suggested_activity": "Explore the 17 thematic galleries and walk the rooftop Skywalk for 360-degree views of Shillong.",
+          "entry_fee": 100,
+          "practical_notes": "Closed on Sundays and national holidays. Open Monday–Saturday 9:00 AM to 5:30 PM (summer) and 9:00 AM to 4:30 PM (winter). Entry is INR 100 for Indian adults (INR 50 students) and INR 200 for foreign nationals."
+        },
+        {
+          "stop_id": "stop_042_03",
+          "stop_order": 3,
+          "place_name": "Cathedral of Mary Help of Christians",
+          "place_type": "temple",
+          "description": "Iconic pastel-blue gothic-style Roman Catholic cathedral built in 1936 in Laitumkhrah on a hillock overlooking the city, famed for its high arches and stained-glass windows.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "45 minutes",
+          "travel_time_from_previous": "20 minutes",
+          "travel_mode": "Local Taxi / Private Cab",
+          "suggested_activity": "Admire the earthquake-resistant neo-Gothic architecture, peaceful sanctuary interior, and hillside views.",
+          "entry_fee": 0,
+          "practical_notes": "Free entry; generally open 7:00 AM to 6:30 PM. Maintain silence inside, especially during mass hours."
+        },
+        {
+          "stop_id": "stop_042_04",
+          "stop_order": 4,
+          "place_name": "Ward's Lake (Nan Polok)",
+          "place_type": "nature",
+          "description": "Century-old horseshoe-shaped artificial lake framed by landscaped botanical gardens, weeping willows, stone pathways, and a picturesque white wooden footbridge.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "10 minutes",
+          "travel_mode": "Local Taxi / Walk",
+          "suggested_activity": "Stroll across the wooden bridge, feed the koi fish, and go pedal boating on the calm water.",
+          "entry_fee": 20,
+          "practical_notes": "Closed on Tuesdays. Open 8:30 AM to 7:00 PM in summer (Mar–Oct) and 8:30 AM to 5:30 PM in winter (Nov–Feb). Strict plastic-free zone; entry is INR 10–20 plus INR 250–300 per 4-seater boat."
+        },
+        {
+          "stop_id": "stop_042_05",
+          "stop_order": 5,
+          "place_name": "Police Bazaar (Khyndailad)",
+          "place_type": "market",
+          "description": "Shillong's bustling commercial and pedestrian hub lined with local handicraft stalls, bamboo souvenirs, street-food carts, and cozy restaurants.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1.5 hours",
+          "travel_time_from_previous": "10 minutes",
+          "travel_mode": "Walk",
+          "suggested_activity": "Browse Khasi handwoven shawls and organic Lakadong turmeric, and sample local Khasi dishes like Jadoh, Dohneiiong, and momos.",
+          "entry_fee": 0,
+          "practical_notes": "Most shops stay open until 8:00–8:30 PM; evenings are lively and best explored on foot."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_042_02",
+      "itinerary_id": "itin_042_3d",
+      "destination_id": "dest_042",
+      "destination_slug": "shillong",
+      "day_number": 2,
+      "day_title": "Shillong Peak, Elephant Falls & Laitlum Canyons",
+      "day_description": "Head up into the Upper Shillong highlands for sweeping ridge viewpoints, a three-tiered forest waterfall, and the dramatic 900-metre gorges of Laitlum Canyons before unwinding in Shillong's cafe quarter.",
+      "stops": [
+        {
+          "stop_id": "stop_042_06",
+          "stop_order": 1,
+          "place_name": "Shillong Peak",
+          "place_type": "viewpoint",
+          "description": "The highest point in Shillong at 1,965 metres (6,447 ft) inside an Indian Air Force radar station, offering panoramic views over the city, hills, and distant plains on clear days.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "30 minutes (from central Shillong)",
+          "travel_mode": "Private Cab + Mandatory Base Shuttle Taxi",
+          "suggested_activity": "Take in the 360-degree view of Shillong plateau from the observation deck and telescope point.",
+          "entry_fee": 50,
+          "practical_notes": "Closed on Wednesdays; open 9:00 AM to 3:30 PM on other days. Located inside an IAF base—restricted to Indian nationals with original government photo ID. Entry is INR 30–50 per adult, and tourist vehicles must park at the outer gate and hire a designated local shuttle taxi (~INR 200–300 round-trip per car)."
+        },
+        {
+          "stop_id": "stop_042_07",
+          "stop_order": 2,
+          "place_name": "Elephant Falls (Ka Kshaid Lai Pateng Khohsiew)",
+          "place_type": "nature",
+          "description": "Popular three-step waterfall in Upper Shillong set within a mossy subtropical ravine, accessible via railed stone walkways.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "15 minutes",
+          "travel_mode": "Private Cab",
+          "suggested_activity": "Descend the railed staircase to photograph all three cascades and browse local Khasi attire rentals near the gate.",
+          "entry_fee": 20,
+          "practical_notes": "Typically open 8:00 AM to 5:30 PM. Entry ranges from INR 20 to INR 100 depending on visitor category, plus ~INR 20 camera fee; stairs are steep and wet."
+        },
+        {
+          "stop_id": "stop_042_08",
+          "stop_order": 3,
+          "place_name": "Laitlum Canyons",
+          "place_type": "viewpoint",
+          "description": "Dramatic plateau edge 23–24 km southeast of Shillong near Smit village, translating to 'End of the Hills', where sheer green cliffs plunge 900 metres into mist-filled valleys.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "2 hours",
+          "travel_time_from_previous": "50 minutes",
+          "travel_mode": "Private Cab",
+          "suggested_activity": "Walk along the grassy canyon rim overlooking Rasong village in the gorge below and enjoy hot tea and Maggi from local stalls.",
+          "entry_fee": 0,
+          "practical_notes": "Free entry (nominal parking charge applies); open roughly 5:00 AM to 5:30 PM. No reliable public transport—retain your private cab for the return trip."
+        },
+        {
+          "stop_id": "stop_042_09",
+          "stop_order": 4,
+          "place_name": "Laitumkhrah Cafe & Live Music Quarter",
+          "place_type": "restaurant area",
+          "description": "Leafy university neighbourhood famed for Shillong's indie coffeehouses, bakeries, and live acoustic/rock music venues.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "2 hours",
+          "travel_time_from_previous": "45 minutes",
+          "travel_mode": "Private Cab",
+          "suggested_activity": "Unwind with specialty Northeast coffee, artisanal desserts, and live evening music at local cafes.",
+          "entry_fee": 0,
+          "practical_notes": "Restaurants and music cafes are busiest between 6:30 PM and 9:30 PM; many close by 10:00 PM."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_042_03",
+      "itinerary_id": "itin_042_3d",
+      "destination_id": "dest_042",
+      "destination_slug": "shillong",
+      "day_number": 3,
+      "day_title": "Mawphlang Sacred Grove & Shillong Golf Links",
+      "day_description": "Experience centuries-old Khasi ecological conservation in the ancient sacred forest of Mawphlang before returning to town for a relaxed afternoon walk around Shillong's historic pine-lined golf course.",
+      "stops": [
+        {
+          "stop_id": "stop_042_10",
+          "stop_order": 1,
+          "place_name": "Mawphlang Sacred Grove (Law Lyngdoh)",
+          "place_type": "nature",
+          "description": "Ancient protected broadleaf and orchid-draped forest 25–27 km southwest of Shillong preserved for centuries by Khasi tribal traditions where removing even a leaf or stone is taboo.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "2 hours",
+          "travel_time_from_previous": "50 minutes (from central Shillong)",
+          "travel_mode": "Private Cab",
+          "suggested_activity": "Take a mandatory local Khasi guided walk through the moss-covered monoliths, sacred sacrificial stones, and medicinal flora.",
+          "entry_fee": 20,
+          "practical_notes": "Open daily 9:00 AM to 4:30 PM. Nominal entry/camera fee (~INR 20 each) plus mandatory local Khasi guide (INR 350 for half trek or INR 700 for full trek per group). Do not pick up leaves, twigs, or pebbles."
+        },
+        {
+          "stop_id": "stop_042_11",
+          "stop_order": 2,
+          "place_name": "Khasi Heritage Village, Mawphlang",
+          "place_type": "attraction",
+          "description": "Open-air cultural complex adjacent to the sacred grove showcasing traditional thatched and stone architecture of different Khasi sub-tribes.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "45 minutes",
+          "travel_time_from_previous": "5 minutes",
+          "travel_mode": "Walk",
+          "suggested_activity": "Walk through the traditional model dwellings and amphitheatre grounds.",
+          "entry_fee": null,
+          "practical_notes": "Located right next to the Mawphlang Sacred Grove parking area; check locally for small maintenance fees."
+        },
+        {
+          "stop_id": "stop_042_12",
+          "stop_order": 3,
+          "place_name": "Shillong Golf Links (Gleneagles of the East)",
+          "place_type": "nature",
+          "description": "One of Asia's oldest natural 18-hole golf courses (established in 1898), set in an undulating valley framed by towering pine and rhododendron trees.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "55 minutes",
+          "travel_mode": "Private Cab",
+          "suggested_activity": "Take a late-afternoon walk along the perimeter paths and pine-shaded meadows before departing Shillong.",
+          "entry_fee": 0,
+          "practical_notes": "Visitors can walk along the designated public pathways around the greens free of charge; golfers require club green fees."
+        }
+      ]
+    }
+  ],
+  "images": [
+      {
+          "image_id": "img_042_01",
+          "destination_id": "dest_042",
+          "destination_slug": "shillong",
+          "image_type": "destination",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Aerial_view_of_Shillong_Meghalaya_India.jpg",
+          "local_image_path": "assets/images/places/img_042_01.jpg",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Shillong_Meghalaya_India.jpg",
+          "creator": "ChanduBandi",
+          "license": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0",
+          "attribution_required": true
+      }
+  ],
+  "sources": [
+    {
+      "source_id": "src_042_01",
+      "destination_id": "dest_042",
+      "destination_slug": "shillong",
+      "source_title": "Shillong 3-Day Itinerary | Meghalaya Tourism",
+      "source_url": "https://www.meghalayatourism.in/plan/suggested-itineraries/itineraries/3-day/shillong-3-day-itinerary/",
+      "publisher": "Department of Tourism, Government of Meghalaya",
+      "source_type": "official",
+      "claims_supported": [
+        "Official 3-day Shillong itinerary sequence covering Ward's Lake, Police Bazaar, Don Bosco Museum, Shillong Peak, Elephant Falls, Laitlum Canyons, and Mawphlang Sacred Grove."
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_042_02",
+      "destination_id": "dest_042",
+      "destination_slug": "shillong",
+      "source_title": "Shillong - Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Shillong",
+      "publisher": "Wikipedia",
+      "source_type": "research",
+      "claims_supported": [
+        "Shillong state/district context (East Khasi Hills, Meghalaya), elevation (1,495–1,965 m), 'Scotland of the East' sobriquet, plateau geography, and 100 km road distance from Guwahati via NH 6/NH 40."
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_042_03",
+      "destination_id": "dest_042",
+      "destination_slug": "shillong",
+      "source_title": "Maps, Weather, and Airports for Shillong, India - Falling Rain",
+      "source_url": "http://www.fallingrain.com/world/IN/18/Shillong.html",
+      "publisher": "Falling Rain Genomics",
+      "source_type": "research",
+      "claims_supported": [
+        "Verified decimal coordinates for Shillong (25.5740 N, 91.8968 E) and elevation (1,532 m)."
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_042_04",
+      "destination_id": "dest_042",
+      "destination_slug": "shillong",
+      "source_title": "Don Bosco Museum of Indigenous Cultures | Museum of India",
+      "source_url": "https://shop.museumsofindia.org/node/294",
+      "publisher": "Museums of India",
+      "source_type": "publication",
+      "claims_supported": [
+        "Don Bosco Museum seven-floor ethnographic exhibits, entry fees (INR 100 Indian adults, INR 50 students, INR 200 foreigners), and summer/winter opening hours."
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_042_05",
+      "destination_id": "dest_042",
+      "destination_slug": "shillong",
+      "source_title": "Ward's Lake: Shillong's Horseshoe of Tranquility",
+      "source_url": "https://www.shillong.com/visit/ward-s-lake-shillong-s-horseshoe-of-tranquility",
+      "publisher": "Shillong.com",
+      "source_type": "publication",
+      "claims_supported": [
+        "Ward's Lake entry fee (INR 10–20), summer and winter timings, boating charges (INR 250–300 for 4-seater), and plastic-free zone rules."
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_042_06",
+      "destination_id": "dest_042",
+      "destination_slug": "shillong",
+      "source_title": "Shillong Peak (Lum Shyllong) Guide | Timings, ID Rules & Views",
+      "source_url": "https://www.nezotours.com/shillong/attractions/shillong-peak",
+      "publisher": "Nezo Tours",
+      "source_type": "publication",
+      "claims_supported": [
+        "Shillong Peak Wednesday closure, 9:00 AM to 3:30 PM visiting hours, INR 50 adult entry fee, mandatory photo ID check, and IAF base access rules."
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_042_07",
+      "destination_id": "dest_042",
+      "destination_slug": "shillong",
+      "source_title": "Laitlum Canyons: 24 km from Shillong, Free Entry & Rasong Village View",
+      "source_url": "https://www.tourmeghalaya.com/guide/laitlum-canyons",
+      "publisher": "Tour Meghalaya",
+      "source_type": "publication",
+      "claims_supported": [
+        "Laitlum Canyons 24 km distance from Shillong near Smit village, free entry policy, September–May best visibility window, and private cab requirement."
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_042_08",
+      "destination_id": "dest_042",
+      "destination_slug": "shillong",
+      "source_title": "Mawphlang Sacred Grove, Shillong - Timings, Trekking, Entry Fee",
+      "source_url": "https://www.trawell.in/meghalaya/shillong/mawphlang-sacred-grove",
+      "publisher": "Trawell.in",
+      "source_type": "publication",
+      "claims_supported": [
+        "Mawphlang Sacred Grove 25–27 km distance from Shillong, 9:00 AM to 4:30 PM visiting hours, INR 20 entry fee, and mandatory local Khasi guide requirement."
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_042_09",
+      "destination_id": "dest_042",
+      "destination_slug": "shillong",
+      "source_title": "Full Day Shillong Sightseeing Tour Package | Taxi Rentals",
+      "source_url": "https://maharanacabs.in/shillong-sightseeing-tour-taxi/",
+      "publisher": "Maharana Cabs",
+      "source_type": "transport",
+      "claims_supported": [
+        "Benchmark local Shillong sightseeing cab tariffs (half-day INR 2,100–2,500; full-day sedan INR 3,500, SUV/Innova INR 4,500–5,000)."
+      ],
+      "accessed_date": "2026-12-10"
+    }
+  ]
+}

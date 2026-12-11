@@ -1,0 +1,443 @@
+{
+  "destination": {
+    "destination_id": "dest_012",
+    "destination_slug": "rishikesh",
+    "destination_name": "Rishikesh",
+    "state_or_ut": "Uttarakhand",
+    "country": "India",
+    "region": "North India",
+    "short_description": "A Himalayan foothill town along the sacred Ganga River in Uttarakhand, renowned globally as the 'Yoga Capital of the World' and a premier hub for white-water rafting, spiritual ashrams, and evening Ganga Aarti.",
+    "description": "Set in the Tehri Garhwal and Dehradun foothills where the River Ganga emerges from narrow Himalayan valleys onto the northern plains at around 340–356 metres elevation, Rishikesh blends ancient pilgrimage heritage with wellness retreats and outdoor adventure. Celebrated internationally as the Yoga Capital of the World and host to the annual International Yoga Festival, the vegetarian and alcohol-free town spans both banks of the Ganga across Swarg Ashram, Muni Ki Reti, Tapovan, and central Mayakund, serving as the traditional gateway to the Garhwal Char Dham circuit.",
+    "best_months": [
+      2,
+      3,
+      4,
+      5,
+      9,
+      10,
+      11,
+      12
+    ],
+    "recommended_days": 3,
+    "best_time_to_visit": "February to May and mid-September to December offer pleasant weather (15°C–30°C), clear Himalayan foothill views, and full availability of white-water rafting, camping, and outdoor treks. December to January brings crisp, chilly mornings and nights (7°C–20°C) ideal for yoga retreats and ghat visits, though rafting water is cold. July and August bring heavy monsoon rains (peaking over 400 mm in July), muddy forest trails, and mandatory closure of commercial Ganga river rafting.",
+    "known_for": [
+      "Internationally acclaimed yoga ashrams, meditation centres, and the annual International Yoga Festival",
+      "Soulful evening Ganga Aarti ceremonies at Triveni Ghat and Parmarth Niketan",
+      "White-water river rafting on Grade I–IV Ganga rapids from Brahmpuri, Shivpuri, Marine Drive, and Kaudiyala",
+      "Iconic river crossings including Ram Jhula, Janki Setu, and the new Bajrang Setu glass bridge beside historic Lakshman Jhula",
+      "Chaurasi Kutia (The Beatles Ashram) inside Rajaji Tiger Reserve forest limits",
+      "Bungee jumping, giant swing, and ziplining at Mohanchatti and Shivpuri"
+    ],
+    "travel_tips": [
+      "Rishikesh is strictly a vegetarian and alcohol-free holy town; non-vegetarian food and alcohol are prohibited within municipal and ghat areas.",
+      "The historic 1929 Lakshman Jhula bridge remains permanently closed to traffic for safety; use the adjacent Bajrang Setu glass bridge, Janki Setu, or Ram Jhula to cross between Tapovan/Muni Ki Reti and Swarg Ashram.",
+      "Book commercial river rafting only through Uttarakhand Tourism–registered operators, start early (7:00 AM–8:00 AM) to beat Tapovan–Shivpuri highway traffic, and note that rafting closes during July–August monsoon.",
+      "Arrive at Triveni Ghat or Parmarth Niketan 30–45 minutes before sunset (around 5:30 PM in winter and 6:30 PM in summer) to get clear seating for the evening Ganga Aarti.",
+      "Wear modest clothing at temples and ashrams, keep belongings secure around monkeys near suspension bridges and waterfalls, and carry small cash notes for ghat offerings and local e-rickshaws."
+    ],
+    "latitude": 30.103368,
+    "longitude": 78.294754,
+    "coordinate_verified": true
+  },
+  "cost_estimate": {
+    "destination_id": "dest_012",
+    "destination_slug": "rishikesh",
+    "currency": "INR",
+    "cost_basis": "Estimated per-person costs in INR for a 3-day / 2-night trip to Rishikesh assuming 2 adults sharing a double room and splitting private transport where applicable. Budget tier reflects guesthouses/hostels in Swarg Ashram or near ISBT (INR 1,200/night per room), local vegetarian thalis/cafes, shared Vikram auto-rickshaws/walking, Beatles Ashram entry (INR 200), and a 16 km Shivpuri rafting run (INR 600–800 + INR 20 Ganga fee). Moderate tier reflects 3-star hotels in Tapovan/Muni Ki Reti (INR 3,200/night per room), river-view cafes, local cab/scooter hire, rafting, and a yoga drop-in session. Premium tier reflects upscale riverside/wellness resorts (INR 9,000/night per room), fine vegetarian dining, dedicated local cab, and premium adventure/wellness activities. Excludes intercity travel to/from Dehradun Jolly Grant Airport (DED) or Haridwar/Rishikesh railheads; peak weekend, yoga festival, and Char Dham season (May–June, Oct–Nov) rates can rise 20%–35%.",
+    "traveller_count": 2,
+    "recommended_days": 3,
+    "budget": {
+      "accommodation": 1200,
+      "food": 1200,
+      "local_transport": 600,
+      "activities_and_entry_fees": 1000,
+      "miscellaneous": 300,
+      "total_per_person": 4300
+    },
+    "moderate": {
+      "accommodation": 3200,
+      "food": 2400,
+      "local_transport": 1600,
+      "activities_and_entry_fees": 2200,
+      "miscellaneous": 600,
+      "total_per_person": 10000
+    },
+    "premium": {
+      "accommodation": 9000,
+      "food": 5000,
+      "local_transport": 3500,
+      "activities_and_entry_fees": 5500,
+      "miscellaneous": 1500,
+      "total_per_person": 24500
+    }
+  },
+  "itinerary_template": {
+    "itinerary_id": "itin_012_3d",
+    "destination_id": "dest_012",
+    "destination_slug": "rishikesh",
+    "template_name": "Rishikesh Yoga, Ganga Aarti & White-Water Rafting 3-Day Experience",
+    "duration_days": 3,
+    "overview": "A balanced 3-day itinerary pairing Rishikesh's iconic riverfront crossings, Beatles Ashram heritage, and evening Ganga Aarti ceremonies with a morning white-water rafting expedition from Shivpuri and a forest cascade hike at Neer Garh Waterfall.",
+    "route_summary": "Day 1: Tapovan, Bajrang Setu & Historic Lakshman Jhula Area, Trayambakeshwar Temple, Ram Jhula & Triveni Ghat Ganga Aarti -> Day 2: Morning Yoga Session, Chaurasi Kutia (Beatles Ashram) & Parmarth Niketan Aarti -> Day 3: Shivpuri White-Water Rafting & Neer Garh Waterfall",
+    "suitable_for": [
+      "Solo travellers",
+      "Couples",
+      "Friends and adventure seekers",
+      "Wellness and yoga enthusiasts",
+      "Families"
+    ],
+    "difficulty_level": "Easy"
+  },
+  "itinerary_days": [
+    {
+      "itinerary_day_id": "day_012_01",
+      "itinerary_id": "itin_012_3d",
+      "destination_id": "dest_012",
+      "destination_slug": "rishikesh",
+      "day_number": 1,
+      "day_title": "Iconic River Bridges, Temples & Triveni Ghat Maha Aarti",
+      "day_description": "Settle into Rishikesh and explore the northern riverfront circuit around Tapovan, Bajrang Setu, Trayambakeshwar Temple, and Ram Jhula before heading downstream to central Mayakund for the evening Ganga Aarti at Triveni Ghat.",
+      "stops": [
+        {
+          "stop_id": "stop_012_01",
+          "stop_order": 1,
+          "place_name": "Bajrang Setu & Historic Lakshman Jhula Precinct",
+          "place_type": "attraction",
+          "description": "Rishikesh's famous northern Ganga crossing linking Tapovan and Jonk, where the modern 132-metre Bajrang Setu glass-walkway suspension bridge stands beside the preserved 1929 Lakshman Jhula.",
+          "latitude": 30.1264,
+          "longitude": 78.3297,
+          "coordinate_verified": true,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "20 minutes from Yog Nagari Rishikesh Railway Station / ISBT",
+          "travel_mode": "Auto-rickshaw or taxi",
+          "suggested_activity": "Walk across Bajrang Setu for panoramic views of the Ganga gorge and historic Lakshman Jhula, and explore the Tapovan riverside cafes.",
+          "entry_fee": 0,
+          "practical_notes": "The old 1929 Lakshman Jhula is closed to pedestrian crossing; the central deck of Bajrang Setu is free while glass side walkways have a reported INR 100 adult / INR 50 child tariff (6:00 AM–10:00 PM)."
+        },
+        {
+          "stop_id": "stop_012_02",
+          "stop_order": 2,
+          "place_name": "Trayambakeshwar Temple (Tera Manzil)",
+          "place_type": "temple",
+          "description": "Prominent 13-storey multi-shrine Hindu temple dedicated to Lord Shiva rising right on the eastern riverbank beside the Lakshman Jhula crossing.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "45 minutes",
+          "travel_time_from_previous": "5 minutes",
+          "travel_mode": "Walk",
+          "suggested_activity": "Climb the upper levels for sequential shrine darshan and elevated views over the Ganga and Shivalik hills.",
+          "entry_fee": 0,
+          "practical_notes": "Remove footwear at the entrance counter and watch belongings around monkeys near the temple steps."
+        },
+        {
+          "stop_id": "stop_012_03",
+          "stop_order": 3,
+          "place_name": "Ram Jhula & Swarg Ashram Promenade",
+          "place_type": "attraction",
+          "description": "A major iron suspension bridge connecting Sivananda Nagar (Muni Ki Reti) with the tranquil ashrams, ghats, and vegetarian eateries of Swarg Ashram.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour 30 minutes",
+          "travel_time_from_previous": "25 minutes",
+          "travel_mode": "Walk along east-bank river path (2.5 km)",
+          "suggested_activity": "Stroll the pedestrian riverfront path lined with bookshops and rudraksha stalls, cross Ram Jhula, and stop for lunch at a riverside café.",
+          "entry_fee": 0,
+          "practical_notes": "Check local pedestrian advisories on Ram Jhula maintenance; Janki Setu nearby provides an alternative crossing."
+        },
+        {
+          "stop_id": "stop_012_04",
+          "stop_order": 4,
+          "place_name": "Triveni Ghat Evening Ganga Aarti",
+          "place_type": "attraction",
+          "description": "Rishikesh's oldest and largest sacred bathing ghat in central Mayakund, revered as the confluence of the Ganga, Yamuna, and mythical Saraswati rivers.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour 30 minutes",
+          "travel_time_from_previous": "20 minutes",
+          "travel_mode": "Shared Vikram auto-rickshaw or taxi",
+          "suggested_activity": "Arrive before sunset to light a leaf-boat diya and witness the synchronized priest-led Maha Aarti with flaming brass lamps and Vedic chants.",
+          "entry_fee": 0,
+          "practical_notes": "General ghat admission is free; evening aarti starts around 5:30 PM–6:00 PM in winter and 6:00 PM–7:00 PM in summer. Arrive at least 30–45 minutes early for upper-step seating."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_012_02",
+      "itinerary_id": "itin_012_3d",
+      "destination_id": "dest_012",
+      "destination_slug": "rishikesh",
+      "day_number": 2,
+      "day_title": "Ashram Wellness, Beatles Ashram & Parmarth Niketan Aarti",
+      "day_description": "Immerse yourself in Rishikesh's spiritual and cultural core with a morning yoga session, an unhurried walk through the forested ruins of Chaurasi Kutia, and the musical sunset aarti at Parmarth Niketan.",
+      "stops": [
+        {
+          "stop_id": "stop_012_05",
+          "stop_order": 1,
+          "place_name": "Tapovan / Swarg Ashram Morning Yoga Class",
+          "place_type": "activity",
+          "description": "Drop-in Hatha, Ashtanga, or pranayama session at one of Rishikesh's established yoga shalas or ashram halls overlooking the Himalayan foothills.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour 30 minutes",
+          "travel_time_from_previous": "10 minutes from hotel",
+          "travel_mode": "Walk",
+          "suggested_activity": "Join an early morning guided asana and breathwork session followed by an Ayurvedic herbal breakfast.",
+          "entry_fee": null,
+          "practical_notes": "Ashram morning classes often run on a donation basis, while independent yoga studios in Tapovan typically charge INR 300–600 per drop-in class."
+        },
+        {
+          "stop_id": "stop_012_06",
+          "stop_order": 2,
+          "place_name": "Chaurasi Kutia (The Beatles Ashram)",
+          "place_type": "attraction",
+          "description": "Former 1960s meditation retreat of Maharishi Mahesh Yogi inside Rajaji Tiger Reserve boundaries, famous for the Beatles' 1968 stay, stone meditation domes, and vibrant murals.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "2 hours",
+          "travel_time_from_previous": "20 minutes",
+          "travel_mode": "Walk via Janki Setu or Ram Jhula",
+          "suggested_activity": "Explore the 84 igloo-shaped meditation pods, cathedral hall graffiti art, and quiet forested pathways.",
+          "entry_fee": 200,
+          "practical_notes": "Open daily 10:00 AM–4:00 PM; entry is INR 200 for Indian adults (INR 100 seniors/older students, INR 50 students up to 18) and INR 1,200 for foreign nationals. Gates close strictly by 4:00 PM."
+        },
+        {
+          "stop_id": "stop_012_07",
+          "stop_order": 3,
+          "place_name": "Parmarth Niketan Ashram & Ganga Aarti",
+          "place_type": "temple",
+          "description": "One of Rishikesh's largest riverside ashrams in Swarg Ashram, celebrated for its serene gardens, riverside Shiva statue, and soulful kirtan-style evening Ganga Aarti.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour 30 minutes",
+          "travel_time_from_previous": "15 minutes",
+          "travel_mode": "Walk",
+          "suggested_activity": "Attend the sunset havan and musical Ganga Aarti led by resident rishikumars and teachers on the ashram ghat.",
+          "entry_fee": 0,
+          "practical_notes": "Free to attend; dress modestly covering shoulders and knees, and walk back across Janki Setu or Ram Jhula after the ceremony."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_012_03",
+      "itinerary_id": "itin_012_3d",
+      "destination_id": "dest_012",
+      "destination_slug": "rishikesh",
+      "day_number": 3,
+      "day_title": "Ganga White-Water Rafting & Neer Garh Waterfall Hike",
+      "day_description": "Dedicate your final day to Rishikesh's signature outdoor adventures: riding Grade II–III+ rapids on the Ganga from Shivpuri and hiking up to the forest pools of Neer Garh Waterfall before departure.",
+      "stops": [
+        {
+          "stop_id": "stop_012_08",
+          "stop_order": 1,
+          "place_name": "Shivpuri to NIM Beach White-Water Rafting",
+          "place_type": "activity",
+          "description": "Rishikesh's most popular 16 km white-water rafting stretch featuring Grade II–III+ rapids such as Roller Coaster, Golf Course, and Clubhouse, plus body-surfing and cliff-jumping spots.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "3 hours",
+          "travel_time_from_previous": "35 minutes from Tapovan",
+          "travel_mode": "Operator shuttle jeep",
+          "suggested_activity": "Complete safety briefing at Shivpuri, raft downstream to NIM Beach near Ram Jhula, and return to town for brunch.",
+          "entry_fee": 800,
+          "practical_notes": "Typical operator rates range from INR 600–1,000 per person for the 16 km Shivpuri stretch plus a mandatory INR 20 government Ganga Clean Fee. Closed during July–August monsoon; minimum age 14."
+        },
+        {
+          "stop_id": "stop_012_09",
+          "stop_order": 2,
+          "place_name": "Neer Garh (Neer Gaddu) Waterfall",
+          "place_type": "nature",
+          "description": "Multi-tiered forest waterfall off the Rishikesh–Badrinath road above Tapovan, featuring clear turquoise rock pools and shaded trekking steps.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "2 hours",
+          "travel_time_from_previous": "20 minutes from NIM Beach / Tapovan",
+          "travel_mode": "Taxi or rented scooter plus 1 km uphill trail walk",
+          "suggested_activity": "Hike past the lower cascades to the quieter upper pools for a refreshing dip and tea at a streamside stall before heading out for departure.",
+          "entry_fee": 30,
+          "practical_notes": "Open roughly 8:00 AM–6:00 PM; entry is INR 30 per Indian adult (INR 20 children, INR 50 foreigners). Rocks can be slippery—wear grippy footwear."
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "image_id": "img_012_01",
+      "destination_id": "dest_012",
+      "destination_slug": "rishikesh",
+      "image_type": "Cover",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Rishikesh-Lakshman_Jhula_by_Kaustubh_Nayyar.jpg",
+      "local_image_path": "assets/images/places/img_012_01.jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Rishikesh-Lakshman_Jhula_by_Kaustubh_Nayyar.jpg",
+      "creator": "KaustubhNayyar",
+      "license": "Creative Commons Attribution-Share Alike 4.0 International",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution_required": true
+    },
+    {
+      "image_id": "img_012_02",
+      "destination_id": "dest_012",
+      "destination_slug": "rishikesh",
+      "image_type": "destination",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Ganga_ghats%2C_Laxman_jhula%2C_Rishikesh.jpg",
+      "local_image_path": "assets/images/places/img_012_02.jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Ganga_ghats,_Laxman_jhula,_Rishikesh.jpg",
+      "creator": "आशीष_भटनागर",
+      "license": "Creative Commons Attribution-Share Alike 3.0 Unported",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "attribution_required": true
+    },
+    {
+      "image_id": "img_012_03",
+      "destination_id": "dest_012",
+      "destination_slug": "rishikesh",
+      "image_type": "attraction",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Ganges_at_Rishikesh_from_Lakshman_Jhula.jpg",
+      "local_image_path": "assets/images/places/img_012_03.jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Ganges_at_Rishikesh_from_Lakshman_Jhula.jpg",
+      "creator": "Sudhanshu",
+      "license": "Creative Commons Attribution-Share Alike 4.0 International",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution_required": true
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "src_012_01",
+      "destination_id": "dest_012",
+      "destination_slug": "rishikesh",
+      "source_title": "Rishikesh, Uttarakhand | Wellness & Nature Escapes in Rishikesh",
+      "source_url": "https://uttarakhandtourism.gov.in/destination/rishikesh",
+      "publisher": "Uttarakhand Tourism Development Board",
+      "source_type": "official",
+      "claims_supported": [
+        "Rishikesh's status as 'Yoga Capital of the World', International Yoga Festival, Parmarth Niketan, Lakshman Jhula, Ram Jhula, and Mohanchatti adventure activities"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_012_02",
+      "destination_id": "dest_012",
+      "destination_slug": "rishikesh",
+      "source_title": "Rishikesh | Places to Visit In Rishikesh | Incredible India",
+      "source_url": "https://www.incredibleindia.gov.in/en/uttarakhand/rishikesh",
+      "publisher": "Ministry of Tourism, Government of India",
+      "source_type": "official",
+      "claims_supported": [
+        "Vegetarian-only and alcohol-free status, Char Dham gateway role, major attractions (Triveni Ghat, Trayambakeshwar Temple, Beatles Ashram, Ram Jhula), airport/rail connectivity, and peak visiting seasons"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_012_03",
+      "destination_id": "dest_012",
+      "destination_slug": "rishikesh",
+      "source_title": "Rishikesh - Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Rishikesh",
+      "publisher": "Wikipedia",
+      "source_type": "research",
+      "claims_supported": [
+        "Coordinates (30.103368°N, 78.294754°E), elevation (340 m), Dehradun district / Tehri Garhwal foothill geography, and seasonal temperature/rainfall profile"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_012_04",
+      "destination_id": "dest_012",
+      "destination_slug": "rishikesh",
+      "source_title": "Lakshman Jhula Rishikesh: Is It Open? 2026 Bridge Guide",
+      "source_url": "https://suzutravels.com/lakshman-jhula/",
+      "publisher": "Suzu Travels",
+      "source_type": "publication",
+      "claims_supported": [
+        "Closure of 1929 Lakshman Jhula and opening of replacement 132-metre Bajrang Setu glass bridge in 2026 with reported INR 100 adult / INR 50 child glass-walkway fee"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_012_05",
+      "destination_id": "dest_012",
+      "destination_slug": "rishikesh",
+      "source_title": "Beatles Ashram Rishikesh (Entry Fee, Timings, History)",
+      "source_url": "https://haridwarrishikeshtourism.in/beatles-ashram-rishikesh",
+      "publisher": "Haridwar Rishikesh Tourism",
+      "source_type": "tourism",
+      "claims_supported": [
+        "Chaurasi Kutia (Beatles Ashram) visiting hours (10:00 AM–4:00 PM) and entry fees (INR 200 Indian adults, INR 100 seniors/students >18, INR 50 students <=18, INR 1,200 foreigners)"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_012_06",
+      "destination_id": "dest_012",
+      "destination_slug": "rishikesh",
+      "source_title": "Rafting Price - River Rafting in Rishikesh",
+      "source_url": "https://www.riverraftingrishikesh.com/rafting-price.html",
+      "publisher": "River Rafting Rishikesh",
+      "source_type": "tourism",
+      "claims_supported": [
+        "River rafting stretch prices (INR 600 Brahmpuri, INR 800 Shivpuri 15–16 km, INR 1,200 Marine Drive, INR 2,500 Kaudiyala), mandatory INR 20 government entry slip, and monsoon closure rules"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_012_07",
+      "destination_id": "dest_012",
+      "destination_slug": "rishikesh",
+      "source_title": "Neer Garh / Neer Gaddu Waterfalls Rishikesh (Timings, Entry Fee)",
+      "source_url": "https://haridwarrishikeshtourism.in/neer-garh-neer-gaddu-waterfalls-rishikesh",
+      "publisher": "Haridwar Rishikesh Tourism",
+      "source_type": "tourism",
+      "claims_supported": [
+        "Neer Garh Waterfall visiting hours (8:00 AM–6:00 PM) and entry fee (INR 30 Indian adults, INR 50 foreigners)"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_012_08",
+      "destination_id": "dest_012",
+      "destination_slug": "rishikesh",
+      "source_title": "File:Rishikesh-Lakshman Jhula by Kaustubh Nayyar.jpg - Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rishikesh-Lakshman_Jhula_by_Kaustubh_Nayyar.jpg",
+      "publisher": "Wikimedia Commons",
+      "source_type": "research",
+      "claims_supported": [
+        "Verification of cover image creator (KaustubhNayyar) and CC BY-SA 4.0 license"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_012_09",
+      "destination_id": "dest_012",
+      "destination_slug": "rishikesh",
+      "source_title": "File:Ganga ghats, Laxman jhula, Rishikesh.jpg - Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ganga_ghats,_Laxman_jhula,_Rishikesh.jpg",
+      "publisher": "Wikimedia Commons",
+      "source_type": "research",
+      "claims_supported": [
+        "Verification of destination image creator (आशीष_भटनागर) and CC BY-SA 3.0 Unported license"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_012_10",
+      "destination_id": "dest_012",
+      "destination_slug": "rishikesh",
+      "source_title": "File:Ganges at Rishikesh from Lakshman Jhula.jpg - Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ganges_at_Rishikesh_from_Lakshman_Jhula.jpg",
+      "publisher": "Wikimedia Commons",
+      "source_type": "research",
+      "claims_supported": [
+        "Verification of attraction image creator (Sudhanshu) and CC BY-SA 4.0 license"
+      ],
+      "accessed_date": "2026-12-10"
+    }
+  ]
+}

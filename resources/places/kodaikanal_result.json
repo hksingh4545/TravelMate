@@ -1,0 +1,485 @@
+{
+  "destination": {
+    "destination_id": "dest_033",
+    "destination_slug": "kodaikanal",
+    "destination_name": "Kodaikanal",
+    "state_or_ut": "Tamil Nadu",
+    "country": "India",
+    "region": "South India",
+    "short_description": "Misty hill station in Tamil Nadu's Palani Hills known as the Princess of Hill Stations, famed for its star-shaped lake, shola forests, granite cliffs, and viewpoints.",
+    "description": "Kodaikanal is a scenic hill station situated at an altitude of roughly 2,133 to 2,225 metres in the upper Palani Hills of the Western Ghats in Dindigul district, Tamil Nadu. Established in 1845 by American missionaries and British civil servants as a cool summer retreat, it is celebrated as the 'Princess of Hill Stations'. Centered around the 1863 man-made star-shaped Kodaikanal Lake, the town is surrounded by misty valleys, shola woodlands, century-old pine plantations, dramatic granite formations like Pillar Rocks, colonial-era promenades such as Coaker's Walk, the 1899 Kodaikanal Solar Observatory, and protected wildlife sanctuary ecosystems.",
+    "best_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "recommended_days": 3,
+    "best_time_to_visit": "October to March offers crisp, cool weather (8°C–20°C) with clear valley views, while April to May is peak summer escape season featuring pleasant daytime temperatures (15°C–24°C) and the annual Bryant Park Flower Show. June to September brings Southwest Monsoon showers and dense mist, and October to December can also experience Northeast Monsoon rainfall, making roads slippery and obscuring viewpoints.",
+    "known_for": [
+      "Star-shaped Kodaikanal Lake (built in 1863) and lakeside boating and cycling",
+      "Coaker's Walk cliffside promenade overlooking the southern plains",
+      "Bryant Park botanical garden and annual May Flower Show",
+      "Pillar Rocks, Guna Caves (Devil's Kitchen), and Pine Forest",
+      "Berijam Lake and Kodaikanal Wildlife Sanctuary shola-grassland ecosystem",
+      "Kodaikanal Solar Observatory (established 1899)",
+      "Dolphin's Nose viewpoint and Vattakanal village trails",
+      "Homemade chocolates, eucalyptus oil, and hill-grown plums and pears"
+    ],
+    "travel_tips": [
+      "Obtain a mandatory Tamil Nadu e-Pass online at epass.tnega.org (tnepass.tn.gov.in) in advance if entering Kodaikanal in any tourist vehicle registered outside Dindigul district; daily vehicle caps apply.",
+      "Purchase Kodaikanal Wildlife Sanctuary ecotourism tickets (covering Pine Forest, Pillar Rocks, Guna Caves, and Moir Point) online at kodaikanalwildlifesanctuary.com beforehand because mobile network coverage in the forest circuit is patchy.",
+      "To visit Berijam Lake, obtain a same-day Forest Department vehicle permit at the District Forest Office (DFO) in Kodaikanal town by 8:30 AM–9:30 AM or take the Forest Department van safari from Moir Point; only locally registered Kodaikanal vehicles are permitted inside.",
+      "Visit viewpoints such as Coaker's Walk, Pillar Rocks, and Green Valley View before noon, as thick afternoon fog frequently blankets the escarpment.",
+      "Carry warm layered clothing even in summer, as night and early-morning temperatures drop sharply, and keep cash on hand for boat deposits, parking, and small stalls."
+    ],
+    "latitude": 10.23,
+    "longitude": 77.48,
+    "coordinate_verified": true
+  },
+  "cost_estimate": {
+    "destination_id": "dest_033",
+    "destination_slug": "kodaikanal",
+    "currency": "INR",
+    "cost_basis": "Estimated per-person costs in INR for a 3-day, 2-night trip based on 2 adults travelling together (twin-sharing room and private local sightseeing cab split between 2 travellers; budget tier assumes shared/public transport or basic local cab split and budget guesthouse). Excludes intercity travel to Kodai Road, Madurai, or Coimbatore. Official monument/forest tickets (₹5–₹50 per spot; Berijam safari ₹250/person) are combined with estimated accommodation, food, and local taxi tariffs (₹2,000–₹3,500/day per cab). Peak summer (April–May) and long weekends can increase hotel and cab rates by 30%–60%.",
+    "traveller_count": 2,
+    "recommended_days": 3,
+    "budget": {
+      "accommodation": 2200,
+      "food": 1350,
+      "local_transport": 1400,
+      "activities_and_entry_fees": 650,
+      "miscellaneous": 500,
+      "total_per_person": 6100
+    },
+    "moderate": {
+      "accommodation": 5000,
+      "food": 2400,
+      "local_transport": 3200,
+      "activities_and_entry_fees": 1100,
+      "miscellaneous": 900,
+      "total_per_person": 12600
+    },
+    "premium": {
+      "accommodation": 13000,
+      "food": 4500,
+      "local_transport": 5200,
+      "activities_and_entry_fees": 2000,
+      "miscellaneous": 1800,
+      "total_per_person": 26500
+    }
+  },
+  "itinerary_template": {
+    "itinerary_id": "itin_033_3d",
+    "destination_id": "dest_033",
+    "destination_slug": "kodaikanal",
+    "template_name": "Kodaikanal Lake, Shola Forest Circuit & Berijam Wilderness (3 Days)",
+    "duration_days": 3,
+    "overview": "A well-paced 3-day hill station itinerary covering Kodaikanal's central lake, colonial promenade, and botanical gardens on Day 1, the southwestern Pillar Rocks–Guna Caves–Pine Forest–Dolphin's Nose circuit on Day 2, and a permit-based Forest Department excursion to Berijam Lake plus Silver Cascade on Day 3.",
+    "route_summary": "Day 1: Kodaikanal Lake -> Bryant Park -> Coaker's Walk -> Kurinji Andavar Temple | Day 2: Green Valley View -> Pillar Rocks -> Guna Caves -> Pine Forest -> Moir Point -> Dolphin's Nose (Vattakanal) | Day 3: District Forest Office Permit -> Berijam Lake & Silent Valley View -> Kodaikanal Solar Observatory -> Silver Cascade Falls",
+    "suitable_for": [
+      "Couples",
+      "Families",
+      "Nature and photography lovers",
+      "Weekend travellers from South India",
+      "Casual walkers and hikers"
+    ],
+    "difficulty_level": "Easy"
+  },
+  "itinerary_days": [
+    {
+      "itinerary_day_id": "day_033_01",
+      "itinerary_id": "itin_033_3d",
+      "destination_id": "dest_033",
+      "destination_slug": "kodaikanal",
+      "day_number": 1,
+      "day_title": "Kodaikanal Lake, Bryant Park & Coaker's Walk",
+      "day_description": "Acclimatize to Kodaikanal's 2,133-metre elevation by exploring the town's star-shaped lake, adjacent botanical gardens, cliffside promenade, and northern temple viewpoint.",
+      "stops": [
+        {
+          "stop_id": "stop_033_01",
+          "stop_order": 1,
+          "place_name": "Kodaikanal Lake (Boat House)",
+          "place_type": "nature",
+          "description": "A 24-hectare star-shaped artificial lake constructed in 1863 by Madurai Collector Sir Vere Henry Levinge, surrounded by a 4.4 km wooded perimeter road.",
+          "latitude": 10.2344,
+          "longitude": 77.4863,
+          "coordinate_verified": true,
+          "estimated_visit_duration": "1.5 to 2 hours",
+          "travel_time_from_previous": "0 minutes (central town starting point; approx. 5 minutes from Kodaikanal Bus Stand)",
+          "travel_mode": "Walk or local taxi",
+          "suggested_activity": "Rent a 2-seater or 4-seater pedal boat or 6-seater rowboat at the TTDC or Municipal Boat House, followed by cycling or walking along the lakeside loop.",
+          "entry_fee": 0,
+          "practical_notes": "Lake promenade access is free; boating operates roughly 9:00 AM–5:30 PM with pedal boat rentals around ₹150–₹300 for 30 minutes (plus a refundable security deposit) and bicycle rentals around ₹30–₹50/hour. Fog can temporarily pause boating."
+        },
+        {
+          "stop_id": "stop_033_02",
+          "stop_order": 2,
+          "place_name": "Bryant Park",
+          "place_type": "nature",
+          "description": "An 8.3-hectare landscaped botanical garden on the eastern bank of Kodaikanal Lake laid out in 1908 by forest officer H.D. Bryant, featuring glasshouses, hybrid roses, and ornamental trees.",
+          "latitude": 10.2328,
+          "longitude": 77.4942,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "5 minutes",
+          "travel_mode": "Walk",
+          "suggested_activity": "Stroll through the terraced flowerbeds, glasshouse, and ancient bodhi and eucalyptus specimens.",
+          "entry_fee": 50,
+          "practical_notes": "Typically open 9:00 AM–6:00 PM daily; adult entry is around ₹30–₹50 (children ₹25, still camera ₹50). Hosts the annual Flower Show every May."
+        },
+        {
+          "stop_id": "stop_033_03",
+          "stop_order": 3,
+          "place_name": "Coaker's Walk",
+          "place_type": "viewpoint",
+          "description": "A 1-kilometre paved pedestrian cliff walk constructed in 1872 by Lt. Coaker along the southern edge of Kodaikanal, offering sweeping views of the Vaigai plains, Dolphin's Nose, and Madurai on clear days.",
+          "latitude": 10.2289,
+          "longitude": 77.4934,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "45 minutes to 1 hour",
+          "travel_time_from_previous": "10 minutes",
+          "travel_mode": "Walk",
+          "suggested_activity": "Walk the cliffside pathway and view the surrounding valleys through the on-site Telescope House.",
+          "entry_fee": 30,
+          "practical_notes": "Open daily roughly 7:00/7:30 AM–6:00/7:00 PM; entry is ₹10–₹30 per adult plus extra charges for the Telescope House and still cameras. Best visited before early afternoon mist rolls in."
+        },
+        {
+          "stop_id": "stop_033_04",
+          "stop_order": 4,
+          "place_name": "Kurinji Andavar Temple",
+          "place_type": "temple",
+          "description": "A hilltop shrine dedicated to Lord Murugan built in 1936, named after the rare Neelakurinji flower that carpets the surrounding Palani Hills once every 12 years.",
+          "latitude": 10.2464,
+          "longitude": 77.4997,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "45 minutes",
+          "travel_time_from_previous": "15 minutes (approx. 3.5 km north via Convent Road)",
+          "travel_mode": "Taxi or auto-rickshaw",
+          "suggested_activity": "Visit the temple sanctum and take in panoramic views of the northern Palani Hills and Palani town below.",
+          "entry_fee": 0,
+          "practical_notes": "Open morning (7:00 AM–12:00 PM) and evening (4:00 PM–7:00 PM); free entry with modest temple dress code."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_033_02",
+      "itinerary_id": "itin_033_3d",
+      "destination_id": "dest_033",
+      "destination_slug": "kodaikanal",
+      "day_number": 2,
+      "day_title": "Pillar Rocks, Guna Caves, Pine Forest & Dolphin's Nose",
+      "day_description": "Follow the scenic Ten-Mile Round / Pillar Rocks Road ecotourism circuit to Kodaikanal's dramatic vertical cliffs, root-draped pine woods, and escarpment viewpoints.",
+      "stops": [
+        {
+          "stop_id": "stop_033_05",
+          "stop_order": 1,
+          "place_name": "Green Valley View (Suicide Point)",
+          "place_type": "viewpoint",
+          "description": "A dramatic cliffside vantage point 5 km southwest of Kodaikanal Lake looking down a 1,500-metre drop toward the Vaigai Dam and plains.",
+          "latitude": 10.2147,
+          "longitude": 77.4754,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "30 minutes",
+          "travel_time_from_previous": "15 minutes (from Kodaikanal Lake town centre)",
+          "travel_mode": "Taxi",
+          "suggested_activity": "Arrive early for clear views of the Vaigai reservoir before mist obscures the gorge, and browse local homemade chocolate stalls.",
+          "entry_fee": 0,
+          "practical_notes": "Open roughly 7:00 AM–6:00 PM; watch out for aggressive bonnet macaques near food stalls."
+        },
+        {
+          "stop_id": "stop_033_06",
+          "stop_order": 2,
+          "place_name": "Pillar Rocks",
+          "place_type": "viewpoint",
+          "description": "Three towering vertical granite boulders rising 122 metres (400 feet) sheer from the forested valley floor, managed by the Tamil Nadu Forest Department with a landscaped mini-garden.",
+          "latitude": 10.2099,
+          "longitude": 77.4652,
+          "coordinate_verified": true,
+          "estimated_visit_duration": "45 minutes",
+          "travel_time_from_previous": "10 minutes (approx. 2.5 km further along Pillar Rocks Road)",
+          "travel_mode": "Taxi",
+          "suggested_activity": "View the twin and triple granite monoliths as drifting clouds weave between the rock faces.",
+          "entry_fee": 30,
+          "practical_notes": "Open 9:00 AM–4:00 PM daily. Tamil Nadu Forest Department operates a combined ₹30 adult ecotourism ticket (₹20 child, ₹1,000 foreign nationals) via kodaikanalwildlifesanctuary.com covering Pillar Rocks, Guna Caves, Pine Forest, and Moir Point; strictly no plastic bags allowed."
+        },
+        {
+          "stop_id": "stop_033_07",
+          "stop_order": 3,
+          "place_name": "Guna Caves (Devil's Kitchen)",
+          "place_type": "attraction",
+          "description": "Deep, narrow subterranean rock fissures nestled between the Pillar Rocks boulders and framed by gnarled, exposed shola tree roots.",
+          "latitude": 10.2104,
+          "longitude": 77.4617,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "40 minutes",
+          "travel_time_from_previous": "5 minutes (approx. 1.2 km along Moir Point Road)",
+          "travel_mode": "Taxi",
+          "suggested_activity": "Walk the 400-metre shaded forest trail to the fenced viewing platform above the caverns and exposed tree roots.",
+          "entry_fee": 0,
+          "practical_notes": "Covered under the combined ₹30 Forest Department ecotourism ticket (or ₹5–₹10 standalone gate ticket); direct descent into the deep caverns is fenced off for safety. Closes by 4:00–4:30 PM."
+        },
+        {
+          "stop_id": "stop_033_08",
+          "stop_order": 4,
+          "place_name": "Kodaikanal Pine Forest & Moir Point",
+          "place_type": "nature",
+          "description": "Towering Monterey and patula pine plantations planted in 1906 by H.D. Bryant, leading directly to Moir Point, the historic gateway to the Berijam forest road.",
+          "latitude": 10.2156,
+          "longitude": 77.4561,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "10 minutes (approx. 3.5 km along Ten-Mile Round)",
+          "travel_mode": "Taxi",
+          "suggested_activity": "Walk beneath the tall pine canopy, enjoy optional short horse rides, and stop at the Sir Thomas Moir memorial pillar at Moir Point.",
+          "entry_fee": 0,
+          "practical_notes": "Included in the ₹30 Forest Department combined ecotourism pass (or ₹10–₹20 per site). Wear sturdy footwear on the needle-covered slopes."
+        },
+        {
+          "stop_id": "stop_033_09",
+          "stop_order": 5,
+          "place_name": "Dolphin's Nose (Vattakanal)",
+          "place_type": "viewpoint",
+          "description": "A flat, projecting granite ledge jutting out over a sheer abyss near Vattakanal village, offering dramatic views of Catherine Falls in the distance and steep forested valleys.",
+          "latitude": 10.2071,
+          "longitude": 77.4813,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "2 hours (including descent and return climb)",
+          "travel_time_from_previous": "25 minutes by taxi to Vattakanal trailhead, followed by a 30–40 minute steep downhill trek (approx. 1.5–2 km each way)",
+          "travel_mode": "Taxi and foot trek",
+          "suggested_activity": "Hike down the rocky forest path past Pambar Bridge and Altaf's Cafe to the Dolphin's Nose cliff ledge, with an optional 10-minute extension to Echo Rock.",
+          "entry_fee": 0,
+          "practical_notes": "Free entry; the trail is steep, rocky, and unguarded at the edge—avoid in heavy rain or dense fog, and start the return ascent before 4:30 PM."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_033_03",
+      "itinerary_id": "itin_033_3d",
+      "destination_id": "dest_033",
+      "destination_slug": "kodaikanal",
+      "day_number": 3,
+      "day_title": "Berijam Lake Forest Safari, Solar Observatory & Silver Cascade",
+      "day_description": "Head deep into the Upper Palani Shola Reserve Forest to tranquil Berijam Lake, visit India's historic solar observatory, and stop at Silver Cascade Waterfall on the descent out of town.",
+      "stops": [
+        {
+          "stop_id": "stop_033_10",
+          "stop_order": 1,
+          "place_name": "Berijam Lake (Kodaikanal Wildlife Sanctuary)",
+          "place_type": "nature",
+          "description": "A pristine 24-hectare high-altitude freshwater reservoir 21 km southwest of Kodaikanal surrounded by untouched shola forests and grasslands, passing Silent Valley View and Cap's Fly Valley.",
+          "latitude": 10.1819,
+          "longitude": 77.3976,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "3.5 hours (including forest transit and viewpoint halts)",
+          "travel_time_from_previous": "45 minutes (approx. 21 km from Kodaikanal town via Moir Point checkpost)",
+          "travel_mode": "Locally registered taxi with DFO permit or Forest Department safari van",
+          "suggested_activity": "Drive or ride the Forest Department safari through Silent Valley View, Cap's Fly Valley, and Mathikettan Shola view to walk quietly beside Berijam Lake.",
+          "entry_fee": 250,
+          "practical_notes": "Strict Forest Department access: collect a same-day vehicle pass at the District Forest Office on Laws Ghat Road between 8:30 AM and 9:30 AM (₹200 local car / ₹300 local van; out-of-station private cars are barred) OR join the Forest Department van safari from Moir Point at ₹250 per person (subject to minimum group size). Open roughly 9:30 AM–3:00 PM; boating and plastic are strictly prohibited."
+        },
+        {
+          "stop_id": "stop_033_11",
+          "stop_order": 2,
+          "place_name": "Kodaikanal Solar Observatory",
+          "place_type": "museum",
+          "description": "Founded in 1899 by the Indian Institute of Astrophysics at Kodaikanal's highest point (2,343 m), famous for the 1909 discovery of the Evershed effect in sunspots.",
+          "latitude": 10.2319,
+          "longitude": 77.4646,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "45 minutes",
+          "travel_time_from_previous": "40 minutes (approx. 18 km return along Observatory Road)",
+          "travel_mode": "Taxi",
+          "suggested_activity": "Visit the Astronomy Museum to view historic solar spectrographs, sunspot models, and observatory instruments.",
+          "entry_fee": null,
+          "practical_notes": "Per Dindigul District Administration, open to visitors daily from April 1 to June 15 (10:00 AM–12:00 PM and 2:00 PM–4:00 PM) and on Fridays only (10:00 AM–12:00 PM) during the rest of the year; verify schedule before visiting."
+        },
+        {
+          "stop_id": "stop_033_12",
+          "stop_order": 3,
+          "place_name": "Silver Cascade Falls",
+          "place_type": "nature",
+          "description": "A 55-metre (180-foot) roadside waterfall on the Kodaikanal–Madurai Ghat Road formed by the overflowing waters of Kodaikanal Lake.",
+          "latitude": 10.2584,
+          "longitude": 77.5152,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "30 minutes",
+          "travel_time_from_previous": "25 minutes (approx. 11 km east toward the Ghat Road exit)",
+          "travel_mode": "Taxi",
+          "suggested_activity": "Stop at the roadside viewing bridge for photos and fresh hill fruits before descending the ghat road toward Kodai Road or Madurai.",
+          "entry_fee": 0,
+          "practical_notes": "Free roadside viewing; flow is strongest during and just after the monsoon (July–December). Watch for monkeys and slippery rocks near the pool."
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "image_id": "img_033_01",
+      "destination_id": "dest_033",
+      "destination_slug": "kodaikanal",
+      "image_type": "cover",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Kodaikanal-India.jpg",
+      "local_image_path": "assets/images/places/img_033_01.jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Kodaikanal-India.jpg",
+      "creator": "Geetha Grandhe",
+      "license": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution_required": true
+    },
+    {
+      "image_id": "img_033_02",
+      "destination_id": "dest_033",
+      "destination_slug": "kodaikanal",
+      "image_type": "attraction",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Kodaikanal_Wildlife_Sanctuary-_Pillar_Rocks-WUS05114.jpg",
+      "local_image_path": "assets/images/places/img_033_02.jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Kodaikanal_Wildlife_Sanctuary-_Pillar_Rocks-WUS05114.jpg",
+      "creator": "Rainer Halama",
+      "license": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution_required": true
+    },
+    {
+      "image_id": "img_033_03",
+      "destination_id": "dest_033",
+      "destination_slug": "kodaikanal",
+      "image_type": "attraction",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Pine_Forest_in_Kodaikanal.jpg",
+      "local_image_path": "assets/images/places/img_033_03.jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Pine_Forest_in_Kodaikanal.jpg",
+      "creator": "KARTY JazZ",
+      "license": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution_required": true
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "src_033_01",
+      "destination_id": "dest_033",
+      "destination_slug": "kodaikanal",
+      "source_title": "Kodaikanal | Dindigul District | India",
+      "source_url": "https://dindigul.nic.in/tourist-place/kodaikanal/",
+      "publisher": "District Administration Dindigul, Government of Tamil Nadu",
+      "source_type": "government",
+      "claims_supported": [
+        "Kodaikanal's location in the upper Palani Hills of the Western Ghats in Dindigul district",
+        "Kodaikanal Solar Observatory founding (1899), 20 cm refractor, and public visiting schedule (April 1–June 15 daily and Fridays rest of year)",
+        "Access hubs: Madurai Airport, Kodai Road Railway Station, and Vathalakundu ghat road"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_033_02",
+      "destination_id": "dest_033",
+      "destination_slug": "kodaikanal",
+      "source_title": "Kodaikanal - Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Kodaikanal",
+      "publisher": "Wikipedia",
+      "source_type": "research",
+      "claims_supported": [
+        "Verified coordinates of Kodaikanal (10.23°N, 77.48°E) and elevation (2,133–2,225 m)",
+        "1845 establishment as a summer hill station and 'Princess of Hill Stations' nickname",
+        "Key attractions including Kodaikanal Lake (1863), Coaker's Walk (1872), Bryant Park (1908), Pillar Rocks (122 m), Guna Caves, Pine Forest (1906), and Silver Cascade"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_033_03",
+      "destination_id": "dest_033",
+      "destination_slug": "kodaikanal",
+      "source_title": "TN ePass Portal",
+      "source_url": "https://tnepass.tn.gov.in/",
+      "publisher": "Government of Tamil Nadu",
+      "source_type": "government",
+      "claims_supported": [
+        "Mandatory Tamil Nadu e-Pass requirement for tourist vehicles entering Kodaikanal (Dindigul district)"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_033_04",
+      "destination_id": "dest_033",
+      "destination_slug": "kodaikanal",
+      "source_title": "How to get e-pass to visit Ooty and Kodaikanal?",
+      "source_url": "https://www.thehindu.com/news/national/tamil-nadu/how-to-get-e-pass-to-visit-nilgiris-and-kodaikanal-in-summer-2025/article69403600.ece",
+      "publisher": "The Hindu",
+      "source_type": "publication",
+      "claims_supported": [
+        "Madras High Court vehicle cap for Kodaikanal (4,000 vehicles on weekdays, 6,000 on weekends) and epass.tnega.org application process"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_033_05",
+      "destination_id": "dest_033",
+      "destination_slug": "kodaikanal",
+      "source_title": "Berijam Ecotourism – Kodaikanal Wildlife Sanctuary",
+      "source_url": "https://kodaikanalwildlifesanctuary.com/berijam-ecotourism/",
+      "publisher": "Tamil Nadu Forest Department (Kodaikanal Wildlife Sanctuary)",
+      "source_type": "official",
+      "claims_supported": [
+        "Berijam Lake permit rules: only locally registered Kodaikanal cars (₹200) and vans (₹300) permitted via DFO office pass, or Forest Department van safari from Moir Point at ₹250 per adult/child",
+        "Prohibition on boating and plastic bags at Berijam Lake and viewpoints en route (Silent Valley, Cap's Valley, Mathikettan Sholai)"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_033_06",
+      "destination_id": "dest_033",
+      "destination_slug": "kodaikanal",
+      "source_title": "Coaker's Walk | Kodaikanal - Tamil Nadu Tourism",
+      "source_url": "https://www.tamilnadutourism.tn.gov.in/destinations/coakers-walk",
+      "publisher": "Department of Tourism, Government of Tamil Nadu",
+      "source_type": "official",
+      "claims_supported": [
+        "Coaker's Walk operating hours (7:00 AM–7:00 PM) and official base entry/telescope/camera fee structure"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_033_07",
+      "destination_id": "dest_033",
+      "destination_slug": "kodaikanal",
+      "source_title": "Pillar Rocks - Tamil Nadu Tourism",
+      "source_url": "https://www.tamilnadutourism.tn.gov.in/destinations/pillar-rocks",
+      "publisher": "Department of Tourism, Government of Tamil Nadu",
+      "source_type": "official",
+      "claims_supported": [
+        "Pillar Rocks visiting hours (9:00 AM–4:00 PM) and safety guidance"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_033_08",
+      "destination_id": "dest_033",
+      "destination_slug": "kodaikanal",
+      "source_title": "Kodaikanal Lake - Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Kodaikanal_Lake",
+      "publisher": "Wikipedia",
+      "source_type": "research",
+      "claims_supported": [
+        "Verified coordinates of Kodaikanal Lake (10.2344°N, 77.4863°E), 24-hectare area, 4.4 km shore length, and 1863 creation by Sir Vere Henry Levinge"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_033_09",
+      "destination_id": "dest_033",
+      "destination_slug": "kodaikanal",
+      "source_title": "Kodaikanal Sightseeing Tariff",
+      "source_url": "https://kodaikingtravels.com/kodaikanal-sightseeing-tariff/",
+      "publisher": "Kodaiking Travels",
+      "source_type": "tourism",
+      "claims_supported": [
+        "Indicative local sightseeing cab tariffs in Kodaikanal (₹1,500–₹3,500/day depending on tour circuit and vehicle type)"
+      ],
+      "accessed_date": "2026-12-10"
+    }
+  ]
+}

@@ -1,25 +1,34 @@
-# TravelMate database baseline v3 — change log and security review
+# TravelMate database baseline v3.3 — change log and security review
 
-**Status: NO-GO for applying.** This is a static-review draft. No SQL was executed, no Supabase project was accessed or reset, and no application source was changed.
+**Status: NO-GO for applying.** Profile v1.0 is implemented locally, but SQL and database tests have not been executed. No Supabase project was accessed or reset.
 
 ## Scope and artifacts
 
-Reviewed the four top-level migrations, prior v2 compatibility/security audit, extracted manifest, and v2 README. The source project audit and application inventory are documented in [DATABASE_MIGRATION_COMPATIBILITY_AUDIT_V2.md](./DATABASE_MIGRATION_COMPATIBILITY_AUDIT_V2.md). The detailed v3 migration instructions and RPC contracts are in [supabase/README.md](../supabase/README.md).
+The five-migration baseline now includes the profile-photo and trip-statistics contract. Profile v1.0 application and SQL-test source changes were made locally; the profile SQL test was not run. The source project audit and application inventory are documented in [DATABASE_MIGRATION_COMPATIBILITY_AUDIT_V2.md](./DATABASE_MIGRATION_COMPATIBILITY_AUDIT_V2.md). The detailed v3 migration instructions and RPC contracts are in [supabase/README.md](../supabase/README.md).
 
 The bundle is a clean baseline only. It must not be applied alongside the deleted legacy migration files or treated as an in-place upgrade. Existing workspace deletions of the two legacy migration files predate this change; no remote Supabase migration history was inspected.
+
+## Profile Feature v1.0 implementation
+
+- The fresh baseline profile contract is `avatar_path`, `bio`, and `home_city`; legacy `avatar_url` synchronization was removed from the local fresh-schema migration and Auth profile repair.
+- Profile visibility is owner-only or shared through active requester/target memberships in planning, active, or completed trips, with requester `view_trip` permission. Archived trips, removed members, pending invitations, unrelated users, and anonymous users are excluded.
+- Migration 005 configures the private `profile-photos` bucket, exact versioned object-path policies, and authenticated `get_my_trip_stats()`. Existing five-minute signed URLs are not revocable before expiry; new URL creation is subject to current Storage RLS.
+- The app uses Expo image picker/manipulator/crypto dependencies, 512 × 512 square image processing, private Storage uploads, profile cache refresh on account identity changes, signed URL refresh, and profile/edit UI with the existing theme.
+- `supabase/tests/profile_feature.test.sql` covers database authorization, profile constraints/normalization, stats, and Storage configuration/policy presence. It has not been executed. Actual Storage API and device/camera behavior still require disposable integration/device testing.
+- The profile feature is locally integrated only. Other app-to-baseline gaps, including finance, membership/archive, shared places, and the missing `create_trip` RPC migration, remain out of scope.
 
 ## v2 findings mapped to v3 changes
 
 | Prior finding | Status | v3 correction and evidence |
 |---|---|---|
-| V2-C1 — `view_trip=false` still exposed trip data | Addressed in draft | `has_trip_permission` makes `view_trip` a prerequisite for non-owner trip permissions. Trip, roster, role/override, log, itinerary, place/link, expense, split, settlement, and trip-notification policies use the relevant permission rather than membership alone. `profiles_select_self_or_tripmate` also requires view access. `20261119000400_security_and_rpc.sql`. |
+| V2-C1 — `view_trip=false` still exposed trip data | Addressed in draft | `has_trip_permission` makes `view_trip` a prerequisite for non-owner trip permissions. Trip, roster, role/override, log, itinerary, place/link, expense, split, settlement, and trip-notification policies use the relevant permission rather than membership alone. Profile visibility also requires view access and excludes archived trips. `20261119000400_security_and_rpc.sql`. |
 | V2-C2 — archived trips remained mutable | Addressed in draft | `require_active_trip` serializes sensitive RPC and direct planning/place mutations on the trip row. Archive revokes pending invitations; permission and membership RPCs reject archived trips; place policies no longer allow an ownership shortcut to bypass archive checks. `guard_trip_content_mutation` covers direct itinerary/activity/place writes; finance write RPCs are archive-gated. |
 | V2-C3 — failed invitation attempts rolled back | Addressed in draft | `accept_trip_invitation` returns structured failure rows instead of raising for invalid/expired/email-mismatch credentials. Attempts are inserted under a per-profile lock and remain committed for returned failures. Rate-limited calls also return a status. This is per-authenticated-user throttling, not IP/device throttling. |
 | V2-H1 — attribution and linked-place ownership could be changed | Addressed in draft | Column-level grants omit immutable ownership/creator columns; row policies bind inserted ownership to `auth.uid()`. Trip-place changes use link/unlink RPCs; direct place deletion only covers unlinked personal places. Shared place updates require access to each linked trip. |
 | V2-H2 — expense description and notes were conflated | Addressed in draft | Create/edit expense RPCs accept `p_description` and `p_notes` independently and store them separately. |
 | V2-H3 — split method values did not reconcile | Addressed in draft | `calculate_expense_splits` validates active participants and duplicate IDs, then calculates custom/equal/percentage/shares amounts with deterministic cent allocation. Create and edit call the same helper. |
 | V2-H4 — settlements were not balance-checked | Partially addressed; product confirmation required | RPCs now derive net balances from active expenses and pending/settled settlements, enforce debtor-to-creditor direction and amount caps, serialize by trip, and prevent expense edits/voids that invalidate pending settlements. The selected net-balance and settlement semantics are an unconfirmed product assumption; do not approve finance for production until confirmed. |
-| V2-H5 — existing app called blocked finance/delete/profile paths | Not addressed in application | The source tree is intentionally unchanged. The frontend must be migrated before app testing; affected files are listed below. |
+| V2-H5 — existing app called blocked finance/delete/profile paths | Partially addressed in application | Profile repair and the profile UI/photo flow now use the local profile contract. Finance and archive/delete callers still require migration before full app testing. |
 | V2-H6 — creator-only trip filters blocked collaborators | Not addressed in application | `trips.user_id` remains creator attribution and RLS uses membership, but existing service filters need coordinated replacement. |
 | V2-H7 / V2-M1 — archived trips and voided expenses remained in normal lists/totals | Not addressed in application | The schema has `status` and archive/void states. Existing list and total queries still need explicit status handling. |
 | V2-M2 — categories were nullable and unconstrained | Addressed in draft | Finance table and create/edit RPCs restrict categories to `TRAVEL`, `FOOD`, `SIGHTSEEING`, `STAY`, `SHOPPING`, `TRANSPORT`, and `OTHER`. |
@@ -47,10 +56,9 @@ The bundle is a clean baseline only. It must not be applied alongside the delete
 
 ## Frontend files requiring coordinated changes
 
-No application source was modified. The compatibility audit identifies these call sites:
+The profile feature changed the profile service/context and profile screens. The compatibility audit identifies these remaining baseline call sites:
 
 - `src/services/tripService.ts`: membership-aware fetching/updating, archived filtering, status mapping, archive RPC instead of hard delete.
-- `src/services/authService.ts`: call `ensure_my_profile`, then fetch profile.
 - `src/services/expenseService.ts`: finance RPCs, separate title/description/notes, payer/split payload, date-only type, active/voided status.
 - `src/context/travel-context.tsx`: refresh trips/membership and reflect archive/void state.
 - `src/services/placeService.ts`: distinguish personal/shared place rows and use `link_personal_place_to_trip`, `unlink_place_from_trip`, and `unlink_legacy_trip_place` rather than deleting shared place rows.
@@ -74,7 +82,7 @@ No application source was modified. The compatibility audit identifies these cal
 ### CRITICAL
 
 - **V3-C1 — SQL runtime and RLS behavior are unverified.** No PostgreSQL parser/server or Supabase instance was used, by instruction. Static inspection cannot establish migration application success, function resolution, trigger ordering, or RLS behavior. Validate against a disposable Supabase project before any database application.
-- **V3-C2 — The application remains incompatible with the RPC-only finance/archive/profile contracts.** Existing direct expense CRUD, trip deletion, and profile-upsert repair will fail. Do not use the rebuilt schema with the current app until the listed services and screens are migrated.
+- **V3-C2 — The application remains incompatible with the RPC-only finance/archive contracts.** Existing direct expense CRUD and trip deletion still need migration. Profile v1.0 is implemented locally, but this does not make the rest of the app compatible with the rebuilt schema.
 
 ### HIGH
 
@@ -97,10 +105,10 @@ No application source was modified. The compatibility audit identifies these cal
 - Confirmed RLS enablement/revocation occurs in each migration before final policy/grant installation.
 - Confirmed finance and membership write grants are RPC-only in the final grants block.
 - Checked function definitions, fixed search paths, and grants statically; reran a lexical quote/comment/dollar-quote/parenthesis balance scan after the final migration edits, and it passed for all four SQL files. This is not SQL parsing.
-- `npx expo lint` and `npx tsc --noEmit` passed. These do not validate SQL or database behavior.
+- `npx expo lint` and `npx tsc --noEmit` are the application checks for this local implementation; they do not validate SQL or database behavior.
 - No SQL parser, PostgreSQL server, or Supabase CLI was available; no SQL or database tests were run.
 - `MANIFEST.json` byte counts and SHA-256 values were regenerated after the final SQL edits and compared to the four migration files.
 
 ## Final recommendation
 
-**NO-GO. Do not apply these migrations yet.** The v3 draft addresses the v2 blockers in its SQL design, but SQL execution is explicitly prohibited for this task, the balance model needs product approval, and the current application has not been migrated. After those gates are resolved, validate on a disposable project with the owner/admin/member/view-revoked/removed/unrelated/anonymous role matrix, direct-write denial tests, owner-invariant and archive race tests, invitation failure/rate-limit/rejoin tests, split rounding cases, balance reconciliation, and app integration tests.
+**NO-GO. Do not apply these migrations yet.** SQL execution is explicitly prohibited for this task, the balance model needs product approval, and the rest of the application has not been migrated to the baseline. After those gates are resolved, validate on a disposable project with the owner/admin/member/view-revoked/removed/unrelated/anonymous role matrix, direct-write denial tests, profile/Storage photo visibility and ownership tests, owner-invariant and archive race tests, invitation failure/rate-limit/rejoin tests, split rounding cases, balance reconciliation, and app integration tests.

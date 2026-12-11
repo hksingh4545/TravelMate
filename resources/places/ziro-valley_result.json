@@ -1,0 +1,377 @@
+{
+  "destination": {
+    "destination_id": "dest_046",
+    "destination_slug": "ziro-valley",
+    "destination_name": "Ziro Valley",
+    "state_or_ut": "Arunachal Pradesh",
+    "country": "India",
+    "region": "Northeast India",
+    "short_description": "A serene pine-rimmed plateau in Arunachal Pradesh's Lower Subansiri district, celebrated for the Apatani tribe's UNESCO-tentative wet-rice and fish-farming heritage, bamboo villages, and the Ziro Festival of Music.",
+    "description": "Situated at an elevation of roughly 1,688 metres in the Lower Subansiri district of Arunachal Pradesh, Ziro Valley is a lush highland plateau encircled by pine-covered hills and terraced paddy fields. Home to the indigenous Apatani people, the valley is recognized on India's Tentative List for UNESCO World Heritage Sites for its centuries-old, ecologically sustainable paddy-cum-pisciculture farming system, traditional bamboo and cane architecture, and animist Donyi-Polo traditions. Split between the historic administrative settlement of Old Ziro and the bustling commercial hub of Hapoli, the valley offers gentle cycling trails across traditional villages like Hong, Hija, and Hari, forest treks into Talley Valley Wildlife Sanctuary, hilltop viewpoints such as Kile Pakho, and vibrant cultural gatherings including Myoko in March, Dree in July, and the open-air Ziro Festival of Music in late September.",
+    "best_months": [
+      3,
+      4,
+      5,
+      9,
+      10,
+      11
+    ],
+    "recommended_days": 3,
+    "best_time_to_visit": "March to May (spring) and September to November (autumn) offer the best weather, mild daytime temperatures (15°C to 25°C), and clear valley views—spring brings blooming orchids and the Myoko festival, while late September hosts the Ziro Festival of Music amid golden ripening paddy fields. Winter (December to February) is crisp and sunny during the day but drops near freezing at night, while June to August sees heavy monsoon rain and highway landslide risks.",
+    "known_for": [
+      "Apatani tribe culture and UNESCO-tentative wet-rice and fish farming landscape",
+      "Traditional bamboo villages (Hong, Hija, Hari, and Bamin)",
+      "Ziro Festival of Music (held annually in late September)",
+      "Talley Valley Wildlife Sanctuary and Himalayan biodiversity",
+      "Pine groves, Kile Pakho ridge viewpoints, and Tarin Integrated Aqua Park"
+    ],
+    "travel_tips": [
+      "Obtain an Arunachal Pradesh Tourist eILP online at eilp.arunachal.gov.in before arrival (INR 300 for up to 3 days or INR 500 for 4–14 days for Indian citizens; foreign nationals require a Protected Area Permit through an approved tour operator).",
+      "Book homestays or campsites months in advance if visiting during the Ziro Festival of Music in late September, as valley accommodations sell out and rates surge.",
+      "Rent a bicycle (around INR 400/day) or gearless scooter (INR 400–600/day) in Hapoli or Old Ziro to explore the flat Apatani village lanes at a relaxed pace.",
+      "Carry sufficient cash from Hapoli market ATMs, as village homestays, local eateries, and forest checkposts often lack reliable digital payment connectivity.",
+      "Pack warm layers even in spring and autumn, and heavy woollens from November to February, as evening temperatures drop sharply after sunset."
+    ],
+    "latitude": 27.541667,
+    "longitude": 93.816111,
+    "coordinate_verified": true
+  },
+  "cost_estimate": {
+    "destination_id": "dest_046",
+    "destination_slug": "ziro-valley",
+    "currency": "INR",
+    "cost_basis": "Estimated per-person costs for a 3-day / 2-night stay in Ziro Valley based on 2 adults sharing a double room, excluding intercity travel from Guwahati, Itanagar, or Naharlagun. Local transport assumes bicycle/shared local rides (budget), rented scooter/shared cab (moderate), or dedicated local SUV with driver (premium). Official tariffs verified for 2026 include Arunachal Tourist eILP up to 3 days (INR 300 per Indian citizen), Talley Valley Wildlife Sanctuary entry (INR 50 per Indian adult) plus shared certified local forest guide (INR 1,500–2,500/day split between 2 travellers), and Seeh Lake entry (INR 70). Accommodation, meal, and local vehicle rental rates reflect 2026 booking benchmarks and double during the late-September Ziro Festival of Music.",
+    "traveller_count": 2,
+    "recommended_days": 3,
+    "budget": {
+      "accommodation": 1400,
+      "food": 1200,
+      "local_transport": 900,
+      "activities_and_entry_fees": 1250,
+      "miscellaneous": 450,
+      "total_per_person": 5200
+    },
+    "moderate": {
+      "accommodation": 2800,
+      "food": 2100,
+      "local_transport": 1800,
+      "activities_and_entry_fees": 1550,
+      "miscellaneous": 750,
+      "total_per_person": 9000
+    },
+    "premium": {
+      "accommodation": 5500,
+      "food": 3600,
+      "local_transport": 4500,
+      "activities_and_entry_fees": 2200,
+      "miscellaneous": 1200,
+      "total_per_person": 17000
+    }
+  },
+  "itinerary_template": {
+    "itinerary_id": "itin_046_3d",
+    "destination_id": "dest_046",
+    "destination_slug": "ziro-valley",
+    "template_name": "3-Day Ziro Valley Apatani Heritage, Highlands & Talley Sanctuary Immersion",
+    "duration_days": 3,
+    "overview": "A three-day cultural and nature itinerary exploring the Apatani tribal villages and terraced paddy-cum-fish fields of Old Ziro, scenic pine ridges and sacred shrines around Hapoli, and the temperate cloud forests of Talley Valley Wildlife Sanctuary.",
+    "route_summary": "Day 1: Hong Village -> Hari & Hija Villages -> Tarin Integrated Aqua Park & Fish Farm -> Hapoli Market. Day 2: Kile Pakho Ridge -> Meghna Cave Temple -> Shree Siddheshwar Nath Temple (Kardo) -> Seeh & Siikhe Lakes. Day 3: Talley Valley Wildlife Sanctuary Guided Forest Trek -> Ziro Puto (Old Ziro Viewpoint).",
+    "suitable_for": [
+      "Cultural and anthropological travellers",
+      "Nature lovers and birdwatchers",
+      "Slow travellers and cyclists",
+      "Music festival visitors and photographers"
+    ],
+    "difficulty_level": "Moderate"
+  },
+  "itinerary_days": [
+    {
+      "itinerary_day_id": "day_046_01",
+      "itinerary_id": "itin_046_3d",
+      "destination_id": "dest_046",
+      "destination_slug": "ziro-valley",
+      "day_number": 1,
+      "day_title": "Apatani Villages, Paddy-Fish Terraces & Tarin Aqua Park",
+      "day_description": "Immerse yourself in the living heritage of the Apatani tribe by cycling or driving through their historic bamboo settlements, witnessing their integrated rice-and-fish farming system, and sampling local cuisine in Hapoli.",
+      "stops": [
+        {
+          "stop_id": "stop_046_01",
+          "stop_order": 1,
+          "place_name": "Hong Village",
+          "place_type": "attraction",
+          "description": "One of the largest and best-preserved Apatani settlements in Ziro Valley, known for tightly clustered stilt bamboo houses, Babo ceremonial poles, and Lapang wooden community platforms.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1.5 hours",
+          "travel_time_from_previous": "0 mins (starting point from Ziro/Hapoli)",
+          "travel_mode": "Bicycle / Local Cab",
+          "suggested_activity": "Walk through the narrow village lanes with a local Apatani host to learn about traditional clan organization, bamboo joinery, and sustainable farming.",
+          "entry_fee": 0,
+          "practical_notes": "Always ask permission before photographing elders or entering private bamboo homes; hiring a local village guide costs roughly INR 500–800 per group."
+        },
+        {
+          "stop_id": "stop_046_02",
+          "stop_order": 2,
+          "place_name": "Hari & Hija Villages and Paddy-Cum-Fish Fields",
+          "place_type": "attraction",
+          "description": "Adjacent Apatani villages framed by expansive terraced wet-rice fields interconnected by earthen bunds and bamboo irrigation channels where common carp are reared alongside paddy.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1.5 hours",
+          "travel_time_from_previous": "10 minutes",
+          "travel_mode": "Bicycle / Local Cab",
+          "suggested_activity": "Cycle or walk along the bund trails dividing the terraced fields and observe the zero-machinery irrigation network.",
+          "entry_fee": 0,
+          "practical_notes": "Fields are vibrant emerald green from May to August and turn golden yellow in September–October prior to harvest."
+        },
+        {
+          "stop_id": "stop_046_03",
+          "stop_order": 3,
+          "place_name": "Tarin Integrated Aqua Park & High-Altitude Fish Farm",
+          "place_type": "attraction",
+          "description": "High-altitude aquaculture research centre and India's first Integrated Aqua Park featuring breeding ponds for mountain fish species, an aquarium museum, and seasonal lily ponds.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "15 minutes",
+          "travel_mode": "Bicycle / Local Cab",
+          "suggested_activity": "Tour the indoor aquarium galleries displaying over 100 indigenous and ornamental fish species and stroll beside the landscaped ponds.",
+          "entry_fee": null,
+          "practical_notes": "Open Tuesday to Sunday from 9:00 AM to 5:00 PM (closed on Mondays). Nominal entry fee applies at the gate."
+        },
+        {
+          "stop_id": "stop_046_04",
+          "stop_order": 4,
+          "place_name": "Hapoli Town Market",
+          "place_type": "market",
+          "description": "The commercial heart of Ziro Valley where Apatani villagers sell fresh organic produce, smoked meats, bamboo shoot pickles, handwoven textiles, and local rice beer (Apong).",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1.5 hours",
+          "travel_time_from_previous": "10 minutes",
+          "travel_mode": "Auto-rickshaw / Local Cab",
+          "suggested_activity": "Browse local produce stalls, pick up handwoven Apatani shawls, and enjoy a traditional dinner featuring bamboo-cooked dishes and Apong.",
+          "entry_fee": 0,
+          "practical_notes": "Best visited in the late afternoon before stalls wind down around 6:30–7:00 PM; use ATMs here to withdraw cash for the rest of your trip."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_046_02",
+      "itinerary_id": "itin_046_3d",
+      "destination_id": "dest_046",
+      "destination_slug": "ziro-valley",
+      "day_number": 2,
+      "day_title": "Kile Pakho Ridge, Sacred Caves & Highland Lakes",
+      "day_description": "Head up into the pine-clad ridges and forested hills surrounding the plateau to take in panoramic valley views, ancient shrines, and tranquil lakes.",
+      "stops": [
+        {
+          "stop_id": "stop_046_05",
+          "stop_order": 1,
+          "place_name": "Kile Pakho Ridge Viewpoint",
+          "place_type": "viewpoint",
+          "description": "Scenic mountain ridge located about 7 km from Old Ziro offering sweeping views of the Ziro plateau on one side and distant snow-dusted Himalayan peaks on the other.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "20 minutes",
+          "travel_mode": "Local Cab / Scooter",
+          "suggested_activity": "Arrive early morning for sunrise photography above the mist-covered paddy plateau and distant mountain ranges.",
+          "entry_fee": 0,
+          "practical_notes": "Clear morning skies between October and April give the best visibility; carry a windcheater as ridge breezes are chilly."
+        },
+        {
+          "stop_id": "stop_046_06",
+          "stop_order": 2,
+          "place_name": "Meghna Cave Temple",
+          "place_type": "temple",
+          "description": "Ancient hillside rock-shelter shrine dedicated to Lord Shiva, perched amidst dense forest and overlooking terraced slopes and river valleys below.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "20 minutes",
+          "travel_mode": "Local Cab / Scooter",
+          "suggested_activity": "Climb the stone steps to the cave sanctuary and enjoy panoramic views across the surrounding forested hills.",
+          "entry_fee": 0,
+          "practical_notes": "Requires climbing steep stone stairs; wear comfortable walking shoes with good traction."
+        },
+        {
+          "stop_id": "stop_046_07",
+          "stop_order": 3,
+          "place_name": "Shree Siddheshwar Nath Temple (Kardo Hills)",
+          "place_type": "temple",
+          "description": "Forest shrine in the Kardo area housing a massive naturally formed rock Shiva Lingam standing roughly 25 feet tall and 22 feet wide, discovered in 2004.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "25 minutes",
+          "travel_mode": "Local Cab / Scooter",
+          "suggested_activity": "Walk through the peaceful pine and bamboo forest path to view the towering natural rock formation and adjacent Parvati and Ganesha formations.",
+          "entry_fee": 0,
+          "practical_notes": "Located about 5–6 km from Hapoli; remove footwear before entering the main prayer platform."
+        },
+        {
+          "stop_id": "stop_046_08",
+          "stop_order": 4,
+          "place_name": "Seeh Lake & Siikhe Lake",
+          "place_type": "nature",
+          "description": "Tranquil artificial and natural highland lakes nestled amid pine groves and rolling hills near Biirii and Lempia, attracting migratory birds in autumn and winter.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1.5 hours",
+          "travel_time_from_previous": "15 minutes",
+          "travel_mode": "Local Cab / Scooter",
+          "suggested_activity": "Enjoy peaceful lakeside walks, birdwatching, and optional paddle boating during golden hour.",
+          "entry_fee": 70,
+          "practical_notes": "Seeh Lake entry is approximately INR 70 per person (boating extra); open roughly 7:00 AM to 6:00 PM."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_046_03",
+      "itinerary_id": "itin_046_3d",
+      "destination_id": "dest_046",
+      "destination_slug": "ziro-valley",
+      "day_number": 3,
+      "day_title": "Talley Valley Wildlife Sanctuary & Ziro Puto Sunset",
+      "day_description": "Venture into the pristine sub-tropical and temperate forests of Talley Valley Wildlife Sanctuary for a guided nature trek before concluding at Ziro Puto hillock.",
+      "stops": [
+        {
+          "stop_id": "stop_046_09",
+          "stop_order": 1,
+          "place_name": "Talley Valley Wildlife Sanctuary",
+          "place_type": "nature",
+          "description": "337 sq km biodiversity reserve located about 30 km northeast of Ziro, blanketed in silver fir, rhododendron, orchid, and giant Pleioblastus bamboo forests.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "4.5 hours",
+          "travel_time_from_previous": "1 hour 15 minutes",
+          "travel_mode": "4x4 / High-Ground-Clearance Local Cab",
+          "suggested_activity": "Embark on a guided half-day forest trail walk from the checkpost to spot rare Himalayan orchids, butterflies, and highland birds.",
+          "entry_fee": 50,
+          "practical_notes": "Daylight entry operates 6:00 AM to 4:30 PM. Entry fee is INR 50 for Indian nationals (INR 200 for foreign nationals), plus a mandatory certified local forest guide (INR 1,500–2,500 per day per group). Mobile signal is absent inside; carry packed lunch and water."
+        },
+        {
+          "stop_id": "stop_046_10",
+          "stop_order": 2,
+          "place_name": "Ziro Puto (Old Ziro Hillock)",
+          "place_type": "viewpoint",
+          "description": "Historic elevated knoll in Old Ziro where the first administrative centre of post-independence Ziro was established, offering 360-degree views across the valley floor.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "1 hour 10 minutes",
+          "travel_mode": "Local Cab",
+          "suggested_activity": "Watch the late-afternoon sun cast long shadows over the Apatani villages and checkered rice fields below.",
+          "entry_fee": 0,
+          "practical_notes": "Located right next to Old Ziro and the Ziro Festival of Music grounds (Pechi Putu); ideal final stop before returning to your homestay."
+        }
+      ]
+    }
+  ],
+  "images": [
+      {
+          "image_id": "img_046_01",
+          "destination_id": "dest_046",
+          "destination_slug": "ziro-valley",
+          "image_type": "destination",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Ziro_valley_of_Aruncahl_in_summer_season.jpg",
+          "local_image_path": "assets/images/places/img_046_01.jpg",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File:Ziro_valley_of_Aruncahl_in_summer_season.jpg",
+          "creator": "Arunachal2007",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "attribution_required": true
+      }
+  ],
+  "sources": [
+    {
+      "source_id": "src_046_01",
+      "destination_id": "dest_046",
+      "destination_slug": "ziro-valley",
+      "source_title": "Ziro | Arunachal Tourism",
+      "source_url": "https://arunachaltourism.com/ziro-3/",
+      "publisher": "Department of Tourism, Government of Arunachal Pradesh",
+      "source_type": "official",
+      "claims_supported": [
+        "Ziro plateau location in Lower Subansiri District, 167 km from Itanagar, Apatani tribe habitation, and paddy-cum-pisciculture terrace cultivation."
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_046_02",
+      "destination_id": "dest_046",
+      "destination_slug": "ziro-valley",
+      "source_title": "Ziro - Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Ziro",
+      "publisher": "Wikipedia",
+      "source_type": "research",
+      "claims_supported": [
+        "Ziro verified coordinates (27°32′30″N 93°48′58″E / 27.541667, 93.816111), elevation (1,688 m), Lower Subansiri district headquarters status, and UNESCO World Heritage Tentative List status for the Apatani cultural landscape."
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_046_03",
+      "destination_id": "dest_046",
+      "destination_slug": "ziro-valley",
+      "source_title": "Apply for Tourist eILP - ILP Arunachal Pradesh",
+      "source_url": "https://www.eilp.arunachal.gov.in/preTuristEIlpKYC",
+      "publisher": "Department of Information Technology and Communication, Government of Arunachal Pradesh",
+      "source_type": "government",
+      "claims_supported": [
+        "Mandatory Tourist eILP requirement for Indian citizens and official 2026 fee structure: INR 300 for stays up to 3 days and INR 500 for stays from 4 to 14 days."
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_046_04",
+      "destination_id": "dest_046",
+      "destination_slug": "ziro-valley",
+      "source_title": "Protected Area Permit | Arunachal Tourism",
+      "source_url": "https://arunachaltourism.com/protected-area-permit/",
+      "publisher": "Department of Tourism, Government of Arunachal Pradesh",
+      "source_type": "official",
+      "claims_supported": [
+        "Protected Area Permit (PAP) requirement for foreign nationals visiting Arunachal Pradesh via approved tour operators."
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_046_05",
+      "destination_id": "dest_046",
+      "destination_slug": "ziro-valley",
+      "source_title": "Best Time to Visit Ziro: Month-by-Month Guide",
+      "source_url": "https://www.raahzo.com/city/ziro/best-time-to-visit",
+      "publisher": "Raahzo Travel Guide",
+      "source_type": "publication",
+      "claims_supported": [
+        "Seasonal weather suitability across March–May (spring, Myoko festival) and September–November (Ziro Festival of Music, golden harvest, migratory birds), cold winter nights, and June–August monsoon landslide risks."
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_046_06",
+      "destination_id": "dest_046",
+      "destination_slug": "ziro-valley",
+      "source_title": "Talle Valley Wildlife Sanctuary Travel & Safari | Hidden Routes",
+      "source_url": "https://hiddenroutes.in/sanctuaries/talle-valley-wildlife-sanctuary",
+      "publisher": "Hidden Routes",
+      "source_type": "publication",
+      "claims_supported": [
+        "Talle Valley Wildlife Sanctuary 2026 daylight gate timings (06:00 AM – 04:30 PM), entry fees (INR 50 Indian nationals, INR 200 foreign nationals), and certified local spotter guide tariff (INR 1,500–2,500 per day)."
+      ],
+      "accessed_date": "2026-12-10"
+    }
+  ]
+}

@@ -1,0 +1,462 @@
+{
+  "destination": {
+    "destination_id": "dest_020",
+    "destination_slug": "mount-abu",
+    "destination_name": "Mount Abu",
+    "state_or_ut": "Rajasthan",
+    "country": "India",
+    "region": "West India",
+    "short_description": "Rajasthan's only hill station, set on a 1,220-metre granite plateau in the Aravalli Range of Sirohi district, famed for the intricately carved marble Dilwara Jain Temples, Nakki Lake, and Guru Shikhar.",
+    "description": "Perched on a lush rocky plateau at an elevation of 1,220 metres in southwestern Rajasthan's Sirohi district near the Gujarat border, Mount Abu serves as a cool highland retreat from the surrounding desert plains. Encircled by the 290-square-kilometre Mount Abu Wildlife Sanctuary, it combines extraordinary 11th- to 13th-century Solanki-era marble craftsmanship at the Dilwara Jain Temples with scenic viewpoints, historic shrines like Achaleshwar Mahadev and Adhar Devi, the central promenade around Nakki Lake, and Guru Shikhar—the highest peak of the Aravalli Range at 1,722 metres.",
+    "best_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "recommended_days": 3,
+    "best_time_to_visit": "October to March is the most comfortable window, offering crisp daytime weather (15°C–25°C) and chilly evenings ideal for sightseeing and viewpoints, though December–January nights can drop near freezing. April to June remains significantly cooler than the Rajasthan and Gujarat plains (20°C–33°C) and hosts the annual Summer Festival, making it popular for weekend getaways despite higher hotel rates. July to September brings refreshing monsoon greenery, waterfalls, and mist across the Aravalli hills, with occasional heavy showers.",
+    "known_for": [
+      "Dilwara Jain Temples with exquisite hand-carved white marble ceilings and pillars",
+      "Nakki Lake boating and lakeside promenade in the heart of town",
+      "Guru Shikhar (1,722 m), the highest peak of the Aravalli Range",
+      "Achalgarh Fort and Achaleshwar Mahadev Temple",
+      "Sunset Point, Honeymoon Point, and Toad Rock viewpoints",
+      "Mount Abu Wildlife Sanctuary and lush Aravalli plateau ecology"
+    ],
+    "travel_tips": [
+      "The nearest railway station is Abu Road (about 28–29 km down the ghat road, roughly 45–60 minutes by cab or RSRTC bus), while the nearest major airport is Maharana Pratap Airport in Udaipur (about 165–185 km away).",
+      "Plan Dilwara Jain Temples strictly between 12:00 PM and 5:00 PM/6:00 PM, as mornings (6:00 AM–12:00 PM) are reserved exclusively for Jain devotees.",
+      "Cameras, mobile phones, and leather items (belts, wallets, bags, shoes) are prohibited inside Dilwara Temples; use the paid cloakroom outside and wear modest clothing covering shoulders and knees.",
+      "Avoid open food waste outdoors and exercise caution after dark on wooded roads, as sloth bears and leopards from the surrounding Mount Abu Wildlife Sanctuary occasionally stray near town fringes.",
+      "Reach Sunset Point or Honeymoon Point 45–60 minutes before dusk, as vehicles stop at the barrier and the final stretch requires a 10–15 minute uphill walk."
+    ],
+    "latitude": 24.5925,
+    "longitude": 72.7083,
+    "coordinate_verified": true
+  },
+  "cost_estimate": {
+    "destination_id": "dest_020",
+    "destination_slug": "mount-abu",
+    "currency": "INR",
+    "cost_basis": "Estimated per-person costs in INR for a 3-day / 2-night trip to Mount Abu assuming 2 adults sharing a double room and splitting local sightseeing transport. Budget tier uses RTDC Non-AC/basic hotels (INR 1,200/night per room), casual vegetarian thalis/street food, and shared jeeps/walking. Moderate tier uses 3-star hotels or RTDC AC Superior rooms (INR 2,800/night per room), casual restaurants, and a shared private hatchback/sedan sightseeing cab (INR 2,200–2,500/day). Premium tier uses 4-star/heritage resorts (INR 9,500/night per room), resort dining, and a dedicated private SUV (INR 3,500/day). Estimates reflect standard/winter season (October–March) and exclude intercity travel to/from Abu Road or Udaipur; peak May–June summer weekends and Diwali/New Year tariffs can rise by 25%–50%.",
+    "traveller_count": 2,
+    "recommended_days": 3,
+    "budget": {
+      "accommodation": 1200,
+      "food": 1350,
+      "local_transport": 1000,
+      "activities_and_entry_fees": 250,
+      "miscellaneous": 300,
+      "total_per_person": 4100
+    },
+    "moderate": {
+      "accommodation": 2800,
+      "food": 2700,
+      "local_transport": 2400,
+      "activities_and_entry_fees": 550,
+      "miscellaneous": 550,
+      "total_per_person": 9000
+    },
+    "premium": {
+      "accommodation": 9500,
+      "food": 6000,
+      "local_transport": 4200,
+      "activities_and_entry_fees": 1000,
+      "miscellaneous": 1300,
+      "total_per_person": 22000
+    }
+  },
+  "itinerary_template": {
+    "itinerary_id": "itin_020_3d",
+    "destination_id": "dest_020",
+    "destination_slug": "mount-abu",
+    "template_name": "Classic Mount Abu Heritage, Peaks & Lakes 3-Day Getaway",
+    "duration_days": 3,
+    "overview": "A well-paced 3-day itinerary covering Mount Abu's lakeside town hub and sunset viewpoints on Day 1, the world-renowned Dilwara Jain Temples, Achalgarh Fort, and Aravalli summit at Guru Shikhar on Day 2, and rock-cut shrines and forest viewpoints before departure on Day 3.",
+    "route_summary": "Day 1: Mount Abu Arrival, Nakki Lake, Toad Rock & Sunset Point -> Day 2: Trevor's Tank, Dilwara Jain Temples, Achalgarh Fort & Guru Shikhar -> Day 3: Adhar Devi Temple, Peace Park & Honeymoon Point / Departure",
+    "suitable_for": [
+      "Families",
+      "Couples",
+      "Architecture and heritage lovers",
+      "Weekend travellers",
+      "Senior-friendly travellers"
+    ],
+    "difficulty_level": "Easy"
+  },
+  "itinerary_days": [
+    {
+      "itinerary_day_id": "day_020_01",
+      "itinerary_id": "itin_020_3d",
+      "destination_id": "dest_020",
+      "destination_slug": "mount-abu",
+      "day_number": 1,
+      "day_title": "Nakki Lake, Toad Rock & Sunset Point",
+      "day_description": "Arrive in Mount Abu via Abu Road, settle into your hotel, and spend the afternoon strolling around Nakki Lake, climbing Toad Rock, and watching dusk settle over the Aravalli hills from Sunset Point.",
+      "stops": [
+        {
+          "stop_id": "stop_020_01",
+          "stop_order": 1,
+          "place_name": "Nakki Lake & Promenade",
+          "place_type": "nature",
+          "description": "Scenic man-made freshwater lake in the center of Mount Abu surrounded by granite hills, gardens, and a lively lakeside walkway.",
+          "latitude": 24.5955,
+          "longitude": 72.7077,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour 30 minutes",
+          "travel_time_from_previous": "10 minutes from central hotels / bus stand",
+          "travel_mode": "Walk or local taxi",
+          "suggested_activity": "Take a 30-minute pedal boat or shikara ride on the lake and walk along the surrounding promenade.",
+          "entry_fee": 0,
+          "practical_notes": "Lake promenade entry is free; boating operates roughly 9:30 AM to 6:00 PM at around INR 50–300 per person depending on boat type."
+        },
+        {
+          "stop_id": "stop_020_02",
+          "stop_order": 2,
+          "place_name": "Toad Rock Viewpoint",
+          "place_type": "viewpoint",
+          "description": "Distinctive natural granite boulder shaped like a toad poised to leap into Nakki Lake, overlooking the town and surrounding hills.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "45 minutes",
+          "travel_time_from_previous": "10 minutes",
+          "travel_mode": "Walk via stone steps",
+          "suggested_activity": "Climb the stone staircase from the southern side of Nakki Lake for panoramic photographs of the lake basin.",
+          "entry_fee": 0,
+          "practical_notes": "Requires climbing roughly 200 uneven stone steps; wear grippy footwear."
+        },
+        {
+          "stop_id": "stop_020_03",
+          "stop_order": 3,
+          "place_name": "Sunset Point",
+          "place_type": "viewpoint",
+          "description": "Popular western cliffside viewpoint offering sweeping views of the Aravalli ranges and plains below as the sun sets.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour 15 minutes",
+          "travel_time_from_previous": "15 minutes",
+          "travel_mode": "Taxi plus 10–15 minute walk",
+          "suggested_activity": "Arrive 45 minutes before sunset to secure a clear vantage point and enjoy local roasted corn and tea.",
+          "entry_fee": 0,
+          "practical_notes": "Private vehicles stop at the designated parking zone; pony rides and hand-pulled carts are available for the final incline."
+        },
+        {
+          "stop_id": "stop_020_04",
+          "stop_order": 4,
+          "place_name": "Nakki Lake Market & Polo Ground Area",
+          "place_type": "market",
+          "description": "Mount Abu's main evening bazaar lined with Rajasthani and Gujarati eateries, ice-cream parlours, and handicraft stalls.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour 30 minutes",
+          "travel_time_from_previous": "15 minutes",
+          "travel_mode": "Taxi or walk",
+          "suggested_activity": "Browse Kota doria fabrics, marble souvenirs, and sandalwood crafts, followed by dinner.",
+          "entry_fee": 0,
+          "practical_notes": "Most market shops wind down by 9:30 PM–10:00 PM."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_020_02",
+      "itinerary_id": "itin_020_3d",
+      "destination_id": "dest_020",
+      "destination_slug": "mount-abu",
+      "day_number": 2,
+      "day_title": "Dilwara Temples, Achalgarh & Guru Shikhar",
+      "day_description": "Explore Mount Abu's wooded sanctuary pocket in the morning, visit the Dilwara Jain Temples right when tourist gates open at noon, and continue north to Achalgarh Fort and Guru Shikhar.",
+      "stops": [
+        {
+          "stop_id": "stop_020_05",
+          "stop_order": 1,
+          "place_name": "Trevor's Tank (Mount Abu Wildlife Sanctuary)",
+          "place_type": "nature",
+          "description": "Secluded forested reservoir built by a British engineer inside the Mount Abu Wildlife Sanctuary, known for birdlife and mugger crocodiles.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour 15 minutes",
+          "travel_time_from_previous": "20 minutes from central Mount Abu",
+          "travel_mode": "Private taxi",
+          "suggested_activity": "Walk quietly along the wooded embankment for birdwatching and spotting crocodiles basking near the water.",
+          "entry_fee": null,
+          "practical_notes": "Nominal forest department entry and vehicle fees apply at the sanctuary checkpost; visit in the morning for best wildlife and bird activity."
+        },
+        {
+          "stop_id": "stop_020_06",
+          "stop_order": 2,
+          "place_name": "Dilwara Jain Temples",
+          "place_type": "temple",
+          "description": "World-famous complex of five 11th- to 13th-century white marble Jain temples (including Vimal Vasahi and Luna Vasahi) celebrated for lace-like ceiling carvings.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour 45 minutes",
+          "travel_time_from_previous": "15 minutes",
+          "travel_mode": "Private taxi",
+          "suggested_activity": "Join a temple-guided walkthrough of the marble mandapas, domes, and sculpted pillars.",
+          "entry_fee": 0,
+          "practical_notes": "Open to non-Jain visitors only from 12:00 PM to 5:00 PM/6:00 PM (mornings are reserved for Jain worship). Entry is free; phones, cameras, and leather items must be stored in paid lockers (~INR 50)."
+        },
+        {
+          "stop_id": "stop_020_07",
+          "stop_order": 3,
+          "place_name": "Achalgarh Fort & Achaleshwar Mahadev Temple",
+          "place_type": "attraction",
+          "description": "Historic hilltop fortress rebuilt in the 15th century by Rana Kumbha alongside the ancient Achaleshwar Mahadev Shiva temple and Mandakini Kund.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour 15 minutes",
+          "travel_time_from_previous": "20 minutes",
+          "travel_mode": "Private taxi",
+          "suggested_activity": "Visit the brass Nandi statue and Shiva shrine at the base, then walk up to the ruined fort ramparts and Jain temples.",
+          "entry_fee": 0,
+          "practical_notes": "The climb to the upper fort ruins involves steep stone steps; carry water."
+        },
+        {
+          "stop_id": "stop_020_08",
+          "stop_order": 4,
+          "place_name": "Guru Shikhar",
+          "place_type": "viewpoint",
+          "description": "The highest peak of the Aravalli Range at 1,722 metres, crowned by the Temple of Guru Dattatreya and expansive 360-degree mountain vistas.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour 15 minutes",
+          "travel_time_from_previous": "25 minutes",
+          "travel_mode": "Private taxi plus 300-step climb",
+          "suggested_activity": "Ascend the steps to the Dattatreya shrine, ring the historic temple bell, and take in late-afternoon views across Rajasthan and Gujarat.",
+          "entry_fee": 0,
+          "practical_notes": "Noticeably cooler and windier than town; carry a light layer and allow 40–45 minutes for the return drive to Mount Abu."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_020_03",
+      "itinerary_id": "itin_020_3d",
+      "destination_id": "dest_020",
+      "destination_slug": "mount-abu",
+      "day_number": 3,
+      "day_title": "Adhar Devi Cave Temple, Peace Park & Departure",
+      "day_description": "Spend your final morning climbing to the rock-cut Adhar Devi shrine, relaxing at the landscaped Peace Park, and taking in valley views before descending to Abu Road.",
+      "stops": [
+        {
+          "stop_id": "stop_020_09",
+          "stop_order": 1,
+          "place_name": "Adhar Devi (Arbuda Devi) Temple",
+          "place_type": "temple",
+          "description": "Ancient cave shrine dedicated to Goddess Durga carved inside a natural granite cleft high above Mount Abu town.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour 15 minutes",
+          "travel_time_from_previous": "15 minutes from central Mount Abu",
+          "travel_mode": "Private taxi plus 365-step climb",
+          "suggested_activity": "Climb the shaded hillside staircase early in the morning and crouch through the low rock entrance into the sanctum.",
+          "entry_fee": 0,
+          "practical_notes": "Start by 8:00 AM before midday heat and crowds build on the narrow staircase."
+        },
+        {
+          "stop_id": "stop_020_10",
+          "stop_order": 2,
+          "place_name": "Peace Park (Brahma Kumaris)",
+          "place_type": "attraction",
+          "description": "Tranquil landscaped rock garden and meditation park nestled between Guru Shikhar and Achalgarh, featuring manicured lawns and quiet walking paths.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "20 minutes",
+          "travel_mode": "Private taxi",
+          "suggested_activity": "Stroll through the rock gardens, rose beds, and silent meditation huts.",
+          "entry_fee": 0,
+          "practical_notes": "Usually closes for a midday break around 12:00 PM–4:00 PM; maintain quiet decorum inside."
+        },
+        {
+          "stop_id": "stop_020_11",
+          "stop_order": 3,
+          "place_name": "Honeymoon Point (Anadra Point)",
+          "place_type": "viewpoint",
+          "description": "Scenic plateau overlook northwest of Nakki Lake offering wide views of the green valley and rocky escarpments.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "45 minutes",
+          "travel_time_from_previous": "20 minutes",
+          "travel_mode": "Private taxi",
+          "suggested_activity": "Enjoy a final panoramic look over the Aravalli hills before checking out and descending 45–60 minutes to Abu Road railway station.",
+          "entry_fee": 0,
+          "practical_notes": "Check out of your hotel before heading down the ghat road; allow extra buffer time during weekend traffic."
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "image_id": "img_020_01",
+      "destination_id": "dest_020",
+      "destination_slug": "mount-abu",
+      "image_type": "Cover",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Mount_Abu.jpg",
+      "local_image_path": "assets/images/places/img_020_01.jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Mount_Abu.jpg",
+      "creator": "Andreas Kleemann",
+      "license": "Creative Commons Attribution-ShareAlike 3.0 Germany",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "attribution_required": true
+    },
+    {
+      "image_id": "img_020_02",
+      "destination_id": "dest_020",
+      "destination_slug": "mount-abu",
+      "image_type": "attraction",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Dilwara_Prashvantha_Temple.jpg",
+      "local_image_path": "assets/images/places/img_020_02.jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Dilwara_Prashvantha_Temple.jpg",
+      "creator": "Pratyk321",
+      "license": "Creative Commons Attribution-Share Alike 4.0 International",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution_required": true
+    },
+    {
+      "image_id": "img_020_03",
+      "destination_id": "dest_020",
+      "destination_slug": "mount-abu",
+      "image_type": "attraction",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Jain_temple_Mt.Abu.jpg",
+      "local_image_path": "assets/images/places/img_020_03.jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Jain_temple_Mt.Abu.jpg",
+      "creator": "Ayush Jain",
+      "license": "Creative Commons Attribution-Share Alike 3.0 Unported",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "attribution_required": true
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "src_020_01",
+      "destination_id": "dest_020",
+      "destination_slug": "mount-abu",
+      "source_title": "Abu Raj - Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Abu_Raj",
+      "publisher": "Wikipedia",
+      "source_type": "research",
+      "claims_supported": [
+        "Coordinates (24.5925°N, 72.7083°E), elevation (1,220 m), and Sirohi district location",
+        "Major landmarks including Dilwara Temples, Nakki Lake, Toad Rock, Achalgarh Fort, Achaleshwar Mahadev Temple, Adhar Devi Temple, and Guru Shikhar (1,722 m)",
+        "Mount Abu Wildlife Sanctuary area (290 sq km) and sloth bear safety context"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_020_02",
+      "destination_id": "dest_020",
+      "destination_slug": "mount-abu",
+      "source_title": "Nagar Palika Mount Abu - Official Portal",
+      "source_url": "https://npmountabu.rajasthan.gov.in/",
+      "publisher": "Nagar Palika Mount Abu, Government of Rajasthan",
+      "source_type": "official",
+      "claims_supported": [
+        "Local municipal administration and Mount Abu attractions/trails context"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_020_03",
+      "destination_id": "dest_020",
+      "destination_slug": "mount-abu",
+      "source_title": "RTDC Hotel Shikhar Mount Abu Tariff Details",
+      "source_url": "https://rtdc.tourism.rajasthan.gov.in/Client/HotelDetails.aspx?HotelID=MountAbuShikhar",
+      "publisher": "Rajasthan Tourism Development Corporation Ltd. (RTDC)",
+      "source_type": "official",
+      "claims_supported": [
+        "Official RTDC room tariffs (Non-AC INR 1,200, AC INR 2,000, AC Superior INR 3,000, Cottage INR 5,000 double occupancy) and Diwali peak seasonal surcharge benchmarks"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_020_04",
+      "destination_id": "dest_020",
+      "destination_slug": "mount-abu",
+      "source_title": "Dilwara Jain Temples, Mount Abu: Timings & Rules",
+      "source_url": "https://shubhmangalyaatra.in/blog/dilwara-jain-temples-mount-abu-guide",
+      "publisher": "Shubh Mangal Yatra",
+      "source_type": "tourism",
+      "claims_supported": [
+        "Free entry to Dilwara Jain Temples, afternoon non-Jain tourist visiting hours starting at 12:00 PM, and strict prohibition on cameras, phones, and leather items"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_020_05",
+      "destination_id": "dest_020",
+      "destination_slug": "mount-abu",
+      "source_title": "Nakki Lake Mount Abu: Boating Time & Price, Timings, Entry Fee",
+      "source_url": "https://indiatouristdriver.com/nakki-lake-mount-abu.html",
+      "publisher": "India Tourist Driver",
+      "source_type": "tourism",
+      "claims_supported": [
+        "Free entry to Nakki Lake, 9:30 AM–6:00 PM boating hours, and INR 50–300 per person boating fee range"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_020_06",
+      "destination_id": "dest_020",
+      "destination_slug": "mount-abu",
+      "source_title": "Mount Abu Sightseeing Taxi Tour Package | Full Day Taxi",
+      "source_url": "https://maharanacabs.in/mount-abu-sightseeing-taxi-tour/",
+      "publisher": "Maharana Cabs",
+      "source_type": "transport",
+      "claims_supported": [
+        "Full-day Mount Abu local sightseeing cab rates (INR 2,200 hatchback, INR 2,500 sedan, INR 3,500 Innova SUV)"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_020_07",
+      "destination_id": "dest_020",
+      "destination_slug": "mount-abu",
+      "source_title": "File:Mount Abu.jpg - Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mount_Abu.jpg",
+      "publisher": "Wikimedia Commons",
+      "source_type": "research",
+      "claims_supported": [
+        "Verification of cover image creator (Andreas Kleemann) and CC BY-SA 3.0 Germany license"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_020_08",
+      "destination_id": "dest_020",
+      "destination_slug": "mount-abu",
+      "source_title": "File:Dilwara Prashvantha Temple.jpg - Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dilwara_Prashvantha_Temple.jpg",
+      "publisher": "Wikimedia Commons",
+      "source_type": "research",
+      "claims_supported": [
+        "Verification of Dilwara Parshvanatha Temple image creator (Pratyk321) and CC BY-SA 4.0 license"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_020_09",
+      "destination_id": "dest_020",
+      "destination_slug": "mount-abu",
+      "source_title": "File:Jain temple Mt.Abu.jpg - Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Jain_temple_Mt.Abu.jpg",
+      "publisher": "Wikimedia Commons",
+      "source_type": "research",
+      "claims_supported": [
+        "Verification of Dilwara Temples interior image creator (Ayush Jain) and CC BY-SA 3.0 Unported license"
+      ],
+      "accessed_date": "2026-12-10"
+    }
+  ]
+}

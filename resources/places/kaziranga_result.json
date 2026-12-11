@@ -1,0 +1,290 @@
+{
+  "destination": {
+    "destination_id": "dest_044",
+    "destination_slug": "kaziranga",
+    "destination_name": "Kaziranga National Park",
+    "state_or_ut": "Assam",
+    "country": "India",
+    "region": "Northeast India",
+    "short_description": "A UNESCO World Heritage wildlife sanctuary in Assam's Brahmaputra floodplains, world-famous for sheltering over two-thirds of the global population of Indian one-horned rhinoceroses.",
+    "description": "Spanning Golaghat, Nagaon, Sonitpur, and Biswanath districts along the southern bank of the Brahmaputra River in Assam, Kaziranga National Park is one of India's premier wildlife conservation success stories. Designated a UNESCO World Heritage Site in 1985 and a Tiger Reserve in 2006, its mosaic of tall elephant grass, marshlands, and tropical broadleaf forests supports the world's largest population of greater one-horned rhinoceroses alongside Bengal tigers, Asian elephants, wild water buffalo, and eastern swamp deer. Beyond wildlife safaris across its four tourism ranges—Kohora (Central), Bagori (Western), Agoratoli (Eastern), and Burapahar (Ghorakati)—visitors can explore the Kaziranga National Orchid and Biodiversity Park, nearby tea estates in Hathikuli, and riverside cultural centers.",
+    "best_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "recommended_days": 2,
+    "best_time_to_visit": "November to April is the official open season and best time to visit, featuring dry, pleasant weather (10°C to 26°C), receding floodwaters, and high wildlife visibility around perennial water bodies (beels). The park typically opens around October–November and closes from May to October due to annual Brahmaputra monsoon flooding.",
+    "known_for": [
+      "World's largest population of Indian one-horned rhinoceroses",
+      "UNESCO World Heritage Site and Kaziranga Tiger Reserve",
+      "Jeep safaris and early-morning elephant safaris across Kohora, Bagori, and Agoratoli ranges",
+      "Kaziranga National Orchid and Biodiversity Park",
+      "Tall elephant-grass floodplains, beels, and migratory winter birds",
+      "Organic tea gardens along NH-715 in Kohora and Hathikuli"
+    ],
+    "travel_tips": [
+      "The park is closed during the monsoon (typically May through October); verify exact range opening dates on the official Assam Forest / Sewa Setu portal before booking.",
+      "Reserve elephant safari slots in advance through the official Assam Sewa Setu portal or licensed lodge operators, as morning seats are strictly limited and require valid government photo ID.",
+      "Carry warm layers in December and January, when early-morning open-jeep and elephant safaris start around 5:30 AM in dense river mist.",
+      "Stay near Kohora (Central Range) for convenient access to both Bagori (Western) and Agoratoli (Eastern) gates along NH-715.",
+      "Maintain strict silence, avoid bright clothing, and never exit safari vehicles inside core park zones."
+    ],
+    "latitude": 26.666667,
+    "longitude": 93.35,
+    "coordinate_verified": true
+  },
+  "cost_estimate": {
+    "destination_id": "dest_044",
+    "destination_slug": "kaziranga",
+    "currency": "INR",
+    "cost_basis": "Estimated per-person costs in INR for a 2-day / 1-night wildlife trip based on 2 Indian adults sharing a double room in Kohora/Bokakhat and sharing private safari jeeps (6-seater gypsy divided by 2 travellers; shared per-seat pooling can reduce jeep costs further). Includes 2 jeep safaris (Kohora INR 2,200 + Bagori INR 2,300 hire plus INR 300 road toll + INR 100 welfare fee per jeep, and INR 100 entry + INR 50 seat fee per Indian adult), 1 elephant safari (INR 1,200 seat + INR 100 entry + INR 50 welfare fee per Indian adult), and Orchid Park entry (INR 100–200). Official forest tariffs reflect 2026–27 Assam Government rates; accommodation, meals, and local road transfers are estimated from 2026 regional rates. Foreign national entry and camera fees are higher.",
+    "traveller_count": 2,
+    "recommended_days": 2,
+    "budget": {
+      "accommodation": 900,
+      "food": 800,
+      "local_transport": 600,
+      "activities_and_entry_fees": 4400,
+      "miscellaneous": 400,
+      "total_per_person": 7100
+    },
+    "moderate": {
+      "accommodation": 2200,
+      "food": 1500,
+      "local_transport": 1200,
+      "activities_and_entry_fees": 4600,
+      "miscellaneous": 700,
+      "total_per_person": 10200
+    },
+    "premium": {
+      "accommodation": 6000,
+      "food": 3000,
+      "local_transport": 2400,
+      "activities_and_entry_fees": 5500,
+      "miscellaneous": 1100,
+      "total_per_person": 18000
+    }
+  },
+  "itinerary_template": {
+    "itinerary_id": "itin_044_2d",
+    "destination_id": "dest_044",
+    "destination_slug": "kaziranga",
+    "template_name": "2-Day Kaziranga Rhino Safari & Biodiversity Circuit",
+    "duration_days": 2,
+    "overview": "A classic two-day wildlife and cultural itinerary based out of Kohora, combining jeep safaris in the high-density Bagori and Kohora ranges, an early-morning elephant ride, the Kaziranga National Orchid and Biodiversity Park, and local tea garden stops.",
+    "route_summary": "Day 1: Kohora Base -> Bagori (Western Range) Morning Jeep Safari -> Hathikuli Organic Tea Estate -> Kaziranga National Orchid and Biodiversity Park. Day 2: Kohora (Central Range) Early Elephant Safari -> Kohora Morning Jeep Safari -> Agoratoli (Eastern Range) Afternoon Safari or Departure.",
+    "suitable_for": [
+      "Wildlife enthusiasts and birdwatchers",
+      "Nature photographers",
+      "Families with children",
+      "Northeast India circuit travellers from Guwahati or Jorhat"
+    ],
+    "difficulty_level": "Easy"
+  },
+  "itinerary_days": [
+    {
+      "itinerary_day_id": "day_044_01",
+      "itinerary_id": "itin_044_2d",
+      "destination_id": "dest_044",
+      "destination_slug": "kaziranga",
+      "day_number": 1,
+      "day_title": "Western Range Jeep Safari, Tea Estates & Orchid Biodiversity Park",
+      "day_description": "Begin with a morning jeep safari in Bagori (Western Range)—renowned for close-range one-horned rhino sightings around open beels—followed by a tea estate stop and an afternoon exploring Assam's native orchids and folk culture.",
+      "stops": [
+        {
+          "stop_id": "stop_044_01",
+          "stop_order": 1,
+          "place_name": "Bagori (Western Range) Safari Gate",
+          "place_type": "nature",
+          "description": "The Western Range of Kaziranga National Park, characterized by short grasslands and large wetlands (Donga and Rowmari beels) with high densities of one-horned rhinos and wild water buffalo.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "2.5 to 3 hours",
+          "travel_time_from_previous": "15 to 20 minutes from Kohora",
+          "travel_mode": "Open 4x4 Safari Jeep (Gypsy)",
+          "suggested_activity": "Take the morning jeep safari slot (7:30 AM – 10:00 AM) scanning wetland edges for rhinos, swamp deer, elephants, and waterfowl.",
+          "entry_fee": 100,
+          "practical_notes": "Indian entry fee is INR 100 per person plus INR 50 seat fee; jeep hire at Bagori is INR 2,300 plus INR 300 road toll and INR 100 welfare fee per vehicle (shared up to 6 guests). Foreign entry fee is INR 650 per person. Carry original photo ID."
+        },
+        {
+          "stop_id": "stop_044_02",
+          "stop_order": 2,
+          "place_name": "Hathikuli Tea Estate & Roadside Tea Outlets",
+          "place_type": "attraction",
+          "description": "Historic certified organic tea plantation flanking NH-715 between Bagori and Kohora, bordered by forested Karbi Anglong foothills.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "45 minutes",
+          "travel_time_from_previous": "15 minutes",
+          "travel_mode": "Private Cab / Auto-rickshaw",
+          "suggested_activity": "Walk along the scenic tea garden edge for photography and sample freshly brewed Assam orthodox and green teas at the estate outlet.",
+          "entry_fee": 0,
+          "practical_notes": "Do not enter restricted factory processing zones without prior permission; roadside tea boutiques along NH-715 are open to visitors."
+        },
+        {
+          "stop_id": "stop_044_03",
+          "stop_order": 3,
+          "place_name": "Kaziranga National Orchid and Biodiversity Park",
+          "place_type": "attraction",
+          "description": "Located at Durgapur village near Kohora, this conservation park showcases over 500 varieties of wild Northeast Indian orchids alongside a medicinal plant garden, rice museum, and live folk dance performances.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "2 hours",
+          "travel_time_from_previous": "15 minutes",
+          "travel_mode": "Private Cab / Auto-rickshaw",
+          "suggested_activity": "Tour the orchid greenhouse with an in-house guide, browse the indigenous seed and bamboo galleries, and watch traditional Bihu and tribal dance shows.",
+          "entry_fee": null,
+          "practical_notes": "Open daily roughly 8:00 AM to 8:00 PM; entry tickets are nominal (typically around INR 100–200 for Indian visitors, higher for foreign visitors) with optional extra charges for boating or battery carts."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_044_02",
+      "itinerary_id": "itin_044_2d",
+      "destination_id": "dest_044",
+      "destination_slug": "kaziranga",
+      "day_number": 2,
+      "day_title": "Central Range Elephant Safari, Kohora Jeep Trail & Eastern Range",
+      "day_description": "Experience Kaziranga's tall elephant grass at dawn from elephant back in the Central Range, followed by a mid-morning jeep circuit in Kohora and an afternoon birding and tiger-habitat drive in Agoratoli.",
+      "stops": [
+        {
+          "stop_id": "stop_044_04",
+          "stop_order": 1,
+          "place_name": "Kohora (Central Range) Elephant Safari Point",
+          "place_type": "activity",
+          "description": "The primary elephant safari zone at Mihimukh in the Central Range, allowing quiet passage through dense 10-foot elephant grass where jeeps cannot enter.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "10 minutes from Kohora lodges",
+          "travel_mode": "Park-arranged Transfer + Trained Elephant",
+          "suggested_activity": "Join the first morning shift (5:30 AM – 6:30 AM or 6:30 AM – 7:30 AM) to observe grazing rhinos and hog deer at close quarters in misty dawn light.",
+          "entry_fee": 1350,
+          "practical_notes": "Official Indian visitor total is INR 1,350 per person (INR 1,200 elephant seat + INR 100 entry + INR 50 welfare fee); foreign visitor total is INR 2,700 per person. Arrive 30 minutes prior to shift timing."
+        },
+        {
+          "stop_id": "stop_044_05",
+          "stop_order": 2,
+          "place_name": "Kohora (Central Range) Jeep Safari Circuit",
+          "place_type": "nature",
+          "description": "Kaziranga's flagship safari zone spanning tall grasslands, woodland corridors, and Kathpara/Daflang watchtowers frequented by rhinos, elephants, and swamp deer.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "2.5 hours",
+          "travel_time_from_previous": "5 minutes",
+          "travel_mode": "Open 4x4 Safari Jeep (Gypsy)",
+          "suggested_activity": "Drive the central circuit stopping at designated watchtowers overlooking open marshes and woodland clearings.",
+          "entry_fee": 100,
+          "practical_notes": "Indian entry fee is INR 100 per person plus INR 50 seat fee; jeep hire at Kohora is INR 2,200 plus INR 300 road toll and INR 100 welfare fee per vehicle. Follow the morning elephant ride with breakfast at Kohora before boarding."
+        },
+        {
+          "stop_id": "stop_044_06",
+          "stop_order": 3,
+          "place_name": "Agoratoli (Eastern Range) Safari Gate",
+          "place_type": "nature",
+          "description": "The easternmost tourism range bordering the Brahmaputra and Sohola Beel, prized for dense woodland, pelicans, Pallas's fish eagles, wild elephants, and tiger sightings.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "2.5 to 3 hours",
+          "travel_time_from_previous": "35 to 45 minutes via NH-715",
+          "travel_mode": "Private Cab + Open 4x4 Safari Jeep",
+          "suggested_activity": "Take the afternoon jeep safari (1:30 PM – 3:00 PM entry window) toward Sohola Beel for raptor and waterbird photography.",
+          "entry_fee": 100,
+          "practical_notes": "Indian entry fee is INR 100 per person plus INR 50 seat fee; jeep hire at Agoratoli is INR 2,700 plus INR 300 road toll and INR 100 welfare fee per vehicle. Afternoon entry closes around 3:00 PM so vehicles exit before dusk."
+        }
+      ]
+    }
+  ],
+  "images": [
+      {
+          "image_id": "img_044_01",
+          "destination_id": "dest_044",
+          "destination_slug": "kaziranga",
+          "image_type": "destination",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Indian_rhinoceros_in_Kaziranga_National_Park_March_2025_by_Tisha_Mukherjee_04.jpg",
+          "local_image_path": "assets/images/places/img_044_01.jpg",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File:Indian_rhinoceros_in_Kaziranga_National_Park_March_2025_by_Tisha_Mukherjee_04.jpg",
+          "creator": "Tisha Mukherjee",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "attribution_required": true
+      }
+  ],
+  "sources": [
+    {
+      "source_id": "src_044_01",
+      "destination_id": "dest_044",
+      "destination_slug": "kaziranga",
+      "source_title": "Kaziranga National Park - UNESCO World Heritage Centre",
+      "source_url": "https://whc.unesco.org/en/list/337/",
+      "publisher": "UNESCO World Heritage Centre",
+      "source_type": "official",
+      "claims_supported": [
+        "UNESCO World Heritage inscription (1985), Brahmaputra floodplain ecosystem, and world's largest population of greater one-horned rhinoceroses."
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_044_02",
+      "destination_id": "dest_044",
+      "destination_slug": "kaziranga",
+      "source_title": "Kaziranga National Park - Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Kaziranga_National_Park",
+      "publisher": "Wikipedia",
+      "source_type": "research",
+      "claims_supported": [
+        "Verified coordinates (26°40′N 93°21′E / 26.666667 N, 93.35 E), district spans (Golaghat, Nagaon, Sonitpur, Biswanath), Tiger Reserve designation (2006), climate, and monsoon closure period."
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_044_03",
+      "destination_id": "dest_044",
+      "destination_slug": "kaziranga",
+      "source_title": "Kaziranga Safari Cost 2026: Jeep & Elephant Fees",
+      "source_url": "https://www.tigersafarisinindia.com/kaziranga/safari-cost",
+      "publisher": "Tiger Safaris in India",
+      "source_type": "publication",
+      "claims_supported": [
+        "2026 official portal jeep hire tariffs by zone (Kohora INR 2,200, Bagori INR 2,300, Agoratoli INR 2,700, Burapahar INR 3,200), INR 300 road toll, INR 100 welfare fee, INR 100 Indian / INR 650 foreign entry fee, and INR 50 seat fee."
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_044_04",
+      "destination_id": "dest_044",
+      "destination_slug": "kaziranga",
+      "source_title": "Kaziranga Safari Rates & Rules 2026–27: CM Clarification",
+      "source_url": "https://www.nezotours.com/travel-updates/kaziranga-safari-rules-rates-update-2026-27",
+      "publisher": "Nezo Tours",
+      "source_type": "publication",
+      "claims_supported": [
+        "Confirmation that 2026–27 Kaziranga safari rates remain unchanged from the revised 2025–26 schedule."
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_044_05",
+      "destination_id": "dest_044",
+      "destination_slug": "kaziranga",
+      "source_title": "Kaziranga National Park Revises Elephant Safari Rates",
+      "source_url": "https://guwahatiplus.com/assam/kaziranga-national-park-revises-elephant-safari-rates-from-november-1",
+      "publisher": "Guwahati Plus",
+      "source_type": "publication",
+      "claims_supported": [
+        "Elephant safari tariff breakdown: INR 1,350 total per Indian visitor (INR 1,200 seat fee + INR 100 entry + INR 50 welfare fee) and INR 2,700 total per foreign visitor."
+      ],
+      "accessed_date": "2026-12-10"
+    }
+  ]
+}

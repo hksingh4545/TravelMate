@@ -30,6 +30,34 @@ returns boolean language sql stable security definer set search_path='' as $$
   when p_permission_key='manage_settlements' and not can_view_expenses then false
   else allowed end from decisions),false); $$;
 
+create or replace function public.can_view_profile_photo(p_owner_path text)
+returns boolean language plpgsql stable security definer set search_path='' as $$
+declare
+ v_requester uuid:=auth.uid();
+ v_owner uuid;
+begin
+ if v_requester is null or p_owner_path is null
+    or p_owner_path !~* '^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$' then
+  return false;
+ end if;
+
+ v_owner:=p_owner_path::uuid;
+ if not exists(select 1 from public.profiles p where p.id=v_owner) then return false; end if;
+ if v_owner=v_requester then return true; end if;
+
+ return exists(
+  select 1
+  from public.trip_members mine
+  join public.trip_members theirs on theirs.trip_id=mine.trip_id
+  join public.trips t on t.id=mine.trip_id
+  where mine.user_id=v_requester and mine.status='active'
+   and theirs.user_id=v_owner and theirs.status='active'
+   and t.status in ('planning','active','completed')
+   and public.has_trip_permission(t.id,'view_trip')
+ );
+end; $$;
+alter function public.can_view_profile_photo(text) owner to postgres;
+
 create or replace function public.can_manage_all_place_links(p_place_id uuid)
 returns boolean language sql stable security definer set search_path='' as $$
  select not exists(
@@ -56,7 +84,7 @@ alter table public.expense_settlements enable row level security;
 alter table public.notifications enable row level security;
 
 create policy profiles_select_self_or_tripmate on public.profiles for select to authenticated using(
- id=auth.uid() or exists(select 1 from public.trip_members mine join public.trip_members theirs on theirs.trip_id=mine.trip_id where mine.user_id=auth.uid() and mine.status='active' and theirs.user_id=profiles.id and theirs.status='active' and public.has_trip_permission(mine.trip_id,'view_trip')));
+ id=auth.uid() or public.can_view_profile_photo(id::text));
 create policy profiles_update_self on public.profiles for update to authenticated using(id=auth.uid()) with check(id=auth.uid());
 create policy private_profiles_select_self on public.private_profiles for select to authenticated using(user_id=auth.uid());
 create policy private_profiles_insert_self on public.private_profiles for insert to authenticated with check(user_id=auth.uid());
@@ -116,7 +144,7 @@ revoke all on public.profiles,public.private_profiles,public.trips,public.trip_m
  public.trip_invitations,public.invitation_attempts,public.trip_activity_logs,public.itinerary_days,public.activities,public.places,
  public.trip_places,public.expenses,public.expense_splits,public.expense_settlements,public.notifications from public,anon,authenticated;
 grant select on public.profiles to authenticated;
-grant update(full_name,avatar_url) on public.profiles to authenticated;
+grant update(full_name,avatar_path,bio,home_city) on public.profiles to authenticated;
 grant select on public.private_profiles to authenticated;
 grant insert(user_id,phone) on public.private_profiles to authenticated;
 grant update(phone) on public.private_profiles to authenticated;
@@ -243,14 +271,24 @@ begin
  update public.places set trip_id=null where id=p_place_id;
 end; $$;
 
-create or replace function public.ensure_my_profile(p_full_name text default null,p_avatar_url text default null)
+create or replace function public.ensure_my_profile(p_full_name text default null)
 returns void language plpgsql security definer set search_path='' as $$
+declare v_full_name text;
 begin
  if auth.uid() is null then raise exception 'Authentication required'; end if;
- insert into public.profiles(id,full_name,avatar_url) values(auth.uid(),nullif(trim(p_full_name),''),nullif(p_avatar_url,''))
- on conflict(id) do update set
-  full_name=coalesce(nullif(trim(public.profiles.full_name),''),excluded.full_name),
-  avatar_url=coalesce(nullif(public.profiles.avatar_url,''),excluded.avatar_url);
+ v_full_name:=nullif(btrim(p_full_name),'');
+ if v_full_name is null then
+  if not exists(
+   select 1 from public.profiles
+   where id=auth.uid() and nullif(btrim(full_name),'') is not null
+  ) then
+   raise exception 'Full name is required';
+  end if;
+ else
+  insert into public.profiles(id,full_name) values(auth.uid(),v_full_name)
+  on conflict(id) do update set
+   full_name=coalesce(nullif(btrim(public.profiles.full_name),''),excluded.full_name);
+ end if;
 end; $$;
 
 -- Archive instead of deleting. Related data and audit/financial history remain intact.
@@ -867,17 +905,17 @@ create trigger trip_places_audit after insert or update or delete on public.trip
 for each row execute function public.audit_trip_row_change();
 
 -- Internal helpers are not callable by clients. Public RPCs are explicitly granted below.
-revoke all on function public.set_updated_at(),public.handle_new_auth_user(),public.prepare_trip_insert(),public.bootstrap_trip_owner(),
+revoke all on function public.set_updated_at(),public.normalize_profile_fields(),public.handle_new_auth_user(),public.prepare_trip_insert(),public.bootstrap_trip_owner(),
  public.assert_trip_owner_invariant(),public.prepare_activity_insert(),public.prevent_activity_log_mutation(),
  public.sync_notification_read_state(),public.require_active_trip(uuid),public.guard_trip_content_mutation(),
  public.calculate_expense_splits(uuid,numeric,text,jsonb),public.get_trip_user_balance(uuid,uuid),
  public.assert_pending_settlements_valid(uuid),public.guard_trip_immutable_fields(),public.audit_trip_row_change()
  from public,anon,authenticated;
-revoke all on function public.is_trip_member(uuid),public.is_trip_owner(uuid),public.has_trip_permission(uuid,text),
+revoke all on function public.is_trip_member(uuid),public.is_trip_owner(uuid),public.has_trip_permission(uuid,text),public.can_view_profile_photo(text),
  public.can_manage_all_place_links(uuid)
  from public,anon,authenticated;
-grant execute on function public.has_trip_permission(uuid,text),public.can_manage_all_place_links(uuid) to authenticated;
-revoke all on function public.ensure_my_profile(text,text),public.link_personal_place_to_trip(uuid,uuid,text),public.unlink_place_from_trip(uuid),
+grant execute on function public.has_trip_permission(uuid,text),public.can_view_profile_photo(text),public.can_manage_all_place_links(uuid) to authenticated;
+revoke all on function public.ensure_my_profile(text),public.link_personal_place_to_trip(uuid,uuid,text),public.unlink_place_from_trip(uuid),
  public.unlink_legacy_trip_place(uuid),
  public.archive_trip(uuid),public.update_member_permission(uuid,text,boolean,boolean),public.update_trip_role_default(uuid,text,text,boolean),
  public.transfer_trip_ownership(uuid,uuid),public.create_trip_invitation(uuid,text,text,integer),public.accept_trip_invitation(text),
@@ -886,7 +924,7 @@ revoke all on function public.ensure_my_profile(text,text),public.link_personal_
  public.edit_expense(uuid,text,text,numeric,text,uuid,text,date,text,text,jsonb),public.void_expense(uuid,text),
  public.create_expense_settlement(uuid,uuid,uuid,numeric,text),public.settle_expense_settlement(uuid),
  public.cancel_expense_settlement(uuid,text) from public,anon,authenticated;
-grant execute on function public.ensure_my_profile(text,text),public.link_personal_place_to_trip(uuid,uuid,text),public.unlink_place_from_trip(uuid),
+grant execute on function public.ensure_my_profile(text),public.link_personal_place_to_trip(uuid,uuid,text),public.unlink_place_from_trip(uuid),
  public.unlink_legacy_trip_place(uuid),
  public.archive_trip(uuid),public.update_member_permission(uuid,text,boolean,boolean),public.update_trip_role_default(uuid,text,text,boolean),
  public.transfer_trip_ownership(uuid,uuid),public.create_trip_invitation(uuid,text,text,integer),public.accept_trip_invitation(text),

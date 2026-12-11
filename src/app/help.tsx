@@ -1,84 +1,217 @@
-import { router } from 'expo-router';
-import { useState } from 'react';
-import { Alert, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { router } from "expo-router";
+import { SymbolView } from "expo-symbols";
+import { useMemo, useState } from "react";
+import { Pressable, StyleSheet, Text, View } from "react-native";
+import { useSafeAreaInsets } from "react-native-safe-area-context";
 
-import { PrimaryButton } from '@/components/travel-ui';
+import {
+  Card,
+  PrimaryButton,
+  Screen,
+  SectionHeading,
+} from "@/components/ui/design-system";
+import { BottomTabInset, Radii, Spacing, Typography } from "@/constants/theme";
+import { useTheme } from "@/hooks/use-theme";
+
+type Theme = ReturnType<typeof useTheme>;
 
 const faqItems = [
-  { question: 'How do I update a trip?', answer: 'Open Trips, select a trip, and choose Edit to update the destination, dates, or travelers.' },
-  { question: 'Can I remove a trip?', answer: 'Yes. Visit Trip Details and confirm the delete action to remove the trip and its linked itinerary, places, and expenses.' },
-  { question: 'How do I track my budget?', answer: 'Use the Budget tab to review your spending, category totals, and remaining balance for the selected trip.' },
+  {
+    question: "How do I update a trip?",
+    answer:
+      "Open Trips, select a trip, and choose Edit to update the destination, dates, or travelers.",
+  },
+  {
+    question: "Can I remove a trip?",
+    answer:
+      "Open the trip to see its available management actions. Shared-trip permissions determine which actions are available.",
+  },
+  {
+    question: "How do I track my budget?",
+    answer:
+      "Use the Budget tab to review your spending, category totals, and remaining balance for the selected trip.",
+  },
+  {
+    question: "How do I invite someone to a trip?",
+    answer:
+      "Open a trip, expand the traveler panel, and use the invitation control if you have permission to invite members.",
+  },
 ];
 
-export default function HelpScreen() {
-  const [openIndex, setOpenIndex] = useState<number | null>(0);
-
-  return (
-    <View style={styles.screen}>
-      <ScrollView contentContainerStyle={styles.content}>
-        <View style={styles.headerRow}>
-          <Pressable onPress={() => router.back()} style={styles.backButton}>
-            <Text style={styles.backText}>←</Text>
-          </Pressable>
-          <Text style={styles.title}>Help & Support</Text>
-        </View>
-
-        {faqItems.map((item, index) => (
-          <View key={item.question} style={styles.faqCard}>
-            <Pressable style={styles.faqHeader} onPress={() => setOpenIndex(openIndex === index ? null : index)}>
-              <Text style={styles.faqQuestion}>{item.question}</Text>
-              <Text style={styles.chevron}>{openIndex === index ? '−' : '+'}</Text>
-            </Pressable>
-            {openIndex === index ? <Text style={styles.faqAnswer}>{item.answer}</Text> : null}
-          </View>
-        ))}
-
-        <Text style={styles.contactLabel}>Contact support</Text>
-        <PrimaryButton
-          title="Contact Support"
-          onPress={() => Alert.alert('Support', 'Support ticket created successfully.')}
-          style={styles.button}
-        />
-        <PrimaryButton
-          title="Email Support"
-          onPress={() => Alert.alert('Email Support', 'Support email: support@travelmate.app')}
-          style={styles.button}
-        />
-      </ScrollView>
-    </View>
-  );
+function createStyles(theme: Theme) {
+  return StyleSheet.create({
+    scroll: {
+      flex: 1,
+    },
+    header: {
+      alignItems: "center",
+      alignSelf: "stretch",
+      backgroundColor: theme.header,
+      borderBottomLeftRadius: Radii.hero,
+      borderBottomRightRadius: Radii.hero,
+      flexDirection: "row",
+      marginHorizontal: -Spacing.medium,
+      marginTop: -Spacing.medium,
+      minHeight: 72,
+      paddingBottom: Spacing.two,
+      paddingHorizontal: Spacing.three,
+    },
+    headerBack: {
+      alignItems: "center",
+      height: 44,
+      justifyContent: "center",
+      width: 44,
+    },
+    headerTitle: {
+      ...Typography.title,
+      color: theme.onImage,
+      flex: 1,
+      fontSize: 20,
+      textAlign: "center",
+    },
+    headerSpacer: {
+      width: 44,
+    },
+    content: {
+      alignSelf: "center",
+      gap: Spacing.three,
+      maxWidth: 760,
+      padding: Spacing.medium,
+      paddingBottom: BottomTabInset + Spacing.five,
+      width: "100%",
+    },
+    card: {
+      gap: Spacing.three,
+      padding: Spacing.three,
+    },
+    questionRow: {
+      alignItems: "center",
+      flexDirection: "row",
+      gap: Spacing.two,
+      justifyContent: "space-between",
+      minHeight: 44,
+    },
+    question: {
+      ...Typography.label,
+      color: theme.text,
+      flex: 1,
+    },
+    toggle: {
+      alignItems: "center",
+      justifyContent: "center",
+      minHeight: 44,
+      minWidth: 44,
+    },
+    answer: {
+      ...Typography.body,
+      color: theme.textSecondary,
+      lineHeight: 23,
+    },
+    divider: {
+      borderBottomColor: theme.divider,
+      borderBottomWidth: StyleSheet.hairlineWidth,
+    },
+    contactCopy: {
+      ...Typography.bodySmall,
+      color: theme.textSecondary,
+    },
+  });
 }
 
-const styles = StyleSheet.create({
-  screen: {
-    flex: 1,
-    backgroundColor: '#F8FAFC',
-  },
-  content: {
-    padding: 20,
-    paddingBottom: 40,
-  },
-  headerRow: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    marginBottom: 16,
-  },
-  backButton: {
-    width: 40,
-    height: 40,
-    borderRadius: 20,
-    backgroundColor: '#EAF2FF',
-    justifyContent: 'center',
-    alignItems: 'center',
-    marginRight: 12,
-  },
-  backText: { fontSize: 24, color: '#155EEF', fontWeight: '700' },
-  title: { fontSize: 24, fontWeight: '700', color: '#101828' },
-  faqCard: { backgroundColor: '#fff', borderRadius: 14, borderWidth: 1, borderColor: '#E5E7EB', padding: 14, marginTop: 12 },
-  faqHeader: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' },
-  faqQuestion: { fontWeight: '700', color: '#101828', flex: 1 },
-  chevron: { fontSize: 20, color: '#155EEF' },
-  faqAnswer: { marginTop: 10, color: '#475467', lineHeight: 20 },
-  contactLabel: { marginTop: 20, fontSize: 18, fontWeight: '700', color: '#101828' },
-  button: { marginTop: 12 },
-});
+export default function HelpScreen() {
+  const insets = useSafeAreaInsets();
+  const [openIndex, setOpenIndex] = useState<number | null>(0);
+  const theme = useTheme();
+  const styles = useMemo(() => createStyles(theme), [theme]);
+
+  return (
+    <Screen
+      scroll
+      contentContainerStyle={styles.content}
+      scrollViewProps={{
+        showsVerticalScrollIndicator: false,
+        style: styles.scroll,
+      }}
+    >
+      <View style={[styles.header, { paddingTop: insets.top + Spacing.two }]}>
+        <Pressable
+          accessibilityLabel="Go back"
+          accessibilityRole="button"
+          onPress={() => router.back()}
+          style={styles.headerBack}
+        >
+          <SymbolView
+            name={{
+              ios: "arrow.left",
+              android: "arrow_back",
+              web: "arrow_back",
+            }}
+            size={21}
+            tintColor={theme.onImage}
+          />
+        </Pressable>
+        <Text accessibilityRole="header" style={styles.headerTitle}>
+          Help &amp; Support
+        </Text>
+        <View style={styles.headerSpacer} />
+      </View>
+
+      <Card style={styles.card}>
+        <SectionHeading title="Frequently asked" />
+        {faqItems.map((item, index) => {
+          const isOpen = openIndex === index;
+          return (
+            <View key={item.question}>
+              {index > 0 ? <View style={styles.divider} /> : null}
+              <Pressable
+                accessibilityRole="button"
+                accessibilityState={{ expanded: isOpen }}
+                onPress={() => setOpenIndex(isOpen ? null : index)}
+                style={({ pressed }) => [
+                  styles.questionRow,
+                  pressed && { opacity: 0.72 },
+                ]}
+              >
+                <Text style={styles.question}>{item.question}</Text>
+                <View accessibilityElementsHidden style={styles.toggle}>
+                  <SymbolView
+                    name={
+                      isOpen
+                        ? {
+                            ios: "chevron.up",
+                            android: "expand_less",
+                            web: "expand_less",
+                          }
+                        : {
+                            ios: "chevron.down",
+                            android: "expand_more",
+                            web: "expand_more",
+                          }
+                    }
+                    size={18}
+                    tintColor={theme.primary}
+                  />
+                </View>
+              </Pressable>
+              {isOpen ? <Text style={styles.answer}>{item.answer}</Text> : null}
+            </View>
+          );
+        })}
+      </Card>
+
+      <Card style={styles.card}>
+        <SectionHeading
+          title="Contact support"
+          subtitle="We’re here to help with your next trip."
+        />
+        <Text style={styles.contactCopy}>
+          Share a question or suggestion through the feedback form.
+        </Text>
+        <PrimaryButton
+          title="Send Feedback"
+          onPress={() => router.push("/feedback" as any)}
+        />
+      </Card>
+    </Screen>
+  );
+}

@@ -1,4 +1,5 @@
 export type TripStatus = 'UPCOMING' | 'ONGOING' | 'PAST';
+export type TripRole = 'owner' | 'admin' | 'member';
 
 export type User = {
   id: string;
@@ -15,10 +16,13 @@ export type Trip = {
   startDate: string;
   endDate: string;
   travelers: number;
+  memberCount?: number;
   estimatedBudget: number;
-  currency: 'INR';
+  currency: string;
+  coverImageUrl?: string | null;
   description: string;
   status: TripStatus;
+  membershipRole?: TripRole;
 };
 
 export type ItineraryItem = {
@@ -44,20 +48,6 @@ export type ExpenseItem = {
   category: 'Travel' | 'Food' | 'Sightseeing' | 'Stay' | 'Shopping' | 'Other';
   description: string;
   amount: number;
-};
-
-export type Destination = {
-  id: string;
-  name: string;
-  location: string;
-  description: string;
-  image: string;
-  rating: number;
-  reviews: number;
-  pricePerPerson: number;
-  duration: string;
-  category: string;
-  included: string[];
 };
 
 export type NotificationItem = {
@@ -121,50 +111,6 @@ export const defaultExpenses: ExpenseItem[] = [
   { id: 'EXP003', tripId: 'TRIP001', category: 'Sightseeing', description: 'Entry tickets', amount: 2000 },
 ];
 
-export const destinations: Destination[] = [
-  {
-    id: 'DEST001',
-    name: 'Goa',
-    location: 'India',
-    description: 'Coastal escapes with beaches and nightlife.',
-    image: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80',
-    rating: 4.8,
-    reviews: 1280,
-    pricePerPerson: 2400,
-    duration: '4 days / 3 nights',
-    category: 'Beaches',
-    included: ['Beach resort stay', 'Local transfers', 'Sightseeing guide'],
-  },
-  {
-    id: 'DEST002',
-    name: 'Bali',
-    location: 'Indonesia',
-    description: 'Temple gardens and tropical serenity.',
-    image: 'https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=1200&q=80',
-    rating: 4.9,
-    reviews: 980,
-    pricePerPerson: 3100,
-    duration: '5 days / 4 nights',
-    category: 'Nature',
-    included: ['Villa stay', 'Airport pickup', 'Adventure tour'],
-  },
-  {
-    id: 'DEST003',
-    name: 'Paris',
-    location: 'France',
-    description: 'Historic streets and romantic views.',
-    image: 'https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=1200&q=80',
-    rating: 4.7,
-    reviews: 1120,
-    pricePerPerson: 4200,
-    duration: '6 days / 5 nights',
-    category: 'Culture',
-    included: ['City tour', 'Hotel stay', 'Museum pass'],
-  },
-];
-
-export const getDestinationById = (id: string) => destinations.find((item) => item.id === id) ?? destinations[0];
-
 export const defaultNotifications: NotificationItem[] = [
   {
     id: 'NOT001',
@@ -179,15 +125,17 @@ export const defaultNotifications: NotificationItem[] = [
 export const formatCurrency = (value: number, currency = 'INR') =>
   new Intl.NumberFormat('en-IN', { style: 'currency', currency, maximumFractionDigits: 0 }).format(value);
 
+export const formatExpenseCurrency = (value: number, currency = 'INR') =>
+  new Intl.NumberFormat('en-IN', {
+    style: 'currency',
+    currency,
+    minimumFractionDigits: 2,
+    maximumFractionDigits: 2,
+  }).format(value);
+
 export const formatPrice = (value: number) => formatCurrency(value, 'INR');
 
 export const formatDate = (dateString: string) =>
   new Intl.DateTimeFormat('en-IN', { day: '2-digit', month: 'short', year: 'numeric' }).format(new Date(dateString));
 
 export const formatDateRange = (startDate: string, endDate: string) => `${formatDate(startDate)} - ${formatDate(endDate)}`;
-
-export const getStatusColor = (status: TripStatus) => {
-  if (status === 'UPCOMING') return '#155EEF';
-  if (status === 'ONGOING') return '#12B76A';
-  return '#667085';
-};

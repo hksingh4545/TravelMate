@@ -1,0 +1,428 @@
+{
+  "destination": {
+    "destination_id": "dest_019",
+    "destination_slug": "jodhpur",
+    "destination_name": "Jodhpur",
+    "state_or_ut": "Rajasthan",
+    "country": "India",
+    "region": "West India",
+    "short_description": "Rajasthan's iconic 'Blue City' and 'Sun City' on the edge of the Thar Desert, crowned by the towering 15th-century Mehrangarh Fort and surrounded by royal cenotaphs, Art Deco palaces, stepwells, and bustling spice markets.",
+    "description": "Founded in 1459 by Rao Jodha as the historic capital of the Kingdom of Marwar, Jodhpur sits along the eastern fringe of the Thar Desert and is famous for its indigo-washed old city houses, dramatic sandstone fortifications, and year-round sunshine. Dominated by Mehrangarh Fort—perched 120 metres above the skyline—the city blends Rajput royal heritage at Jaswant Thada, Umaid Bhawan Palace, and Mandore Garden with ecological restoration at Rao Jodha Desert Rock Park and living street culture around Ghanta Ghar (Clock Tower) and Sardar Market.",
+    "best_months": [
+      1,
+      2,
+      3,
+      10,
+      11,
+      12
+    ],
+    "recommended_days": 3,
+    "best_time_to_visit": "October to March offers the most comfortable sightseeing weather, with daytime highs around 22°C–30°C and cool desert evenings (8°C–15°C), making fort climbs, old-city heritage walks, and outdoor gardens enjoyable. April to June brings intense desert heat frequently exceeding 38°C–42°C, while July to September sees brief monsoon showers and higher humidity.",
+    "known_for": [
+      "Mehrangarh Fort and its royal museum galleries",
+      "Indigo-painted old-city lanes around Navchowkiya and Brahmapuri",
+      "Jaswant Thada white-marble royal cenotaph",
+      "Umaid Bhawan Palace Museum and vintage car collection",
+      "Toorji Ka Jhalra stepwell, Ghanta Ghar, and Sardar Market spices and handicrafts",
+      "Marwari street food such as mirchi bada, mawa kachori, and pyaaz kachori"
+    ],
+    "travel_tips": [
+      "Arrive at Mehrangarh Fort right at its 9:00 AM opening to explore the palace rooms and ramparts before midday heat and tour groups build up; use the one-way elevator (INR 50) up and walk down through the historic gates.",
+      "Auto-rickshaws and walking are far more practical than full-size cars inside the narrow lanes of the Walled City around Ghanta Ghar, Sardar Market, and Toorji Ka Jhalra.",
+      "Check museum closing schedules in advance: Mehrangarh Fort and Jaswant Thada close ticket counters at 5:00 PM, Umaid Bhawan Palace Museum typically closes at 4:30 PM, and Mandore's Government Museum closes on Fridays.",
+      "Carry sun protection, sunglasses, and a refillable water bottle year-round, and pack a light jacket or shawl for chilly desert mornings and evenings between November and February.",
+      "Confirm official monument ticket prices at the counter or on the Mehrangarh Museum Trust portal, as domestic and international tariffs differ."
+    ],
+    "latitude": 26.28,
+    "longitude": 73.02,
+    "coordinate_verified": true
+  },
+  "cost_estimate": {
+    "destination_id": "dest_019",
+    "destination_slug": "jodhpur",
+    "currency": "INR",
+    "cost_basis": "Estimated per-person costs in INR for a 3-day / 2-night trip to Jodhpur assuming 2 adults sharing a double room and splitting local transport. Budget tier uses budget hotels/hostels (INR 1,100/night per room), local eateries/street food, and shared/metered auto-rickshaws plus walking. Moderate tier uses 3-star hotels/heritage guesthouses (INR 3,400/night per room), casual restaurants, and a shared half-day/full-day sedan cab plus autos. Premium tier uses 4- to 5-star/luxury heritage hotels (INR 11,000/night per room), fine dining/rooftop restaurants, and a dedicated private AC sedan/SUV. Monument entry fees reflect verified domestic Indian adult tariffs (Mehrangarh Fort INR 200, Rao Jodha Desert Rock Park INR 100, Jaswant Thada INR 50, Umaid Bhawan Palace Museum INR 30, Mandore Museum INR 50); international visitors should budget higher monument admission (Mehrangarh INR 800, Jaswant Thada INR 100, Umaid Bhawan INR 100). Estimates exclude intercity flights/trains to Jodhpur and reflect peak/standard October–March rates.",
+    "traveller_count": 2,
+    "recommended_days": 3,
+    "budget": {
+      "accommodation": 1100,
+      "food": 1350,
+      "local_transport": 750,
+      "activities_and_entry_fees": 500,
+      "miscellaneous": 400,
+      "total_per_person": 4100
+    },
+    "moderate": {
+      "accommodation": 3400,
+      "food": 2700,
+      "local_transport": 1800,
+      "activities_and_entry_fees": 900,
+      "miscellaneous": 700,
+      "total_per_person": 9500
+    },
+    "premium": {
+      "accommodation": 11000,
+      "food": 6000,
+      "local_transport": 3500,
+      "activities_and_entry_fees": 1500,
+      "miscellaneous": 1500,
+      "total_per_person": 23500
+    }
+  },
+  "itinerary_template": {
+    "itinerary_id": "itin_019_3d",
+    "destination_id": "dest_019",
+    "destination_slug": "jodhpur",
+    "template_name": "Royal Forts, Blue City Lanes & Marwar Heritage 3-Day Explorer",
+    "duration_days": 3,
+    "overview": "A well-paced 3-day Jodhpur itinerary pairing Mehrangarh Fort, Jaswant Thada, and the old-city stepwell and bazaar circuit on Day 1, Rao Jodha Desert Rock Park, Navchowkiya's blue lanes, and Umaid Bhawan Palace Museum on Day 2, and the ancient Marwar capital of Mandore Garden plus Kaylana Lake on Day 3.",
+    "route_summary": "Day 1: Mehrangarh Fort -> Jaswant Thada -> Toorji Ka Jhalra -> Ghanta Ghar & Sardar Market -> Day 2: Rao Jodha Desert Rock Park -> Navchowkiya Blue City Walk -> Umaid Bhawan Palace Museum -> Day 3: Mandore Garden & Cenotaphs -> Kaylana Lake Sunset",
+    "suitable_for": [
+      "Couples",
+      "Families",
+      "Solo travellers",
+      "History and architecture enthusiasts",
+      "Culture and photography lovers"
+    ],
+    "difficulty_level": "Easy"
+  },
+  "itinerary_days": [
+    {
+      "itinerary_day_id": "day_019_01",
+      "itinerary_id": "itin_019_3d",
+      "destination_id": "dest_019",
+      "destination_slug": "jodhpur",
+      "day_number": 1,
+      "day_title": "Mehrangarh Fort, Jaswant Thada & Old City Bazaar",
+      "day_description": "Begin early at Jodhpur's hilltop citadel and marble royal cenotaph, then descend into the historic Walled City to explore an 18th-century stepwell and the vibrant Clock Tower market.",
+      "stops": [
+        {
+          "stop_id": "stop_019_01",
+          "stop_order": 1,
+          "place_name": "Mehrangarh Fort & Museum",
+          "place_type": "attraction",
+          "description": "Massive 15th-century hilltop fortress founded by Rao Jodha, housing ornate royal palaces (Sheesh Mahal, Phool Mahal, Moti Mahal), museum galleries, and sweeping rampart views over the Blue City.",
+          "latitude": 26.298056,
+          "longitude": 73.018889,
+          "coordinate_verified": true,
+          "estimated_visit_duration": "3 hours",
+          "travel_time_from_previous": "15–20 minutes from central Jodhpur hotels",
+          "travel_mode": "Auto-rickshaw or taxi",
+          "suggested_activity": "Tour the period rooms, howdah and miniature painting galleries with an audio guide, and walk the cannon ramparts overlooking the blue houses.",
+          "entry_fee": 200,
+          "practical_notes": "Official Mehrangarh Museum Trust ticket is INR 200 for domestic adults (INR 100 students/senior citizens) and INR 800 for international visitors (audio guide included); one-way elevator costs INR 50. Open daily 9:00 AM–5:00 PM."
+        },
+        {
+          "stop_id": "stop_019_02",
+          "stop_order": 2,
+          "place_name": "Jaswant Thada",
+          "place_type": "attraction",
+          "description": "Intricately carved 1906 Makrana white-marble royal cenotaph built in memory of Maharaja Jaswant Singh II, set beside a peaceful garden and small lake just below Mehrangarh Fort.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "45 minutes",
+          "travel_time_from_previous": "5 minutes",
+          "travel_mode": "Auto-rickshaw, taxi, or 15-minute walk",
+          "suggested_activity": "Admire the translucent marble latticework, view portraits of Marwar rulers inside, and capture panoramic views back toward Mehrangarh Fort.",
+          "entry_fee": 50,
+          "practical_notes": "Official entry fee is INR 50 for domestic visitors and INR 100 for international visitors; open daily 9:00 AM–5:00 PM."
+        },
+        {
+          "stop_id": "stop_019_03",
+          "stop_order": 3,
+          "place_name": "Toorji Ka Jhalra (Stepwell)",
+          "place_type": "attraction",
+          "description": "Restored 18th-century red-sandstone stepwell in Makrana Mohalla featuring symmetrical geometric flights of steps and surrounding heritage cafes.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "45 minutes",
+          "travel_time_from_previous": "15 minutes",
+          "travel_mode": "Auto-rickshaw",
+          "suggested_activity": "Walk down the carved sandstone steps for architectural photography and stop for lunch at a nearby heritage courtyard cafe.",
+          "entry_fee": 0,
+          "practical_notes": "Free public access; watch your step on steep sandstone stairs and avoid leaning over unrailed edges."
+        },
+        {
+          "stop_id": "stop_019_04",
+          "stop_order": 4,
+          "place_name": "Ghanta Ghar (Clock Tower) & Sardar Market",
+          "place_type": "market",
+          "description": "Late-19th-century sandstone clock tower at the heart of Jodhpur's bustling old bazaar, surrounded by stalls selling Mathania red chillies, spices, textiles, bangles, and street snacks.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "2 hours",
+          "travel_time_from_previous": "5 minutes",
+          "travel_mode": "Walk",
+          "suggested_activity": "Browse spice and handicraft lanes, climb the Clock Tower if open for a 360-degree bazaar view, and sample local mirchi bada, mawa kachori, and makhaniya lassi.",
+          "entry_fee": 0,
+          "practical_notes": "Sardar Market is free to explore (a nominal ~INR 25–50 fee applies if climbing inside the Clock Tower); busiest and most atmospheric between 4:30 PM and 8:30 PM."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_019_02",
+      "itinerary_id": "itin_019_3d",
+      "destination_id": "dest_019",
+      "destination_slug": "jodhpur",
+      "day_number": 2,
+      "day_title": "Desert Rock Park, Blue City Lanes & Umaid Bhawan Palace",
+      "day_description": "Start with a morning nature walk at the foot of the fort, wander through Jodhpur's signature blue-painted residential quarters, and spend the afternoon at Umaid Bhawan Palace Museum.",
+      "stops": [
+        {
+          "stop_id": "stop_019_05",
+          "stop_order": 1,
+          "place_name": "Rao Jodha Desert Rock Park",
+          "place_type": "nature",
+          "description": "70-hectare ecologically restored volcanic rhyolite and sandstone park adjacent to Mehrangarh Fort, showcasing over 250 native Thar Desert plant species and dramatic fort views.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour 30 minutes",
+          "travel_time_from_previous": "15 minutes from central Jodhpur hotels",
+          "travel_mode": "Auto-rickshaw or taxi",
+          "suggested_activity": "Follow the marked Yellow or Green walking trails from the Visitors Centre (optional naturalist walk for INR 200) for desert flora, birdlife, and low-angle fort vistas.",
+          "entry_fee": 100,
+          "practical_notes": "Entry is INR 100 (free for school students up to Class 12 with ID). Timings are 7:00 AM–6:30 PM (Apr–Sep) and 8:00 AM–5:30 PM (Oct–Mar); wear closed walking shoes."
+        },
+        {
+          "stop_id": "stop_019_06",
+          "stop_order": 2,
+          "place_name": "Navchowkiya & Brahmapuri Blue City Walk",
+          "place_type": "attraction",
+          "description": "Historic residential quarters below the western ramparts of Mehrangarh Fort, famous for narrow winding alleys lined with traditional indigo-painted houses.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour 30 minutes",
+          "travel_time_from_previous": "10 minutes",
+          "travel_mode": "Walk or auto-rickshaw",
+          "suggested_activity": "Take a respectful morning stroll through the blue alleys and climb up toward Pachetia Hill viewpoint before lunch.",
+          "entry_fee": 0,
+          "practical_notes": "These are active residential neighborhoods—dress modestly and ask permission before photographing residents or inside private doorways."
+        },
+        {
+          "stop_id": "stop_019_07",
+          "stop_order": 3,
+          "place_name": "Umaid Bhawan Palace Museum",
+          "place_type": "museum",
+          "description": "Public museum wing inside the monumental 347-room Chittar-sandstone palace completed in 1943, exhibiting royal Art Deco interiors, antique clocks, weapons, and vintage Maharaja cars.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour 30 minutes",
+          "travel_time_from_previous": "20 minutes",
+          "travel_mode": "Auto-rickshaw or taxi",
+          "suggested_activity": "Explore the royal memorabilia galleries and the glass-enclosed vintage car showcase on the palace grounds.",
+          "entry_fee": 30,
+          "practical_notes": "Entry fee is INR 30 for Indian adults (INR 10 children 5–11) and INR 100 for foreign visitors; open 10:00 AM–4:30 PM (some listings state 9:00 AM–5:00 PM). Access is limited to the museum wing and designated lawns."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_019_03",
+      "itinerary_id": "itin_019_3d",
+      "destination_id": "dest_019",
+      "destination_slug": "jodhpur",
+      "day_number": 3,
+      "day_title": "Ancient Marwar Capital at Mandore & Kaylana Lake Sunset",
+      "day_description": "Head north to Mandore, the historic pre-Jodhpur capital of Marwar known for its temple-style royal cenotaphs, and wrap up the trip with a sunset lakeside stop at Kaylana Lake.",
+      "stops": [
+        {
+          "stop_id": "stop_019_08",
+          "stop_order": 1,
+          "place_name": "Mandore Garden & Royal Cenotaphs",
+          "place_type": "attraction",
+          "description": "Historic landscaped gardens 9 km north of central Jodhpur featuring spire-shaped red-sandstone royal dewals (cenotaphs), the Hall of Heroes, the Shrine of 33 Crore Gods, and a small Government Museum.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "2 hours",
+          "travel_time_from_previous": "25 minutes from central Jodhpur",
+          "travel_mode": "Auto-rickshaw or taxi",
+          "suggested_activity": "Admire the carved sandstone cenotaph of Maharaja Ajit Singh, explore the rock-cut Hall of Heroes, and visit the on-site museum.",
+          "entry_fee": 0,
+          "practical_notes": "Garden entry is free (open roughly 8:00 AM–8:00 PM); the Government Museum inside charges INR 50 and is closed on Fridays. Watch belongings around resident langurs."
+        },
+        {
+          "stop_id": "stop_019_09",
+          "stop_order": 2,
+          "place_name": "Kaylana Lake",
+          "place_type": "nature",
+          "description": "Scenic artificial lake built in 1872 by Pratap Singh on the western edge of Jodhpur, framed by rocky Aravalli-fringe hills and popular for sunset views and birdwatching.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour 15 minutes",
+          "travel_time_from_previous": "30 minutes",
+          "travel_mode": "Taxi or pre-booked auto-rickshaw",
+          "suggested_activity": "Relax along the lakeside promenade at sunset and spot migratory waterbirds in winter before returning to the city for departure.",
+          "entry_fee": 0,
+          "practical_notes": "Arrange a round-trip auto or cab as return transport from Kaylana Lake after dusk can be scarce; return drive to central Jodhpur/railway station takes 20–25 minutes."
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "image_id": "img_019_01",
+      "destination_id": "dest_019",
+      "destination_slug": "jodhpur",
+      "image_type": "Cover",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Mehrangarh_Fort.jpg",
+      "local_image_path": "assets/images/places/img_019_01.jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Mehrangarh_Fort.jpg",
+      "creator": "Knowledge Seeker",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution_required": false
+    },
+    {
+      "image_id": "img_019_02",
+      "destination_id": "dest_019",
+      "destination_slug": "jodhpur",
+      "image_type": "attraction",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Meherangarh_Fort.JPG",
+      "local_image_path": "assets/images/places/img_019_02.jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Meherangarh_Fort.JPG",
+      "creator": "Aiwok",
+      "license": "Creative Commons Attribution-Share Alike 3.0 Unported",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "attribution_required": true
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "src_019_01",
+      "destination_id": "dest_019",
+      "destination_slug": "jodhpur",
+      "source_title": "Jodhpur - Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Jodhpur",
+      "publisher": "Wikipedia",
+      "source_type": "research",
+      "claims_supported": [
+        "Coordinates (26.28°N, 73.02°E), founding in 1459 by Rao Jodha, nicknames ('The Blue City', 'The Sun City'), and Rajasthan state location"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_019_02",
+      "destination_id": "dest_019",
+      "destination_slug": "jodhpur",
+      "source_title": "Mehrangarh Museum - Mehrangarh Museum Trust",
+      "source_url": "https://www.mehrangarh.org/visit/mehrangarh-museum/",
+      "publisher": "Mehrangarh Museum Trust",
+      "source_type": "official",
+      "claims_supported": [
+        "Mehrangarh Museum ticket rates (Domestic INR 200, Student/Sr. Citizen INR 100, International INR 800, Elevator INR 50), timings (09:00–17:00 hrs daily), and free entry on May 12th"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_019_03",
+      "destination_id": "dest_019",
+      "destination_slug": "jodhpur",
+      "source_title": "Jaswant Thada - Mehrangarh Museum Trust",
+      "source_url": "https://www.mehrangarh.org/visit/jaswant-thada/",
+      "publisher": "Mehrangarh Museum Trust",
+      "source_type": "official",
+      "claims_supported": [
+        "Jaswant Thada completion in 1906, ticket prices (Domestic INR 50, International INR 100), and visiting hours (09:00–17:00 hrs daily)"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_019_04",
+      "destination_id": "dest_019",
+      "destination_slug": "jodhpur",
+      "source_title": "Rao Jodha Desert Rock Park - Mehrangarh Museum Trust",
+      "source_url": "https://www.mehrangarh.org/visit/rao-jodha-desert-rock-park/",
+      "publisher": "Mehrangarh Museum Trust",
+      "source_type": "official",
+      "claims_supported": [
+        "Rao Jodha Desert Rock Park 70-hectare area, entry fee (INR 100, free up to Class 12 with ID), naturalist guide fee (INR 200), and seasonal timings"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_019_05",
+      "destination_id": "dest_019",
+      "destination_slug": "jodhpur",
+      "source_title": "Umaid Bhawan Palace Museum",
+      "source_url": "https://shop.museumsofindia.org/node/224",
+      "publisher": "Museums of India",
+      "source_type": "publication",
+      "claims_supported": [
+        "Umaid Bhawan Palace Museum admission fees (Indian adults INR 30, children 5–11 INR 10, foreigners INR 100) and timings (10:00 AM–4:30 PM)"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_019_06",
+      "destination_id": "dest_019",
+      "destination_slug": "jodhpur",
+      "source_title": "Mandore Garden, Jodhpur: Timings & Entry Fee (2026)",
+      "source_url": "https://offbeatpeak.com/destination/rajasthan/mandore-garden/",
+      "publisher": "Offbeat Peak",
+      "source_type": "publication",
+      "claims_supported": [
+        "Mandore Garden distance from central Jodhpur (~9 km), free garden entry, Government Museum fee (INR 50), and Friday museum closure"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_019_07",
+      "destination_id": "dest_019",
+      "destination_slug": "jodhpur",
+      "source_title": "Best Jodhpur Taxi Rates | Affordable Cab Fare in Jodhpur",
+      "source_url": "https://www.carrentalatjodhpur.com/jodhpur-taxi-rates",
+      "publisher": "Metro Car Jodhpur",
+      "source_type": "transport",
+      "claims_supported": [
+        "Jodhpur local half-day (INR 1,200) and full-day (INR 2,000) sedan cab fare benchmarks used in per-person cost calculations"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_019_08",
+      "destination_id": "dest_019",
+      "destination_slug": "jodhpur",
+      "source_title": "3 Star Hotels in Jodhpur",
+      "source_url": "https://www.makemytrip.com/hotels/three_star-hotels-jodhpur.html",
+      "publisher": "MakeMyTrip",
+      "source_type": "tourism",
+      "claims_supported": [
+        "Jodhpur hotel nightly tariff benchmarks across budget and 3-star categories used in per-person cost calculations"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_019_09",
+      "destination_id": "dest_019",
+      "destination_slug": "jodhpur",
+      "source_title": "File:Mehrangarh Fort.jpg - Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mehrangarh_Fort.jpg",
+      "publisher": "Wikimedia Commons",
+      "source_type": "research",
+      "claims_supported": [
+        "Verification of cover image creator (Knowledge Seeker), public domain dedication, and Mehrangarh Fort coordinates (26°17'53\"N, 73°01'08\"E)"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_019_10",
+      "destination_id": "dest_019",
+      "destination_slug": "jodhpur",
+      "source_title": "File:Meherangarh Fort.JPG - Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Meherangarh_Fort.JPG",
+      "publisher": "Wikimedia Commons",
+      "source_type": "research",
+      "claims_supported": [
+        "Verification of attraction image creator (Aiwok) and CC BY-SA 3.0 license"
+      ],
+      "accessed_date": "2026-12-10"
+    }
+  ]
+}

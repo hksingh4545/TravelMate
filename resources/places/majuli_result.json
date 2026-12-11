@@ -1,0 +1,338 @@
+{
+  "destination": {
+    "destination_id": "dest_047",
+    "destination_slug": "majuli",
+    "destination_name": "Majuli",
+    "state_or_ut": "Assam",
+    "country": "India",
+    "region": "Northeast India",
+    "short_description": "The world's largest inhabited river island in Assam's Brahmaputra River, celebrated as the spiritual cradle of Assamese neo-Vaishnavite Satra culture, traditional mask-making, pottery, and Mising tribal heritage.",
+    "description": "Majuli (also spelled Majoli) is a sprawling freshwater river island formed by the Brahmaputra River to the south and the Kherkutia Xuti anabranch and Subansiri River to the north in upper Assam. Designated as India's first island district in 2016 and listed on UNESCO's Tentative World Heritage List, Majuli is the historic nerve center of the 15th–16th century neo-Vaishnavite reform movement pioneered by Srimanta Sankardeva and Madhavdeva. Its surviving monastic institutions (Satras)—including Kamalabari, Auniati, Dakhinpat, Garamur, and Samaguri—preserve classical Sattriya dance, Bhaona theatre, ancient manuscripts, and handcrafted bamboo-and-clay masks. Alongside Assamese monastic traditions, the island is home to Mising, Deori, and Sonowal Kachari communities living in raised bamboo stilt houses (Chang Ghars), weaving handloom textiles, and practicing traditional clay pottery in Salmora.",
+    "best_months": [
+      1,
+      2,
+      3,
+      10,
+      11,
+      12
+    ],
+    "recommended_days": 2,
+    "best_time_to_visit": "October to March offers cool, dry weather (10°C to 25°C), stable Brahmaputra water levels for regular ferry crossings, migratory birdwatching in wetlands, and vibrant cultural festivals like Raas Leela (November) and Ali Ai Ligang (February). Avoid June to September when heavy monsoon rains flood low-lying villages and frequently suspend ferry services.",
+    "known_for": [
+      "World's largest inhabited river island in the Brahmaputra",
+      "Neo-Vaishnavite Satras (Auniati, Kamalabari, Dakhinpat, Garamur)",
+      "Handcrafted Bhaona mask-making at Samaguri Satra",
+      "Mising tribal villages, Chang Ghar stilt houses, and handloom weaving",
+      "Salmora traditional potter's-wheel-free clay pottery",
+      "Raas Mahotsav festival and wetland birdwatching"
+    ],
+    "travel_tips": [
+      "Reach Nimati Ghat (near Jorhat) before 9:00 AM and no later than 2:30 PM; government ferries to Kamalabari Ghat operate only in daylight (roughly 7:30 AM to 3:30 PM) and schedules shift with river levels.",
+      "Book passenger and vehicle ferry tickets in advance via the official Assam Inland Water Transport portal (asiwt.in), especially if carrying a car or visiting during November's Raas festival.",
+      "Carry sufficient cash from Jorhat or Guwahati, as ATMs in Garamur and Kamalabari occasionally run out of cash and rural craft artisans prefer cash or UPI.",
+      "Dress modestly (covering shoulders and knees) and remove footwear before entering Satra prayer halls (Namghars); ask permission before photographing monks or prayer sessions.",
+      "Rent bicycles or e-rickshaws locally around Garamur and Kamalabari for a slow-paced exploration of flat village tracks, wetlands, and craft workshops."
+    ],
+    "latitude": 27.0,
+    "longitude": 94.216667,
+    "coordinate_verified": true
+  },
+  "cost_estimate": {
+    "destination_id": "dest_047",
+    "destination_slug": "majuli",
+    "currency": "INR",
+    "cost_basis": "Estimated per-person costs for a 2-day / 1-night trip based on 2 adults sharing accommodation on Majuli Island, arriving via the Nimati Ghat–Kamalabari Ghat passenger ferry. Official Assam IWT passenger ferry fare is INR 30 each way (INR 60 round-trip; car ferry is INR 800 each way). Satra entry is free with voluntary donations/museum/workshop contributions of INR 100–300. Accommodation (basic homestay INR 800/night, bamboo cottage INR 2,200/night, boutique river resort INR 4,600/night split between 2 travellers), meals, and local bicycle/auto/cab transport are estimated from 2026 travel benchmarks.",
+    "traveller_count": 2,
+    "recommended_days": 2,
+    "budget": {
+      "accommodation": 400,
+      "food": 450,
+      "local_transport": 360,
+      "activities_and_entry_fees": 200,
+      "miscellaneous": 190,
+      "total_per_person": 1600
+    },
+    "moderate": {
+      "accommodation": 1100,
+      "food": 900,
+      "local_transport": 860,
+      "activities_and_entry_fees": 400,
+      "miscellaneous": 340,
+      "total_per_person": 3600
+    },
+    "premium": {
+      "accommodation": 2300,
+      "food": 1600,
+      "local_transport": 1860,
+      "activities_and_entry_fees": 700,
+      "miscellaneous": 540,
+      "total_per_person": 7000
+    }
+  },
+  "itinerary_template": {
+    "itinerary_id": "itin_047_2d",
+    "destination_id": "dest_047",
+    "destination_slug": "majuli",
+    "template_name": "2-Day Majuli River Island Satras, Crafts & Mising Heritage Trail",
+    "duration_days": 2,
+    "overview": "A relaxed two-day cultural immersion across Majuli Island combining historic Vaishnavite Satras, traditional Bhaona mask-making and Salmora pottery artisans, Mising tribal villages, and scenic Brahmaputra wetlands.",
+    "route_summary": "Day 1: Kamalabari Ghat Arrival -> Uttar & Natun Kamalabari Satra -> Auniati Satra & Museum -> Garamur Satra -> Mising Village & Sunset Point. Day 2: Samaguri Satra Mask-Making -> Dakhinpat Satra -> Salmora Pottery Village -> Kamalabari Ghat Return Ferry.",
+    "suitable_for": [
+      "Cultural and heritage travellers",
+      "Slow travellers and cyclists",
+      "Photographers and birdwatchers",
+      "Couples and families"
+    ],
+    "difficulty_level": "Easy"
+  },
+  "itinerary_days": [
+    {
+      "itinerary_day_id": "day_047_01",
+      "itinerary_id": "itin_047_2d",
+      "destination_id": "dest_047",
+      "destination_slug": "majuli",
+      "day_number": 1,
+      "day_title": "Ferry Crossing, Major Vaishnavite Satras & Mising Village Sunset",
+      "day_description": "Cross the Brahmaputra by morning ferry from Nimati Ghat to Kamalabari Ghat, explore Majuli's foundational Vaishnavite monasteries around Kamalabari and Garamur, and experience Mising stilt-house hospitality by sunset.",
+      "stops": [
+        {
+          "stop_id": "stop_047_01",
+          "stop_order": 1,
+          "place_name": "Kamalabari Ghat (Ferry Arrival Point)",
+          "place_type": "attraction",
+          "description": "Primary river landing on Majuli's southern bank where passenger and vehicle ferries arrive from Jorhat's Nimati Ghat across the Brahmaputra sandbars.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "30 minutes",
+          "travel_time_from_previous": "1 to 1.5 hours (ferry from Nimati Ghat)",
+          "travel_mode": "Passenger Ferry",
+          "suggested_activity": "Disembark from the morning ferry, absorb views of the wide Brahmaputra riverbanks, and hire a bicycle, e-rickshaw, or cab for island sightseeing.",
+          "entry_fee": 30,
+          "practical_notes": "Official one-way passenger ferry ticket from Nimati Ghat to Kamalabari Ghat is INR 30 (INR 800 for a car). Note that the landing point shifts slightly along the bank depending on winter river levels."
+        },
+        {
+          "stop_id": "stop_047_02",
+          "stop_order": 2,
+          "place_name": "Uttar Kamalabari & Natun Kamalabari Satra",
+          "place_type": "temple",
+          "description": "Prominent 17th-century Vaishnavite monasteries founded by Bedulapadma Ata, celebrated nationwide as centers of classical Sattriya dance, music, and monastic education.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1.5 hours",
+          "travel_time_from_previous": "15 minutes",
+          "travel_mode": "Bicycle / E-rickshaw / Cab",
+          "suggested_activity": "Walk through the peaceful monastic campus, observe resident bhakats practicing Sattriya music or dance, and visit the central Namghar prayer hall.",
+          "entry_fee": 0,
+          "practical_notes": "Open daily roughly 6:00 AM to 8:00 PM. Entry is free; voluntary donations of INR 100–200 are appreciated."
+        },
+        {
+          "stop_id": "stop_047_03",
+          "stop_order": 3,
+          "place_name": "Auniati Satra",
+          "place_type": "temple",
+          "description": "One of Majuli's oldest and most revered royal Satras, established in 1653 by Niranjan Pathakdeva under Ahom patronage, housing a rich museum of royal utensils, jewellery, and Sanchipat manuscripts.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1.5 hours",
+          "travel_time_from_previous": "15 minutes",
+          "travel_mode": "Bicycle / E-rickshaw / Cab",
+          "suggested_activity": "Explore the Ahom-era museum collection, see the centuries-old Palnaam prayer tradition, and stroll past the monk quarters (Hatis).",
+          "entry_fee": 0,
+          "practical_notes": "Satra entry is free; a nominal fee (around INR 20–50) applies for the on-site museum. Remove footwear before entering the Namghar."
+        },
+        {
+          "stop_id": "stop_047_04",
+          "stop_order": 4,
+          "place_name": "Garamur Satra",
+          "place_type": "temple",
+          "description": "Historic monastery located near Majuli's district headquarters, famous for preserving ancient weapons, manuscripts, and hosting vibrant Raas Leela performances.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "15 minutes",
+          "travel_mode": "Bicycle / E-rickshaw / Cab",
+          "suggested_activity": "Visit the prayer hall and heritage relic room, then stop in nearby Garamur town for a traditional Assamese thali lunch.",
+          "entry_fee": 0,
+          "practical_notes": "Open daytime hours; free entry. Garamur market nearby is the best spot on the island for lunch and basic supplies."
+        },
+        {
+          "stop_id": "stop_047_05",
+          "stop_order": 5,
+          "place_name": "Mising Tribal Village & Brahmaputra Sunset Point",
+          "place_type": "viewpoint",
+          "description": "Traditional riverside Mising settlements characterized by bamboo stilt houses (Chang Ghars), handloom weaving under homes, and wide sandy riverbanks overlooking the sunset.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1.5 hours",
+          "travel_time_from_previous": "20 minutes",
+          "travel_mode": "Bicycle / E-rickshaw / Cab",
+          "suggested_activity": "Walk through a Mising village to see traditional handloom weaving, sample local ethnic cuisine, and watch sunset over the Brahmaputra.",
+          "entry_fee": 0,
+          "practical_notes": "Ask politely before entering household courtyards or taking portraits; buying handwoven scarves or contributing INR 100–200 supports local weavers."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_047_02",
+      "itinerary_id": "itin_047_2d",
+      "destination_id": "dest_047",
+      "destination_slug": "majuli",
+      "day_number": 2,
+      "day_title": "Mask-Making Artisans, Dakhinpat Satra & Salmora Pottery",
+      "day_description": "Discover Majuli's living craft heritage on your second day—visiting the famous mask-makers of Samaguri Satra, eastern Dakhinpat Satra, and the clay potters of Salmora before catching the afternoon return ferry.",
+      "stops": [
+        {
+          "stop_id": "stop_047_06",
+          "stop_order": 1,
+          "place_name": "Samaguri Satra (Mask-Making Center)",
+          "place_type": "attraction",
+          "description": "Renowned 17th-century monastery globally celebrated for preserving Mukha Shilpa—the traditional craft of sculpting expressive bamboo, cane, and river-clay masks for Bhaona theatre.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1.5 hours",
+          "travel_time_from_previous": "20 minutes",
+          "travel_mode": "Bicycle / E-rickshaw / Cab",
+          "suggested_activity": "Watch master artisans shape and paint mythical character masks and learn how large articulated body masks are worn during performances.",
+          "entry_fee": 0,
+          "practical_notes": "Entry is free, though artisans typically request INR 200–500 for live demonstrations or guided studio explanations; miniature souvenir masks are available to purchase."
+        },
+        {
+          "stop_id": "stop_047_07",
+          "stop_order": 2,
+          "place_name": "Dakhinpat Satra",
+          "place_type": "temple",
+          "description": "Scenic eastern monastery founded in 1584 by Sri Sri Banamalideva, notable for its carved wooden gateways, tranquil pond, and annual Raas Leela traditions.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "25 minutes",
+          "travel_mode": "E-rickshaw / Cab",
+          "suggested_activity": "Admire the sculpted entrance archways depicting mythological motifs and walk around the quiet monastic quadrangle.",
+          "entry_fee": 0,
+          "practical_notes": "Open daily during daylight hours; free entry."
+        },
+        {
+          "stop_id": "stop_047_08",
+          "stop_order": 3,
+          "place_name": "Salmora Pottery Village",
+          "place_type": "attraction",
+          "description": "Historic riverbank community on Majuli's southeastern edge where Kumar artisans hand-mold alluvial river clay into pots without using a potter's wheel.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "15 minutes",
+          "travel_mode": "E-rickshaw / Cab",
+          "suggested_activity": "Observe the rare hand-beating clay pottery technique along the river embankment and browse traditional terracotta cookware.",
+          "entry_fee": 0,
+          "practical_notes": "Free to visit; carry cash if purchasing small clay items and watch your footing near eroded riverbanks."
+        },
+        {
+          "stop_id": "stop_047_09",
+          "stop_order": 4,
+          "place_name": "Kamalabari Ghat (Return Ferry Departure)",
+          "place_type": "attraction",
+          "description": "Return boarding point on Majuli's southern bank for the afternoon passenger ferry back across the Brahmaputra to Nimati Ghat, Jorhat.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "30 minutes",
+          "travel_time_from_previous": "30 minutes",
+          "travel_mode": "E-rickshaw / Cab",
+          "suggested_activity": "Arrive at least 30 minutes prior to the 1:30 PM or 3:00 PM return ferry departure and board for Jorhat.",
+          "entry_fee": 30,
+          "practical_notes": "The last regular ferry from Kamalabari Ghat departs around 3:00–3:30 PM; missing it requires staying an extra night on the island."
+        }
+      ]
+    }
+  ],
+  "images": [
+      {
+          "image_id": "img_047_01",
+          "destination_id": "dest_047",
+          "destination_slug": "majuli",
+          "image_type": "destination",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Majuli_-_The_largest_river_island.jpg",
+          "local_image_path": "assets/images/places/img_047_01.jpg",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File:Majuli_-_The_largest_river_island.jpg",
+          "creator": "Udit Kapoor",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "attribution_required": true
+      }
+  ],
+  "sources": [
+    {
+      "source_id": "src_047_01",
+      "destination_id": "dest_047",
+      "destination_slug": "majuli",
+      "source_title": "Majuli Island | Assam Tourism",
+      "source_url": "https://assamtourism.gov.in/Majuli-Island1.php",
+      "publisher": "Department of Tourism, Government of Assam",
+      "source_type": "official",
+      "claims_supported": [
+        "Overview of Majuli as the world's largest river island in the Brahmaputra, 22 Satras preserving Sattriya dance, Bhaona, mask-making, Mising/Deori/Sonowal Kachari communities, Salmora pottery, Raas Leela festival, and 2–3 day recommended stay."
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_047_02",
+      "destination_id": "dest_047",
+      "destination_slug": "majuli",
+      "source_title": "Majuli - Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Majuli",
+      "publisher": "Wikipedia",
+      "source_type": "research",
+      "claims_supported": [
+        "Majuli coordinates (27°00′N 94°13′E), 2016 island district status, UNESCO Tentative List inclusion (2004), Brahmaputra and Subansiri geography, and November–March birdwatching season."
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_047_03",
+      "destination_id": "dest_047",
+      "destination_slug": "majuli",
+      "source_title": "Inland Water Transport - Assam Online Ferry Ticket Booking",
+      "source_url": "https://www.asiwt.in/",
+      "publisher": "Directorate of Inland Water Transport, Government of Assam",
+      "source_type": "government",
+      "claims_supported": [
+        "Official online e-ticketing portal for Nimati, Kamalabari, and Aphalamukh ferry services."
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_047_04",
+      "destination_id": "dest_047",
+      "destination_slug": "majuli",
+      "source_title": "Majuli Island Travel Guide 2026: Ferry, Raas and Costs",
+      "source_url": "https://discoverwithdheeraj.com/majuli-island-travel-guide-2026/",
+      "publisher": "Discover With Dheeraj",
+      "source_type": "publication",
+      "claims_supported": [
+        "2026 official ferry fares on the Nimati–Kamalabari route (INR 30 passenger, INR 90 motorcycle, INR 800 car each way) and daytime ferry operating window (7:30 AM to 3:30 PM)."
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_047_05",
+      "destination_id": "dest_047",
+      "destination_slug": "majuli",
+      "source_title": "Majuli Trip Cost 2026–27: 2-Day Budget from Jorhat",
+      "source_url": "https://breeziah.com/destinations/majuli/majuli-trip-cost-budget",
+      "publisher": "Breeziah Travel",
+      "source_type": "publication",
+      "claims_supported": [
+        "2026–27 accommodation room tariffs (INR 600–1,000 basic homestay, INR 1,500–3,000 bamboo cottage, INR 4,000–5,000 resort), free Satra entry with INR 100–200 customary donations, and INR 200–500 Samaguri mask-making artisan demonstration fees."
+      ],
+      "accessed_date": "2026-12-10"
+    }
+  ]
+}

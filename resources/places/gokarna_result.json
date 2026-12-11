@@ -1,0 +1,399 @@
+{
+  "destination": {
+    "destination_id": "dest_031",
+    "destination_slug": "gokarna",
+    "destination_name": "Gokarna",
+    "state_or_ut": "Karnataka",
+    "country": "India",
+    "region": "South India",
+    "short_description": "Coastal temple town in Karnataka's Uttara Kannada district known for the 4th-century Mahabaleshwar Temple, crescent-shaped beaches, cliffside coastal treks, and nearby Western Ghats waterfalls and limestone monoliths.",
+    "description": "Gokarna is a historic pilgrimage and beach town on the Karavali (Konkan) coast of Uttara Kannada district in Karnataka, nestled between the Gangavali and Aghanashini rivers along the Arabian Sea. Revered in Hindu tradition as a major Shaivite pilgrimage centre housing the ancient Mahabaleshwar Temple and its sacred Atmalinga, Gokarna is equally renowned for its chain of scenic, largely uncommercialized beaches—Gokarna Main Beach, Kudle Beach, Om Beach, Half Moon Beach, and Paradise Beach—linked by dramatic rocky headlands and forest trails. Within an hour's drive inland lie the 16th-century laterite ruins of Mirjan Fort, the towering Precambrian karst limestone monoliths of Yana Caves, and the forest-shrouded Vibhooti Falls.",
+    "best_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "recommended_days": 3,
+    "best_time_to_visit": "October to March is the best window to visit Gokarna, offering pleasant coastal temperatures (20°C–30°C), clear skies, and calm Arabian Sea waters suitable for beach hopping, cliff trekking, and boat rides. June to September brings heavy Southwest Monsoon rains that turn the hills lush green and lower room tariffs, though rough seas curtail boat transfers and swimming. April and May are hot and humid.",
+    "known_for": [
+      "Sri Mahabaleshwar Temple and the sacred Shiva Atmalinga",
+      "Chain of scenic beaches: Kudle Beach, Om Beach, Half Moon Beach, Paradise Beach, and Gokarna Main Beach",
+      "Coastal headland trekking connecting five beaches along the Arabian Sea",
+      "Laid-back beach shacks, cliffside cafes, yoga retreats, and beginner surfing",
+      "Nearby Western Ghats excursions to Yana Caves, Vibhooti Falls, and Mirjan Fort",
+      "Koti Teertha sacred temple tank and Mahashivratri pilgrimage festivities"
+    ],
+    "travel_tips": [
+      "Observe strict temple dress codes at Sri Mahabaleshwar Temple: men must wear a dhoti/mundu bare-chested (removing shirts and vests), and women must wear traditional attire such as a saree or salwar kameez; mobile phones and cameras are not permitted inside.",
+      "Carry at least 2 litres of drinking water, sturdy non-slip walking shoes, and sun protection for the coastal trek between Kudle, Om, Half Moon, and Paradise beaches, as rocky trails have steep scrambles and little shade.",
+      "Download offline maps and carry cash before starting the beach trek or heading to Yana Caves and Vibhooti Falls, as mobile network coverage and digital payment connectivity drop along forest trails and remote coves.",
+      "Respect local safety advisories on Gokarna beaches: strong rip currents occur even outside monsoon months, and alcohol or smoking is prohibited on Gokarna Main Beach near the temple.",
+      "Book accommodation and scooters well ahead for weekends, Diwali, Kartika Purnima, and the late-December New Year peak when room and rental rates rise sharply."
+    ],
+    "latitude": 14.55,
+    "longitude": 74.31667,
+    "coordinate_verified": true
+  },
+  "cost_estimate": {
+    "destination_id": "dest_031",
+    "destination_slug": "gokarna",
+    "currency": "INR",
+    "cost_basis": "Estimated per-person costs in INR for a 3-day, 2-night trip based on 2 adults travelling together and sharing a twin/double room. Budget assumes a basic guesthouse/beach hut (₹1,200/night per room), local eateries, and shared auto/scooter rental (₹450/day split between 2) plus fuel. Moderate assumes a comfortable beach cottage/3-star hotel (₹3,200/night per room), beachside cafes, scooter + shared boat transfers, and a shared cab excursion to Mirjan Fort, Yana Caves, and Vibhooti Falls (₹2,800/cab split between 2). Premium assumes a boutique beach resort (₹7,500/night per room), multi-course dining, private AC cab for all 3 days, and private boat/guided excursions. Excludes intercity travel to Gokarna. Peak holiday weeks (late December to early January) may increase accommodation and vehicle tariffs by 30%–80%.",
+    "traveller_count": 2,
+    "recommended_days": 3,
+    "budget": {
+      "accommodation": 1200,
+      "food": 1500,
+      "local_transport": 800,
+      "activities_and_entry_fees": 500,
+      "miscellaneous": 400,
+      "total_per_person": 4400
+    },
+    "moderate": {
+      "accommodation": 3200,
+      "food": 2700,
+      "local_transport": 2100,
+      "activities_and_entry_fees": 1200,
+      "miscellaneous": 800,
+      "total_per_person": 10000
+    },
+    "premium": {
+      "accommodation": 7500,
+      "food": 4800,
+      "local_transport": 4500,
+      "activities_and_entry_fees": 2500,
+      "miscellaneous": 1500,
+      "total_per_person": 20800
+    }
+  },
+  "itinerary_template": {
+    "itinerary_id": "itin_031_3d",
+    "destination_id": "dest_031",
+    "destination_slug": "gokarna",
+    "template_name": "Gokarna Temples, Five-Beach Coastal Trek & Yana–Mirjan Day Trip (3 Days)",
+    "duration_days": 3,
+    "overview": "A well-paced 3-day itinerary blending Gokarna's ancient temple heritage on Day 1, the signature coastal headland trek across Kudle, Om, Half Moon, and Paradise beaches on Day 2, and a Western Ghats and river-fort excursion to Mirjan Fort, Vibhooti Falls, and Yana Caves on Day 3.",
+    "route_summary": "Day 1: Sri Mahabaleshwar Temple -> Koti Teertha -> Gokarna Main Beach -> Kudle Beach | Day 2: Kudle Beach -> Om Beach -> Half Moon Beach -> Paradise Beach (return by boat) | Day 3: Mirjan Fort -> Vibhooti Falls -> Yana Caves -> Return to Gokarna",
+    "suitable_for": [
+      "Beach lovers and backpackers",
+      "Couples and small friend groups",
+      "Coastal trekkers and nature photographers",
+      "Spiritual and heritage travellers"
+    ],
+    "difficulty_level": "Moderate"
+  },
+  "itinerary_days": [
+    {
+      "itinerary_day_id": "day_031_01",
+      "itinerary_id": "itin_031_3d",
+      "destination_id": "dest_031",
+      "destination_slug": "gokarna",
+      "day_number": 1,
+      "day_title": "Sacred Temples of Gokarna Town & Sunset at Kudle Beach",
+      "day_description": "Begin with morning darshan at Gokarna's historic shrines and sacred tank, walk along Gokarna Main Beach, and head over the southern headland to relax at Kudle Beach for sunset.",
+      "stops": [
+        {
+          "stop_id": "stop_031_01",
+          "stop_order": 1,
+          "place_name": "Sri Mahabaleshwar Temple",
+          "place_type": "temple",
+          "description": "Gokarna's principal 4th-century Dravidian-style Shiva temple housing the revered Atmalinga, surrounded by narrow pilgrimage lanes and adjacent Maha Ganapati Temple.",
+          "latitude": 14.5435,
+          "longitude": 74.3166,
+          "coordinate_verified": true,
+          "estimated_visit_duration": "1 to 1.5 hours",
+          "travel_time_from_previous": "0 minutes (starting point in central Gokarna town; ~15–20 minutes by auto from Gokarna Road Railway Station)",
+          "travel_mode": "Walk or auto-rickshaw",
+          "suggested_activity": "Attend morning darshan at Sri Mahabaleshwar Temple and offer prayers at the adjacent Maha Ganapati Temple before breakfast on Car Street.",
+          "entry_fee": 0,
+          "practical_notes": "Open daily from 6:00 AM to 12:30 PM and 5:00 PM to 8:00 PM; free entry. Strict traditional dress code applies (men must wear a dhoti/mundu bare-chested; women must wear sarees or salwar kameez), and electronics/cameras must be left at the cloakroom."
+        },
+        {
+          "stop_id": "stop_031_02",
+          "stop_order": 2,
+          "place_name": "Koti Teertha",
+          "place_type": "attraction",
+          "description": "A large, stepped sacred freshwater tank bordered by small shrines and stone mandapas in the heart of Gokarna town, used by pilgrims for ritual ablutions.",
+          "latitude": 14.5425,
+          "longitude": 74.3195,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "30 minutes",
+          "travel_time_from_previous": "5 minutes",
+          "travel_mode": "Walk",
+          "suggested_activity": "Walk around the stepped stone ghats and observe the peaceful morning temple town atmosphere.",
+          "entry_fee": 0,
+          "practical_notes": "Free access; dress modestly and avoid photography of bathers performing religious rituals."
+        },
+        {
+          "stop_id": "stop_031_03",
+          "stop_order": 3,
+          "place_name": "Gokarna Main Beach",
+          "place_type": "nature",
+          "description": "Gokarna's longest uninterrupted sandy shoreline, located directly west of Mahabaleshwar Temple and serving as both a sacred bathing beach and the northern trailhead for the beach trek.",
+          "latitude": 14.545,
+          "longitude": 74.3125,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "10 minutes",
+          "travel_mode": "Walk",
+          "suggested_activity": "Stroll along the wide town shoreline before stopping for a traditional coastal lunch in Gokarna town.",
+          "entry_fee": 0,
+          "practical_notes": "Free entry; alcohol and smoking are strictly prohibited due to temple proximity, and strong currents make swimming unsafe."
+        },
+        {
+          "stop_id": "stop_031_04",
+          "stop_order": 4,
+          "place_name": "Kudle Beach",
+          "place_type": "nature",
+          "description": "A wide, west-facing C-shaped sandy cove framed by forested hills and lined with casual cafes, yoga spaces, and laid-back beach shacks.",
+          "latitude": 14.5305,
+          "longitude": 74.3155,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "2.5 to 3 hours",
+          "travel_time_from_previous": "20 minutes walk over the headland trail (or 15 minutes by auto-rickshaw/scooter via Kudle Beach Road)",
+          "travel_mode": "Walk or auto-rickshaw/scooter",
+          "suggested_activity": "Unwind by the shoreline, climb the southern clifftop viewpoint for panoramic Arabian Sea sunset views, and dine at a beachfront cafe.",
+          "entry_fee": 0,
+          "practical_notes": "Free access; auto-rickshaws from town do not use meters, so agree on fares (typically ₹150–₹250) beforehand."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_031_02",
+      "itinerary_id": "itin_031_3d",
+      "destination_id": "dest_031",
+      "destination_slug": "gokarna",
+      "day_number": 2,
+      "day_title": "The Gokarna Coastal Beach Trek: Kudle to Paradise Beach",
+      "day_description": "Set out early to hike Gokarna's signature coastal cliff and forest trail linking Kudle Beach, Om Beach, Half Moon Beach, and roadless Paradise Beach, returning by local motorboat in the afternoon.",
+      "stops": [
+        {
+          "stop_id": "stop_031_05",
+          "stop_order": 1,
+          "place_name": "Om Beach",
+          "place_type": "nature",
+          "description": "Gokarna's most iconic shoreline, formed by two crescent coves meeting at a rocky headland to create a natural 'Om' shape, offering cliffside cafes and seasonal water sports.",
+          "latitude": 14.5192,
+          "longitude": 74.3228,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "2 hours",
+          "travel_time_from_previous": "25 to 30 minutes trek from Kudle Beach (or 15 minutes by scooter/auto from Gokarna town)",
+          "travel_mode": "Coastal trail trek",
+          "suggested_activity": "Hike over the rocky headland from Kudle Beach to Om Beach, stop for breakfast overlooking the twin coves, or try kayaking/boat rides in calm weather.",
+          "entry_fee": 0,
+          "practical_notes": "Free beach access; start by 7:30 AM–8:00 AM to complete the coastal trail before midday heat."
+        },
+        {
+          "stop_id": "stop_031_06",
+          "stop_order": 2,
+          "place_name": "Half Moon Beach",
+          "place_type": "nature",
+          "description": "A small, secluded crescent-shaped cove tucked beneath wooded cliffs south of Om Beach, accessible only via coastal footpath or boat.",
+          "latitude": 14.5135,
+          "longitude": 74.3315,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "30 to 40 minutes",
+          "travel_mode": "Coastal trail trek",
+          "suggested_activity": "Follow the forested ridge and boulder trail from the southern end of Om Beach to rest on the quiet sands of Half Moon Beach.",
+          "entry_fee": 0,
+          "practical_notes": "Free access; wear closed-toe walking shoes with good grip, as the cliffside path has uneven rocks and steep drops."
+        },
+        {
+          "stop_id": "stop_031_07",
+          "stop_order": 3,
+          "place_name": "Paradise Beach (Full Moon Beach)",
+          "place_type": "nature",
+          "description": "The southernmost cove on Gokarna's main beach trail, a pristine, roadless stretch of golden sand and granite boulders backed by coconut palms and coastal forest.",
+          "latitude": 14.5095,
+          "longitude": 74.3375,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "2 hours",
+          "travel_time_from_previous": "20 to 30 minutes",
+          "travel_mode": "Coastal trail trek",
+          "suggested_activity": "Complete the final rocky forest scramble from Half Moon Beach, relax in the quiet cove, and take a shared local motorboat back to Om Beach or Kudle Beach in the afternoon.",
+          "entry_fee": 0,
+          "practical_notes": "Free access with no permanent resorts or road access; shared one-way boat rides back to Om Beach typically cost ₹150–₹400 per person during daylight hours (weather permitting)."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_031_03",
+      "itinerary_id": "itin_031_3d",
+      "destination_id": "dest_031",
+      "destination_slug": "gokarna",
+      "day_number": 3,
+      "day_title": "Mirjan Fort, Vibhooti Falls & Yana Caves Excursion",
+      "day_description": "Take a half-day inland road excursion into the Sahyadri foothills of Uttara Kannada to explore a 16th-century river fortress, a forest waterfall, and ancient black limestone monoliths before returning to Gokarna.",
+      "stops": [
+        {
+          "stop_id": "stop_031_08",
+          "stop_order": 1,
+          "place_name": "Mirjan Fort",
+          "place_type": "attraction",
+          "description": "A sprawling 16th-century double-walled laterite fortress along the Aghanashini River near Kumta, associated with Queen Chennabhairadevi and coastal pepper trade history.",
+          "latitude": 14.4872,
+          "longitude": 74.4175,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "35 to 40 minutes (approx. 22 km southeast of Gokarna via NH 66)",
+          "travel_mode": "Taxi or rented scooter",
+          "suggested_activity": "Walk along the circular watchtowers, high bastions, secret underground passages, and interconnected rainwater wells.",
+          "entry_fee": 0,
+          "practical_notes": "Open daily roughly 6:30 AM to 5:45 PM; free admission. No food stalls exist inside the fort walls, so carry water and sun protection."
+        },
+        {
+          "stop_id": "stop_031_09",
+          "stop_order": 2,
+          "place_name": "Vibhooti Falls",
+          "place_type": "nature",
+          "description": "A scenic two-tier forest waterfall in the Achave–Magabi area of the Western Ghats, named after the limestone rocks ('vibhooti' or sacred ash) along its stream.",
+          "latitude": 14.6015,
+          "longitude": 74.5515,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1.5 hours",
+          "travel_time_from_previous": "45 to 50 minutes (approx. 28 km northeast via Kumta–Sirsi road)",
+          "travel_mode": "Taxi or rented scooter",
+          "suggested_activity": "Walk the 450 m–1 km shaded forest trail from the parking gate to the base pool to enjoy the waterfall and cool forest air.",
+          "entry_fee": 20,
+          "practical_notes": "Open roughly 8:00 AM to 5:00 PM; Forest Department entry fee is around ₹10–₹20 per person plus nominal parking (₹20–₹40). Changing rooms are available, though rocks near the pool can be slippery."
+        },
+        {
+          "stop_id": "stop_031_10",
+          "stop_order": 3,
+          "place_name": "Yana Caves (Bhairaveshwara & Mohini Shikharas)",
+          "place_type": "attraction",
+          "description": "Two massive, jagged black crystalline karst limestone monoliths—Bhairaveshwara Shikhara (120 m) and Mohini Shikhara (90 m)—rising out of dense Sahyadri evergreen forest and housing a natural cave Shiva shrine.",
+          "latitude": 14.5885,
+          "longitude": 74.5655,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "2 hours",
+          "travel_time_from_previous": "20 to 25 minutes (approx. 8 km via the Kumta/Mattighatta side approach)",
+          "travel_mode": "Taxi or rented scooter",
+          "suggested_activity": "Hike the shaded forest trail and stone steps up to the monoliths, circumambulate the natural cave passage around the Swayambhu Shiva Linga, and return to Gokarna (~1 hour 15 minutes drive back).",
+          "entry_fee": 20,
+          "practical_notes": "Open daily 8:00 AM to 6:00 PM; nominal Forest Department/temple entry fees total roughly ₹10–₹20 per person plus parking (₹20–₹50). Footwear must be removed at the base counter before entering the cave passage; carry a flashlight and cash."
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "image_id": "img_031_01",
+      "destination_id": "dest_031",
+      "destination_slug": "gokarna",
+      "image_type": "cover",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Om_Beach_Gokarna_%28233946249%29.jpeg",
+      "local_image_path": "assets/images/places/img_031_01.jpeg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Om_Beach_Gokarna_(233946249).jpeg",
+      "creator": "Abhinav Gupta",
+      "license": "Creative Commons Attribution 3.0 Unported (CC BY 3.0)",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "attribution_required": true
+    },
+    {
+      "image_id": "img_031_02",
+      "destination_id": "dest_031",
+      "destination_slug": "gokarna",
+      "image_type": "destination",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Kudle_beach_gokarna.jpg",
+      "local_image_path": "assets/images/places/img_031_02.jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Kudle_beach_gokarna.jpg",
+      "creator": "Dan Brady (Happyshopper)",
+      "license": "Creative Commons Attribution-Share Alike 3.0 Unported (CC BY-SA 3.0)",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "attribution_required": true
+    },
+    {
+      "image_id": "img_031_03",
+      "destination_id": "dest_031",
+      "destination_slug": "gokarna",
+      "image_type": "attraction",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Kudle_Beach%2C_Gokarna.jpg",
+      "local_image_path": "assets/images/places/img_031_03.jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Kudle_Beach,_Gokarna.jpg",
+      "creator": "Malavikanandan30",
+      "license": "Creative Commons Attribution-Share Alike 4.0 International (CC BY-SA 4.0)",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution_required": true
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "src_031_01",
+      "destination_id": "dest_031",
+      "destination_slug": "gokarna",
+      "source_title": "Gokarna - Beaches, Temples & Adventures | Karnataka Tourism",
+      "source_url": "https://karnatakatourism.org/en/destinations/gokarna/",
+      "publisher": "Department of Tourism, Government of Karnataka",
+      "source_type": "official",
+      "claims_supported": [
+        "Location in Uttara Kannada district on Karnataka's western coast",
+        "Best time to visit (October to March) with pleasant 20°C–30°C temperatures",
+        "Sri Mahabaleshwar Temple visiting hours (6:00 AM–12:30 PM and 5:00 PM–8:00 PM) and free entry",
+        "Connectivity distances from Bengaluru (~485 km), Goa (~145 km), Gokarna Road station (10 km), and Goa airports"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_031_02",
+      "destination_id": "dest_031",
+      "destination_slug": "gokarna",
+      "source_title": "Gokarna, Karnataka - Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Gokarna,_Karnataka",
+      "publisher": "Wikipedia",
+      "source_type": "research",
+      "claims_supported": [
+        "Verified main town coordinates (14.55°N, 74.31667°E)",
+        "Geographic position between the Gangavali and Aghanashini rivers on the Karavali coast",
+        "Historical background of the 4th-century Mahabaleshwar Temple, Bhadrakali Temple, and Maha Ganapati Temple"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_031_03",
+      "destination_id": "dest_031",
+      "destination_slug": "gokarna",
+      "source_title": "Gokarna Trip Cost: Complete Budget for 2, 3 and 4 Days",
+      "source_url": "https://gokarnastay.in/gokarna-trip-cost-complete-budget-for-2-3-and-4-days/",
+      "publisher": "GokarnaStay",
+      "source_type": "tourism",
+      "claims_supported": [
+        "Indicative room rates per night across budget huts/guesthouses (₹500–₹2,000), comfortable cottages/hotels (₹2,000–₹6,000), and premium beach resorts (₹5,000–₹9,000+)",
+        "Daily per-person meal allowances across budget (₹400–₹600/day), comfortable (₹700–₹1,100/day), and premium dining (₹1,200–₹2,000+/day)"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_031_04",
+      "destination_id": "dest_031",
+      "destination_slug": "gokarna",
+      "source_title": "Kudle Beach, Karnataka - Timings, History and Travel Tips",
+      "source_url": "https://www.indianpanorama.in/karnataka/gokarna/kudle-beach-gokarna-travel-guide-and-activities-experience",
+      "publisher": "Indian Panorama",
+      "source_type": "tourism",
+      "claims_supported": [
+        "Free entry and open access for Kudle Beach and Om Beach",
+        "Cliffside viewpoint trail connecting Kudle Beach and Om Beach"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_031_05",
+      "destination_id": "dest_031",
+      "destination_slug": "gokarna",
+      "source_title": "Vibhuti Falls, Yana Rocks & Mirjan Fort - Road Trip In Uttara Kannada",
+      "source_url": "https://inditales.com/vibhuti-falls-yana-rocks-mirjan-fort/",
+      "publisher": "IndiTales",
+      "source_type": "publication",
+      "claims_supported": [
+        "Practical single-day road circuit combining Mirjan Fort, Vibhooti Falls, and Yana Caves from Gokarna",
+        "Forest trail access and visiting conditions for Vibhooti Falls and Yana Caves"
+      ],
+      "accessed_date": "2026-12-10"
+    }
+  ]
+}

@@ -1,0 +1,481 @@
+{
+  "destination": {
+    "destination_id": "dest_006",
+    "destination_slug": "dalhousie",
+    "destination_name": "Dalhousie",
+    "state_or_ut": "Himachal Pradesh",
+    "country": "India",
+    "region": "North India",
+    "short_description": "A serene colonial-era hill station spread across five pine- and deodar-covered hills in Himachal Pradesh's Chamba district, offering views of the Dhauladhar range and easy access to Khajjiar and Kalatop.",
+    "description": "Founded in 1850 as a summer retreat and spread across the five hills of Kathlog, Potreyn, Terah, Bakrota, and Bhangora at around 1,970 metres elevation, Dalhousie preserves Victorian-era churches, quiet forest walking loops, and panoramic views of the Dhauladhar mountain range and Ravi river valley. Connected historically to freedom fighters Subhash Chandra Bose and Sardar Ajit Singh, it also serves as the primary base for visiting Kalatop-Khajjiar Wildlife Sanctuary, Dainkund Peak, Khajjiar's saucer-shaped meadow, and Chamera Lake.",
+    "best_months": [
+      3,
+      4,
+      5,
+      6,
+      9,
+      10,
+      11
+    ],
+    "recommended_days": 4,
+    "best_time_to_visit": "March to June offers clear skies and pleasant daytime temperatures (18°C–27°C) ideal for sightseeing and forest walks, though May–June sees peak crowds and hotel rates. September to November brings crisp post-monsoon air, clear Himalayan views, and quieter trails. December to February is cold (3°C–11°C) with periodic snowfall around Dainkund, Kalatop, and Khajjiar, while July to August brings heavy monsoon mist, mud, and potential hill-road landslides.",
+    "known_for": [
+      "Colonial-era Victorian churches and heritage architecture",
+      "Deodar and pine forest walking trails across five hills",
+      "Day trips to Khajjiar ('Mini Switzerland of India') and Kalatop-Khajjiar Wildlife Sanctuary",
+      "Panoramic views of the Dhauladhar and Pir Panjal ranges from Dainkund Peak",
+      "Cascading mountain springs at Panchpula and Satdhara Falls",
+      "Boating and scenic drives around Chamera Lake on the Ravi River"
+    ],
+    "travel_tips": [
+      "The nearest broad-gauge railhead is Pathankot Junction (about 80–87 km away) and the nearest airport is Kangra Airport at Gaggal (about 110–120 km away); factor in 3 to 4.5 hours of winding mountain road transfer.",
+      "Explore central Dalhousie on foot along Garam Sadak and Thandi Sadak connecting Gandhi Chowk and Subhash Chowk, as town lanes are narrow and parking is limited.",
+      "Start early (before 9:00 AM) for Kalatop, Dainkund Peak, and Khajjiar to avoid narrow-road bottlenecks, limited meadow parking, and afternoon mountain cloud cover.",
+      "Carry light woollens even in summer evenings, sturdy non-slip walking shoes for forest tracks, and sufficient cash as network connectivity weakens inside forest stretches.",
+      "Do not wade into Khajjiar Lake, which is a shallow, ecologically sensitive Wetland of National Importance under conservation."
+    ],
+    "latitude": 32.53,
+    "longitude": 75.98,
+    "coordinate_verified": true
+  },
+  "cost_estimate": {
+    "destination_id": "dest_006",
+    "destination_slug": "dalhousie",
+    "currency": "INR",
+    "cost_basis": "Estimated per-person costs in INR for a 4-day / 3-night trip to Dalhousie assuming 2 adults sharing a double room and splitting local cab or bus transport. Budget tier uses basic guesthouses/homestays (INR 900/night per room), local dhabas, and public buses/shared rides plus walking. Moderate tier uses 3-star hotels (INR 3,000/night per room), casual restaurants, and a shared private hatchback/sedan for sightseeing days. Premium tier uses 4- to 5-star/heritage resorts (INR 9,000/night per room), hotel dining/cafes, and a dedicated private sedan/SUV. Estimates reflect shoulder/standard season (March–April, September–November) and exclude intercity travel to/from Pathankot or Gaggal; peak May–June and Christmas/New Year tariffs can rise by 20%–40%.",
+    "traveller_count": 2,
+    "recommended_days": 4,
+    "budget": {
+      "accommodation": 1350,
+      "food": 1600,
+      "local_transport": 1300,
+      "activities_and_entry_fees": 300,
+      "miscellaneous": 300,
+      "total_per_person": 4850
+    },
+    "moderate": {
+      "accommodation": 4500,
+      "food": 3600,
+      "local_transport": 3500,
+      "activities_and_entry_fees": 800,
+      "miscellaneous": 600,
+      "total_per_person": 13000
+    },
+    "premium": {
+      "accommodation": 13500,
+      "food": 8000,
+      "local_transport": 6000,
+      "activities_and_entry_fees": 1500,
+      "miscellaneous": 1500,
+      "total_per_person": 30500
+    }
+  },
+  "itinerary_template": {
+    "itinerary_id": "itin_006_4d",
+    "destination_id": "dest_006",
+    "destination_slug": "dalhousie",
+    "template_name": "Classic Dalhousie, Khajjiar & Chamera Lake 4-Day Escape",
+    "duration_days": 4,
+    "overview": "A paced 4-day itinerary balancing heritage walks across Dalhousie's colonial churches and pine-shaded promenades, a high-ridge forest and meadow excursion to Kalatop, Dainkund Peak, and Khajjiar, and a scenic reservoir day trip to Chamera Lake before departure.",
+    "route_summary": "Day 1: Dalhousie Arrival, Subhash Chowk, St. Francis Church, Garam Sadak & Gandhi Chowk -> Day 2: St. John's Church, Bakrota Walk, Satdhara Falls & Panchpula -> Day 3: Kalatop Wildlife Sanctuary, Dainkund Peak & Khajjiar Meadow -> Day 4: Chamera Lake (Taleru) & Departure",
+    "suitable_for": [
+      "Couples",
+      "Families",
+      "Nature lovers",
+      "First-time visitors",
+      "Weekend and short-break travellers"
+    ],
+    "difficulty_level": "Easy"
+  },
+  "itinerary_days": [
+    {
+      "itinerary_day_id": "day_006_01",
+      "itinerary_id": "itin_006_4d",
+      "destination_id": "dest_006",
+      "destination_slug": "dalhousie",
+      "day_number": 1,
+      "day_title": "Colonial Heritage Walk & Town Squares",
+      "day_description": "Arrive in Dalhousie, check in, and spend an easy afternoon exploring the historic churches, pedestrian promenades, and Tibetan markets linking Subhash Chowk and Gandhi Chowk.",
+      "stops": [
+        {
+          "stop_id": "stop_006_01",
+          "stop_order": 1,
+          "place_name": "Subhash Chowk",
+          "place_type": "viewpoint",
+          "description": "Central town square named after freedom fighter Subhash Chandra Bose, offering open valley viewpoints and immediate access to Dalhousie's heritage promenades.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "30 minutes",
+          "travel_time_from_previous": "10 minutes from Dalhousie Bus Stand",
+          "travel_mode": "Taxi or walk",
+          "suggested_activity": "Acclimatize to the hill air, enjoy tea overlooking the Dhauladhar foothills, and orient yourself at the town hub.",
+          "entry_fee": 0,
+          "practical_notes": "Vehicular congestion is common around the square during peak afternoons; walking is best once dropped off."
+        },
+        {
+          "stop_id": "stop_006_02",
+          "stop_order": 2,
+          "place_name": "St. Francis Church",
+          "place_type": "attraction",
+          "description": "Historic 1894 stone Catholic church set amidst tall deodar trees just above Subhash Chowk, noted for its Belgian stained glass and quiet interior.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "30 minutes",
+          "travel_time_from_previous": "5 minutes",
+          "travel_mode": "Walk",
+          "suggested_activity": "Admire the Victorian stonework, stained-glass windows, and peaceful pine-shaded courtyard.",
+          "entry_fee": 0,
+          "practical_notes": "Typically open from morning until early evening (around 7:00 AM–7:00 PM); maintain silence inside the sanctuary."
+        },
+        {
+          "stop_id": "stop_006_03",
+          "stop_order": 3,
+          "place_name": "Garam Sadak & Mall Road Promenade",
+          "place_type": "nature",
+          "description": "Sunlit pedestrian hillside road connecting Subhash Chowk to Gandhi Chowk with sweeping valley vistas and colonial-era cottages.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "45 minutes",
+          "travel_time_from_previous": "5 minutes",
+          "travel_mode": "Walk",
+          "suggested_activity": "Take a leisurely afternoon stroll along the sunny ridge walk for mountain photography.",
+          "entry_fee": 0,
+          "practical_notes": "Pairs well with returning via the cooler, shaded Thandi Sadak on the opposite side of the hill."
+        },
+        {
+          "stop_id": "stop_006_04",
+          "stop_order": 4,
+          "place_name": "Gandhi Chowk & Tibetan Market",
+          "place_type": "market",
+          "description": "Dalhousie's lively upper commercial hub lined with cafes, woollen shops, and stalls selling Tibetan handicrafts, Chamba rumals, and shawls.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour 30 minutes",
+          "travel_time_from_previous": "5 minutes",
+          "travel_mode": "Walk",
+          "suggested_activity": "Browse local woollens and Tibetan crafts, and have dinner at one of the heritage eateries around the chowk.",
+          "entry_fee": 0,
+          "practical_notes": "Most market stalls close by 8:30 PM–9:00 PM; carry some cash alongside UPI."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_006_02",
+      "itinerary_id": "itin_006_4d",
+      "destination_id": "dest_006",
+      "destination_slug": "dalhousie",
+      "day_number": 2,
+      "day_title": "Forest Loops, Historic Churches & Mountain Springs",
+      "day_description": "Discover Dalhousie's oldest Protestant church and pine-covered Bakrota ridge in the morning, followed by an afternoon excursion to Subhash Baoli, Satdhara Falls, and Panchpula.",
+      "stops": [
+        {
+          "stop_id": "stop_006_05",
+          "stop_order": 1,
+          "place_name": "St. John's Church",
+          "place_type": "attraction",
+          "description": "Built in 1863 near Gandhi Chowk, this is Dalhousie's oldest church, featuring stone architecture, stained glass, and a small heritage library.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "30 minutes",
+          "travel_time_from_previous": "10 minutes from central hotels",
+          "travel_mode": "Walk or taxi",
+          "suggested_activity": "Explore the 19th-century Protestant church architecture and quiet surrounding deodar grove.",
+          "entry_fee": 0,
+          "practical_notes": "Located right off Gandhi Chowk; mornings offer soft light for exterior photos."
+        },
+        {
+          "stop_id": "stop_006_06",
+          "stop_order": 2,
+          "place_name": "Bakrota Hills Loop & Subhash Baoli",
+          "place_type": "nature",
+          "description": "A scenic pine-, oak-, and deodar-shaded ridge circuit leading to Subhash Baoli, the natural spring where Subhash Chandra Bose stayed in 1937.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour 45 minutes",
+          "travel_time_from_previous": "15 minutes",
+          "travel_mode": "Walk or local taxi",
+          "suggested_activity": "Walk the quiet Bakrota Mall stretch for views of snow-dusted peaks and visit the historic spring site.",
+          "entry_fee": 0,
+          "practical_notes": "The full Bakrota loop is about 5 km; travellers preferring less walking can take a cab directly to Subhash Baoli."
+        },
+        {
+          "stop_id": "stop_006_07",
+          "stop_order": 3,
+          "place_name": "Satdhara Falls",
+          "place_type": "nature",
+          "description": "A series of seven mountain spring streams cascading down rocky slopes on the road toward Panchpula, traditionally valued for mineral-rich water.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "30 minutes",
+          "travel_time_from_previous": "15 minutes",
+          "travel_mode": "Taxi",
+          "suggested_activity": "Pause at the roadside viewpoint to see the cascading spring streams framed by pine forest.",
+          "entry_fee": 0,
+          "practical_notes": "Water flow is strongest during and just after the monsoon (July–October) and noticeably lighter in dry summer months."
+        },
+        {
+          "stop_id": "stop_006_08",
+          "stop_order": 4,
+          "place_name": "Panchpula Waterfall & Sardar Ajit Singh Memorial",
+          "place_type": "attraction",
+          "description": "Scenic confluence of five mountain streams under small bridges, located beside the samadhi memorial of revolutionary freedom fighter Sardar Ajit Singh.",
+          "latitude": 32.52624,
+          "longitude": 75.98945,
+          "coordinate_verified": true,
+          "estimated_visit_duration": "1 hour 30 minutes",
+          "travel_time_from_previous": "10 minutes",
+          "travel_mode": "Taxi",
+          "suggested_activity": "Walk up the stone steps to the waterfall, pay respects at the memorial, and enjoy hot snacks at the streamside stalls.",
+          "entry_fee": 0,
+          "practical_notes": "Optional private zipline and adventure activities are available on site for an extra fee; return to Dalhousie town (15–20 mins) by evening."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_006_03",
+      "itinerary_id": "itin_006_4d",
+      "destination_id": "dest_006",
+      "destination_slug": "dalhousie",
+      "day_number": 3,
+      "day_title": "Kalatop Forest, Dainkund Peak & Khajjiar Excursion",
+      "day_description": "Head out early along the forested ridge road for a full-day nature circuit covering Kalatop Wildlife Sanctuary, the panoramic summit of Dainkund Peak, and Khajjiar's meadow.",
+      "stops": [
+        {
+          "stop_id": "stop_006_09",
+          "stop_order": 1,
+          "place_name": "Kalatop-Khajjiar Wildlife Sanctuary",
+          "place_type": "nature",
+          "description": "Dense high-altitude deodar and fir reserve entered via Lakkar Mandi, renowned for serene woodland trails, Himalayan birdlife, and its colonial forest rest house.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "2 hours",
+          "travel_time_from_previous": "30 minutes from Dalhousie",
+          "travel_mode": "Private taxi",
+          "suggested_activity": "Walk the shaded forest track from the Lakkar Mandi barrier toward the forest rest house for birdwatching and quiet deodar scenery.",
+          "entry_fee": 300,
+          "practical_notes": "Under Himachal Pradesh's June 2026 wildlife-sanctuary fee schedule, basic entry is listed at INR 300/person for Indians (INR 600 foreigners) plus INR 1,000/day if taking a light vehicle past the barrier; verify exact collection at Lakkar Mandi and exit before dusk."
+        },
+        {
+          "stop_id": "stop_006_10",
+          "stop_order": 2,
+          "place_name": "Dainkund Peak & Pholani Devi Temple",
+          "place_type": "viewpoint",
+          "description": "The highest peak around Dalhousie (around 2,755 m), offering 360-degree views of the Dhauladhar and Pir Panjal ranges and a gentle ridge trail to Pholani Devi Temple.",
+          "latitude": 32.5239,
+          "longitude": 76.0306,
+          "coordinate_verified": true,
+          "estimated_visit_duration": "1 hour 30 minutes",
+          "travel_time_from_previous": "20 minutes",
+          "travel_mode": "Private taxi plus 1.5 km uphill walk",
+          "suggested_activity": "Walk the paved ridge path from the roadhead to Pholani Devi Temple for wide mountain panoramas.",
+          "entry_fee": 0,
+          "practical_notes": "Carry a windproof jacket as the ridge is breezy and cooler than town; winter snow (Dec–Feb) can make the trail icy."
+        },
+        {
+          "stop_id": "stop_006_11",
+          "stop_order": 3,
+          "place_name": "Khajjiar Lake, Meadow & Khajji Nag Temple",
+          "place_type": "attraction",
+          "description": "A saucer-shaped grassy plateau ringed by tall deodar forest with a small central pond and the historic wooden Khajji Nag Temple at its edge.",
+          "latitude": 32.5462344,
+          "longitude": 76.0580921,
+          "coordinate_verified": true,
+          "estimated_visit_duration": "2 hours 30 minutes",
+          "travel_time_from_previous": "40 minutes",
+          "travel_mode": "Private taxi",
+          "suggested_activity": "Walk the perimeter of the meadow, visit the 12th-century Khajji Nag shrine, and have lunch at nearby eateries.",
+          "entry_fee": 0,
+          "practical_notes": "No entry ticket for the meadow, though local parking fees apply; Khajjiar Lake is small and protected—do not wade into the water. Return drive to Dalhousie takes 45–60 minutes."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_006_04",
+      "itinerary_id": "itin_006_4d",
+      "destination_id": "dest_006",
+      "destination_slug": "dalhousie",
+      "day_number": 4,
+      "day_title": "Chamera Lake Reservoir & Onward Departure",
+      "day_description": "Check out after breakfast and drive down toward the Ravi River valley to enjoy lakeside views and boating at Chamera Lake before continuing toward Pathankot or Gaggal.",
+      "stops": [
+        {
+          "stop_id": "stop_006_12",
+          "stop_order": 1,
+          "place_name": "Chamera Lake View Point",
+          "place_type": "viewpoint",
+          "description": "Elevated roadside lookout along the Dalhousie–Chamba corridor offering sweeping bird's-eye views of the emerald reservoir and surrounding forested hills.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "20 minutes",
+          "travel_time_from_previous": "45 minutes from Dalhousie",
+          "travel_mode": "Private taxi",
+          "suggested_activity": "Stop briefly for panoramic photographs of the winding Ravi reservoir below.",
+          "entry_fee": 0,
+          "practical_notes": "Photography and drones are strictly prohibited near restricted NHPC dam and powerhouse security zones."
+        },
+        {
+          "stop_id": "stop_006_13",
+          "stop_order": 2,
+          "place_name": "Chamera Lake Boating Point (Taleru)",
+          "place_type": "activity",
+          "description": "Scenic reservoir shoreline created by the Chamera Stage-I Hydroelectric Dam on the Ravi River, offering motorboat and speedboat rides.",
+          "latitude": 32.6058,
+          "longitude": 76.0,
+          "coordinate_verified": true,
+          "estimated_visit_duration": "1 hour 30 minutes",
+          "travel_time_from_previous": "20 minutes",
+          "travel_mode": "Private taxi",
+          "suggested_activity": "Take a motorboat or speedboat ride across the calm mountain-ringed reservoir before departing onward.",
+          "entry_fee": null,
+          "practical_notes": "No separate lakeside entry fee, while boat tickets typically cost around INR 300–500 per person depending on boat type and duration; operations may pause during heavy monsoon releases or bad weather. Allow 2.5–3 hours from here to Pathankot railway station."
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "image_id": "img_006_01",
+      "destination_id": "dest_006",
+      "destination_slug": "dalhousie",
+      "image_type": "Cover",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Dalhousie_l_Himachal_Pradesh.jpg",
+      "local_image_path": "assets/images/places/img_006_01.jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Dalhousie_l_Himachal_Pradesh.jpg",
+      "creator": "Piyush Tripathi",
+      "license": "Creative Commons Attribution-Share Alike 4.0 International",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution_required": true
+    },
+    {
+      "image_id": "img_006_02",
+      "destination_id": "dest_006",
+      "destination_slug": "dalhousie",
+      "image_type": "destination",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Beautiful_dalhousie.jpg",
+      "local_image_path": "assets/images/places/img_006_02.jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Beautiful_dalhousie.jpg",
+      "creator": "Madan the maddi",
+      "license": "Creative Commons Attribution-Share Alike 4.0 International",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution_required": true
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "src_006_01",
+      "destination_id": "dest_006",
+      "destination_slug": "dalhousie",
+      "source_title": "Dalhousie - Himachal Tourism Official Website",
+      "source_url": "https://himachaltourism.gov.in/destination/dalhousie/",
+      "publisher": "Department of Tourism & Civil Aviation, Government of Himachal Pradesh",
+      "source_type": "official",
+      "claims_supported": [
+        "Founding in 1850 across five hills (Kathlog, Potreyn, Terah, Bakrota, Bhangora)",
+        "Nearest airport (Gaggal, 110 km) and railway station (Pathankot, 87 km)",
+        "Seasonal weather ranges for Summer, Monsoon, and Winter",
+        "Major attractions including St. Patrick's, St. Francis, and St. John's churches, Subhash Baoli, Panjpula, Satdhara Falls, Bakrota Hills, Khajjiar, Chamera Lake, Dainkund, and Kalatop"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_006_02",
+      "destination_id": "dest_006",
+      "destination_slug": "dalhousie",
+      "source_title": "Dalhousie, India - Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Dalhousie,_India",
+      "publisher": "Wikipedia",
+      "source_type": "research",
+      "claims_supported": [
+        "Coordinates (32.53°N, 75.98°E), elevation (1,970 m), and Chamba district administrative location"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_006_03",
+      "destination_id": "dest_006",
+      "destination_slug": "dalhousie",
+      "source_title": "Kalatop-Khajjiar Wildlife Sanctuary, Himachal Pradesh : Timings, Ticket Price, How To Reach, Best Time to Visit",
+      "source_url": "https://www.businessessanctuary.com/kalatop-khajjiar-wildlife-sanctuary-himachal-pradesh/",
+      "publisher": "Businesses Sanctuary",
+      "source_type": "publication",
+      "claims_supported": [
+        "Kalatop-Khajjiar Wildlife Sanctuary area (17.17 sq km), Lakkar Mandi approach, daylight visiting window, and June 2026 Himachal Pradesh statewide wildlife-sanctuary fee schedule (INR 300 Indian / INR 600 foreign / INR 1,000 light vehicle)"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_006_04",
+      "destination_id": "dest_006",
+      "destination_slug": "dalhousie",
+      "source_title": "Khajjiar Lake & Meadow | Timings, Entry Fee & Best Tips",
+      "source_url": "https://himtrails.in/attraction/khajjiar-lake-and-meadow/",
+      "publisher": "HimTrails",
+      "source_type": "tourism",
+      "claims_supported": [
+        "Khajjiar meadow free public entry, parking caveats, Wetland of National Importance conservation status, shallow lake condition, and distance from Dalhousie (22–24 km)"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_006_05",
+      "destination_id": "dest_006",
+      "destination_slug": "dalhousie",
+      "source_title": "Taxi Fare Himachal Pradesh 2026",
+      "source_url": "https://www.jagnishtours.com/taxi-fare-in-himachal-pradesh",
+      "publisher": "Jagnish Tours",
+      "source_type": "transport",
+      "claims_supported": [
+        "Local Dalhousie full-day sightseeing taxi rates (INR 2,500 sedan / INR 3,500 SUV) and Dalhousie–Khajjiar–Chamba cab fare benchmarks"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_006_06",
+      "destination_id": "dest_006",
+      "destination_slug": "dalhousie",
+      "source_title": "Best Hotels in Dalhousie",
+      "source_url": "https://www.skyscanner.co.in/hotels/india/dalhousie-hotels/ci-32701799",
+      "publisher": "Skyscanner India",
+      "source_type": "tourism",
+      "claims_supported": [
+        "Dalhousie hotel nightly tariff benchmarks across budget, 3-star, 4-star, and 5-star properties used in per-person cost calculations"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_006_07",
+      "destination_id": "dest_006",
+      "destination_slug": "dalhousie",
+      "source_title": "File:Dalhousie l Himachal Pradesh.jpg - Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dalhousie_l_Himachal_Pradesh.jpg",
+      "publisher": "Wikimedia Commons",
+      "source_type": "research",
+      "claims_supported": [
+        "Verification of cover image creator (Piyush Tripathi) and CC BY-SA 4.0 license"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_006_08",
+      "destination_id": "dest_006",
+      "destination_slug": "dalhousie",
+      "source_title": "File:Beautiful dalhousie.jpg - Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Beautiful_dalhousie.jpg",
+      "publisher": "Wikimedia Commons",
+      "source_type": "research",
+      "claims_supported": [
+        "Verification of destination image creator (Madan the maddi) and CC BY-SA 4.0 license"
+      ],
+      "accessed_date": "2026-12-10"
+    }
+  ]
+}

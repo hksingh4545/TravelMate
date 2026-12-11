@@ -1,27 +1,32 @@
 {
-  "version": 3.1,
-  "status": "static_review_draft_no_go_pending_postgresql_supabase_testing",
-  "migration_count": 4,
-  "migrations": [
-    {
-      "file": "20261119000100_core_and_collaboration.sql",
-      "bytes": 13427,
-      "sha256": "0e596196f132a630911da213ea6d40a4deb57177b719e54a8c6190213971290d"
-    },
-    {
-      "file": "20261119000200_planning_places_notifications.sql",
-      "bytes": 6234,
-      "sha256": "7a9dbda919270f4f07c78359abf7d385516f646e4a9a66dd0c0b2435a0363e28"
-    },
-    {
-      "file": "20261119000300_finance.sql",
-      "bytes": 4580,
-      "sha256": "fe9104714f0defd37c46a965b6e55141ef32723bf08efb1c028f3869564dc2a6"
-    },
-    {
-      "file": "20261119000400_security_and_rpc.sql",
-      "bytes": 64570,
-      "sha256": "c89c7d1dc3cfbb1800c6472f9e21efac475b1a0a6583e9c8c22094770ab16186"
-    }
-  ]
+    "version":  "3.3",
+    "status":  "no_go_pending_independent_review_and_disposable_database_testing",
+    "migration_count":  5,
+    "migrations":  [
+                       {
+                           "file":  "20261119000100_core_and_collaboration.sql",
+                           "bytes":  14444,
+                           "sha256":  "942c9b66be7407a7b16009ca1a085c338823cd0a6cc7962d9fdae4721cef61f5"
+                       },
+                       {
+                           "file":  "20261119000200_planning_places_notifications.sql",
+                           "bytes":  6828,
+                           "sha256":  "c6b61caac75defd6b0c6cbb9f8445e13eae1887e74de0f6603318cd86bf4d73a"
+                       },
+                       {
+                           "file":  "20261119000300_finance.sql",
+                           "bytes":  4580,
+                           "sha256":  "0ea018f0e612ec9c428754b44c4efbeeaefde324f07ab23638188f8393fa95e7"
+                       },
+                       {
+                           "file":  "20261119000400_security_and_rpc.sql",
+                           "bytes":  65607,
+                           "sha256":  "9d4728cca5ddad6031e8a3d78b862e0701eb48ab045790a3deb9ac4cc16bd8cc"
+                       },
+                       {
+                           "file":  "20261119000500_profile_feature.sql",
+                           "bytes":  3222,
+                           "sha256":  "cb02246c8e299754aae79b6ea03bdce44290e9ac2662a07e39fb4e8cede62e57"
+                       }
+                   ]
 }

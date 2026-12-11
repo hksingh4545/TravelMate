@@ -1,0 +1,408 @@
+{
+  "destination": {
+    "destination_id": "dest_045",
+    "destination_slug": "tawang",
+    "destination_name": "Tawang",
+    "state_or_ut": "Arunachal Pradesh",
+    "country": "India",
+    "region": "Northeast India",
+    "short_description": "A high-altitude Himalayan town in western Arunachal Pradesh at roughly 10,000 feet, renowned for the 17th-century Tawang Monastery, glacial lakes, mountain passes, and Monpa Buddhist heritage.",
+    "description": "Tawang, located in the westernmost part of Arunachal Pradesh near the borders of Tibet (China) and Bhutan at an elevation of around 3,000–3,048 meters (10,000 feet), is the spiritual and cultural heart of the indigenous Monpa people. Dominated by the historic Tawang Monastery (Galden Namgyal Lhatse)—founded in 1680–81 as the largest Buddhist monastery in India and second largest in the world—the region blends centuries-old Tibetan Buddhist traditions with dramatic Eastern Himalayan landscapes. Travellers reach Tawang via high-altitude mountain highways crossing Sela Pass (13,700 ft) and the all-weather Sela Tunnel, discovering landmark sites such as the Tawang War Memorial, Jaswant Garh, Nuranang (Jang) Falls, Pankang Teng Tso (P.T. Tso), earthquake-formed Sangetsar (Madhuri) Lake, and the Indo-China border outpost at Bum La Pass (15,200 ft).",
+    "best_months": [
+      3,
+      4,
+      5,
+      6,
+      9,
+      10,
+      11
+    ],
+    "recommended_days": 3,
+    "best_time_to_visit": "March to June and September to November are the best windows to visit Tawang, offering clear mountain views, blooming rhododendrons in spring (April–May), and safer road conditions across Sela Pass and Bum La. Early March coincides with the Monpa Losar festival, while October–November brings crisp post-monsoon skies. July and August experience heavy monsoon rains and landslides, and December to February brings sub-zero temperatures and heavy snowfall that frequently block high passes.",
+    "known_for": [
+      "Tawang Monastery (Galden Namgyal Lhatse), India's largest monastery",
+      "Bum La Pass at 15,200 ft on the Indo-China border",
+      "Sela Pass (13,700 ft) and the all-weather Sela Tunnel",
+      "Sangetsar Tso (Madhuri Lake) and Pankang Teng Tso (P.T. Tso)",
+      "Nuranang Falls (Jang Waterfall) and Jaswant Garh War Memorial",
+      "Monpa Buddhist culture, Losar and Torgya festivals"
+    ],
+    "travel_tips": [
+      "Obtain an Arunachal Pradesh Inner Line Permit (eILP) online before travel (INR 300 for up to 3 days; INR 500 for 4–14 days for Indian citizens), and carry printed copies as mobile data is unreliable at checkposts.",
+      "Apply for the mandatory Bum La Pass online permit at bumlapass.in before 4:00 PM IST the day prior (INR 100 per person for non-APST Indian citizens aged 12+; foreign nationals are not permitted at Bum La).",
+      "Spend your first full day acclimatizing in Tawang town (10,000 ft) before ascending to Bum La Pass (15,200 ft), where entry is strictly restricted to 7:00 AM–10:30 AM and exit by 2:00 PM.",
+      "Only Tawang-registered local taxis are permitted on the Bum La Pass and Sangetsar Lake circuit; outside vehicles hired from Guwahati or Tezpur must switch to a local cab in Tawang.",
+      "Carry sufficient cash from Tawang town, as ATMs are scarce outside the main market and high-altitude army cafes and lake stalls operate cash-only."
+    ],
+    "latitude": 27.588333,
+    "longitude": 91.865278,
+    "coordinate_verified": true
+  },
+  "cost_estimate": {
+    "destination_id": "dest_045",
+    "destination_slug": "tawang",
+    "currency": "INR",
+    "cost_basis": "Estimated per-person costs for a 3-day / 2-night stay in Tawang based on 2 adults sharing a double room, excluding long-distance road transfers from Guwahati or Tezpur. Official 2026 tariffs included: Arunachal Pradesh eILP (INR 300 per person for up to 3 days), Bum La Pass online permit fee (INR 100 per person for non-APST Indian visitors aged 12+), and Tawang Monastery museum fee (INR 20–30). Local transport assumes shared cabs/local transfers for budget (including ~INR 1,500/person shared Bum La cab), a private local SUV for Bum La + local sightseeing split between 2 travellers for moderate (2026 Bum La + Madhuri Lake SUV quote ~INR 5,500–6,500 per vehicle plus local sightseeing), and dedicated private SUVs across all 3 days for premium. Accommodation and meal rates reflect 2026 Tawang homestay, mid-range hotel, and luxury hotel benchmarks.",
+    "traveller_count": 2,
+    "recommended_days": 3,
+    "budget": {
+      "accommodation": 1800,
+      "food": 1200,
+      "local_transport": 2200,
+      "activities_and_entry_fees": 500,
+      "miscellaneous": 400,
+      "total_per_person": 6100
+    },
+    "moderate": {
+      "accommodation": 3200,
+      "food": 2100,
+      "local_transport": 4200,
+      "activities_and_entry_fees": 650,
+      "miscellaneous": 750,
+      "total_per_person": 10900
+    },
+    "premium": {
+      "accommodation": 16000,
+      "food": 4200,
+      "local_transport": 7500,
+      "activities_and_entry_fees": 1100,
+      "miscellaneous": 1500,
+      "total_per_person": 30300
+    }
+  },
+  "itinerary_template": {
+    "itinerary_id": "itin_045_3d",
+    "destination_id": "dest_045",
+    "destination_slug": "tawang",
+    "template_name": "3-Day Tawang Monasteries, High-Altitude Lakes & Bum La Circuit",
+    "duration_days": 3,
+    "overview": "A well-paced three-day Tawang itinerary designed for safe altitude acclimatization—beginning with Tawang Monastery, historic gompas, and the War Memorial on Day 1, ascending to Bum La Pass, Sangetsar Lake, and P.T. Tso on Day 2, and exploring Nuranang Falls and Jaswant Garh along the Jang valley on Day 3.",
+    "route_summary": "Day 1: Tawang Monastery -> Urgelling Gompa -> Giant Buddha Statue -> Tawang War Memorial -> Old Market. Day 2: Pankang Teng Tso (P.T. Tso) -> Bum La Pass -> Sangetsar Tso (Madhuri Lake). Day 3: Brahma-Dung-Chung Ani Gompa -> Nuranang Falls (Jang Waterfall) -> Jaswant Garh War Memorial -> Return to Tawang.",
+    "suitable_for": [
+      "Mountain and Himalayan road-trip travellers",
+      "Cultural and Buddhist heritage enthusiasts",
+      "Couples and small groups",
+      "Photography and nature lovers"
+    ],
+    "difficulty_level": "Moderate"
+  },
+  "itinerary_days": [
+    {
+      "itinerary_day_id": "day_045_01",
+      "itinerary_id": "itin_045_3d",
+      "destination_id": "dest_045",
+      "destination_slug": "tawang",
+      "day_number": 1,
+      "day_title": "Acclimatization, Tawang Monastery & Town Heritage",
+      "day_description": "Spend your first day at a relaxed pace around Tawang town (10,000 ft) to acclimatize to the altitude while exploring India's largest Buddhist monastery, the birthplace of the 6th Dalai Lama, and the 1962 War Memorial.",
+      "stops": [
+        {
+          "stop_id": "stop_045_01",
+          "stop_order": 1,
+          "place_name": "Tawang Monastery (Galden Namgyal Lhatse)",
+          "place_type": "temple",
+          "description": "Founded in 1680–81 by Merak Lama Lodre Gyamtso under the guidance of the Fifth Dalai Lama, this fortified three-story Gelugpa complex is India's largest monastery and houses an 18-foot gilded Buddha statue and ancient Kangyur scriptures.",
+          "latitude": 27.584606,
+          "longitude": 91.854222,
+          "coordinate_verified": true,
+          "estimated_visit_duration": "2 hours",
+          "travel_time_from_previous": "0 mins (starting point in Tawang town)",
+          "travel_mode": "Local Taxi / Walk",
+          "suggested_activity": "Explore the main assembly hall (Dukhang), view rare manuscripts and ritual masks in the monastery museum, and take in sweeping views of the Tawang Chu valley.",
+          "entry_fee": 30,
+          "practical_notes": "Monastery grounds are free to enter (7:00 AM–7:00 PM); the on-site museum charges INR 20–30. Cover shoulders and knees, remove shoes inside prayer halls, and arrange your return cab beforehand."
+        },
+        {
+          "stop_id": "stop_045_02",
+          "stop_order": 2,
+          "place_name": "Urgelling Gompa",
+          "place_type": "temple",
+          "description": "Historic 15th-century monastery located about 5 km south of Tawang town, revered as the birthplace of Tsangyang Gyatso, the Sixth Dalai Lama.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "45 minutes",
+          "travel_time_from_previous": "20 minutes",
+          "travel_mode": "Local Taxi",
+          "suggested_activity": "See the sacred footprints and relics associated with the Sixth Dalai Lama and stroll the quiet hillside courtyard.",
+          "entry_fee": 0,
+          "practical_notes": "Free entry; quiet village road approach best covered via local taxi."
+        },
+        {
+          "stop_id": "stop_045_03",
+          "stop_order": 3,
+          "place_name": "Giant Buddha Statue & Temple",
+          "place_type": "viewpoint",
+          "description": "A 30-foot gilded Shakyamuni Buddha statue perched on a hillock above the Tawang Circuit House, surrounded by colorful murals depicting the life of Buddha.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "40 minutes",
+          "travel_time_from_previous": "15 minutes",
+          "travel_mode": "Local Taxi",
+          "suggested_activity": "Circumambulate the shrine, admire panoramic views of Tawang Monastery across the ridge, and warm up with butter tea or momos nearby.",
+          "entry_fee": 0,
+          "practical_notes": "Free entry; offers one of the best late-afternoon vantage points over Tawang town."
+        },
+        {
+          "stop_id": "stop_045_04",
+          "stop_order": 4,
+          "place_name": "Tawang War Memorial",
+          "place_type": "attraction",
+          "description": "A 40-foot whitewashed Buddhist stupa (Namgyal Chorten) honoring 2,420 Indian soldiers who laid down their lives in the Kameng sector during the 1962 Sino-Indian War.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "10 minutes",
+          "travel_mode": "Local Taxi",
+          "suggested_activity": "Tour the two-hall military museum displaying 1962 battle maps, uniforms, and weapons, and attend the evening Sound and Light show.",
+          "entry_fee": null,
+          "practical_notes": "Open daily 7:45 AM to 6:00 PM. Stupa courtyard is free; a nominal fee applies for the evening Sound and Light show."
+        },
+        {
+          "stop_id": "stop_045_05",
+          "stop_order": 5,
+          "place_name": "Tawang Old Market & Craft Centre",
+          "place_type": "market",
+          "description": "Bustling local bazaar in central Tawang selling traditional Monpa handwoven carpets, wooden masks, prayer flags, woollens, and Tibetan-Monpa cuisine.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "10 minutes",
+          "travel_mode": "Local Taxi / Walk",
+          "suggested_activity": "Sample authentic Monpa dishes such as zan, khura, thukpa, and butter tea, and browse local handicrafts.",
+          "entry_fee": 0,
+          "practical_notes": "Most shops close by 7:30–8:00 PM due to cold mountain evenings."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_045_02",
+      "itinerary_id": "itin_045_3d",
+      "destination_id": "dest_045",
+      "destination_slug": "tawang",
+      "day_number": 2,
+      "day_title": "Bum La Pass, Sangetsar Lake & High-Altitude Glacial Lakes",
+      "day_description": "Set out early in a locally registered 4x4 SUV for a high-altitude frontier excursion up to 15,200 feet at Bum La Pass on the Indo-China border, returning via Sangetsar Tso (Madhuri Lake) and Pankang Teng Tso.",
+      "stops": [
+        {
+          "stop_id": "stop_045_06",
+          "stop_order": 1,
+          "place_name": "Pankang Teng Tso Lake (P.T. Tso)",
+          "place_type": "nature",
+          "description": "Sacred high-altitude glacial lake situated 17–18 km north of Tawang along the Bum La road, ringed by snow-dusted peaks and blooming rhododendron bushes in spring.",
+          "latitude": 27.6396,
+          "longitude": 91.8559,
+          "coordinate_verified": true,
+          "estimated_visit_duration": "30 minutes",
+          "travel_time_from_previous": "45 minutes (from Tawang town)",
+          "travel_mode": "Tawang-registered Local SUV",
+          "suggested_activity": "Pause for lakeside photography and hot tea at the army-run kiosk while gradually gaining elevation.",
+          "entry_fee": 0,
+          "practical_notes": "The lake freezes solid between December and March; keep the morning stop brief so you clear the Bum La checkpoint before 10:30 AM."
+        },
+        {
+          "stop_id": "stop_045_07",
+          "stop_order": 2,
+          "place_name": "Bum La Pass",
+          "place_type": "viewpoint",
+          "description": "Historic mountain pass at 15,200 feet on the Indo-China Line of Actual Control (37 km from Tawang), featuring the Heap of Stones peace monument and Indian Army border post.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "1 hour 15 minutes",
+          "travel_mode": "Tawang-registered Local SUV",
+          "suggested_activity": "Attend the Indian Army briefing at the border viewpoint, place a pebble at the Heap of Stones, and warm up with complimentary soup or tea at the army canteen.",
+          "entry_fee": 100,
+          "practical_notes": "Requires both an Arunachal eILP and a Bum La permit booked online at bumlapass.in (INR 100/person; children under 12 free). Indian citizens only; entry strictly 7:00 AM–10:30 AM and exit by 2:00 PM. Only Tawang-registered cabs are permitted."
+        },
+        {
+          "stop_id": "stop_045_08",
+          "stop_order": 3,
+          "place_name": "Sangetsar Tso (Madhuri Lake)",
+          "place_type": "nature",
+          "description": "Dramatic alpine lake at 12,165 feet formed by a 1950 earthquake that submerged a pine forest, leaving weathered tree trunks rising out of turquoise glacial waters.",
+          "latitude": 27.72,
+          "longitude": 91.82,
+          "coordinate_verified": true,
+          "estimated_visit_duration": "1.5 hours",
+          "travel_time_from_previous": "1 hour (via Y-Junction)",
+          "travel_mode": "Tawang-registered Local SUV",
+          "suggested_activity": "Walk along the wooden lakeside boardwalks, photograph the submerged cedar trunks, and have hot momos or Maggi at the Indian Army cafeteria before driving 2 hours back to Tawang.",
+          "entry_fee": 0,
+          "practical_notes": "Covered under the same Bum La route permit and local SUV package; no mobile network and cash-only army canteen."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_045_03",
+      "itinerary_id": "itin_045_3d",
+      "destination_id": "dest_045",
+      "destination_slug": "tawang",
+      "day_number": 3,
+      "day_title": "Ani Gompa, Nuranang Waterfall & Jaswant Garh Valley Excursion",
+      "day_description": "Explore the scenic Tawang Chu valley southeast toward Jang—visiting an ancient cliffside nunnery, the 100-meter Nuranang Falls, and the historic 1962 battlefield memorial at Jaswant Garh.",
+      "stops": [
+        {
+          "stop_id": "stop_045_09",
+          "stop_order": 1,
+          "place_name": "Brahma-Dung-Chung Ani Gompa",
+          "place_type": "temple",
+          "description": "One of the oldest Buddhist nunneries in the region, founded in 1595 CE on a quiet wooded ridge overlooking the Tawang valley.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "45 minutes",
+          "travel_time_from_previous": "30 minutes (from Tawang town)",
+          "travel_mode": "Local Taxi",
+          "suggested_activity": "Meet the resident nuns, admire the peaceful hillside setting, and observe daily prayer rituals.",
+          "entry_fee": 0,
+          "practical_notes": "Free entry; located about 10–12 km from Tawang town along a winding mountain road."
+        },
+        {
+          "stop_id": "stop_045_10",
+          "stop_order": 2,
+          "place_name": "Nuranang Falls (Jang Waterfall)",
+          "place_type": "nature",
+          "description": "Spectacular 100-meter waterfall near Jang town fed by glacial streams from Sela Pass, plunging into a lush gorge and generating mist rainbows in sunlight.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "1 hour 15 minutes",
+          "travel_mode": "Local Taxi",
+          "suggested_activity": "View the cascade from the upper viewpoint and descend the stepped trail to the misty plunge pool at the base.",
+          "entry_fee": null,
+          "practical_notes": "Located roughly 40 km from Tawang off NH-13; wear non-slip footwear as steps near the base stay wet."
+        },
+        {
+          "stop_id": "stop_045_11",
+          "stop_order": 3,
+          "place_name": "Jaswant Garh War Memorial",
+          "place_type": "attraction",
+          "description": "Revered Indian Army memorial along NH-13 honoring Maha Vir Chakra awardee Rifleman Jaswant Singh Rawat of the 4th Garhwal Rifles, who held off advancing troops for 72 hours during the 1962 war.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "45 minutes",
+          "travel_time_from_previous": "30 minutes",
+          "travel_mode": "Local Taxi",
+          "suggested_activity": "Pay tribute at the memorial shrine, view preserved wartime bunkers and personal belongings, and enjoy complimentary tea and samosas served by Army personnel before returning 1.5 hours to Tawang.",
+          "entry_fee": 0,
+          "practical_notes": "Free entry; situated on the main Tawang–Sela highway, making it an ideal final stop before returning to Tawang or continuing onward toward Dirang."
+        }
+      ]
+    }
+  ],
+  "images": [
+      {
+          "image_id": "img_045_01",
+          "destination_id": "dest_045",
+          "destination_slug": "tawang",
+          "image_type": "destination",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Tawang_Monastery_%28Tibetan_Buddhist%29.jpg",
+          "local_image_path": "assets/images/places/img_045_01.jpg",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File:Tawang_Monastery_(Tibetan_Buddhist).jpg",
+          "creator": "Vikramjit Kakati",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "attribution_required": true
+      }
+  ],
+  "sources": [
+    {
+      "source_id": "src_045_01",
+      "destination_id": "dest_045",
+      "destination_slug": "tawang",
+      "source_title": "Tourist Places | Tawang District, Government of Arunachal Pradesh | India",
+      "source_url": "https://tawang.nic.in/tourism/tourist-places/",
+      "publisher": "District Administration Tawang, Government of Arunachal Pradesh",
+      "source_type": "government",
+      "claims_supported": [
+        "Official descriptions and elevations of Tawang Monastery (founded 1680-81), Sela Pass (13,700 ft), Sela Tunnel, Jaswant Garh War Memorial, Nuranang Falls (100 m), Tawang War Memorial, Pankang Teng Tso Lake (17 km from Tawang), Sangetsar Lake, and Bum La Pass (15,200 ft)."
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_045_02",
+      "destination_id": "dest_045",
+      "destination_slug": "tawang",
+      "source_title": "Tawang - Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Tawang",
+      "publisher": "Wikipedia",
+      "source_type": "research",
+      "claims_supported": [
+        "Tawang town coordinates (27°35′18″N 91°51′55″E), elevation (3,000 m), NH-13 highway access via Sela Pass (4,176 m), December–January snowfall, and Inner Line Permit requirement."
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_045_03",
+      "destination_id": "dest_045",
+      "destination_slug": "tawang",
+      "source_title": "Tourist Permit - Bumla Pass | District Administration Tawang",
+      "source_url": "https://bumlapass.in/",
+      "publisher": "District Administration Tawang, Government of Arunachal Pradesh",
+      "source_type": "official",
+      "claims_supported": [
+        "Official Bum La Pass permit entry timing (7:00 AM to 10:30 AM), exit timing (2:00 PM), and non-APST visitor fee structure."
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_045_04",
+      "destination_id": "dest_045",
+      "destination_slug": "tawang",
+      "source_title": "Bumla Pass Permit Online 2026: Fee, Timings, How to Apply",
+      "source_url": "https://news.breeziah.com/news/bumla-pass-permit-online-bumlapass-2026",
+      "publisher": "Breeziah News",
+      "source_type": "publication",
+      "claims_supported": [
+        "August 2026 rollout of online Bum La Pass permit portal (bumlapass.in), INR 100 per person fee (under 12 exempt), Indian-nationals-only restriction, and Tawang-registered taxi requirement."
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_045_05",
+      "destination_id": "dest_045",
+      "destination_slug": "tawang",
+      "source_title": "Tawang to Bum La Distance, Car & Taxi Cost (2026)",
+      "source_url": "https://breeziah.com/destinations/tawang/tawang-to-bum-la-distance-car-cost",
+      "publisher": "Breeziah",
+      "source_type": "publication",
+      "claims_supported": [
+        "2026 Tawang local SUV rates of INR 5,500 to INR 6,500 per vehicle for the Bum La Pass, Sangetsar Lake, and P.T. Tso circuit."
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_045_06",
+      "destination_id": "dest_045",
+      "destination_slug": "tawang",
+      "source_title": "Sangetsar Tso - Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Sangetsar_Tso",
+      "publisher": "Wikipedia",
+      "source_type": "research",
+      "claims_supported": [
+        "Sangetsar Tso (Madhuri Lake) coordinates (27.72°N 91.82°E), elevation (3,708 m / 12,165 ft), distance from Tawang (35 km), and earthquake-dammed origin."
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_045_07",
+      "destination_id": "dest_045",
+      "destination_slug": "tawang",
+      "source_title": "Best Time to Visit & Local Weather - Tawang Tourism",
+      "source_url": "https://tawangtourism.in/gen-info/local-weather/",
+      "publisher": "Tawang Tourism",
+      "source_type": "tourism",
+      "claims_supported": [
+        "Seasonal weather suitability in Tawang, Losar festival timing in early March, monsoon avoidance in July–September, and winter snowfall road-closure risks."
+      ],
+      "accessed_date": "2026-12-10"
+    }
+  ]
+}

@@ -20,10 +20,20 @@ begin new.updated_at := now(); return new; end; $$;
 
 create table public.profiles (
   id uuid primary key references auth.users(id) on delete restrict,
-  full_name text,
-  avatar_url text,
+  full_name text not null,
+  avatar_path text,
+  bio text,
+  home_city text,
   created_at timestamptz not null default now(),
-  updated_at timestamptz not null default now()
+  updated_at timestamptz not null default now(),
+  constraint profiles_full_name_valid check(char_length(btrim(full_name))>0),
+  constraint profiles_avatar_path_owner check(
+    avatar_path is null or avatar_path ~ (
+      '^' || id::text || '/avatar/[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}[.](webp|jpg)$'
+    )
+  ),
+  constraint profiles_bio_length check(bio is null or char_length(bio)<=160),
+  constraint profiles_home_city_length check(home_city is null or char_length(home_city)<=100)
 );
 create table public.private_profiles (
   user_id uuid primary key references public.profiles(id) on delete cascade,
@@ -32,13 +42,25 @@ create table public.private_profiles (
   updated_at timestamptz not null default now()
 );
 
+create or replace function public.normalize_profile_fields()
+returns trigger language plpgsql set search_path = '' as $$
+begin
+  new.full_name := nullif(btrim(new.full_name),'');
+  new.bio := nullif(btrim(new.bio),'');
+  new.home_city := nullif(btrim(new.home_city),'');
+  return new;
+end; $$;
+
 create or replace function public.handle_new_auth_user()
 returns trigger language plpgsql security definer set search_path = '' as $$
+declare v_full_name text;
 begin
-  insert into public.profiles(id,full_name,avatar_url)
-  values (new.id,
-    nullif(trim(coalesce(new.raw_user_meta_data->>'full_name',new.raw_user_meta_data->>'name','')),''),
-    nullif(new.raw_user_meta_data->>'avatar_url',''))
+  v_full_name:=nullif(btrim(coalesce(new.raw_user_meta_data->>'full_name',new.raw_user_meta_data->>'name','')),'');
+  if v_full_name is null then
+    raise exception 'Full name is required';
+  end if;
+  insert into public.profiles(id,full_name)
+  values (new.id,v_full_name)
   on conflict(id) do nothing;
   return new;
 end; $$;
@@ -46,6 +68,8 @@ end; $$;
 drop trigger if exists on_auth_user_created_travelmate on auth.users;
 create trigger on_auth_user_created_travelmate after insert on auth.users
 for each row execute function public.handle_new_auth_user();
+create trigger profiles_normalize_fields before insert or update on public.profiles
+for each row execute function public.normalize_profile_fields();
 create trigger profiles_set_updated_at before update on public.profiles
 for each row execute function public.set_updated_at();
 create trigger private_profiles_set_updated_at before update on public.private_profiles

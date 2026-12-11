@@ -1,0 +1,521 @@
+{
+  "destination": {
+    "destination_id": "dest_005",
+    "destination_slug": "dharamshala",
+    "destination_name": "Dharamshala",
+    "state_or_ut": "Himachal Pradesh",
+    "country": "India",
+    "region": "North India",
+    "short_description": "Scenic Himalayan hill station in the Kangra Valley, divided into commercial Lower Dharamshala and Tibetan-influenced McLeod Ganj at the foothills of the Dhauladhar range.",
+    "description": "Dharamshala is a major hill station and the administrative headquarters of Kangra district in Himachal Pradesh, situated in the upper reaches of the Kangra Valley against the backdrop of the snow-clad Dhauladhar mountain range. The destination comprises two distinct zones: Lower Dharamshala (around 1,380–1,457 m), which serves as the commercial and civic centre featuring Kotwali Bazaar, the Kangra Art Museum, and the HPCA Cricket Stadium; and Upper Dharamshala (around 1,830–2,082 m), centered on McLeod Ganj, Forsyth Ganj, Dharamkot, and Bhagsu. Since 1959–1960, when His Holiness the 14th Dalai Lama settled here following his exile from Tibet, McLeod Ganj has functioned as the seat of the Central Tibetan Administration and earned the moniker 'Little Lhasa'. Visitors come for Tibetan Buddhist monasteries, handicrafts, colonial-era churches, tea gardens, cultural institutes like Norbulingka, and Himalayan day treks such as Triund.",
+    "best_months": [
+      3,
+      4,
+      5,
+      6,
+      9,
+      10,
+      11
+    ],
+    "recommended_days": 4,
+    "best_time_to_visit": "March to June (spring and summer, 20°C to 35°C in lower reaches and cooler uphill) and late September to November (post-monsoon autumn, crisp clear skies and 9°C to 23°C) offer the best weather for sightseeing and trekking. July to September brings heavy monsoon rainfall (around 3,000 mm) with lush greenery and full waterfalls, though landslides can disrupt roads and trekking. December to February is cold (4°C to 7°C) with snow on higher ridges and occasional snowfall in McLeod Ganj.",
+    "known_for": [
+      "Residence of His Holiness the 14th Dalai Lama and seat of the Central Tibetan Administration in McLeod Ganj",
+      "Tibetan Buddhist monasteries, prayer wheels, thangka art, and Tibetan cuisine",
+      "Triund Trek and Dhauladhar Himalayan viewpoints",
+      "Norbulingka Institute for Tibetan arts and crafts",
+      "HPCA Cricket Stadium set against snow-capped mountains",
+      "Colonial heritage including St. John in the Wilderness Church"
+    ],
+    "travel_tips": [
+      "Base yourself in McLeod Ganj, Dharamkot, or Naddi for cooler weather, mountain views, and walking access to cafes and monasteries, or Lower Dharamshala for easier road connectivity and flatter terrain.",
+      "Carry layers and a light rain jacket year-round, as mountain weather shifts rapidly and McLeod Ganj is noticeably cooler than Lower Dharamshala.",
+      "For the Triund Trek, carry valid photo ID and cash for the Forest Department entry fee (Rs 100) and refundable garbage deposit (Rs 500) at the Galu check post, and arrive before the 11:00–11:30 AM cut-off.",
+      "Check weekly closures before planning: Norbulingka art studios and Tibet Museum have specific off-days (Tibet Museum closed Saturdays; Norbulingka studios closed Sundays), and Kangra Art Museum is closed Mondays.",
+      "Respect monastery etiquette by walking clockwise around stupas and prayer wheels, dressing modestly, removing footwear inside temples, and asking permission before photographing monks or artisans."
+    ],
+    "latitude": 32.219044,
+    "longitude": 76.323402,
+    "coordinate_verified": true
+  },
+  "cost_estimate": {
+    "destination_id": "dest_005",
+    "destination_slug": "dharamshala",
+    "currency": "INR",
+    "cost_basis": "Estimated per-person on-ground costs in INR for a 4-day / 3-night trip based on 2 travellers sharing a twin/double room and splitting private taxi fares where applicable (excluding intercity flights/trains/buses to and from Dharamshala). Official entry fees (such as Tibet Museum Rs 20, Norbulingka Institute Rs 50, Kangra Art Museum Rs 50, Triund Forest entry Rs 100) are incorporated into activities_and_entry_fees alongside estimated sightseeing/guide expenses. Seasonal peaks (May–June, October, long weekends) can increase accommodation rates by 20–40%.",
+    "traveller_count": 2,
+    "recommended_days": 4,
+    "budget": {
+      "accommodation": 2400,
+      "food": 2200,
+      "local_transport": 1000,
+      "activities_and_entry_fees": 400,
+      "miscellaneous": 600,
+      "total_per_person": 6600
+    },
+    "moderate": {
+      "accommodation": 6750,
+      "food": 4200,
+      "local_transport": 3200,
+      "activities_and_entry_fees": 1200,
+      "miscellaneous": 1250,
+      "total_per_person": 16600
+    },
+    "premium": {
+      "accommodation": 21000,
+      "food": 8500,
+      "local_transport": 6500,
+      "activities_and_entry_fees": 3500,
+      "miscellaneous": 2500,
+      "total_per_person": 42000
+    }
+  },
+  "itinerary_template": {
+    "itinerary_id": "itin_005_4d",
+    "destination_id": "dest_005",
+    "destination_slug": "dharamshala",
+    "template_name": "4-Day Dharamshala, McLeod Ganj & Kangra Heritage Trail",
+    "duration_days": 4,
+    "overview": "A balanced 4-day itinerary pairing the Tibetan spiritual and café culture of McLeod Ganj with a scenic day hike to Triund, cultural immersion at Norbulingka Institute, and historic Kangra Valley landmarks.",
+    "route_summary": "Day 1: McLeod Ganj (Tsuglagkhang Complex, St. John in the Wilderness, Dal Lake, Naddi Sunset) -> Day 2: Dharamkot & Triund Ridge Trek -> Day 3: Bhagsunag Temple & Waterfall, Tibet Museum, HPCA Stadium & HP State War Memorial -> Day 4: Norbulingka Institute, Gyuto Monastery & Kangra Fort.",
+    "suitable_for": [
+      "Solo travellers",
+      "Couples",
+      "Friends and backpackers",
+      "Culture and spirituality seekers",
+      "Beginner to moderate trekkers"
+    ],
+    "difficulty_level": "Moderate"
+  },
+  "itinerary_days": [
+    {
+      "itinerary_day_id": "day_005_01",
+      "itinerary_id": "itin_005_4d",
+      "destination_id": "dest_005",
+      "destination_slug": "dharamshala",
+      "day_number": 1,
+      "day_title": "Spiritual McLeod Ganj, Colonial Woods & Sunset at Naddi",
+      "day_description": "Explore the Tibetan cultural heart of Upper Dharamshala around McLeod Ganj before heading through deodar forests to Forsyth Ganj, Dal Lake, and Naddi View Point.",
+      "stops": [
+        {
+          "stop_id": "stop_005_01",
+          "stop_order": 1,
+          "place_name": "Tsuglagkhang Complex (Dalai Lama Temple)",
+          "place_type": "temple",
+          "description": "The spiritual hub of the Tibetan community in exile, housing the main Tsuglagkhang Temple, Namgyal Monastery, prayer wheels, and peaceful kora walking paths.",
+          "latitude": 32.232449,
+          "longitude": 76.324042,
+          "coordinate_verified": true,
+          "estimated_visit_duration": "1.5 to 2 hours",
+          "travel_time_from_previous": "0 mins (starting point in McLeod Ganj)",
+          "travel_mode": "Walk",
+          "suggested_activity": "Walk the perimeter kora spinning prayer wheels, observe monks debating or chanting in the courtyard, and visit the main prayer hall.",
+          "entry_fee": 0,
+          "practical_notes": "Open roughly 5:00 AM to 8:00 PM; bags and cameras may be checked at security and photography is restricted inside the main sanctum."
+        },
+        {
+          "stop_id": "stop_005_02",
+          "stop_order": 2,
+          "place_name": "McLeod Ganj Main Square & Temple Road Market",
+          "place_type": "market",
+          "description": "Bustling hillside street lined with Tibetan handicraft shops, prayer flags, bookstores, and eateries serving momos, thukpa, and butter tea.",
+          "latitude": 32.238611,
+          "longitude": 76.323611,
+          "coordinate_verified": true,
+          "estimated_visit_duration": "1.5 hours",
+          "travel_time_from_previous": "10 mins",
+          "travel_mode": "Walk",
+          "suggested_activity": "Browse Tibetan carpets, singing bowls, and thangkas, and stop for a traditional Tibetan lunch.",
+          "entry_fee": 0,
+          "practical_notes": "Streets are narrow and steep; walking is much faster than driving during midday traffic."
+        },
+        {
+          "stop_id": "stop_005_03",
+          "stop_order": 3,
+          "place_name": "St. John in the Wilderness Church",
+          "place_type": "attraction",
+          "description": "A neo-Gothic stone Anglican church built in 1852 amidst dense deodar cedar woods at Forsyth Ganj, featuring Belgian stained-glass windows and the grave of Lord Elgin.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "45 mins",
+          "travel_time_from_previous": "10 mins",
+          "travel_mode": "Taxi or Auto-rickshaw",
+          "suggested_activity": "Admire the 19th-century stone architecture, stained-glass windows, and quiet forest churchyard.",
+          "entry_fee": 0,
+          "practical_notes": "Located about 1.5–2 km downhill from McLeod Ganj on the Forsyth Ganj road; modest attire and quiet conduct are expected."
+        },
+        {
+          "stop_id": "stop_005_04",
+          "stop_order": 4,
+          "place_name": "Dal Lake (Dharamshala)",
+          "place_type": "nature",
+          "description": "A small, serene mountain lake surrounded by tall deodar trees with a small Shiva shrine on its bank, located near Tota Rani village.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "30 to 45 mins",
+          "travel_time_from_previous": "10 mins",
+          "travel_mode": "Taxi or Auto-rickshaw",
+          "suggested_activity": "Take a short walk around the cedar-fringed perimeter and enjoy the tranquil forest atmosphere.",
+          "entry_fee": 0,
+          "practical_notes": "Water levels are highest during and right after the monsoon (August–September) and can be low in dry months."
+        },
+        {
+          "stop_id": "stop_005_05",
+          "stop_order": 5,
+          "place_name": "Naddi View Point",
+          "place_type": "viewpoint",
+          "description": "Elevated ridge viewpoint at roughly 2,000 m offering sweeping panoramic views of the Dhauladhar peaks and the Kangra Valley below.",
+          "latitude": 32.252737,
+          "longitude": 76.302502,
+          "coordinate_verified": true,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "5 to 10 mins",
+          "travel_mode": "Taxi or Walk",
+          "suggested_activity": "Watch the sunset light over the Dhauladhar snowline and have tea at a ridge-side cafe before returning to McLeod Ganj.",
+          "entry_fee": 0,
+          "practical_notes": "Temperatures drop quickly after sunset; carry a warm jacket even in spring and autumn."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_005_02",
+      "itinerary_id": "itin_005_4d",
+      "destination_id": "dest_005",
+      "destination_slug": "dharamshala",
+      "day_number": 2,
+      "day_title": "Triund Ridge Trek & Dharamkot Village",
+      "day_description": "Dedicate the day to Dharamshala's signature Himalayan day hike through oak and rhododendron forests to the Triund alpine meadow at 2,850 m.",
+      "stops": [
+        {
+          "stop_id": "stop_005_06",
+          "stop_order": 1,
+          "place_name": "Galu Devi Temple Check Post (Upper Dharamkot)",
+          "place_type": "attraction",
+          "description": "Trailhead and Forest Department registration checkpoint above Dharamkot village where trekkers register for the Triund trail.",
+          "latitude": 32.248883,
+          "longitude": 76.325431,
+          "coordinate_verified": true,
+          "estimated_visit_duration": "20 mins",
+          "travel_time_from_previous": "15 to 20 mins from McLeod Ganj",
+          "travel_mode": "Taxi",
+          "suggested_activity": "Complete Forest Department entry registration, pay the entry fee and refundable waste deposit, and start the ascent.",
+          "entry_fee": 100,
+          "practical_notes": "Carry valid government photo ID and cash. Daily entry is capped at 1,000 visitors and check-post cut-off is strictly enforced around 11:00–11:30 AM. A refundable Rs 500 waste deposit is also collected."
+        },
+        {
+          "stop_id": "stop_005_07",
+          "stop_order": 2,
+          "place_name": "Triund Ridge",
+          "place_type": "nature",
+          "description": "Scenic grassy ridge at approximately 2,850 m sitting directly beneath the towering rock faces of the Dhauladhar range with vast views over Kangra Valley.",
+          "latitude": 32.249722,
+          "longitude": 76.333889,
+          "coordinate_verified": true,
+          "estimated_visit_duration": "5 to 6 hours (including round-trip hike)",
+          "travel_time_from_previous": "3 to 4 hours uphill hike",
+          "travel_mode": "Trekking on foot",
+          "suggested_activity": "Hike the 6–9 km trail via Magic View Cafe and the final 22 switchbacks, rest on the meadow ridge, and descend back to Galu Devi before dusk.",
+          "entry_fee": 0,
+          "practical_notes": "Entry fee is already paid at Galu check post. Wear sturdy trekking shoes, carry 2 litres of water and snacks, and return your garbage bag at Galu to reclaim the Rs 500 deposit. Trail may close during heavy winter snow or monsoon."
+        },
+        {
+          "stop_id": "stop_005_08",
+          "stop_order": 3,
+          "place_name": "Dharamkot Cafe Lane",
+          "place_type": "restaurant area",
+          "description": "Laid-back hillside village between Galu Devi and McLeod Ganj known for its international and Israeli-inspired cafes, bakeries, and yoga studios.",
+          "latitude": 32.248883,
+          "longitude": 76.325431,
+          "coordinate_verified": true,
+          "estimated_visit_duration": "1.5 hours",
+          "travel_time_from_previous": "2 to 2.5 hours downhill hike from Triund",
+          "travel_mode": "Trekking on foot",
+          "suggested_activity": "Unwind with a hearty post-trek dinner and herbal tea before taking a short walk or taxi back to McLeod Ganj.",
+          "entry_fee": 0,
+          "practical_notes": "Pedestrian paths in Dharamkot are narrow and dimly lit at night; carry a phone flashlight or headlamp."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_005_03",
+      "itinerary_id": "itin_005_4d",
+      "destination_id": "dest_005",
+      "destination_slug": "dharamshala",
+      "day_number": 3,
+      "day_title": "Bhagsunag Waterfall, Tibetan History & Lower Dharamshala Landmarks",
+      "day_description": "Begin with a morning walk to Bhagsunag Temple and Waterfall, then descend to Gangchen Kyishong and Lower Dharamshala to explore Tibetan history, Kangra art, and the iconic cricket stadium.",
+      "stops": [
+        {
+          "stop_id": "stop_005_09",
+          "stop_order": 1,
+          "place_name": "Bhagsunag Temple and Bhagsu Waterfall",
+          "place_type": "nature",
+          "description": "Ancient Shiva temple fed by a natural freshwater spring, paired with a 20-metre cascading waterfall reached via a paved hillside trail.",
+          "latitude": 32.24748,
+          "longitude": 76.33835,
+          "coordinate_verified": true,
+          "estimated_visit_duration": "1.5 to 2 hours",
+          "travel_time_from_previous": "15 mins from McLeod Ganj",
+          "travel_mode": "Taxi or Walk",
+          "suggested_activity": "Visit the temple complex and climb the stone steps to the base of Bhagsu Waterfall.",
+          "entry_fee": 0,
+          "practical_notes": "Rocks near the waterfall can be slippery; early morning visits avoid weekend crowds."
+        },
+        {
+          "stop_id": "stop_005_10",
+          "stop_order": 2,
+          "place_name": "The Tibet Museum (Gangchen Kyishong)",
+          "place_type": "museum",
+          "description": "Official museum of the Central Tibetan Administration documenting Tibetan history, culture, and the exile journey through archival photographs and multimedia exhibits.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 to 1.5 hours",
+          "travel_time_from_previous": "20 mins",
+          "travel_mode": "Taxi",
+          "suggested_activity": "Explore the curated historical galleries and oral history exhibits at Gangchen Kyishong.",
+          "entry_fee": 20,
+          "practical_notes": "Located midway between McLeod Ganj and Lower Dharamshala; open roughly 9:00 AM to 5:00 PM with a lunch break, and closed on Saturdays."
+        },
+        {
+          "stop_id": "stop_005_11",
+          "stop_order": 3,
+          "place_name": "Kangra Art Museum (Kotwali Bazaar)",
+          "place_type": "museum",
+          "description": "State-run museum showcasing over 1,500 artefacts including Kangra miniature paintings, 5th-century sculptures, pottery, coins, and Gaddi tribal costumes.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "10 mins",
+          "travel_mode": "Taxi",
+          "suggested_activity": "View the collection of delicate Pahari and Kangra miniature paintings and local historical artefacts.",
+          "entry_fee": 50,
+          "practical_notes": "Open Tuesday to Sunday, 10:00 AM to 5:00 PM; strictly closed on Mondays and state holidays."
+        },
+        {
+          "stop_id": "stop_005_12",
+          "stop_order": 4,
+          "place_name": "HPCA Cricket Stadium",
+          "place_type": "attraction",
+          "description": "International cricket stadium at an altitude of about 1,457 m renowned for its Tibetan-style pavilion architecture and unobstructed Dhauladhar mountain backdrop.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "45 mins",
+          "travel_time_from_previous": "10 mins",
+          "travel_mode": "Taxi",
+          "suggested_activity": "Photograph the stadium against the snow-capped peaks and walk around the public viewing areas.",
+          "entry_fee": null,
+          "practical_notes": "Public access to stands depends on match schedules and maintenance; nominal gate entry fee may apply when open to visitors."
+        },
+        {
+          "stop_id": "stop_005_13",
+          "stop_order": 5,
+          "place_name": "HP State War Memorial & Pine Groves",
+          "place_type": "attraction",
+          "description": "Landscaped memorial park set amidst pine forests near the entrance to Dharamshala honouring soldiers from Himachal Pradesh.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "45 mins",
+          "travel_time_from_previous": "5 mins",
+          "travel_mode": "Taxi",
+          "suggested_activity": "Stroll through the pine gardens, read the memorial plaques, and visit the small military museum.",
+          "entry_fee": 20,
+          "practical_notes": "Memorial grounds remain open until evening (around 8:00 PM), while the indoor museum closes by 5:00 PM."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_005_04",
+      "itinerary_id": "itin_005_4d",
+      "destination_id": "dest_005",
+      "destination_slug": "dharamshala",
+      "day_number": 4,
+      "day_title": "Norbulingka Art Sanctuary, Sidhbari Monasteries & Kangra Fort",
+      "day_description": "Head south-east to Sidhbari to experience living Tibetan arts at Norbulingka Institute and Gyuto Monastery before continuing to ancient Kangra Fort.",
+      "stops": [
+        {
+          "stop_id": "stop_005_14",
+          "stop_order": 1,
+          "place_name": "Norbulingka Institute",
+          "place_type": "attraction",
+          "description": "Serene cultural institute in Sidhpur dedicated to preserving Tibetan literary and artistic traditions, featuring Japanese-inspired water gardens, Deden Tsuglakhang Temple, open artisan workshops, and the Losel Doll Museum.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "2 to 2.5 hours",
+          "travel_time_from_previous": "20 mins from Lower Dharamshala (40 mins from McLeod Ganj)",
+          "travel_mode": "Taxi",
+          "suggested_activity": "Watch artisans create thangkas, woodcarvings, and metal statues, visit the gilded Buddha temple, and stroll the stream-fed gardens.",
+          "entry_fee": 50,
+          "practical_notes": "Entry is Rs 50 for Indian visitors and Rs 200 for foreign nationals (extra nominal charge for the Doll Museum). Open 9:00 AM to 5:30 PM; craft workshops are closed on Sundays and Tibetan holidays."
+        },
+        {
+          "stop_id": "stop_005_15",
+          "stop_order": 2,
+          "place_name": "Gyuto Tantric Monastery",
+          "place_type": "temple",
+          "description": "Prominent Tibetan Buddhist monastery in Sidhbari surrounded by tea gardens and fields, known for its tantric meditation traditions and impressive main assembly hall.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "45 mins",
+          "travel_time_from_previous": "10 mins",
+          "travel_mode": "Taxi",
+          "suggested_activity": "Visit the main prayer hall, admire the golden Buddha statue, and enjoy panoramic views of the Dhauladhar range across the tea estates.",
+          "entry_fee": 0,
+          "practical_notes": "Located just a short drive from Norbulingka in Sidhbari; dress modestly and maintain silence inside the prayer hall."
+        },
+        {
+          "stop_id": "stop_005_16",
+          "stop_order": 3,
+          "place_name": "Kangra Fort",
+          "place_type": "attraction",
+          "description": "Historic hilltop fortress overlooking the confluence of the Banganga and Majhi rivers in Old Kangra, built by the Katoch dynasty and protected by the Archaeological Survey of India.",
+          "latitude": 32.099804,
+          "longitude": 76.269104,
+          "coordinate_verified": true,
+          "estimated_visit_duration": "1.5 to 2 hours",
+          "travel_time_from_previous": "40 mins",
+          "travel_mode": "Taxi",
+          "suggested_activity": "Walk up the fortified gates and ramparts to the Ranjit Singh Gate and Ambika Devi shrine, and visit the adjacent Maharaja Sansar Chand Museum.",
+          "entry_fee": null,
+          "practical_notes": "Located about 20 km south of Dharamshala; ASI online ticket listings report entry from Rs 20–25 for Indians (higher for foreign visitors), though exact current gate tariffs vary across sources and should be confirmed on-site. Arrive before 4:00 PM to complete the uphill walk before closing."
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "image_id": "img_005_01",
+      "destination_id": "dest_005",
+      "destination_slug": "dharamshala",
+      "image_type": "cover",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Dharamsala_View.JPG",
+      "local_image_path": "assets/images/places/img_005_01.jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Dharamsala_View.JPG",
+      "creator": "Jpatokal",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution_required": true
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "src_005_01",
+      "destination_id": "dest_005",
+      "destination_slug": "dharamshala",
+      "source_title": "Dharamshala - Himachal Tourism Official Website",
+      "source_url": "https://himachaltourism.gov.in/destination/dharamshala/",
+      "publisher": "Department of Tourism & Civil Aviation, Government of Himachal Pradesh",
+      "source_type": "Official",
+      "claims_supported": [
+        "Overview of Lower Dharamshala (Kotwali Bazaar) and Upper Dharamshala (McLeod Ganj at 2,082 m)",
+        "History of the 14th Dalai Lama settling in McLeod Ganj after 1959",
+        "Transport connectivity via Gaggal Kangra Airport (14 km), Pathankot broad-gauge railhead, and road",
+        "Seasonal weather temperatures (Summer March–June 20°C–35°C, Monsoon July–September 18°C–22°C, Winter December–February 4°C–7°C)",
+        "Descriptions and distances for St. John Church in the Wilderness, Kangra Art Museum, War Memorial, Norbulingka Institute, Gyuto Monastery, Bhagsunag Temple & Falls, Dal Lake (2,082 m / 4 km from McLeod Ganj), and Triund (2,875 m)"
+      ],
+      "accessed_date": "2026-12-08"
+    },
+    {
+      "source_id": "src_005_02",
+      "destination_id": "dest_005",
+      "destination_slug": "dharamshala",
+      "source_title": "Tourist Places | District Kangra, Government of Himachal Pradesh",
+      "source_url": "https://hpkangra.nic.in/tourist-places/",
+      "publisher": "District Administration Kangra, Government of Himachal Pradesh",
+      "source_type": "government",
+      "claims_supported": [
+        "Official district listing of key attractions including Norbulingka Institute and Doll Museum, HP State War Memorial and Museum, and Bhagsunag Temple and Waterfall"
+      ],
+      "accessed_date": "2026-12-08"
+    },
+    {
+      "source_id": "src_005_03",
+      "destination_id": "dest_005",
+      "destination_slug": "dharamshala",
+      "source_title": "Dharamshala - Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Dharamshala",
+      "publisher": "Wikipedia",
+      "source_type": "research",
+      "claims_supported": [
+        "Elevation details for Lower Dharamshala (~1,380 m), Dharamshala town (1,457 m), and Upper Dharamshala (~1,830 m)",
+        "Administrative status as Kangra district headquarters"
+      ],
+      "accessed_date": "2026-12-08"
+    },
+    {
+      "source_id": "src_005_04",
+      "destination_id": "dest_005",
+      "destination_slug": "dharamshala",
+      "source_title": "Dharamshala Trip Cost: Realistic Budget for 3 Days (2026)",
+      "source_url": "https://www.dharamshalastay.com/blog/dharamshala-trip-cost-budget",
+      "publisher": "Dharamshala Stay",
+      "source_type": "publication",
+      "claims_supported": [
+        "2026 accommodation, local taxi fare benchmarks (Rs 300–500 Dharamshala–McLeod Ganj, Rs 20–40 local bus, Rs 4,000 full-day sightseeing cab), and activity pricing benchmarks",
+        "Peak season pricing variations in May–June and October"
+      ],
+      "accessed_date": "2026-12-08"
+    },
+    {
+      "source_id": "src_005_05",
+      "destination_id": "dest_005",
+      "destination_slug": "dharamshala",
+      "source_title": "Triund Trek Rules 2026: Entry Fee, Permit & Camping",
+      "source_url": "https://www.himalayanlocals.com/blog/triund-trek-rules-entry-fee-camping-2026",
+      "publisher": "Himalayan Locals",
+      "source_type": "publication",
+      "claims_supported": [
+        "Triund Forest Department day-hike entry fee of Rs 100 per person at Galu check post",
+        "October 2026 daily visitor cap of 1,000 entry slips per day and photo ID registration requirement"
+      ],
+      "accessed_date": "2026-12-08"
+    },
+    {
+      "source_id": "src_005_06",
+      "destination_id": "dest_005",
+      "destination_slug": "dharamshala",
+      "source_title": "Triund Camping Rules 2026: Fees, Limits, Is It Banned?",
+      "source_url": "https://www.goweekender.in/blogs/triund-camping",
+      "publisher": "GoWeekender",
+      "source_type": "publication",
+      "claims_supported": [
+        "Refundable Rs 500 waste deposit per trekker introduced in August 2026 at Galu check post"
+      ],
+      "accessed_date": "2026-12-08"
+    },
+    {
+      "source_id": "src_005_07",
+      "destination_id": "dest_005",
+      "destination_slug": "dharamshala",
+      "source_title": "Norbulingka Institute: Timings, Ticket Price & What to See",
+      "source_url": "https://www.hotelhimalayanbrothers.com/blogs/norbulingka-institute-guide",
+      "publisher": "Hotel Himalayan Brothers",
+      "source_type": "publication",
+      "claims_supported": [
+        "Norbulingka Institute entry fee (Rs 50 Indian visitors, Rs 200 foreign nationals), opening hours (9:00 AM to 5:30 PM), and studio weekend/holiday closures"
+      ],
+      "accessed_date": "2026-12-08"
+    },
+    {
+      "source_id": "src_005_08",
+      "destination_id": "dest_005",
+      "destination_slug": "dharamshala",
+      "source_title": "7 Places to Visit in Dharamshala: Timings & Entry",
+      "source_url": "https://routeyst.com/places-to-visit-in/dharamshala",
+      "publisher": "Routeyst",
+      "source_type": "publication",
+      "claims_supported": [
+        "Kangra Art Museum operating hours (Tuesday–Sunday 10:00 AM–5:00 PM, closed Mondays) and entry fee (Rs 50 Indian adults)",
+        "HP State War Memorial operating hours and Rs 20 entry fee"
+      ],
+      "accessed_date": "2026-12-08"
+    }
+  ]
+}

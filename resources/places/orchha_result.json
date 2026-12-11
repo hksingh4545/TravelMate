@@ -1,0 +1,335 @@
+{
+  "destination": {
+    "destination_id": "dest_051",
+    "destination_slug": "orchha",
+    "destination_name": "Orchha",
+    "state_or_ut": "Madhya Pradesh",
+    "country": "India",
+    "region": "Central India",
+    "short_description": "A serene 16th-century Bundela Rajput capital on the banks of the Betwa River in Madhya Pradesh, famed for its island palace-fortresses, towering Chaturbhuj Temple, Ram Raja Temple, and riverside royal cenotaphs.",
+    "description": "Founded in 1501 CE by Bundela Rajput ruler Rudra Pratap Singh, Orchha ('Hidden Place') sits along a rocky bend of the Betwa River in the Bundelkhand region of Madhya Pradesh's Niwari district, just 16–18 km from Jhansi. Despite its compact village scale, Orchha preserves an extraordinary concentration of Bundela-Mughal architecture, including the island Orchha Fort Complex (Raja Mahal, Jahangir Mahal, and Rai Praveen Mahal), the 344-foot-tall Chaturbhuj Temple, the unique Ram Raja Temple where Lord Rama is worshipped as a sovereign king with a police guard of honor, the fortress-like Lakshmi Narayan Temple with vibrant murals, and 14 domed royal cenotaphs (Chhatris) lining Kanchana Ghat. Across the river lies the 46 sq km Orchha Wildlife Sanctuary, a peaceful riverine forest known for birdwatching, vulture nesting cliffs, and seasonal Betwa river rafting.",
+    "best_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "recommended_days": 2,
+    "best_time_to_visit": "October to March is the best season to visit Orchha, bringing pleasant daytime temperatures (15°C to 28°C), cool mornings for monument walks, clear river views for sunset photography at the Royal Chhatris, and active Betwa river rafting. Summers (April to June) turn intensely hot with temperatures crossing 42°C, while the monsoon (July to September) brings lush greenery alongside high Betwa water levels that suspend rafting and restrict sanctuary trails.",
+    "known_for": [
+      "Orchha Fort Complex (Raja Mahal, Jahangir Mahal, and Rai Praveen Mahal)",
+      "Ram Raja Temple (the only temple where Lord Rama is worshipped as a king)",
+      "Chaturbhuj Temple with its 344-foot-tall spire",
+      "Royal Chhatris (14 Bundela cenotaphs) along the Betwa River at Kanchana Ghat",
+      "Lakshmi Narayan Temple murals and Light & Sound Show",
+      "Orchha Wildlife Sanctuary and Betwa River rafting"
+    ],
+    "travel_tips": [
+      "Purchase the composite single-day monument entry ticket (INR 10 for Indian nationals, INR 250 for foreign nationals) at the Orchha Fort counter or via MP Online (mpculture.mponline.gov.in), which covers the Fort Complex, Royal Chhatris, and Lakshmi Narayan Temple.",
+      "Visit the Royal Chhatris along Kanchana Ghat or cross into the Orchha Wildlife Sanctuary viewpoint 45 minutes before sunset for the classic reflection of the domed cenotaphs in the Betwa River.",
+      "Check Ram Raja Temple darshan hours in advance (typically 8:00 AM–12:30 PM and 5:00 PM–10:00 PM; winter evenings open around 5:00 PM) and witness the ceremonial police guard salute during aarti.",
+      "Orchha is compact and flat; most heritage monuments are within a 1 to 2 km radius and are best explored on foot, by rented bicycle, or by local e-rickshaw.",
+      "Arrive via Jhansi Junction (16–18 km away, 30 minutes by auto or taxi), as Jhansi offers fast Shatabdi and Vande Bharat rail connectivity from Delhi, Agra, Gwalior, and Bhopal."
+    ],
+    "latitude": 25.35,
+    "longitude": 78.64,
+    "coordinate_verified": true
+  },
+  "cost_estimate": {
+    "destination_id": "dest_051",
+    "destination_slug": "orchha",
+    "currency": "INR",
+    "cost_basis": "Estimated per-person costs for a 2-day / 1-night trip based on 2 Indian adults sharing a double room in Orchha, including local auto/e-rickshaw transfers from Jhansi Junction and around Orchha. Official 2026 tariffs verified from MP Tourism and local monument listings: Orchha composite monument ticket (INR 10 Indian / INR 250 foreign), Light & Sound Show (INR 100 adult), Orchha Wildlife Sanctuary entry (INR 30–40 Indian / INR 350 foreign), and optional Betwa River rafting (INR 800–1000 per person). Accommodation, meals, and local transport are estimated from 2026 travel benchmarks.",
+    "traveller_count": 2,
+    "recommended_days": 2,
+    "budget": {
+      "accommodation": 550,
+      "food": 600,
+      "local_transport": 350,
+      "activities_and_entry_fees": 150,
+      "miscellaneous": 200,
+      "total_per_person": 1850
+    },
+    "moderate": {
+      "accommodation": 1600,
+      "food": 1200,
+      "local_transport": 800,
+      "activities_and_entry_fees": 400,
+      "miscellaneous": 400,
+      "total_per_person": 4400
+    },
+    "premium": {
+      "accommodation": 3800,
+      "food": 2400,
+      "local_transport": 1600,
+      "activities_and_entry_fees": 1500,
+      "miscellaneous": 700,
+      "total_per_person": 10000
+    }
+  },
+  "itinerary_template": {
+    "itinerary_id": "itin_051_2d",
+    "destination_id": "dest_051",
+    "destination_slug": "orchha",
+    "template_name": "2-Day Orchha Bundela Heritage & Betwa River Circuit",
+    "duration_days": 2,
+    "overview": "A relaxed two-day itinerary exploring Orchha's 16th-century Bundela palaces, sacred temples, mural-lined shrines, riverside royal cenotaphs, and the forested Betwa river island.",
+    "route_summary": "Day 1: Orchha Fort Complex (Raja Mahal, Jahangir Mahal, Rai Praveen Mahal) -> Chaturbhuj Temple -> Ram Raja Temple -> Light & Sound Show at Raja Mahal. Day 2: Lakshmi Narayan Temple -> Orchha Wildlife Sanctuary & Betwa River -> Royal Chhatris at Kanchana Ghat -> Orchha Town Market.",
+    "suitable_for": [
+      "History and architecture enthusiasts",
+      "Cultural and heritage travellers",
+      "Pilgrims and spiritual travellers",
+      "Photographers and weekend travellers"
+    ],
+    "difficulty_level": "Easy"
+  },
+  "itinerary_days": [
+    {
+      "itinerary_day_id": "day_051_01",
+      "itinerary_id": "itin_051_2d",
+      "destination_id": "dest_051",
+      "destination_slug": "orchha",
+      "day_number": 1,
+      "day_title": "Bundela Palaces, Towering Spires & Royal Temple Aarti",
+      "day_description": "Spend the first day inside the island Orchha Fort Complex and adjacent historic town center, exploring painted Rajput chambers, climbing Chaturbhuj Temple, attending Ram Raja Temple darshan, and watching the evening Sound and Light Show.",
+      "stops": [
+        {
+          "stop_id": "stop_051_01",
+          "stop_order": 1,
+          "place_name": "Orchha Fort Complex (Raja Mahal, Jahangir Mahal & Rai Praveen Mahal)",
+          "place_type": "attraction",
+          "description": "16th- to 17th-century fortified palace complex set on a Betwa River island reached via a 14-arched granite bridge, housing the mural-rich Raja Mahal, four-storey Indo-Islamic Jahangir Mahal, Rai Praveen Mahal, and Phool Bagh.",
+          "latitude": 25.35,
+          "longitude": 78.64,
+          "coordinate_verified": true,
+          "estimated_visit_duration": "3 hours",
+          "travel_time_from_previous": "0 mins (starting point in Orchha)",
+          "travel_mode": "Walk / E-rickshaw",
+          "suggested_activity": "Explore Raja Mahal's mythological ceiling murals, climb Jahangir Mahal's rooftop pavilions for panoramic Betwa views, and walk through Rai Praveen Mahal's Mughal-style garden.",
+          "entry_fee": 10,
+          "practical_notes": "Open daily 9:00 AM to 6:00 PM. Composite ticket is INR 10 for Indian nationals and INR 250 for foreign nationals (valid across all Orchha monuments on the same day); still camera fee is INR 25."
+        },
+        {
+          "stop_id": "stop_051_02",
+          "stop_order": 2,
+          "place_name": "Chaturbhuj Temple",
+          "place_type": "temple",
+          "description": "Monumental 16th-century temple built on a massive stone platform with a 344-foot-tall spire blending fort, palace, and temple architecture, originally constructed to enshrine the idol of Lord Rama.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "10 minutes",
+          "travel_mode": "Walk",
+          "suggested_activity": "Admire the soaring lotus-emblem shikhara and vaulted sanctum hall, and climb the narrow internal staircases (when open) for sweeping views over Orchha.",
+          "entry_fee": 0,
+          "practical_notes": "Open roughly 5:00 AM to 12:00 PM and 4:00 PM to 9:00 PM with free entry. Carry a torch if ascending the steep, dimly lit stairway."
+        },
+        {
+          "stop_id": "stop_051_03",
+          "stop_order": 3,
+          "place_name": "Ram Raja Temple",
+          "place_type": "temple",
+          "description": "Former Rani Mahal palace converted into a sacred shrine where Lord Rama is revered not merely as a deity but as the ruling king of Orchha, receiving a formal police guard of honor at every prayer.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "5 minutes",
+          "travel_mode": "Walk",
+          "suggested_activity": "Attend the evening darshan and witness the ceremonial rifle salute by Madhya Pradesh police guards.",
+          "entry_fee": 0,
+          "practical_notes": "Open 8:00 AM to 12:30 PM and 5:00 PM to 10:00 PM (evening timings shift slightly by season). Free entry; mobile phones, cameras, and leather items must be deposited outside."
+        },
+        {
+          "stop_id": "stop_051_04",
+          "stop_order": 4,
+          "place_name": "Sound and Light Show at Raja Mahal",
+          "place_type": "activity",
+          "description": "Open-air multimedia sound-and-light narration staged against the illuminated facade of Raja Mahal inside the Orchha Fort Complex, recounting the history of the Bundela dynasty.",
+          "latitude": 25.35,
+          "longitude": 78.64,
+          "coordinate_verified": true,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "10 minutes",
+          "travel_mode": "Walk",
+          "suggested_activity": "Watch the evening English or Hindi show narrating the rise of Orchha under Rudra Pratap Singh, Madhukar Shah, and Vir Singh Deo.",
+          "entry_fee": 100,
+          "practical_notes": "Ticket is INR 100 for Indian adults (INR 50 children) and INR 250 for foreign visitors. Timings: Nov–Feb 6:30 PM (English) & 7:45 PM (Hindi); Mar–Oct 7:30 PM (English) & 8:45 PM (Hindi)."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_051_02",
+      "itinerary_id": "itin_051_2d",
+      "destination_id": "dest_051",
+      "destination_slug": "orchha",
+      "day_number": 2,
+      "day_title": "Frescoed Shrines, Betwa River Island & Sunset Cenotaphs",
+      "day_description": "Begin the second morning with hilltop murals at Lakshmi Narayan Temple, cross the Betwa into Orchha Wildlife Sanctuary for nature trails or river rafting, and end at Kanchana Ghat beside the Royal Chhatris.",
+      "stops": [
+        {
+          "stop_id": "stop_051_05",
+          "stop_order": 1,
+          "place_name": "Lakshmi Narayan Temple",
+          "place_type": "temple",
+          "description": "17th-century hilltop shrine built by Vir Singh Deo combining triangular fort bastions with temple architecture, renowned for remarkably preserved Bundela murals depicting mythological and historical scenes.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "10 minutes",
+          "travel_mode": "E-rickshaw / Auto-rickshaw",
+          "suggested_activity": "Examine the vivid vegetable-dye frescoes covering the interior corridors and look back toward the Orchha skyline from the hilltop terrace.",
+          "entry_fee": 0,
+          "practical_notes": "Included in the composite Orchha monument ticket (INR 10 Indian / INR 250 foreign); open 9:00 AM to 5:00 PM."
+        },
+        {
+          "stop_id": "stop_051_06",
+          "stop_order": 2,
+          "place_name": "Orchha Wildlife Sanctuary & Betwa River",
+          "place_type": "nature",
+          "description": "46 sq km riverine forest reserve enclosed by channels of the Betwa and Jamni rivers, offering woodland trails, vulture-watching cliffs, boating, and seasonal Class I–II river rafting.",
+          "latitude": 25.35,
+          "longitude": 78.64,
+          "coordinate_verified": true,
+          "estimated_visit_duration": "2.5 hours",
+          "travel_time_from_previous": "15 minutes",
+          "travel_mode": "E-rickshaw / Auto-rickshaw",
+          "suggested_activity": "Walk or cycle along the teak-lined riverbank trail to the Betwa-Jamni Sangam viewpoint, or take a guided Betwa river rafting or boating session.",
+          "entry_fee": 30,
+          "practical_notes": "Open daily 7:00 AM to 6:00 PM. Gate entry is INR 30–40 for Indians and INR 350 for foreigners; optional boating costs INR 100–200 and rafting costs INR 800–1,000 per person (seasonal, Oct–Jun)."
+        },
+        {
+          "stop_id": "stop_051_07",
+          "stop_order": 3,
+          "place_name": "Royal Chhatris (Bundela Cenotaphs) at Kanchana Ghat",
+          "place_type": "viewpoint",
+          "description": "Cluster of 14 grand three-storeyed domed cenotaphs erected along Kanchana Ghat on the banks of the Betwa River in memory of Orchha's Bundela rulers, including Vir Singh Deo and Madhukar Shah.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1.5 hours",
+          "travel_time_from_previous": "10 minutes",
+          "travel_mode": "Walk / E-rickshaw",
+          "suggested_activity": "Stroll through the manicured chhatri gardens and descend to Kanchana Ghat at golden hour to photograph the reflected spires across the Betwa.",
+          "entry_fee": 0,
+          "practical_notes": "Covered under the composite Orchha monument ticket (INR 10 Indian / INR 250 foreign); open 8:00 AM to 7:30 PM."
+        },
+        {
+          "stop_id": "stop_051_08",
+          "stop_order": 4,
+          "place_name": "Orchha Town Market & Temple Chowk",
+          "place_type": "market",
+          "description": "Lively pedestrian bazaar stretching between Ram Raja Temple and the Orchha Fort bridge, lined with Bundeli craft stalls, brassware shops, and casual rooftop eateries.",
+          "latitude": null,
+          "longitude": null,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "10 minutes",
+          "travel_mode": "Walk",
+          "suggested_activity": "Browse local Dokra metalcraft, handloom textiles, and Bundelkhandi snacks before departing for Jhansi Junction.",
+          "entry_fee": 0,
+          "practical_notes": "Most shops stay open until 8:30–9:00 PM; auto-rickshaws and cabs to Jhansi Junction (30 mins) wait near the main temple square."
+        }
+      ]
+    }
+  ],
+  "images": [
+      {
+          "image_id": "img_051_01",
+          "destination_id": "dest_051",
+          "destination_slug": "orchha",
+          "image_type": "destination",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Panchmukhi_Mahadev_Temple%2C_Orchha_Fort_Madhya_Pradesh_014.jpg",
+          "local_image_path": "assets/images/places/img_051_01.jpg",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File:Panchmukhi_Mahadev_Temple,_Orchha_Fort_Madhya_Pradesh_014.jpg",
+          "creator": "Ms Sarah Welch",
+          "license": "CC0",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "attribution_required": false
+      }
+  ],
+  "sources": [
+    {
+      "source_id": "src_051_01",
+      "destination_id": "dest_051",
+      "destination_slug": "orchha",
+      "source_title": "Orchha Heritage Walk | Places to Visit in Orchha - MP Tourism",
+      "source_url": "https://www.mptourism.com/heritage-walk-orchha.html",
+      "publisher": "Madhya Pradesh Tourism",
+      "source_type": "official",
+      "claims_supported": [
+        "Composite Orchha Fort entry fee (INR 10 Indians, INR 250 foreigners, INR 25 photography, INR 250 videography), validity across Orchha monuments, and Sound & Light Show tariffs and seasonal timings."
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_051_02",
+      "destination_id": "dest_051",
+      "destination_slug": "orchha",
+      "source_title": "Orchha - Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Orchha",
+      "publisher": "Wikipedia",
+      "source_type": "research",
+      "claims_supported": [
+        "Orchha coordinates (25.35 N, 78.64 E), Niwari district administrative location, 1501 CE founding by Rudra Pratap Singh, Betwa River geography, Chaturbhuj Temple 344-foot vimana height, and distance from Jhansi (18 km)."
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_051_03",
+      "destination_id": "dest_051",
+      "destination_slug": "orchha",
+      "source_title": "Orchha Fort complex - Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Orchha_Fort_complex",
+      "publisher": "Wikipedia",
+      "source_type": "research",
+      "claims_supported": [
+        "Orchha Fort Complex island setting at the Betwa-Jamni river confluence, 14-arched granite bridge, and 16th-17th century Bundela construction."
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_051_04",
+      "destination_id": "dest_051",
+      "destination_slug": "orchha",
+      "source_title": "Orchha Wildlife Sanctuary - Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Orchha_Wildlife_Sanctuary",
+      "publisher": "Wikipedia",
+      "source_type": "research",
+      "claims_supported": [
+        "Orchha Wildlife Sanctuary location in Niwari district, coordinates (25.35 N, 78.64 E), and 46 sq km area."
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_051_05",
+      "destination_id": "dest_051",
+      "destination_slug": "orchha",
+      "source_title": "Orchha Fort Guide 2026: Palaces, Temples & Betwa River",
+      "source_url": "https://www.maharajatrails.com/orchha-fort-complete-guide",
+      "publisher": "Maharaja Trails",
+      "source_type": "publication",
+      "claims_supported": [
+        "2026 verification of Orchha Fort timings (9:00 AM to 5:00/6:00 PM), entry tariffs, Light & Sound show schedules, Royal Chhatris visit duration, and October to March best season."
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_051_06",
+      "destination_id": "dest_051",
+      "destination_slug": "orchha",
+      "source_title": "Orchha Travel Guide: Best Time, How to Reach & Budget",
+      "source_url": "https://curiousthetraveller.com/guides/orchha-travel-guide/",
+      "publisher": "Curious The Traveller",
+      "source_type": "publication",
+      "claims_supported": [
+        "2026 verification of Ram Raja Temple and Chaturbhuj Temple darshan timings, Orchha Wildlife Sanctuary INR 30 entry fee, and local budget benchmarks."
+      ],
+      "accessed_date": "2026-12-10"
+    }
+  ]
+}

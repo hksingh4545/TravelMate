@@ -1,13 +1,119 @@
 import { router, useLocalSearchParams } from 'expo-router';
-import { useState } from 'react';
-import { Pressable, ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
+import { SymbolView } from 'expo-symbols';
+import { useMemo, useState } from 'react';
+import { ActivityIndicator, Pressable, StyleSheet, Text, View } from 'react-native';
 
-import { BottomTabBar, ConfirmationModal, PrimaryButton, SecondaryButton } from '@/components/travel-ui';
+import { ConfirmationModal } from '@/components/travel-ui';
+import {
+  Card,
+  EmptyState,
+  ErrorState,
+  LoadingState,
+  PrimaryButton,
+  Screen,
+  ScreenHeader,
+  SectionHeading,
+  SecondaryButton,
+  StatusBadge,
+  TextInput,
+} from '@/components/ui/design-system';
+import { Radii, Spacing, Typography } from '@/constants/theme';
 import { useTravel } from '@/context/travel-context';
+import { useTheme } from '@/hooks/use-theme';
+
+type Theme = ReturnType<typeof useTheme>;
+type PlaceActionKind = 'saved' | 'favorite' | 'visited';
+
+type PendingPlaceAction = {
+  placeId: string;
+  kind: PlaceActionKind;
+} | null;
+
+function createStyles(theme: Theme) {
+  return StyleSheet.create({
+    screen: {
+      flex: 1,
+    },
+    content: {
+      alignSelf: 'center',
+      gap: Spacing.three,
+      maxWidth: 760,
+      padding: Spacing.medium,
+      paddingBottom: Spacing.five,
+      width: '100%',
+    },
+    header: {
+      alignSelf: 'center',
+      maxWidth: 760,
+      paddingHorizontal: Spacing.medium,
+      paddingTop: Spacing.medium,
+      width: '100%',
+    },
+    card: {
+      gap: Spacing.three,
+      padding: Spacing.four,
+    },
+    placeTitle: {
+      ...Typography.title,
+      color: theme.text,
+    },
+    placeLocation: {
+      ...Typography.bodySmall,
+      color: theme.textSecondary,
+    },
+    placeDescription: {
+      ...Typography.bodySmall,
+      color: theme.textSecondary,
+    },
+    placeHeader: {
+      flexDirection: 'row',
+      gap: Spacing.two,
+      justifyContent: 'space-between',
+    },
+    actions: {
+      flexDirection: 'row',
+      flexWrap: 'wrap',
+      gap: Spacing.two,
+    },
+    action: {
+      alignItems: 'center',
+      borderColor: theme.border,
+      borderRadius: Radii.control,
+      borderWidth: 1,
+      flexDirection: 'row',
+      gap: Spacing.one,
+      justifyContent: 'center',
+      minHeight: 44,
+      paddingHorizontal: Spacing.three,
+    },
+    actionText: {
+      ...Typography.label,
+      color: theme.primary,
+    },
+    form: {
+      gap: Spacing.three,
+      padding: Spacing.four,
+    },
+    error: {
+      ...Typography.bodySmall,
+      color: theme.danger,
+    },
+  });
+}
 
 export default function PlacesScreen() {
   const params = useLocalSearchParams<{ tripId?: string }>();
-  const { trips, places, placesState, refreshPlaces, addPlace, deletePlace, toggleFavoritePlace, toggleVisitedPlace, toggleSavedPlace } = useTravel();
+  const {
+    trips,
+    places,
+    placesState,
+    refreshPlaces,
+    addPlace,
+    deletePlace,
+    toggleFavoritePlace,
+    toggleVisitedPlace,
+    toggleSavedPlace,
+  } = useTravel();
   const trip = trips.find((item) => item.id === params.tripId);
   const visiblePlaces = params.tripId
     ? places.filter((item) => item.tripId === params.tripId)
@@ -15,7 +121,12 @@ export default function PlacesScreen() {
   const [name, setName] = useState('');
   const [location, setLocation] = useState('');
   const [actionError, setActionError] = useState<string | null>(null);
+  const [saving, setSaving] = useState(false);
+  const [pendingPlaceAction, setPendingPlaceAction] =
+    useState<PendingPlaceAction>(null);
   const [placeToDelete, setPlaceToDelete] = useState<string | null>(null);
+  const theme = useTheme();
+  const styles = useMemo(() => createStyles(theme), [theme]);
 
   const handleAddPlace = async () => {
     setActionError(null);
@@ -27,6 +138,7 @@ export default function PlacesScreen() {
       setActionError('The selected trip could not be found.');
       return;
     }
+    setSaving(true);
     try {
       await addPlace({
         tripId: params.tripId ?? null,
@@ -39,6 +151,8 @@ export default function PlacesScreen() {
       setLocation('');
     } catch (error) {
       setActionError(error instanceof Error ? error.message : 'Place could not be saved.');
+    } finally {
+      setSaving(false);
     }
   };
 
@@ -54,50 +168,63 @@ export default function PlacesScreen() {
     }
   };
 
+  const handlePlaceAction = async (
+    placeId: string,
+    kind: PlaceActionKind,
+    action: () => Promise<void>,
+  ) => {
+    if (pendingPlaceAction) return;
+    setActionError(null);
+    setPendingPlaceAction({ placeId, kind });
+    try {
+      await action();
+    } catch (error) {
+      setActionError(error instanceof Error ? error.message : 'Place could not be updated.');
+    } finally {
+      setPendingPlaceAction(null);
+    }
+  };
+
   return (
-    <View style={styles.screen}>
-      <ScrollView contentContainerStyle={styles.content}>
-        <Text style={styles.title}>Places to Visit</Text>
-        {placesState.loading ? <Text style={styles.infoText}>Loading places…</Text> : null}
-        {placesState.error ? (
-          <View style={styles.placeCard}>
-            <Text accessibilityRole="alert" style={styles.errorText}>{placesState.error}</Text>
-            <PrimaryButton title="Retry" onPress={() => void refreshPlaces().catch(() => undefined)} />
+    <Screen
+      edges={['top', 'left', 'right']}
+      style={styles.screen}
+    >
+      <View style={{ flex: 1 }}>
+        <View style={{ flex: 1 }}>
+          <View style={styles.header}>
+            <ScreenHeader
+              onBack={() => router.back()}
+              title="Places to Visit"
+              subtitle={trip?.title ?? 'Keep the moments you want to make in one place.'}
+            />
           </View>
-        ) : null}
-        {!placesState.loading && !placesState.error && visiblePlaces.length === 0 ? (
-          <Text style={styles.infoText}>{params.tripId ? 'No places added to this trip yet.' : 'No saved places yet.'}</Text>
-        ) : null}
-        {visiblePlaces.map((place) => (
-          <View key={place.id} style={styles.placeCard}>
-            <View>
-              <Text style={styles.placeName}>{place.name}</Text>
-              <Text style={styles.placeLocation}>{place.location}</Text>
-            </View>
-            <View style={styles.actions}>
-              <Pressable onPress={() => void (params.tripId ? toggleFavoritePlace(place.id) : toggleSavedPlace(place.id)).catch((error: unknown) => setActionError(error instanceof Error ? error.message : 'Place could not be updated.'))}>
-                <Text style={styles.heart}>{params.tripId ? (place.isFavorite ? '♥' : '♡') : (place.isSaved ? '♥' : '♡')}</Text>
-              </Pressable>
-              <Pressable onPress={() => void toggleVisitedPlace(place.id).catch((error: unknown) => setActionError(error instanceof Error ? error.message : 'Place could not be updated.'))}>
-                <Text style={styles.actionText}>{place.isVisited ? 'Visited' : 'Visit'}</Text>
-              </Pressable>
-              <Pressable onPress={() => setPlaceToDelete(place.id)}>
-                <Text style={styles.deleteText}>Delete</Text>
-              </Pressable>
-            </View>
+          <View style={{ flex: 1 }}>
+            <ScreenContent
+              actionError={actionError}
+              handleAddPlace={() => void handleAddPlace()}
+              handlePlaceAction={handlePlaceAction}
+              location={location}
+              name={name}
+              pendingPlaceAction={pendingPlaceAction}
+              placesLoading={placesState.loading}
+              placesError={placesState.error}
+              refreshPlaces={() => void refreshPlaces().catch(() => undefined)}
+              saving={saving}
+              setLocation={setLocation}
+              setName={setName}
+              setPlaceToDelete={setPlaceToDelete}
+              styles={styles}
+              theme={theme}
+              tripId={params.tripId}
+              visiblePlaces={visiblePlaces}
+              toggleFavoritePlace={toggleFavoritePlace}
+              toggleSavedPlace={toggleSavedPlace}
+              toggleVisitedPlace={toggleVisitedPlace}
+            />
           </View>
-        ))}
-
-        <Text style={styles.label}>Place name</Text>
-        <TextInput value={name} onChangeText={setName} style={styles.input} />
-        <Text style={styles.label}>Location</Text>
-        <TextInput value={location} onChangeText={setLocation} style={styles.input} />
-
-        {actionError ? <Text accessibilityRole="alert" style={styles.errorText}>{actionError}</Text> : null}
-        <PrimaryButton title="Save Place" onPress={() => void handleAddPlace()} style={styles.button} />
-        <SecondaryButton title="Back" onPress={() => router.back()} style={styles.button} />
-      </ScrollView>
-      <BottomTabBar active="trips" />
+        </View>
+      </View>
       <ConfirmationModal
         visible={placeToDelete !== null}
         title="Delete place?"
@@ -107,24 +234,223 @@ export default function PlacesScreen() {
         onPrimary={() => void confirmDeletePlace()}
         onSecondary={() => setPlaceToDelete(null)}
       />
-    </View>
+    </Screen>
   );
 }
 
-const styles = StyleSheet.create({
-  screen: { flex: 1, backgroundColor: '#F8FAFC' },
-  content: { padding: 20, paddingBottom: 110 },
-  title: { fontSize: 28, fontWeight: '700', color: '#101828', marginBottom: 18 },
-  placeCard: { backgroundColor: '#fff', borderRadius: 16, borderWidth: 1, borderColor: '#E5E7EB', padding: 16, marginBottom: 12, flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' },
-  placeName: { fontSize: 18, fontWeight: '700', color: '#101828' },
-  placeLocation: { color: '#667085', marginTop: 4 },
-  heart: { fontSize: 22, color: '#155EEF' },
-  label: { fontWeight: '700', color: '#475467', marginBottom: 8, marginTop: 12 },
-  input: { backgroundColor: '#fff', borderWidth: 1, borderColor: '#E5E7EB', borderRadius: 12, paddingHorizontal: 12, paddingVertical: 10, color: '#101828' },
-  button: { marginTop: 16 },
-  actions: { alignItems: 'flex-end', gap: 6 },
-  actionText: { color: '#155EEF', fontWeight: '600', fontSize: 12 },
-  deleteText: { color: '#B42318', fontWeight: '600', fontSize: 12 },
-  infoText: { color: '#667085', marginVertical: 12 },
-  errorText: { color: '#B42318', marginBottom: 8 },
-});
+function ScreenContent({
+  actionError,
+  handleAddPlace,
+  handlePlaceAction,
+  location,
+  name,
+  pendingPlaceAction,
+  placesLoading,
+  placesError,
+  refreshPlaces,
+  saving,
+  setLocation,
+  setName,
+  setPlaceToDelete,
+  styles,
+  theme,
+  tripId,
+  visiblePlaces,
+  toggleFavoritePlace,
+  toggleSavedPlace,
+  toggleVisitedPlace,
+}: {
+  actionError: string | null;
+  handleAddPlace: () => void;
+  handlePlaceAction: (
+    placeId: string,
+    kind: PlaceActionKind,
+    action: () => Promise<void>,
+  ) => Promise<void>;
+  location: string;
+  name: string;
+  pendingPlaceAction: PendingPlaceAction;
+  placesLoading: boolean;
+  placesError: string | null;
+  refreshPlaces: () => void;
+  saving: boolean;
+  setLocation: (value: string) => void;
+  setName: (value: string) => void;
+  setPlaceToDelete: (placeId: string) => void;
+  styles: ReturnType<typeof createStyles>;
+  theme: Theme;
+  tripId?: string;
+  visiblePlaces: ReturnType<typeof useTravel>['places'];
+  toggleFavoritePlace: ReturnType<typeof useTravel>['toggleFavoritePlace'];
+  toggleSavedPlace: ReturnType<typeof useTravel>['toggleSavedPlace'];
+  toggleVisitedPlace: ReturnType<typeof useTravel>['toggleVisitedPlace'];
+}) {
+  return (
+    <Screen
+      edges={[]}
+      safeArea={false}
+      scroll
+      style={{ flex: 1 }}
+      contentContainerStyle={styles.content}
+      scrollViewProps={{ showsVerticalScrollIndicator: false }}
+    >
+      {placesLoading ? <LoadingState label="Loading places…" /> : null}
+      {placesError ? <ErrorState message={placesError} onRetry={refreshPlaces} /> : null}
+      {actionError ? (
+        <Text accessibilityRole="alert" style={styles.error}>{actionError}</Text>
+      ) : null}
+      {!placesLoading && !placesError && visiblePlaces.length === 0 ? (
+        <EmptyState
+          title={tripId ? 'No places planned yet' : 'No saved places yet'}
+          message={tripId
+            ? 'Add places you would like to explore on this trip.'
+            : 'Save places from Explore or add a favorite destination below.'}
+        />
+      ) : null}
+      {!placesLoading && !placesError
+        ? visiblePlaces.map((place) => (
+            <Card key={place.id} style={styles.card}>
+              <View style={styles.placeHeader}>
+                <View style={{ flex: 1, gap: Spacing.one }}>
+                  <Text style={styles.placeTitle}>{place.name}</Text>
+                  <Text style={styles.placeLocation}>{place.location}</Text>
+                </View>
+                <StatusBadge
+                  label={place.isVisited ? 'Visited' : 'To visit'}
+                  tone={place.isVisited ? 'success' : 'neutral'}
+                />
+              </View>
+              {place.description ? <Text style={styles.placeDescription}>{place.description}</Text> : null}
+              <View style={styles.actions}>
+                <Pressable
+                  accessibilityLabel={tripId
+                    ? pendingPlaceAction?.placeId === place.id && pendingPlaceAction.kind === 'favorite'
+                      ? 'Updating favorite'
+                      : place.isFavorite ? 'Remove from trip favorites' : 'Add to trip favorites'
+                    : pendingPlaceAction?.placeId === place.id && pendingPlaceAction.kind === 'saved'
+                      ? 'Updating saved place'
+                      : place.isSaved ? 'Remove from saved places' : 'Save place'}
+                  accessibilityRole="button"
+                  accessibilityState={{
+                    selected: tripId ? place.isFavorite : place.isSaved,
+                    busy: pendingPlaceAction?.placeId === place.id &&
+                      pendingPlaceAction.kind === (tripId ? 'favorite' : 'saved'),
+                    disabled: Boolean(pendingPlaceAction),
+                  }}
+                  disabled={Boolean(pendingPlaceAction)}
+                  onPress={() => void handlePlaceAction(place.id, tripId ? 'favorite' : 'saved', () => (
+                    tripId ? toggleFavoritePlace(place.id) : toggleSavedPlace(place.id)
+                  ))}
+                  style={({ pressed }) => [styles.action, pressed && { opacity: 0.75 }]}
+                >
+                  {pendingPlaceAction?.placeId === place.id &&
+                  pendingPlaceAction.kind === (tripId ? 'favorite' : 'saved') ? (
+                    <ActivityIndicator
+                      accessibilityLabel="Updating place"
+                      color={theme.primary}
+                      size="small"
+                    />
+                  ) : (
+                    <SymbolView
+                      name={tripId
+                        ? place.isFavorite
+                          ? { ios: 'star.fill', android: 'star', web: 'star' }
+                          : { ios: 'star', android: 'star_outline', web: 'star_outline' }
+                        : place.isSaved
+                          ? { ios: 'bookmark.fill', android: 'bookmark', web: 'bookmark' }
+                          : { ios: 'bookmark', android: 'bookmark_border', web: 'bookmark_border' }}
+                      size={16}
+                      tintColor={theme.primary}
+                    />
+                  )}
+                  <Text style={styles.actionText}>
+                    {pendingPlaceAction?.placeId === place.id &&
+                    pendingPlaceAction.kind === (tripId ? 'favorite' : 'saved')
+                      ? 'Updating...'
+                      : tripId ? 'Favorite' : place.isSaved ? 'Saved' : 'Save'}
+                  </Text>
+                </Pressable>
+                <Pressable
+                  accessibilityLabel={
+                    pendingPlaceAction?.placeId === place.id && pendingPlaceAction.kind === 'visited'
+                      ? 'Updating visit status'
+                      : place.isVisited ? 'Mark as not visited' : 'Mark as visited'
+                  }
+                  accessibilityRole="button"
+                  accessibilityState={{
+                    busy: pendingPlaceAction?.placeId === place.id &&
+                      pendingPlaceAction.kind === 'visited',
+                    disabled: Boolean(pendingPlaceAction),
+                  }}
+                  disabled={Boolean(pendingPlaceAction)}
+                  onPress={() => void handlePlaceAction(place.id, 'visited', () => toggleVisitedPlace(place.id))}
+                  style={({ pressed }) => [styles.action, pressed && { opacity: 0.75 }]}
+                >
+                  {pendingPlaceAction?.placeId === place.id &&
+                  pendingPlaceAction.kind === 'visited' ? (
+                    <ActivityIndicator
+                      accessibilityLabel="Updating visit status"
+                      color={theme.primary}
+                      size="small"
+                    />
+                  ) : (
+                    <SymbolView
+                      name={place.isVisited
+                        ? { ios: 'checkmark.circle.fill', android: 'check_circle', web: 'check_circle' }
+                        : { ios: 'checkmark.circle', android: 'radio_button_unchecked', web: 'radio_button_unchecked' }}
+                      size={16}
+                      tintColor={theme.primary}
+                    />
+                  )}
+                  <Text style={styles.actionText}>
+                    {pendingPlaceAction?.placeId === place.id &&
+                    pendingPlaceAction.kind === 'visited'
+                      ? 'Updating...'
+                      : place.isVisited ? 'Visited' : 'Mark visited'}
+                  </Text>
+                </Pressable>
+                <Pressable
+                  accessibilityLabel={`Delete ${place.name}`}
+                  accessibilityRole="button"
+                  onPress={() => setPlaceToDelete(place.id)}
+                  style={({ pressed }) => [styles.action, pressed && { opacity: 0.75 }]}
+                >
+                  <SymbolView
+                    name={{ ios: 'trash', android: 'delete', web: 'delete' }}
+                    size={16}
+                    tintColor={theme.danger}
+                  />
+                  <Text style={[styles.actionText, { color: theme.danger }]}>Delete</Text>
+                </Pressable>
+              </View>
+            </Card>
+          ))
+        : null}
+
+      <Card style={styles.form}>
+        <SectionHeading
+          title="Add a place"
+          subtitle={tripId ? 'Keep a stop on this trip’s list.' : 'Save a place for a future journey.'}
+        />
+        <TextInput
+          label="Place name"
+          onChangeText={setName}
+          placeholder="e.g. Amber Fort"
+          value={name}
+        />
+        <TextInput
+          label="Location"
+          onChangeText={setLocation}
+          placeholder="e.g. Jaipur, India"
+          value={location}
+        />
+        <PrimaryButton
+          loading={saving}
+          onPress={handleAddPlace}
+          title="Save place"
+        />
+        <SecondaryButton onPress={() => router.back()} title="Back" />
+      </Card>
+    </Screen>
+  );
+}

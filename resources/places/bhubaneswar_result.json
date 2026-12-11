@@ -1,0 +1,411 @@
+{
+  "destination": {
+    "destination_id": "dest_037",
+    "destination_slug": "bhubaneswar",
+    "destination_name": "Bhubaneswar",
+    "state_or_ut": "Odisha",
+    "country": "India",
+    "region": "East India",
+    "short_description": "Capital of Odisha known as the 'Temple City of India', famed for ancient Kalinga sandstone temples, 2nd-century BCE Jain rock-cut caves, Ashokan Buddhist heritage, and living Odia crafts.",
+    "description": "Bhubaneswar, the planned capital of Odisha in eastern India, blends over two millennia of sacred architecture with modern tree-lined boulevards. Historically known as Ekamra Kshetra, its Old Town preserves hundreds of Kalinga-style sandstone temples built between the 7th and 12th centuries CE, led by the towering Lingaraj Temple, Mukteswara Temple, and Rajarani Temple. Surrounding the city are the 2nd-century BCE rock-cut Jain caves of Udayagiri and Khandagiri, the Mauryan Kalinga War battlefield and Shanti Stupa at Dhauli Hills, the forested wildlife sanctuary and white tiger habitat at Nandankanan, and vibrant craft institutions such as Kala Bhoomi and Ekamra Haat.",
+    "best_months": [
+      1,
+      2,
+      3,
+      10,
+      11,
+      12
+    ],
+    "recommended_days": 3,
+    "best_time_to_visit": "October to March is the best season to visit Bhubaneswar, offering pleasant daytime temperatures (15°C–30°C), low humidity, and ideal conditions for walking through Old Town temples, climbing Khandagiri and Dhauli hills, and attending winter cultural events such as the Mukteswar Dance Festival, Rajarani Music Festival, and Adivasi Mela. April to June is hot and humid (often exceeding 38°C), while July to September brings heavy monsoon rains.",
+    "known_for": [
+      "Kalinga-style sandstone temple architecture in Old Town (Ekamra Kshetra)",
+      "Lingaraj Temple, Mukteswara Temple, and Rajarani Temple",
+      "2nd-century BCE Jain rock-cut caves at Udayagiri and Khandagiri",
+      "Dhauli Shanti Stupa and Emperor Ashoka's Kalinga War rock edicts",
+      "Nandankanan Zoological Park and State Botanical Garden",
+      "Kala Bhoomi Odisha Crafts Museum and Ekamra Haat handlooms",
+      "Classical Odissi dance and music festivals",
+      "Authentic Odia cuisine including Pakhala Bhata, Dalma, and Chhena Poda"
+    ],
+    "travel_tips": [
+      "Note that Lingaraj Temple strictly permits only Hindu devotees inside the main complex; non-Hindu visitors can view the temple from the elevated Curzon Mandap viewing platform outside the northern wall.",
+      "Observe Monday closures across major cultural institutions: Kala Bhoomi Odisha Crafts Museum, Odisha State Museum, Odisha State Tribal Museum, Nandankanan Zoological Park, and the Dhauli Light & Sound Show are all closed on Mondays.",
+      "Visit Old Town temples and Udayagiri & Khandagiri Caves early in the morning (before 9:30 AM) because walking barefoot on dark sandstone courtyards becomes uncomfortable under midday sun.",
+      "Mobile phones, cameras, and leather items are prohibited inside Lingaraj Temple; use the official paid cloakroom counters outside the gate.",
+      "Use Bhubaneswar's Mo Bus public transit network, auto-rickshaws, or app-based cabs (Ola/Uber) for easy city travel, and keep cash handy for temple cloakrooms and ASI monument counters."
+    ],
+    "latitude": 20.27,
+    "longitude": 85.84,
+    "coordinate_verified": true
+  },
+  "cost_estimate": {
+    "destination_id": "dest_037",
+    "destination_slug": "bhubaneswar",
+    "currency": "INR",
+    "cost_basis": "Estimated per-person costs in INR for a 3-day, 2-night trip based on 2 adults travelling together (twin-sharing accommodation). Incorporates official ASI, museum, and Nandankanan entry/activity tariffs alongside estimated 2026 market rates for hotels, Odia meals, and local auto-rickshaw/cab transport. Excludes intercity flights or trains to Bhubaneswar. Winter festival dates (January–February) and Rath Yatra periods can raise hotel tariffs by 20%–40%.",
+    "traveller_count": 2,
+    "recommended_days": 3,
+    "budget": {
+      "accommodation": 2400,
+      "food": 1350,
+      "local_transport": 1050,
+      "activities_and_entry_fees": 300,
+      "miscellaneous": 400,
+      "total_per_person": 5500
+    },
+    "moderate": {
+      "accommodation": 5400,
+      "food": 2400,
+      "local_transport": 2400,
+      "activities_and_entry_fees": 650,
+      "miscellaneous": 750,
+      "total_per_person": 11600
+    },
+    "premium": {
+      "accommodation": 13500,
+      "food": 4800,
+      "local_transport": 4800,
+      "activities_and_entry_fees": 1300,
+      "miscellaneous": 1600,
+      "total_per_person": 26000
+    }
+  },
+  "itinerary_template": {
+    "itinerary_id": "itin_037_3d",
+    "destination_id": "dest_037",
+    "destination_slug": "bhubaneswar",
+    "template_name": "Bhubaneswar Temple Trail, Ancient Caves & Living Crafts (3 Days)",
+    "duration_days": 3,
+    "overview": "A well-paced 3-day cultural and nature itinerary exploring Bhubaneswar's 10th–11th century Kalinga temples in Old Town, the 2nd-century BCE Jain rock-cut caves at Udayagiri and Khandagiri, Mauryan Buddhist heritage at Dhauli Hills, wildlife at Nandankanan, and Odisha's living craft traditions.",
+    "route_summary": "Day 1: Lingaraj Temple -> Mukteswara Temple -> Rajarani Temple -> Ekamra Haat | Day 2: Udayagiri & Khandagiri Caves -> Odisha State Tribal Museum -> Kala Bhoomi Odisha Crafts Museum -> Dhauli Shanti Stupa & Light Show | Day 3: Nandankanan Zoological Park & Botanical Garden -> Odisha State Museum",
+    "suitable_for": [
+      "History and architecture enthusiasts",
+      "Families",
+      "Couples",
+      "Cultural and heritage travellers",
+      "First-time Odisha visitors"
+    ],
+    "difficulty_level": "Easy"
+  },
+  "itinerary_days": [
+    {
+      "itinerary_day_id": "day_037_01",
+      "itinerary_id": "itin_037_3d",
+      "destination_id": "dest_037",
+      "destination_slug": "bhubaneswar",
+      "day_number": 1,
+      "day_title": "Old Town Kalinga Temple Circuit & Ekamra Haat",
+      "day_description": "Begin early in historic Old Town (Ekamra Kshetra) to explore Bhubaneswar's finest 10th- and 11th-century sandstone temples while stone floors are cool, then spend the evening browsing handlooms, handicrafts, and Odia street food at Ekamra Haat.",
+      "stops": [
+        {
+          "stop_id": "stop_037_01",
+          "stop_order": 1,
+          "place_name": "Lingaraj Temple",
+          "place_type": "temple",
+          "description": "The largest and most revered 11th-century temple in Bhubaneswar, dedicated to Harihara (Shiva and Vishnu) and crowned by a 55-metre intricately sculpted Kalinga deula spire beside Bindusagar Lake.",
+          "latitude": 20.2382,
+          "longitude": 85.8338,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1.5 hours",
+          "travel_time_from_previous": "0 minutes (starting point; approx. 15 minutes by auto-rickshaw from Bhubaneswar Railway Station)",
+          "travel_mode": "Auto-rickshaw or taxi",
+          "suggested_activity": "Visit during early morning darshan to admire the towering Kalinga spire and courtyard shrines; non-Hindu visitors can view the complex from the Curzon Mandap platform outside the northern wall.",
+          "entry_fee": 0,
+          "practical_notes": "Open daily roughly 5:00 AM–9:00 PM with an afternoon break (around 12:30 PM–3:30 PM). Free entry; non-Hindus are not permitted inside the main temple gate. Deposit phones, cameras, bags, and footwear at outside counters."
+        },
+        {
+          "stop_id": "stop_037_02",
+          "stop_order": 2,
+          "place_name": "Mukteswara Temple",
+          "place_type": "temple",
+          "description": "A 10th-century Somavamshi-era shrine hailed as the 'Gem of Odisha Architecture', celebrated for its free-standing arched stone gateway (Torana), Panchatantra relief carvings, and adjacent Parasurameswara Temple.",
+          "latitude": 20.2427,
+          "longitude": 85.8404,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "10 minutes walk (approx. 900 metres northeast through Old Town)",
+          "travel_mode": "Walk",
+          "suggested_activity": "Examine the sculpted Torana arch, ceiling lotus medallion, and narrative stone panels, and step next door to see the 7th-century Parasurameswara Temple.",
+          "entry_fee": 0,
+          "practical_notes": "Open daily from 6:30 AM to 7:30 PM with free admission; open to visitors of all faiths."
+        },
+        {
+          "stop_id": "stop_037_03",
+          "stop_order": 3,
+          "place_name": "Rajarani Temple",
+          "place_type": "temple",
+          "description": "An 11th-century sandstone monument set amid manicured gardens on Tankapani Road, famous for its clustered miniature spire towers and graceful carvings of celestial maidens (nayikas) and directional guardians.",
+          "latitude": 20.2435,
+          "longitude": 85.8434,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1 hour",
+          "travel_time_from_previous": "8 minutes walk (approx. 750 metres east)",
+          "travel_mode": "Walk",
+          "suggested_activity": "Walk around the raised temple platform to inspect the reddish-gold sandstone sculptures and relax in the surrounding ASI garden.",
+          "entry_fee": 25,
+          "practical_notes": "Maintained by ASI; open daily from 6:30 AM to 7:00 PM (up to 9:00 PM during festivals). Gate entry is ₹25 for Indian/SAARC citizens (₹20 online via ASI) and ₹250–₹300 for foreign visitors; free for children under 15. Houses no active deity, so all visitors are welcome."
+        },
+        {
+          "stop_id": "stop_037_04",
+          "stop_order": 4,
+          "place_name": "Ekamra Haat",
+          "place_type": "market",
+          "description": "A 5-acre permanent open-air artisan village and craft bazaar in central Bhubaneswar featuring mud-plastered cottages selling Odisha handlooms, Pattachitra paintings, silver filigree, terracotta, and regional food.",
+          "latitude": 20.2768,
+          "longitude": 85.8442,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1.5 to 2 hours",
+          "travel_time_from_previous": "15 minutes (approx. 4.5 km north via Lewis Road and Madhusudan Marg)",
+          "travel_mode": "Auto-rickshaw or taxi",
+          "suggested_activity": "Browse authentic Sambalpuri and Bomkai handlooms, stone carvings, and appliqué work from rural artisans, then dine at the open-air Odia food court.",
+          "entry_fee": 0,
+          "practical_notes": "Open daily from 10:00 AM to 9:00 PM, coming alive after 4:30 PM when stalls are lit up. Walk-in entry is free (special ticketed amphitheatre shows may occasionally apply)."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_037_02",
+      "itinerary_id": "itin_037_3d",
+      "destination_id": "dest_037",
+      "destination_slug": "bhubaneswar",
+      "day_number": 2,
+      "day_title": "Jain Rock-Cut Caves, Tribal & Craft Museums & Dhauli Peace Pagoda",
+      "day_description": "Explore 2nd-century BCE Jain monastic caves on the twin hills of Udayagiri and Khandagiri, immerse yourself in Odisha's tribal and artisan heritage at two flagship museums, and finish at Dhauli Hills for sunset and the evening Light & Sound Show.",
+      "stops": [
+        {
+          "stop_id": "stop_037_05",
+          "stop_order": 1,
+          "place_name": "Udayagiri and Khandagiri Caves",
+          "place_type": "attraction",
+          "description": "Twin facing sandstone hills housing 33 surviving rock-cut Jain monastic caves carved in the 1st–2nd century BCE under King Kharavela, featuring the two-storey Ranigumpha and the historic Hathigumpha inscription.",
+          "latitude": 20.2631,
+          "longitude": 85.7858,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "2 hours",
+          "travel_time_from_previous": "20 minutes (approx. 8 km west of central Bhubaneswar via NH 16)",
+          "travel_mode": "Auto-rickshaw or taxi",
+          "suggested_activity": "Explore Rani Gumpha, Hathi Gumpha, and Ganesh Gumpha on Udayagiri Hill first, then cross the road to climb Khandagiri Hill to its summit Jain temple for city views.",
+          "entry_fee": 25,
+          "practical_notes": "Open daily from sunrise to sunset (8:00 AM–5:00/6:00 PM). ASI ticket is ₹25 at the gate (₹20 online) for Indian citizens and ₹250–₹300 for foreign nationals; free for children under 15. Involves steep stone steps."
+        },
+        {
+          "stop_id": "stop_037_06",
+          "stop_order": 2,
+          "place_name": "Odisha State Tribal Museum (Museum of Tribal Arts & Artefacts)",
+          "place_type": "museum",
+          "description": "A renowned cultural museum in CRP Square showcasing the traditions of Odisha's 62 tribal communities through five artifact galleries and full-scale traditional huts built by indigenous artisans.",
+          "latitude": 20.2815,
+          "longitude": 85.8112,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1.5 hours",
+          "travel_time_from_previous": "12 minutes (approx. 4.5 km east)",
+          "travel_mode": "Auto-rickshaw or taxi",
+          "suggested_activity": "Tour the indoor galleries of tribal jewelry, textiles, musical instruments, and Saora wall paintings, followed by the outdoor reconstructed tribal village huts.",
+          "entry_fee": 10,
+          "practical_notes": "Open Tuesday to Sunday from 10:00 AM to 5:30 PM; closed on Mondays and state holidays. Entry is ₹10 for Indian visitors over 12 years and ₹50 for foreign nationals."
+        },
+        {
+          "stop_id": "stop_037_07",
+          "stop_order": 3,
+          "place_name": "Kala Bhoomi Odisha Crafts Museum",
+          "place_type": "museum",
+          "description": "A 12.68-acre laterite-stone living museum in Pokhariput celebrating Odisha's handicrafts and handlooms across nine curated galleries, open-air courtyards, and live artisan demonstration zones.",
+          "latitude": 20.2465,
+          "longitude": 85.7989,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "2 hours",
+          "travel_time_from_previous": "15 minutes (approx. 5.5 km south)",
+          "travel_mode": "Auto-rickshaw or taxi",
+          "suggested_activity": "Explore the Handicrafts and Handlooms blocks featuring Pattachitra, Dhokra metal casting, stone carving, and 114 traditional weaves, and dine at the on-site Kalabhoomi Canteen.",
+          "entry_fee": 20,
+          "practical_notes": "Open Tuesday to Sunday from 10:00 AM to 5:30 PM (ticket counter closes at 5:15 PM); closed on Mondays. Entry is ₹20 for adults, ₹15 for ages 12–18, ₹10 for children 5–12 and seniors, and ₹50 for foreigners. Note that indoor mobile photography carries a steep ₹500/hour fee."
+        },
+        {
+          "stop_id": "stop_037_08",
+          "stop_order": 4,
+          "place_name": "Dhauli Shanti Stupa & Ashokan Rock Edicts",
+          "place_type": "viewpoint",
+          "description": "A white hilltop Peace Pagoda overlooking the Daya River where Emperor Ashoka renounced war and embraced Buddhism after the 3rd-century BCE Kalinga War, adjacent to ancient carved rock edicts.",
+          "latitude": 20.1924,
+          "longitude": 85.8395,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "1.5 to 2 hours",
+          "travel_time_from_previous": "25 minutes (approx. 10 km southeast)",
+          "travel_mode": "Taxi or auto-rickshaw",
+          "suggested_activity": "View Emperor Ashoka's rock-cut elephant and edicts at the base, walk around the Shanti Stupa terrace for Daya River valley sunset views, and stay for the evening Light & Sound Show.",
+          "entry_fee": 0,
+          "practical_notes": "Hilltop stupa complex is open daily from 6:00 AM to 6:00/7:00 PM with free entry. The 3D projection Light & Sound Show runs Tuesday to Sunday evenings (around 6:30 PM/7:00 PM, closed Mondays; tickets ₹25–₹150 depending on show/seating). Arrange round-trip transport in advance for evening return."
+        }
+      ]
+    },
+    {
+      "itinerary_day_id": "day_037_03",
+      "itinerary_id": "itin_037_3d",
+      "destination_id": "dest_037",
+      "destination_slug": "bhubaneswar",
+      "day_number": 3,
+      "day_title": "Nandankanan Wildlife Sanctuary & Odisha State Museum",
+      "day_description": "Spend the morning amidst natural forest and wetlands at Nandankanan Zoological Park on Bhubaneswar's northern edge, then return to central Bhubaneswar for an afternoon tour of Odisha's premier archaeological and manuscript museum.",
+      "stops": [
+        {
+          "stop_id": "stop_037_09",
+          "stop_order": 1,
+          "place_name": "Nandankanan Zoological Park & State Botanical Garden",
+          "place_type": "nature",
+          "description": "A 400-hectare forest zoo and botanical garden beside Kanjia Lake on the edge of Chandaka-Dampara Wildlife Sanctuary, internationally known for white and melanistic tigers, gharials, and open-air safaris.",
+          "latitude": 20.3958,
+          "longitude": 85.826,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "3.5 to 4 hours",
+          "travel_time_from_previous": "35 minutes (approx. 16 km north of central Bhubaneswar)",
+          "travel_mode": "Taxi, auto-rickshaw, or Mo Bus",
+          "suggested_activity": "Arrive at 8:00 AM opening, take the 45-minute combo bus safari (Lion, White Tiger, Bear, and Herbivore zones), walk the reptile park and aviary, and cross Kanjia Lake to the State Botanical Garden.",
+          "entry_fee": 50,
+          "practical_notes": "Open Tuesday to Sunday from 8:00 AM to 5:00 PM; strictly closed on Mondays. Official zoo entry is ₹50 for Indian adults, ₹10 for children (3–12), and ₹100 for foreigners. Optional add-ons: 45-minute combo safari ₹80 (non-AC) / ₹130 (AC), ropeway ₹135, Botanical Garden ₹20."
+        },
+        {
+          "stop_id": "stop_037_10",
+          "stop_order": 2,
+          "place_name": "Odisha State Museum",
+          "place_type": "museum",
+          "description": "Founded in 1932 at Kalpana Square, Odisha's oldest and largest museum houses over 37,000 rare palm-leaf manuscripts, ancient Kalinga sculptures, numismatics, bronze icons, weaponry, and Pattachitra art.",
+          "latitude": 20.2571,
+          "longitude": 85.8415,
+          "coordinate_verified": false,
+          "estimated_visit_duration": "2 hours",
+          "travel_time_from_previous": "35 minutes (approx. 16 km south back to Kalpana Square)",
+          "travel_mode": "Taxi, auto-rickshaw, or Mo Bus",
+          "suggested_activity": "Explore the Archaeology, Palm-Leaf Manuscript, Bronze, and Anthropology galleries before concluding your trip in central Bhubaneswar.",
+          "entry_fee": 20,
+          "practical_notes": "Open Tuesday to Sunday from 10:00 AM to 5:30 PM (ticket counter closes at 4:30 PM); closed on Mondays and state holidays. Entry is ₹20 for adults and ₹10 for students/children under 10."
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "image_id": "img_037_01",
+      "destination_id": "dest_037",
+      "destination_slug": "bhubaneswar",
+      "image_type": "cover",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Lingaraj_Temple_Complex.jpg",
+      "local_image_path": "assets/images/places/img_037_01.jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Lingaraj_Temple_Complex.jpg",
+      "creator": "Puja Rakshit",
+      "license": "Creative Commons Attribution-Share Alike 4.0 International (CC BY-SA 4.0)",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution_required": true
+    },
+    {
+      "image_id": "img_037_02",
+      "destination_id": "dest_037",
+      "destination_slug": "bhubaneswar",
+      "image_type": "attraction",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Khandagiri-Udyagiri-2_-group_of_cave_temples%2C_Odisha%2C_India.jpg",
+      "local_image_path": "assets/images/places/img_037_02.jpg",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:Khandagiri-Udyagiri-2_-group_of_cave_temples,_Odisha,_India.jpg",
+      "creator": "Debu 05",
+      "license": "Creative Commons Attribution-Share Alike 4.0 International (CC BY-SA 4.0)",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution_required": true
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "src_037_01",
+      "destination_id": "dest_037",
+      "destination_slug": "bhubaneswar",
+      "source_title": "Odisha Tourism: Bhubaneswar Temples & Heritage",
+      "source_url": "https://odishatourism.gov.in/en/destinations/bhubaneswar",
+      "publisher": "Department of Tourism, Government of Odisha",
+      "source_type": "official",
+      "claims_supported": [
+        "Bhubaneswar's identity as the Temple City in Khordha district, East India",
+        "Best time to visit (October to March) and connectivity via Biju Patnaik International Airport (BBI) and Bhubaneswar Railway Station",
+        "Major attractions, festivals (Mukteswar Dance Festival, Rajarani Music Festival, Adivasi Mela), and local Odia cuisine"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_037_02",
+      "destination_id": "dest_037",
+      "destination_slug": "bhubaneswar",
+      "source_title": "Bhubaneswar - Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Bhubaneswar",
+      "publisher": "Wikipedia",
+      "source_type": "research",
+      "claims_supported": [
+        "Verified coordinates of Bhubaneswar (20.27°N, 85.84°E)",
+        "Status as capital of Odisha in Khordha district along the Mahanadi River delta and Daya River"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_037_03",
+      "destination_id": "dest_037",
+      "destination_slug": "bhubaneswar",
+      "source_title": "Lingaraj Temple Bhubaneswar Heritage - Odisha Tourism",
+      "source_url": "https://odishatourism.gov.in/en/places/lingaraj-temple",
+      "publisher": "Department of Tourism, Government of Odisha",
+      "source_type": "official",
+      "claims_supported": [
+        "Lingaraj Temple visiting hours (5:00 AM–9:00 PM with 12:30 PM–3:30 PM closure), free entry, and restriction permitting only Hindus inside the temple complex with an exterior viewing platform for non-Hindus"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_037_04",
+      "destination_id": "dest_037",
+      "destination_slug": "bhubaneswar",
+      "source_title": "Dhauli Shanti Stupa & Ashokan Rock Edicts - Odisha Tourism",
+      "source_url": "https://odishatourism.gov.in/en/places/dhauli-shanti-stupa-dhauli-hills",
+      "publisher": "Department of Tourism, Government of Odisha",
+      "source_type": "official",
+      "claims_supported": [
+        "Dhauli Shanti Stupa history commemorating Emperor Ashoka's embrace of Buddhism after the 3rd-century BCE Kalinga War",
+        "Free daytime entry, timings, and evening Light and Sound Show"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_037_05",
+      "destination_id": "dest_037",
+      "destination_slug": "bhubaneswar",
+      "source_title": "Tickets & Pricing | Nandankanan Zoological Park, Odisha",
+      "source_url": "https://www.nandankanan.org/ticket.php",
+      "publisher": "Nandankanan Zoological Park, Forest, Environment & Climate Change Department, Govt. of Odisha",
+      "source_type": "official",
+      "claims_supported": [
+        "Official Nandankanan Zoological Park entry fees (₹50 adult, ₹10 child 3–12, ₹100 foreign national), 45-minute combo safari rates (₹80 non-AC, ₹130 AC), ropeway (₹135), and boating tariffs"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_037_06",
+      "destination_id": "dest_037",
+      "destination_slug": "bhubaneswar",
+      "source_title": "Kala Bhoomi - Odisha Crafts Museum Visitor Information",
+      "source_url": "https://odishacraftsmuseum.odisha.gov.in/kalabhoomi-cms/header/content/?mstcall=Explore",
+      "publisher": "Handlooms, Textiles & Handicrafts Department, Government of Odisha",
+      "source_type": "official",
+      "claims_supported": [
+        "Official Kala Bhoomi entry ticket rates (₹20 adult, ₹15 ages 12–18, ₹10 ages 5–12 and seniors, ₹50 foreign nationals) and ₹500/hour indoor mobile photography fee"
+      ],
+      "accessed_date": "2026-12-10"
+    },
+    {
+      "source_id": "src_037_07",
+      "destination_id": "dest_037",
+      "destination_slug": "bhubaneswar",
+      "source_title": "Ekamra Haat, Bhubaneswar - State Institute for Development of Arts & Crafts (SIDAC)",
+      "source_url": "https://sidac.odisha.gov.in/en/pages/ekamra-haat-bhubaneswar",
+      "publisher": "Government of Odisha",
+      "source_type": "government",
+      "claims_supported": [
+        "Ekamra Haat 5-acre layout in central Bhubaneswar showcasing Odishan handicrafts, handlooms, and regional food stalls"
+      ],
+      "accessed_date": "2026-12-10"
+    }
+  ]
+}
