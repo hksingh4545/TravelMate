@@ -142,7 +142,11 @@ type TravelContextValue = {
   toggleSavedPlace: (placeId: string) => Promise<void>;
   toggleFavoritePlace: (placeId: string) => Promise<void>;
   toggleVisitedPlace: (placeId: string) => Promise<void>;
-  isDestinationSaved: (name: string, location: string) => boolean;
+  isDestinationSaved: (
+    name: string,
+    location: string,
+    externalPlaceId?: string,
+  ) => boolean;
   toggleSavedDestination: (destinationId: string) => Promise<void>;
   expenses: TravelExpense[];
   expensesState: CollectionState;
@@ -392,11 +396,14 @@ export function TravelProvider({ children }: { children: ReactNode }) {
     if (!userId) {
       setPlaces([]);
       setPlacesState({ loading: false, error: null });
+      setDataOwnerUserId(null);
       return;
     }
     setPlacesState({ loading: true, error: null });
     try {
-      setPlaces(await fetchPlaces());
+      const loadedPlaces = await fetchPlaces();
+      setDataOwnerUserId(userId);
+      setPlaces(loadedPlaces);
       setPlacesState({ loading: false, error: null });
     } catch (error) {
       setPlacesState({ loading: false, error: errorText(error) });
@@ -722,15 +729,20 @@ export function TravelProvider({ children }: { children: ReactNode }) {
   );
 
   const isDestinationSaved = useCallback(
-    (name: string, _location: string) =>
-      dataOwnerUserId === userId &&
-      places.some(
+    (name: string, _location: string, externalPlaceId?: string) => {
+      return places.some(
         (place) =>
           place.tripId === null &&
           place.isSaved &&
-          place.name.trim().toLowerCase() === name.trim().toLowerCase(),
-      ),
-    [dataOwnerUserId, places, userId],
+          (externalPlaceId
+            ? place.externalPlaceId === externalPlaceId ||
+              place.name.trim().replace(/\s+/g, " ").toLowerCase() ===
+                name.trim().replace(/\s+/g, " ").toLowerCase()
+            : place.name.trim().replace(/\s+/g, " ").toLowerCase() ===
+              name.trim().replace(/\s+/g, " ").toLowerCase()),
+      );
+    },
+    [places],
   );
 
   const toggleSavedDestination = useCallback(
@@ -745,6 +757,7 @@ export function TravelProvider({ children }: { children: ReactNode }) {
           .filter(Boolean)
           .join(", ");
         const saved = await toggleSavedDestinationRequest({
+          externalPlaceId: destination.destination_id,
           name: destination.destination_name,
           location,
           description:
@@ -758,7 +771,8 @@ export function TravelProvider({ children }: { children: ReactNode }) {
           const matching = currentPlaces.find(
             (place) =>
               place.tripId === null &&
-              place.name.trim().toLowerCase() === normalizedName,
+              (place.externalPlaceId === destination.destination_id ||
+                place.name.trim().toLowerCase() === normalizedName),
           );
           if (!saved)
             return currentPlaces.filter((place) => place.id !== matching?.id);
@@ -931,9 +945,10 @@ export function TravelProvider({ children }: { children: ReactNode }) {
       updateActivity,
       deleteActivity,
       reorderActivities,
-      places: dataOwnerUserId === userId ? places : [],
+      places:
+        dataOwnerUserId === userId || dataOwnerUserId === null ? places : [],
       placesState:
-        dataOwnerUserId === userId
+        dataOwnerUserId === userId || dataOwnerUserId === null
           ? placesState
           : { loading: !!userId, error: null },
       refreshPlaces,

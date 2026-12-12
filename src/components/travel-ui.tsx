@@ -12,6 +12,7 @@ import {
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 import { DestinationImage } from "@/components/destination-image";
+import { SavedBookmarkIcon } from "@/components/saved-bookmark-icon";
 import {
   Card as DesignCard,
   PrimaryButton as DesignPrimaryButton,
@@ -230,14 +231,19 @@ export function BottomTabBar() {
       icon: { ios: "house.fill", android: "home", web: "home" },
     },
     {
-      key: "explore",
-      label: "Explore",
-      icon: { ios: "safari", android: "travel_explore", web: "travel_explore" },
-    },
-    {
       key: "trips",
       label: "Trips",
       icon: { ios: "map.fill", android: "map", web: "map" },
+    },
+    {
+      key: "finance",
+      label: "Finance",
+      icon: { ios: "chart.bar.fill", android: "bar_chart", web: "bar_chart" },
+    },
+    {
+      key: "explore",
+      label: "Explore",
+      icon: { ios: "safari", android: "travel_explore", web: "travel_explore" },
     },
     {
       key: "profile",
@@ -250,12 +256,19 @@ export function BottomTabBar() {
     },
   ] as const;
 
-  if (["/home", "/explore", "/trips", "/profile"].includes(pathname))
+  if (["/home", "/explore", "/budget", "/trips", "/profile"].includes(pathname))
     return null;
   const active =
     pathname.startsWith("/destination") || pathname.startsWith("/search")
       ? "explore"
-      : pathname.startsWith("/profile") ||
+      : pathname.startsWith("/budget") ||
+          pathname.startsWith("/budget-details") ||
+          pathname.startsWith("/trip-budget") ||
+          pathname.startsWith("/all-expenses") ||
+          pathname.startsWith("/expense-details") ||
+          pathname.startsWith("/add-expense")
+        ? "finance"
+        : pathname.startsWith("/profile") ||
           pathname.startsWith("/settings") ||
           pathname.startsWith("/edit-profile") ||
           pathname.startsWith("/feedback") ||
@@ -297,6 +310,7 @@ export function BottomTabBar() {
           onPress={() => {
             if (tab.key === "home") router.push("/home" as any);
             if (tab.key === "explore") router.push("/explore" as any);
+            if (tab.key === "finance") router.push("/budget" as any);
             if (tab.key === "trips") router.push("/trips" as any);
             if (tab.key === "profile") router.push("/profile" as any);
           }}
@@ -402,22 +416,10 @@ export function DestinationCard({
             onPress={onToggleSave}
             style={styles.saveButton}
           >
-            <SymbolView
-              name={
-                saved
-                  ? {
-                      ios: "bookmark.fill",
-                      android: "bookmark",
-                      web: "bookmark",
-                    }
-                  : {
-                      ios: "bookmark",
-                      android: "bookmark_border",
-                      web: "bookmark_border",
-                    }
-              }
-              size={18}
-              tintColor={theme.primary}
+            <SavedBookmarkIcon
+              saved={saved}
+              color={theme.primary}
+              size={19}
             />
           </Pressable>
         </View>

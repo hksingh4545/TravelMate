@@ -1,6 +1,6 @@
-import { router } from "expo-router";
+import { router, useFocusEffect } from "expo-router";
 import { SymbolView } from "expo-symbols";
-import { useMemo, useState } from "react";
+import { useCallback, useMemo, useState } from "react";
 import {
   ActivityIndicator,
   Animated,
@@ -34,6 +34,7 @@ import { useDestinationList } from "@/hooks/use-destination-catalog";
 import type { DestinationSummary } from "@/services/destinationCatalogService";
 import { getAvailablePopularCategories } from "@/utils/destination-categories";
 import { useTheme } from "@/hooks/use-theme";
+import { SavedBookmarkIcon } from "@/components/saved-bookmark-icon";
 
 function createStyles(theme: ReturnType<typeof useTheme>) {
   return StyleSheet.create({
@@ -432,8 +433,17 @@ export default function ExploreScreen() {
   const theme = useTheme();
   const styles = useMemo(() => createStyles(theme), [theme]);
   const { scrollOffset, onScroll } = usePhotoHeaderScroll();
-  const { isDestinationSaved, toggleSavedDestination, notifications } =
-    useTravel();
+  const {
+    isDestinationSaved,
+    toggleSavedDestination,
+    notifications,
+    refreshPlaces,
+  } = useTravel();
+  useFocusEffect(
+    useCallback(() => {
+      void refreshPlaces().catch(() => undefined);
+    }, [refreshPlaces]),
+  );
   const destinationState = useDestinationList();
   const destinations = useMemo(
     () => destinationState.data ?? [],
@@ -669,6 +679,7 @@ export default function ExploreScreen() {
                       : isDestinationSaved(
                       featuredDestination.name,
                       featuredDestination.location,
+                        featuredDestination.id,
                     )
                       ? `Remove ${featuredDestination.name} from saved places`
                       : `Save ${featuredDestination.name}`
@@ -678,6 +689,7 @@ export default function ExploreScreen() {
                     selected: isDestinationSaved(
                       featuredDestination.name,
                       featuredDestination.location,
+                      featuredDestination.id,
                     ),
                     busy: savingDestinationId === featuredDestination.id,
                     disabled: Boolean(savingDestinationId),
@@ -693,29 +705,14 @@ export default function ExploreScreen() {
                       size="small"
                     />
                   ) : (
-                    <SymbolView
-                      name={{
-                        ios: isDestinationSaved(
-                          featuredDestination.name,
-                          featuredDestination.location,
-                        )
-                          ? "heart.fill"
-                          : "heart",
-                        android: isDestinationSaved(
-                          featuredDestination.name,
-                          featuredDestination.location,
-                        )
-                          ? "favorite"
-                          : "favorite_border",
-                        web: isDestinationSaved(
-                          featuredDestination.name,
-                          featuredDestination.location,
-                        )
-                          ? "favorite"
-                          : "favorite_border",
-                      }}
-                      size={19}
-                      tintColor={theme.accent}
+                    <SavedBookmarkIcon
+                      saved={isDestinationSaved(
+                        featuredDestination.name,
+                        featuredDestination.location,
+                        featuredDestination.id,
+                      )}
+                      color={theme.accent}
+                      size={20}
                     />
                   )}
                 </Pressable>
@@ -863,6 +860,7 @@ export default function ExploreScreen() {
                     const saved = isDestinationSaved(
                       destination.name,
                       destination.location,
+                      destination.id,
                     );
                     return (
                       <View key={destination.id} style={styles.destinationCard}>
@@ -910,22 +908,10 @@ export default function ExploreScreen() {
                               size="small"
                             />
                           ) : (
-                            <SymbolView
-                              name={
-                                saved
-                                  ? {
-                                      ios: "bookmark.fill",
-                                      android: "bookmark",
-                                      web: "bookmark",
-                                    }
-                                  : {
-                                      ios: "bookmark",
-                                      android: "bookmark_border",
-                                      web: "bookmark_border",
-                                    }
-                              }
-                              size={18}
-                              tintColor={saved ? theme.accent : theme.primary}
+                            <SavedBookmarkIcon
+                              saved={saved}
+                              color={saved ? theme.accent : theme.primary}
+                              size={19}
                             />
                           )}
                         </Pressable>

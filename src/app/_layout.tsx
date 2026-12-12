@@ -55,6 +55,7 @@ function RootNavigator() {
           <Stack.Screen name="trip-budget" />
           <Stack.Screen name="all-expenses" />
           <Stack.Screen name="expense-details" />
+          <Stack.Screen name="expense-categories" />
         </Stack.Protected>
         <Stack.Protected
           guard={!isLoading && !isAuthenticated}

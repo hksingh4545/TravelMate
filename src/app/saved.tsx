@@ -6,7 +6,6 @@ import {
   StyleSheet,
   Text,
   TextInput,
-  useWindowDimensions,
   View,
 } from "react-native";
 import { SymbolView } from "expo-symbols";
@@ -23,6 +22,7 @@ import { Radii, Spacing, Typography } from "@/constants/theme";
 import { useTravel } from "@/context/travel-context";
 import { useDestinationList } from "@/hooks/use-destination-catalog";
 import { useTheme } from "@/hooks/use-theme";
+import { SavedBookmarkIcon } from "@/components/saved-bookmark-icon";
 
 type Theme = ReturnType<typeof useTheme>;
 
@@ -116,33 +116,19 @@ function createStyles(theme: Theme) {
     },
     placeCard: {
       borderRadius: Radii.card,
-      overflow: "hidden",
+      flexDirection: "row",
+      minHeight: 112,
       position: "relative",
+      overflow: "hidden",
     },
     image: {
-      height: 190,
-      width: "100%",
+      height: 112,
+      width: 112,
     },
     imageFrame: {
+      height: 112,
       overflow: "hidden",
-      position: "relative",
-    },
-    imageCaption: {
-      backgroundColor: theme.overlay,
-      bottom: 0,
-      left: 0,
-      paddingHorizontal: Spacing.two,
-      paddingVertical: Spacing.one,
-      position: "absolute",
-      right: 0,
-    },
-    imageName: {
-      ...Typography.label,
-      color: theme.onPrimary,
-    },
-    imageLocation: {
-      ...Typography.caption,
-      color: theme.onPrimary,
+      width: 112,
     },
     bookmarkButton: {
       alignItems: "center",
@@ -150,19 +136,28 @@ function createStyles(theme: Theme) {
       borderRadius: 18,
       height: 36,
       justifyContent: "center",
-      position: "absolute",
-      right: Spacing.two,
-      top: Spacing.two,
+      marginRight: Spacing.two,
+      marginTop: Spacing.two,
       width: 36,
     },
     placeGrid: {
-      flexDirection: "row",
-      flexWrap: "wrap",
+      flexDirection: "column",
       gap: Spacing.two,
     },
     placeInfo: {
+      flex: 1,
       gap: Spacing.one,
-      padding: Spacing.two,
+      justifyContent: "center",
+      paddingHorizontal: Spacing.two,
+      paddingVertical: Spacing.two,
+    },
+    placeName: {
+      ...Typography.label,
+      color: theme.text,
+    },
+    placeLocation: {
+      ...Typography.caption,
+      color: theme.textSecondary,
     },
     description: {
       ...Typography.caption,
@@ -174,7 +169,6 @@ function createStyles(theme: Theme) {
 
 export default function SavedPlacesScreen() {
   const insets = useSafeAreaInsets();
-  const { width: windowWidth } = useWindowDimensions();
   const { places, placesState, refreshPlaces, toggleSavedPlace } = useTravel();
   const destinationCatalogState = useDestinationList();
   const catalogDestinations = destinationCatalogState.data ?? [];
@@ -186,21 +180,12 @@ export default function SavedPlacesScreen() {
     string | null
   >(null);
   const [activeFilter, setActiveFilter] = useState<
-    "all" | "destinations" | "places"
+    "all" | "destinations"
   >("all");
   const [searchQuery, setSearchQuery] = useState("");
   const [searchVisible, setSearchVisible] = useState(false);
   const theme = useTheme();
   const styles = useMemo(() => createStyles(theme), [theme]);
-  const cardWidth = Math.max(
-    112,
-    (windowWidth -
-      insets.left -
-      insets.right -
-      Spacing.medium * 2 -
-      Spacing.two) /
-      2,
-  );
 
   const findCatalogDestination = (place: (typeof saved)[number]) =>
     catalogDestinations.find(
@@ -211,13 +196,11 @@ export default function SavedPlacesScreen() {
   const destinationPlaces = saved.filter((place) =>
     findCatalogDestination(place),
   );
-  const otherPlaces = saved.filter((place) => !findCatalogDestination(place));
   const visiblePlaces = saved.filter((place) => {
     const isDestination = Boolean(findCatalogDestination(place));
     const matchesFilter =
       activeFilter === "all" ||
-      (activeFilter === "destinations" && isDestination) ||
-      (activeFilter === "places" && !isDestination);
+      (activeFilter === "destinations" && isDestination);
     const searchText =
       `${place.name} ${place.location} ${place.description}`.toLowerCase();
     return (
@@ -358,25 +341,6 @@ export default function SavedPlacesScreen() {
             {destinationCatalogState.loading ? "…" : destinationPlaces.length})
           </Text>
         </Pressable>
-        <Pressable
-          accessibilityRole="tab"
-          accessibilityState={{ selected: activeFilter === "places" }}
-          onPress={() => setActiveFilter("places")}
-          style={[
-            styles.filter,
-            activeFilter === "places" && styles.filterSelected,
-          ]}
-        >
-          <Text
-            style={[
-              styles.filterText,
-              activeFilter === "places" && styles.filterTextSelected,
-            ]}
-          >
-            Places ({destinationCatalogState.loading ? "…" : otherPlaces.length}
-            )
-          </Text>
-        </Pressable>
       </View>
 
       {placesState.loading ? (
@@ -408,7 +372,7 @@ export default function SavedPlacesScreen() {
         <EmptyState
           actionLabel="Explore destinations"
           message="Save a destination while exploring and it will be waiting here."
-          onAction={() => router.replace("/home" as any)}
+          onAction={() => router.replace("/explore" as any)}
           title="No saved places yet"
         />
       ) : null}
@@ -456,7 +420,7 @@ export default function SavedPlacesScreen() {
                     backgroundColor: theme.surface,
                     borderColor: theme.border,
                     borderWidth: 1,
-                    width: cardWidth,
+                    width: "100%",
                   },
                 ]}
               >
@@ -469,48 +433,49 @@ export default function SavedPlacesScreen() {
                     style={styles.image}
                     variant="place"
                   />
-                  <View style={styles.imageCaption}>
-                    <Text numberOfLines={1} style={styles.imageName}>
-                      {place.name}
-                    </Text>
-                    <Text numberOfLines={1} style={styles.imageLocation}>
-                      {place.location}
-                    </Text>
-                  </View>
-                  <Pressable
-                    accessibilityLabel={
-                      removingSavedPlaceId === place.id
-                        ? `Removing ${place.name}`
-                        : `Remove ${place.name} from saved places`
-                    }
-                    accessibilityRole="button"
-                    accessibilityState={{
-                      busy: removingSavedPlaceId === place.id,
-                      disabled: Boolean(removingSavedPlaceId),
-                    }}
-                    disabled={Boolean(removingSavedPlaceId)}
-                    onPress={() => void removeSavedPlace(place.id)}
-                    style={styles.bookmarkButton}
-                  >
-                    {removingSavedPlaceId === place.id ? (
-                      <ActivityIndicator
-                        accessibilityLabel={`Removing ${place.name}`}
-                        color={theme.primary}
-                        size="small"
-                      />
-                    ) : (
-                      <SymbolView
-                        name={{
-                          ios: "heart.fill",
-                          android: "favorite",
-                          web: "favorite",
-                        }}
-                        size={18}
-                        tintColor={theme.primary}
-                      />
-                    )}
-                  </Pressable>
                 </View>
+                <View style={styles.placeInfo}>
+                  <Text numberOfLines={1} style={styles.placeName}>
+                    {place.name}
+                  </Text>
+                  <Text numberOfLines={1} style={styles.placeLocation}>
+                    {place.location}
+                  </Text>
+                  {place.description ? (
+                    <Text numberOfLines={2} style={styles.description}>
+                      {place.description}
+                    </Text>
+                  ) : null}
+                </View>
+                <Pressable
+                  accessibilityLabel={
+                    removingSavedPlaceId === place.id
+                      ? `Removing ${place.name}`
+                      : `Remove ${place.name} from saved places`
+                  }
+                  accessibilityRole="button"
+                  accessibilityState={{
+                    busy: removingSavedPlaceId === place.id,
+                    disabled: Boolean(removingSavedPlaceId),
+                  }}
+                  disabled={Boolean(removingSavedPlaceId)}
+                  onPress={() => void removeSavedPlace(place.id)}
+                  style={styles.bookmarkButton}
+                >
+                  {removingSavedPlaceId === place.id ? (
+                    <ActivityIndicator
+                      accessibilityLabel={`Removing ${place.name}`}
+                      color={theme.primary}
+                      size="small"
+                    />
+                  ) : (
+                    <SavedBookmarkIcon
+                      saved
+                      color={theme.primary}
+                      size={19}
+                    />
+                  )}
+                </Pressable>
               </Pressable>
             );
           })}

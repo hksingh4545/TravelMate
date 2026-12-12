@@ -172,51 +172,6 @@ function createStyles(theme: Theme) {
       color: theme.primary,
       fontWeight: "700",
     },
-    destinationSearchResults: {
-      flexDirection: "row",
-      flexWrap: "wrap",
-      gap: Spacing.two,
-    },
-    destinationOption: {
-      backgroundColor: theme.surface,
-      borderColor: theme.border,
-      borderRadius: Radii.large,
-      borderWidth: 1,
-      flexBasis: "48%",
-      flexGrow: 1,
-      height: 112,
-      overflow: "hidden",
-      position: "relative",
-    },
-    destinationOptionSelected: {
-      borderColor: theme.primary,
-      borderWidth: 2,
-    },
-    destinationOptionImage: {
-      ...StyleSheet.absoluteFill,
-    },
-    destinationOptionScrim: {
-      backgroundColor: "rgba(10, 25, 38, 0.62)",
-      bottom: 0,
-      height: 46,
-      left: 0,
-      position: "absolute",
-      right: 0,
-    },
-    destinationOptionCopy: {
-      bottom: Spacing.two,
-      left: Spacing.two,
-      position: "absolute",
-      right: Spacing.two,
-    },
-    destinationOptionName: {
-      ...Typography.label,
-      color: theme.onImage,
-    },
-    destinationOptionLocation: {
-      ...Typography.caption,
-      color: "rgba(255, 255, 255, 0.84)",
-    },
     destinationSelectionMark: {
       alignItems: "center",
       backgroundColor: theme.primary,
@@ -242,6 +197,54 @@ function createStyles(theme: Theme) {
       ...Typography.bodySmall,
       color: theme.primary,
       fontWeight: "600",
+    },
+    selectedDestinationCard: {
+      borderColor: theme.primary,
+      borderRadius: Radii.large,
+      borderWidth: 1,
+      height: 176,
+      overflow: "hidden",
+      position: "relative",
+    },
+    selectedDestinationImage: {
+      ...StyleSheet.absoluteFill,
+    },
+    selectedDestinationScrim: {
+      ...StyleSheet.absoluteFill,
+      backgroundColor: "rgba(10, 25, 38, 0.48)",
+    },
+    selectedDestinationCopy: {
+      bottom: Spacing.three,
+      left: Spacing.three,
+      position: "absolute",
+      right: Spacing.three,
+    },
+    selectedDestinationName: {
+      ...Typography.title,
+      color: theme.onImage,
+    },
+    selectedDestinationLocation: {
+      ...Typography.bodySmall,
+      color: theme.onImage,
+      opacity: 0.86,
+    },
+    selectedDestinationActions: {
+      flexDirection: "row",
+      gap: Spacing.two,
+      marginTop: Spacing.two,
+    },
+    exploreFallback: {
+      alignItems: "center",
+      borderColor: theme.border,
+      borderRadius: Radii.large,
+      borderWidth: 1,
+      gap: Spacing.two,
+      padding: Spacing.four,
+    },
+    exploreFallbackText: {
+      ...Typography.bodySmall,
+      color: theme.textSecondary,
+      textAlign: "center",
     },
     stepActions: {
       flexDirection: "row",
@@ -363,17 +366,10 @@ function CreateTripForm({
   const styles = useMemo(() => createStyles(theme), [theme]);
   const insets = useSafeAreaInsets();
   const [activeStep, setActiveStep] = useState(0);
-  const [destinationQuery, setDestinationQuery] = useState("");
   const [manualEntryVisible, setManualEntryVisible] = useState(false);
 
   const setField = (key: string, value: string) =>
     setForm((current) => ({ ...current, [key]: value }));
-  const filteredDestinations = (destinationList.data ?? []).filter(
-    (destination) =>
-      `${destination.name} ${destination.location}`
-        .toLowerCase()
-        .includes(destinationQuery.trim().toLowerCase()),
-  );
   const steps = ["Destination", "Details", "Itinerary", "Review"];
 
   const handleNext = () => {
@@ -637,96 +633,64 @@ function CreateTripForm({
                   title="Select Destination"
                   subtitle="Choose a place to start planning your trip."
                 />
-                <TextInput
-                  label="Search destinations"
-                  onChangeText={setDestinationQuery}
-                  placeholder="Search by destination or region"
-                  value={destinationQuery}
-                />
-                {destinationList.error ? (
-                  <>
-                    <Text accessibilityRole="alert" style={styles.error}>
-                      {destinationList.error}
-                    </Text>
-                    <SecondaryButton
-                      onPress={destinationList.retry}
-                      title="Retry destination catalogue"
-                    />
-                  </>
-                ) : null}
-                {destinationList.loading ? (
-                  <Text style={styles.templateDescription}>
-                    Loading destinations…
-                  </Text>
-                ) : filteredDestinations.length > 0 ? (
-                  <View style={styles.destinationSearchResults}>
-                    {filteredDestinations.map((destination) => {
-                      const selected = destination.id === destinationId;
-                      return (
-                        <Pressable
-                          accessibilityRole="button"
-                          accessibilityState={{ selected }}
-                          key={destination.id}
-                          onPress={() => {
-                            setError(null);
-                            setSelectedTemplateId(undefined);
-                            setUseTemplate(false);
-                            setManualEntryVisible(false);
-                            setField("destination", destination.name);
-                            setField("country", destination.country);
-                            onDestinationSelected(destination.id);
-                          }}
-                          style={[
-                            styles.destinationOption,
-                            selected && styles.destinationOptionSelected,
-                          ]}
-                        >
-                          <DestinationImage
-                            accessibilityLabel={destination.name}
-                            source={destination.image}
-                            style={styles.destinationOptionImage}
-                          />
-                          <View
-                            pointerEvents="none"
-                            style={styles.destinationOptionScrim}
-                          />
-                          <View style={styles.destinationOptionCopy}>
-                            <Text
-                              numberOfLines={1}
-                              style={styles.destinationOptionName}
-                            >
-                              {destination.name}
-                            </Text>
-                            <Text
-                              numberOfLines={1}
-                              style={styles.destinationOptionLocation}
-                            >
-                              {destination.location}
-                            </Text>
-                          </View>
-                          {selected ? (
-                            <View style={styles.destinationSelectionMark}>
-                              <SymbolView
-                                name={{
-                                  ios: "checkmark",
-                                  android: "check",
-                                  web: "check",
-                                }}
-                                size={15}
-                                tintColor={theme.onPrimary}
-                              />
-                            </View>
-                          ) : null}
-                        </Pressable>
-                      );
-                    })}
+                {catalogueEntry ? (
+                  <View>
+                    <View style={styles.selectedDestinationCard}>
+                      <DestinationImage
+                        accessibilityLabel={`${catalogueEntry.destination.destination_name} selected destination`}
+                        source={
+                          destinationList.data?.find(
+                            (destination) => destination.id === destinationId,
+                          )?.image
+                        }
+                        style={styles.selectedDestinationImage}
+                      />
+                      <View
+                        pointerEvents="none"
+                        style={styles.selectedDestinationScrim}
+                      />
+                      <View style={styles.selectedDestinationCopy}>
+                        <Text style={styles.selectedDestinationName}>
+                          {catalogueEntry.destination.destination_name}
+                        </Text>
+                        <Text style={styles.selectedDestinationLocation}>
+                          {[
+                            catalogueEntry.destination.state_or_ut,
+                            catalogueEntry.destination.country,
+                          ]
+                            .filter(Boolean)
+                            .join(", ")}
+                        </Text>
+                      </View>
+                    </View>
+                    <View style={styles.selectedDestinationActions}>
+                      <SecondaryButton
+                        onPress={() => {
+                          setField("destination", "");
+                          setField("country", "");
+                          setSelectedTemplateId(undefined);
+                          setUseTemplate(false);
+                          onDestinationSelected("");
+                        }}
+                        title="Change destination"
+                      />
+                    </View>
                   </View>
                 ) : (
-                  <Text style={styles.templateDescription}>
-                    {destinationQuery.trim()
-                      ? "No matching destinations in the catalogue. Use the manual-entry option below."
-                      : "No destinations are available in the catalogue. Use the manual-entry option below."}
-                  </Text>
+                  <View style={styles.exploreFallback}>
+                    <SymbolView
+                      name={{ ios: "safari", android: "travel_explore", web: "travel_explore" }}
+                      size={28}
+                      tintColor={theme.primary}
+                    />
+                    <Text style={styles.exploreFallbackText}>
+                      Browse a destination or continue with manual entry.
+                    </Text>
+                    <SecondaryButton
+                      onPress={() => router.push("/explore" as any)}
+                      title="Go to Explore"
+                    />
+                  </View>
                 )}
                 <Pressable
                   accessibilityRole="button"

@@ -144,22 +144,6 @@ function createStyles(theme: Theme) {
       color: theme.primary,
       fontWeight: "600",
     },
-    reorderPanel: {
-      backgroundColor: theme.surface,
-      borderColor: theme.border,
-      borderRadius: Radii.control,
-      borderWidth: 1,
-      gap: Spacing.two,
-      padding: Spacing.three,
-    },
-    reorderTitle: {
-      ...Typography.label,
-      color: theme.text,
-    },
-    reorderActions: {
-      flexDirection: "row",
-      gap: Spacing.two,
-    },
     section: {
       gap: Spacing.two,
     },
@@ -306,7 +290,6 @@ export default function ItineraryDayDetailsScreen() {
     refreshPlaces,
     updateActivity,
     deleteActivity,
-    reorderActivities,
   } = useTravel();
   const trip = trips.find((candidate) => candidate.id === params.tripId);
   const day = itinerary.find(
@@ -324,7 +307,6 @@ export default function ItineraryDayDetailsScreen() {
     place?.longitude !== null &&
     place?.longitude !== undefined;
   const [editing, setEditing] = useState(false);
-  const [reordering, setReordering] = useState(false);
   const [deleteVisible, setDeleteVisible] = useState(false);
   const [saving, setSaving] = useState(false);
   const [deleting, setDeleting] = useState(false);
@@ -431,37 +413,6 @@ export default function ItineraryDayDetailsScreen() {
     }
   };
 
-  const moveActivity = async (direction: -1 | 1) => {
-    if (!day || !activity) return;
-    const activities = [...day.activities].sort(
-      (left, right) => left.sortOrder - right.sortOrder,
-    );
-    const currentIndex = activities.findIndex(
-      (item) => item.id === activity.id,
-    );
-    const nextIndex = currentIndex + direction;
-    if (currentIndex < 0 || nextIndex < 0 || nextIndex >= activities.length) {
-      return;
-    }
-    [activities[currentIndex], activities[nextIndex]] = [
-      activities[nextIndex],
-      activities[currentIndex],
-    ];
-    setError(null);
-    try {
-      await reorderActivities(
-        day.id,
-        activities.map((item) => item.id),
-      );
-    } catch (reorderError) {
-      setError(
-        reorderError instanceof Error
-          ? reorderError.message
-          : "Activity order could not be saved.",
-      );
-    }
-  };
-
   const handleDelete = async () => {
     if (!activity || deleting) return;
     setDeleting(true);
@@ -551,12 +502,6 @@ export default function ItineraryDayDetailsScreen() {
     .filter(Boolean)
     .join(" – ");
   const duration = formatDuration(activity.startTime, activity.endTime);
-  const canMoveEarlier = day.activities.some(
-    (candidate) => candidate.sortOrder < activity.sortOrder,
-  );
-  const canMoveLater = day.activities.some(
-    (candidate) => candidate.sortOrder > activity.sortOrder,
-  );
   const heroImage = place?.imageUrl?.trim() || tripCover || undefined;
 
   return (
@@ -687,17 +632,6 @@ export default function ItineraryDayDetailsScreen() {
                   danger
                   onPress={() => setDeleteVisible(true)}
                 />
-                <ActivityAction
-                  icon={{
-                    ios: "arrow.up.arrow.down",
-                    android: "swap_vert",
-                    web: "swap_vert",
-                  }}
-                  label={reordering ? "Done" : "Reorder"}
-                  styles={styles}
-                  theme={theme}
-                  onPress={() => setReordering((current) => !current)}
-                />
               </View>
 
               {mapNotice ? (
@@ -710,24 +644,6 @@ export default function ItineraryDayDetailsScreen() {
                   Link this activity to a saved place with coordinates to open
                   it on a map.
                 </Text>
-              ) : null}
-
-              {reordering ? (
-                <View style={styles.reorderPanel}>
-                  <Text style={styles.reorderTitle}>Change activity order</Text>
-                  <View style={styles.reorderActions}>
-                    <SecondaryButton
-                      disabled={!canMoveEarlier}
-                      onPress={() => void moveActivity(-1)}
-                      title="Move earlier"
-                    />
-                    <SecondaryButton
-                      disabled={!canMoveLater}
-                      onPress={() => void moveActivity(1)}
-                      title="Move later"
-                    />
-                  </View>
-                </View>
               ) : null}
 
               {error ? (

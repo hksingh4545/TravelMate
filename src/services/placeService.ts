@@ -6,6 +6,7 @@ export type PlaceInput = {
   name: string;
   category?: string;
   location: string;
+  externalPlaceId?: string | null;
   latitude?: number | null;
   longitude?: number | null;
   description?: string;
@@ -20,6 +21,7 @@ export type TravelPlace = {
   userId: string;
   tripId: string | null;
   name: string;
+  externalPlaceId: string | null;
   category: string;
   location: string;
   latitude: number | null;
@@ -37,6 +39,7 @@ type PlaceRow = {
   user_id: string;
   trip_id: string | null;
   name: string;
+  external_place_id: string | null;
   category: string;
   location: string;
   latitude: number | null;
@@ -55,6 +58,7 @@ function mapPlace(row: PlaceRow): TravelPlace {
     userId: row.user_id,
     tripId: row.trip_id,
     name: row.name,
+    externalPlaceId: row.external_place_id,
     category: row.category,
     location: row.location,
     latitude: row.latitude,
@@ -72,6 +76,9 @@ function toPlaceRow(input: Partial<PlaceInput>) {
   return {
     ...(input.tripId !== undefined && { trip_id: input.tripId }),
     ...(input.name !== undefined && { name: input.name.trim() }),
+    ...(input.externalPlaceId !== undefined && {
+      external_place_id: input.externalPlaceId,
+    }),
     ...(input.category !== undefined && {
       category: input.category.trim().toUpperCase(),
     }),
@@ -89,7 +96,7 @@ function toPlaceRow(input: Partial<PlaceInput>) {
 }
 
 const placeColumns =
-  "id, user_id, trip_id, name, category, location, latitude, longitude, description, image_url, is_saved, is_visited, is_favorite, created_at";
+  "id, user_id, trip_id, name, category, location, latitude, longitude, description, external_place_id, image_url, is_saved, is_visited, is_favorite, created_at";
 
 export async function fetchPlaces(): Promise<TravelPlace[]> {
   const userId = await getAuthenticatedUserId();
@@ -208,6 +215,7 @@ export async function togglePlaceState(
 }
 
 export async function toggleSavedDestination(input: {
+  externalPlaceId: string;
   name: string;
   location: string;
   description: string;
@@ -215,16 +223,28 @@ export async function toggleSavedDestination(input: {
   imageUrl?: string | null;
 }): Promise<TravelPlace | null> {
   const userId = await getAuthenticatedUserId();
-  const { data: existingRows, error: readError } = await supabase
+  const { data: existingById, error: idError } = await supabase
     .from("places")
     .select(placeColumns)
     .eq("user_id", userId)
     .is("trip_id", null)
-    .ilike("name", input.name)
+    .eq("external_place_id", input.externalPlaceId)
     .order("created_at", { ascending: true });
 
-  if (readError) throw readError;
-  const existing = (existingRows as PlaceRow[])[0];
+  if (idError) throw idError;
+  let existing = (existingById as PlaceRow[])[0];
+
+  if (!existing) {
+    const { data: existingByName, error: nameError } = await supabase
+      .from("places")
+      .select(placeColumns)
+      .eq("user_id", userId)
+      .is("trip_id", null)
+      .ilike("name", input.name)
+      .order("created_at", { ascending: true });
+    if (nameError) throw nameError;
+    existing = (existingByName as PlaceRow[])[0];
+  }
 
   if (existing) {
     if (existing.is_saved) {
@@ -233,6 +253,7 @@ export async function toggleSavedDestination(input: {
     }
     return updatePlace(existing.id, {
       isSaved: true,
+      externalPlaceId: input.externalPlaceId,
       imageUrl: input.imageUrl,
     });
   }
@@ -240,6 +261,7 @@ export async function toggleSavedDestination(input: {
   return savePlace({
     tripId: null,
     name: input.name,
+    externalPlaceId: input.externalPlaceId,
     location: input.location,
     description: input.description,
     category: input.category,

@@ -34,13 +34,6 @@ export default function AppTabs() {
               Home
             </TabButton>
           </TabTrigger>
-          <TabTrigger name="explore" href="/explore" asChild>
-            <TabButton
-              icon={{ ios: "safari.fill", android: "explore", web: "explore" }}
-            >
-              Explore
-            </TabButton>
-          </TabTrigger>
           <TabTrigger name="trips" href="/trips" asChild>
             <TabButton
               icon={{
@@ -50,6 +43,24 @@ export default function AppTabs() {
               }}
             >
               Trips
+            </TabButton>
+          </TabTrigger>
+          <TabTrigger name="budget" href="/budget" asChild>
+            <TabButton
+              icon={{
+                ios: "chart.bar.fill",
+                android: "bar_chart",
+                web: "bar_chart",
+              }}
+            >
+              Finance
+            </TabButton>
+          </TabTrigger>
+          <TabTrigger name="explore" href="/explore" asChild>
+            <TabButton
+              icon={{ ios: "safari.fill", android: "explore", web: "explore" }}
+            >
+              Explore
             </TabButton>
           </TabTrigger>
           <TabTrigger name="profile" href="/profile" asChild>

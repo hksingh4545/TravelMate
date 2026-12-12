@@ -44,6 +44,36 @@ const popularCategoryDefinitions: PopularDestinationCategory[] = [
     keywords: ["lake", "river", "waterfall", "spring"],
     icon: { ios: "water.waves", android: "water", web: "water" },
   },
+  {
+    label: "Wildlife",
+    query: "wildlife",
+    keywords: ["wildlife", "safari", "national park", "sanctuary", "tiger", "bird"],
+    icon: { ios: "pawprint.fill", android: "pets", web: "pets" },
+  },
+  {
+    label: "Spiritual",
+    query: "spiritual",
+    keywords: ["spiritual", "temple", "ashram", "pilgrim", "meditation", "buddhist"],
+    icon: { ios: "sparkles", android: "temple_buddhist", web: "temple_buddhist" },
+  },
+  {
+    label: "Desert",
+    query: "desert",
+    keywords: ["desert", "dune", "rann", "arid", "sand"],
+    icon: { ios: "sun.max.fill", android: "wb_sunny", web: "wb_sunny" },
+  },
+  {
+    label: "Family",
+    query: "family",
+    keywords: ["family", "kids", "children", "zoo", "theme park"],
+    icon: { ios: "figure.2.and.child.holdinghands", android: "family_restroom", web: "family_restroom" },
+  },
+  {
+    label: "Waterfalls",
+    query: "waterfall",
+    keywords: ["waterfall", "falls", "cascade"],
+    icon: { ios: "drop.fill", android: "waterfall_chart", web: "waterfall_chart" },
+  },
 ];
 
 function getSearchableText(destination: DestinationSummary): string {

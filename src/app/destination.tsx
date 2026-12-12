@@ -31,6 +31,7 @@ import type {
 } from "@/services/destinationCatalogService";
 import { toDestinationSummary } from "@/services/destinationCatalogService";
 import { useTheme } from "@/hooks/use-theme";
+import { SavedBookmarkIcon } from "@/components/saved-bookmark-icon";
 
 type Theme = ReturnType<typeof useTheme>;
 type DestinationSection = "overview" | "best-time" | "places";
@@ -472,7 +473,7 @@ export default function DestinationScreen() {
     [catalogueEntry, destination?.image],
   );
   const saved = destination
-    ? isDestinationSaved(destination.name, destination.location)
+    ? isDestinationSaved(destination.name, destination.location, destination.id)
     : false;
   const sections: { key: DestinationSection; label: string }[] = [
     { key: "overview", label: "Overview" },
@@ -667,14 +668,10 @@ export default function DestinationScreen() {
                   size="small"
                 />
               ) : (
-                <SymbolView
-                  name={{
-                    ios: saved ? "heart.fill" : "heart",
-                    android: saved ? "favorite" : "favorite_border",
-                    web: saved ? "favorite" : "favorite_border",
-                  }}
-                  size={20}
-                  tintColor={theme.onImage}
+                <SavedBookmarkIcon
+                  saved={saved}
+                  color={theme.onImage}
+                  size={21}
                 />
               )}
             </Pressable>
@@ -930,14 +927,10 @@ export default function DestinationScreen() {
               size="small"
             />
           ) : (
-            <SymbolView
-              name={{
-                ios: saved ? "bookmark.fill" : "bookmark",
-                android: saved ? "bookmark" : "bookmark_border",
-                web: saved ? "bookmark" : "bookmark_border",
-              }}
-              size={18}
-              tintColor={theme.primary}
+          <SavedBookmarkIcon
+            saved={saved}
+            color={theme.primary}
+            size={19}
             />
           )}
           <Text style={styles.saveButtonText}>

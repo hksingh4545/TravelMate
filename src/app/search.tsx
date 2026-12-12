@@ -30,6 +30,7 @@ import {
   matchesPopularCategory,
 } from "@/utils/destination-categories";
 import { useTheme } from "@/hooks/use-theme";
+import { SavedBookmarkIcon } from "@/components/saved-bookmark-icon";
 
 type Theme = ReturnType<typeof useTheme>;
 
@@ -499,7 +500,7 @@ export default function SearchScreen() {
     initialState === "All" ? undefined : initialState,
   );
   const [expandedFilter, setExpandedFilter] = useState<
-    "region" | "state" | null
+    "category" | "region" | "state" | null
   >(null);
   const [saveError, setSaveError] = useState<string | null>(null);
   const [savingDestinationId, setSavingDestinationId] = useState<string | null>(
@@ -586,6 +587,7 @@ export default function SearchScreen() {
   };
 
   const clearLocationFilters = () => {
+    setActiveCategory("All");
     setActiveRegion(undefined);
     setActiveState(undefined);
     updateRouteParams(undefined, query, undefined);
@@ -749,15 +751,6 @@ export default function SearchScreen() {
                     >
                       {category}
                     </Text>
-                    <SymbolView
-                      name={{
-                        ios: "chevron.down",
-                        android: "arrow_drop_down",
-                        web: "arrow_drop_down",
-                      }}
-                      size={14}
-                      tintColor={selected ? theme.primary : theme.textSecondary}
-                    />
                   </Pressable>
                 );
               })}
@@ -842,6 +835,7 @@ export default function SearchScreen() {
                   const saved = isDestinationSaved(
                     destination.name,
                     destination.location,
+                    destination.id,
                   );
                   const location =
                     destination.location.split(",")[0]?.trim() ||
@@ -916,14 +910,10 @@ export default function SearchScreen() {
                             size="small"
                           />
                         ) : (
-                          <SymbolView
-                            name={{
-                              ios: saved ? "heart.fill" : "heart",
-                              android: saved ? "favorite" : "favorite_border",
-                              web: saved ? "favorite" : "favorite_border",
-                            }}
-                            size={18}
-                            tintColor={saved ? theme.accent : theme.primary}
+                          <SavedBookmarkIcon
+                            saved={saved}
+                            color={saved ? theme.accent : theme.primary}
+                            size={19}
                           />
                         )}
                       </Pressable>
@@ -974,12 +964,84 @@ export default function SearchScreen() {
               </Pressable>
             </View>
             <Text style={styles.sheetSubtitle}>
-              Filter by region and state or union territory.
+              Filter by category, region, and state or union territory.
             </Text>
             <ScrollView
               contentContainerStyle={styles.regionOptions}
               showsVerticalScrollIndicator={false}
             >
+              <View style={styles.filterGroup}>
+                <Pressable
+                  accessibilityRole="button"
+                  accessibilityState={{
+                    expanded: expandedFilter === "category",
+                  }}
+                  onPress={() =>
+                    setExpandedFilter((current) =>
+                      current === "category" ? null : "category",
+                    )
+                  }
+                  style={styles.filterDropdown}
+                >
+                  <View style={styles.filterDropdownCopy}>
+                    <Text style={styles.filterDropdownLabel}>Category</Text>
+                    <Text style={styles.filterDropdownValue}>
+                      {activeCategory}
+                    </Text>
+                  </View>
+                  <SymbolView
+                    name={{
+                      ios:
+                        expandedFilter === "category"
+                          ? "chevron.up"
+                          : "chevron.down",
+                      android:
+                        expandedFilter === "category"
+                          ? "expand_less"
+                          : "expand_more",
+                      web:
+                        expandedFilter === "category"
+                          ? "expand_less"
+                          : "expand_more",
+                    }}
+                    size={18}
+                    tintColor={theme.textSecondary}
+                  />
+                </Pressable>
+                {expandedFilter === "category" ? (
+                  <FilterOption
+                    count={destinations.length}
+                    label="All categories"
+                    selected={activeCategory === "All"}
+                    styles={styles}
+                    onPress={() => setActiveCategory("All")}
+                    theme={theme}
+                  />
+                ) : null}
+                {expandedFilter === "category"
+                  ? popularCategories.map((category) => {
+                      const count = destinations.filter(
+                        (destination) =>
+                          matchesPopularCategory(destination, category) &&
+                          (!activeRegion ||
+                            destination.category === activeRegion) &&
+                          (!activeState ||
+                            destination.stateOrUt === activeState),
+                      ).length;
+                      return (
+                        <FilterOption
+                          key={category.label}
+                          count={count}
+                          label={category.label}
+                          selected={activeCategory === category.label}
+                          styles={styles}
+                          onPress={() => setActiveCategory(category.label)}
+                          theme={theme}
+                        />
+                      );
+                    })
+                  : null}
+              </View>
               <View style={styles.filterGroup}>
                 <Pressable
                   accessibilityRole="button"

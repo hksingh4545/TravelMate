@@ -20,6 +20,7 @@ import {
 import { Radii, Spacing, Typography } from '@/constants/theme';
 import { useTravel } from '@/context/travel-context';
 import { useTheme } from '@/hooks/use-theme';
+import { SavedBookmarkIcon } from '@/components/saved-bookmark-icon';
 
 type Theme = ReturnType<typeof useTheme>;
 type PlaceActionKind = 'saved' | 'favorite' | 'visited';
@@ -351,17 +352,23 @@ function ScreenContent({
                       size="small"
                     />
                   ) : (
-                    <SymbolView
-                      name={tripId
-                        ? place.isFavorite
-                          ? { ios: 'star.fill', android: 'star', web: 'star' }
-                          : { ios: 'star', android: 'star_outline', web: 'star_outline' }
-                        : place.isSaved
-                          ? { ios: 'bookmark.fill', android: 'bookmark', web: 'bookmark' }
-                          : { ios: 'bookmark', android: 'bookmark_border', web: 'bookmark_border' }}
-                      size={16}
-                      tintColor={theme.primary}
-                    />
+                    tripId ? (
+                      <SymbolView
+                        name={
+                      place.isFavorite
+                        ? { ios: 'star.fill', android: 'star', web: 'star' }
+                        : { ios: 'star', android: 'star_outline', web: 'star_outline' }
+                        }
+                        size={16}
+                        tintColor={theme.primary}
+                      />
+                    ) : (
+                      <SavedBookmarkIcon
+                        saved={place.isSaved}
+                        color={theme.primary}
+                        size={17}
+                      />
+                    )
                   )}
                   <Text style={styles.actionText}>
                     {pendingPlaceAction?.placeId === place.id &&
